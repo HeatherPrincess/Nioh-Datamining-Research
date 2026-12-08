@@ -1,0 +1,605 @@
+item_id,item,recipe_id,unlock,materials
+0xae9c,Bizen-den Uchigatana,0x12da,unlocked by Isle of Demons,Ingot x1 | Tamahagane x3 | Lacquer x2
+0x93a3,Bizen-den Tachi,0x19de,unlocked by Isle of Demons,Tamahagane x3 | Lacquer x3
+0x4987,Bizen Osafune,0xdc6e,unlocked by The Spirit Stone Slumbers,Ingot x3 | Tamahagane x3 | Lacquer x1
+0x365e,Mino-Den Dual Uchigatana,0x7de8,unlocked by Isle of Demons,Ingot x2 | Tamahagane x2 | Wood x1 | Lacquer x1
+0x267e,Soshu-Den Dual Uchigatana,0x8df7,unlocked by Isle of Demons,Tamahagane x4 | Lacquer x2
+0x3ae7,Izumi-no-kami Kanesada Dual Katana,0x7054,unlocked by The Iga Escape,Ingot x3 | Tamahagane x1 | Lacquer x3
+0xe81a,Spear,0xc199,unlocked by Isle of Demons,Ingot x1 | Tamahagane x4 | Wood x1
+0xe409,Jumonji Spear,0x54b6,unlocked by Isle of Demons,Ingot x2 | Tamahagane x1 | Wood x2 | Lacquer x1
+0xa02b,Gyukaku-Jumonji Spear,0xb69d,unlocked by Spider Nest Castle,Ingot x3 | Tamahagane x2 | Wood x1 | Lacquer x2
+0x32a,Masakari Axe,0x2f33,unlocked by Spider Nest Castle,Ingot x5 | Tamahagane x1 | Lacquer x1
+0x756c,Bronze Hammer,0x1a90,unlocked by The Iga Escape,Ingot x5 | Tamahagane x2 | Lacquer x1
+0x7157,Longbow,0xc925,unlocked by Isle of Demons,Tamahagane x2 | Wood x4
+0xdb0a,Shigedo Longbow,0x1b60,unlocked by The Silver Mine Writhes,Ingot x1 | Tamahagane x1 | Wood x3 | Lacquer x1
+0xb891,Tanegashima Matchlock,0xfabb,unlocked by Isle of Demons,Ingot x1 | Tamahagane x2 | Wood x2 | Lacquer x1
+0x1af,Spy's Kusarigama,0xa84,unlocked by Isle of Demons,Ingot x2 | Tamahagane x2 | Lacquer x2
+0xe475,Hand Cannon,0x419a,unlocked by Deep in the Shadows,Ingot x4 | Tamahagane x2 | Lacquer x1
+0xd186,Black Steel Axe,0x1c56,unlocked by Isle of Demons,Ingot x2 | Tamahagane x2 | Wood x2
+0xd4ea,Archer Garb: Hat,0x1912,unlocked by Isle of Demons,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2
+0xb52,Archer Garb: Robe,0xc75,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2
+0xd032,Archer Garb: Kote,0xf4e9,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2
+0xeaed,Archer Garb: Hakama,0x63b7,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2
+0x5e79,Archer Garb: Waraji,0x4ec9,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2
+0xca5c,Brawler's Armor (M): Kabuto,0xd720,unlocked by Isle of Demons,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0xc75c,Brawler's Armor (M): Do,0x9175,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0x2640,Brawler's Armor (M): Kote,0xd862,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0x3871,Brawler's Armor (M): Hizayoroi,0x51d8,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0xe5ea,Brawler's Armor (M): Suneate,0xeac3,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0x3133,Scout Armor (L): Mengu,0x401c,unlocked by Isle of Demons,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x1 | Lacquer x1
+0x51d7,Scout Armor (L): Do,0x4fbf,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x1 | Lacquer x1
+0xaf5,Scout Armor (L): Kote,0xa1d3,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x1 | Lacquer x1
+0xbe7a,Scout Armor (L): Hizayoroi,0x18a2,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x1 | Lacquer x1
+0x7715,Scout Armor (L): Suneate,0x9d11,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x1 | Lacquer x1
+0x818,Unusual Armor (H): Mengu,0xc530,unlocked by Isle of Demons,Leather Kozane x4 | Lacquer x1 | Demon's Horn x1
+0x4be4,Unusual Armor (H): Do,0xdc8e,from the start,Leather Kozane x4 | Lacquer x1 | Demon's Horn x1
+0x40d0,Unusual Armor (H): Kote,0xd73f,from the start,Leather Kozane x4 | Lacquer x1 | Demon's Horn x1
+0xd0b7,Unusual Armor (H): Hizayoroi,0x54c8,from the start,Leather Kozane x4 | Lacquer x1 | Demon's Horn x1
+0xc494,Unusual Armor (H): Suneate,0x35b,from the start,Leather Kozane x4 | Lacquer x1 | Demon's Horn x1
+0xae49,Yamato-den Tachi,0x321e,unlocked by The Silver Mine Writhes,Ingot x1 | Tamahagane x3 | Lacquer x2
+0xa98c,Bizen Ichimonji,0xe660,unlocked by The Silver Mine Writhes,Ingot x3 | Tamahagane x3
+0x3276,Senjuin Uchigatana,0x37f6,unlocked by The Silver Mine Writhes,Ingot x1 | Tamahagane x3 | Lacquer x3
+0xeb7c,Hosho Sadayoshi,0x6823,unlocked by Spider Nest Castle,Ingot x1 | Tamahagane x2 | Wood x1 | Lacquer x2
+0x752a,Kiku-Ichimonji,0x18d6,unlocked by The Iga Escape,Ingot x2 | Tamahagane x2 | Lacquer x3 | Nue's Claw x1
+0x8d37,Osafune Kanemitsu,0x3309,unlocked by The Iga Escape,Ingot x3 | Tamahagane x4 | Lacquer x1
+0x8d64,Officer's Spear,0x8f8d,unlocked by The Silver Mine Writhes,Ingot x2 | Tamahagane x2 | Lacquer x2
+0x8098,Warrior's Jumonji Spear,0xe8ac,unlocked by The Silver Mine Writhes,Ingot x2 | Tamahagane x2 | Lacquer x2
+0x8c70,Vassal's Jumonji Spear,0x414a,unlocked by Spider Nest Castle,Ingot x2 | Tamahagane x2 | Lacquer x2
+0xbd1a,Greatspear,0xfb7c,unlocked by Spider Nest Castle,Ingot x2 | Tamahagane x2 | Wood x1 | Lacquer x2
+0xef01,Iwatsuki Jumonji Spear,0xb0c3,unlocked by The Iga Escape,Ingot x1 | Tamahagane x4 | Lacquer x3
+0xc9f8,Lacquered Spear,0x555b,unlocked by The Iga Escape,Ingot x1 | Tamahagane x2 | Lacquer x5
+0xfb53,Chidori-Jumonji Spear,0xca4e,unlocked by Immortal Flame,Ingot x3 | Tamahagane x3 | Wood x2 | Lacquer x1
+0x5713,Oak Hammer,0x333f,unlocked by The Silver Mine Writhes,Ingot x1 | Tamahagane x1 | Wood x3 | Lacquer x1
+0xf228,Kabuto-wari Axe,0xd10a,unlocked by Spider Nest Castle,Ingot x3 | Tamahagane x3
+0x52c0,Yari-ori Hammer,0xddd2,unlocked by Spider Nest Castle,Ingot x2 | Wood x2 | Lacquer x2 | Umi-bozu's Eyestone x1
+0x106f,Warrior Monk's Hammer,0xb4f7,unlocked by The Iga Escape,Ingot x2 | Wood x2 | Lacquer x3
+0xf991,Brute's Axe,0x2715,unlocked by The Iga Escape,Ingot x1 | Tamahagane x4 | Wood x2 | Lacquer x1
+0xaa69,Shura's War Axe,0x1a19,unlocked by Immortal Flame,Ingot x5 | Tamahagane x2 | Spider's Leg Husk x1
+0x5c5b,Iwa-kudaki Hammer,0xd4f7,unlocked by Immortal Flame,Ingot x2 | Tamahagane x3 | Lacquer x2 | Gargantuan Tail Bone x1
+0x4a89,Armorcrusher Axe,0x9898,unlocked by A Defiled Holy Mountain,Tamahagane x9
+0xc2fb,Holy Axe,0x6102,unlocked by A Defiled Holy Mountain,Ingot x3 | Tamahagane x1 | Wood x3 | Lacquer x2
+0x4039,Slayer's Axe,0xfde1,unlocked by The Queen's Eyes,Ingot x9
+0xeb1c,Seki-Forged Dual Tachi,0xb4ee,unlocked by Spider Nest Castle,Ingot x2 | Tamahagane x2 | Wood x1 | Lacquer x2
+0x15ef,Seki Kanenori Dual Uchigatana,0x96c5,unlocked by Spider Nest Castle,Ingot x2 | Tamahagane x2 | Wood x1 | Lacquer x2
+0xdaa,Rai Kokutsugu Dual Tachi,0xcc4a,unlocked by The Iga Escape,Ingot x4 | Tamahagane x3 | Lacquer x1
+0x5a28,Hasebe Kunishige Dual Katana,0xca98,unlocked by The Iga Escape,Ingot x4 | Tamahagane x2 | Lacquer x2
+0x74fa,Hakujin Kusarigama,0x6319,unlocked by The Silver Mine Writhes,Tamahagane x2 | Wood x1 | Lacquer x2 | Demon's Horn x1
+0xb741,Haguro Kusarigama,0x8f53,unlocked by The Silver Mine Writhes,Ingot x2 | Tamahagane x2 | Lacquer x1 | Raven Tengu Feather x1
+0xf635,Custom Kusarigama,0x1972,unlocked by Spider Nest Castle,Ingot x1 | Tamahagane x4 | Wood x1 | Lacquer x1
+0xfd64,Hooked Kusarigama,0x7eb2,unlocked by Spider Nest Castle,Ingot x2 | Tamahagane x3 | Lacquer x2
+0x1080,Togakushi Kusarigama,0xb41e,unlocked by The Iga Escape,Ingot x4 | Tamahagane x1 | Wood x1 | Lacquer x1
+0x469,Swordsman's Kusarigama,0x9455,unlocked by Immortal Flame,Tamahagane x8
+0x5bad,Fuma Kusarigama,0x623d,unlocked by Immortal Flame,Ingot x3 | Tamahagane x2 | Lacquer x1 | Bangasa Rib x1
+0xb5a3,Yogarasu Kusarigama,0xdce1,unlocked by The Queen's Eyes,Ingot x4 | Tamahagane x2 | Writhing Tongue x1
+0x328b,Yasha's Kusarigama,0x2fe0,unlocked by A Defiled Holy Mountain,Ingot x2 | Tamahagane x3 | Lacquer x3 | Hank of Yokai Hair x1
+0xc1a4,Tate-ugachi Bow,0x9e1f,unlocked by The Iga Escape,Tamahagane x3 | Wood x3 | Lacquer x1 | Writhing Tongue x1
+0x6e8f,Sakai Rifle,0xdaf,unlocked by The Iga Escape,Ingot x3 | Tamahagane x2 | Lacquer x3 | Great Centipede's Fang x1
+0x328d,Negoro Rifle,0xc01a,unlocked by Immortal Flame,Ingot x3 | Tamahagane x1 | Lacquer x4 | Great Centipede's Fang x1
+0x16f2,Ginshu Hand Cannon,0x1584,unlocked by Immortal Flame,Ingot x3 | Tamahagane x1 | Lacquer x4 | Great Centipede's Fang x1
+0x444d,Bandit Armor (L): Mengu,0x7f45,unlocked by The Silver Mine Writhes,Iron Kozane x1 | Leather Kozane x1 | Leather Cord x4 | Lacquer x1
+0x78bf,Bandit Armor (L): Do,0xf40c,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x2
+0x854f,Bandit Armor (L): Kote,0xaf92,from the start,Iron Kozane x1 | Leather Kozane x1 | Leather Cord x4 | Lacquer x1
+0x51ad,Bandit Armor (L): Hizayoroi,0x9f6c,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0x4685,Bandit Armor (L): Suneate,0x189c,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0x41d5,Shinobi Apparel: Zukin,0xc2d9,unlocked by The Silver Mine Writhes,Iron Kozane x1 | Leather Kozane x3 | Leather Cord x2 | Lacquer x1
+0x91cd,Shinobi Apparel: Joi,0xb2bc,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x4
+0xa51c,Shinobi Apparel: Tekko,0x873e,from the start,Iron Kozane x1 | Leather Kozane x3 | Leather Cord x2 | Lacquer x1
+0xd10e,Shinobi Apparel: Hakama,0xcd36,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x1
+0xcb61,Shinobi Apparel: Kyahan,0xa0d9,from the start,Iron Kozane x5 | Leather Cord x2
+0xd5e7,Youngblood Armor (M): Do,0xc9dc,unlocked by The Silver Mine Writhes,Leather Kozane x1 | Leather Cord x1 | Lacquer x3 | Bangasa Rib x1
+0x75b9,Youngblood Armor (M): Kote,0x3669,from the start,Leather Kozane x1 | Leather Cord x1 | Lacquer x3 | Bangasa Rib x1
+0x8856,Youngblood Armor (M): Hizayoroi,0x1210,from the start,Leather Kozane x1 | Leather Cord x1 | Lacquer x3 | Bangasa Rib x1
+0x2abf,Youngblood Armor (M): Suneate,0x4b38,from the start,Leather Kozane x1 | Leather Cord x1 | Lacquer x3 | Bangasa Rib x1
+0x3993,Vassal's Armor (M): Kabuto,0xab6d,unlocked by The Silver Mine Writhes,Iron Kozane x1 | Leather Kozane x1 | Leather Cord x1 | Lacquer x3
+0xde8c,Vassal's Armor (M): Do,0x17c9,from the start,Iron Kozane x1 | Leather Kozane x1 | Leather Cord x1 | Lacquer x3
+0x22d3,Vassal's Armor (M): Kote,0x1bc3,from the start,Iron Kozane x1 | Leather Kozane x1 | Leather Cord x1 | Lacquer x3
+0x2c37,Vassal's Armor (M): Hizayoroi,0x64b0,from the start,Iron Kozane x1 | Leather Kozane x1 | Leather Cord x1 | Lacquer x3
+0x3e41,Vassal's Armor (M): Suneate,0xfb52,from the start,Iron Kozane x1 | Leather Kozane x1 | Leather Cord x1 | Lacquer x3
+0xe442,Guard Armor (H): Kabuto,0x9328,unlocked by The Silver Mine Writhes,Leather Kozane x4 | Leather Cord x2 | Lacquer x1
+0xbfb3,Guard Armor (H): Do,0xa874,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x1
+0xbaed,Guard Armor (H): Kote,0x22c,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x1
+0x10e6,Guard Armor (H): Hizayoroi,0x9831,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x1
+0x6892,Guard Armor (H): Suneate,0x9c9b,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x1
+0x850a,Rifle Captain's Armor (L): Kabuto,0x2be9,unlocked by Spider Nest Castle,Iron Kozane x3 | Leather Kozane x2 | Leather Cord x1 | Lacquer x1
+0x4b0d,Rifle Captain's Armor (L): Do,0xd85c,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0xb0a8,Rifle Captain's Armor (L): Kote,0x33ed,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x1 | Lacquer x2
+0xc8d6,Rifle Captain's Armor (L): Hizayoroi,0xae77,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x54ce,Rifle Captain's Armor (L): Suneate,0x8725,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0xac2,Ambush Unit Armor (M): Kabuto,0x5438,unlocked by Spider Nest Castle,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0x1620,Ambush Unit Armor (M): Do,0x57ab,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0x3b97,Ambush Unit Armor (M): Kote,0xbd4f,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0x6447,Ambush Unit Armor (M): Hizayoroi,0x2c6d,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0xce94,Ambush Unit Armor (M): Suneate,0x2ef2,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0xb0fb,Unit Leader's Armor (M): Kabuto,0xa7cd,unlocked by Spider Nest Castle,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0x1597,Unit Leader's Armor (M): Do,0x6bf8,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0x603,Unit Leader's Armor (M): Kote,0x8343,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0xcab4,Unit Leader's Armor (M): Hizayoroi,0x41fe,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0xea27,Unit Leader's Armor (M): Suneate,0x67f9,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x1 | Lacquer x2
+0x995,Heike Armor (H): Kabuto,0x7f85,unlocked by Spider Nest Castle,Leather Kozane x2 | Leather Cord x1 | Lacquer x2 | Spider's Leg Husk x1
+0xcb51,Heike Armor (H): Do,0x8c6d,from the start,Iron Kozane x2 | Leather Kozane x2 | Lacquer x2 | Spider's Leg Husk x1
+0x1671,Heike Armor (H): Kote,0x9b10,from the start,Iron Kozane x2 | Leather Kozane x2 | Lacquer x2 | Spider's Leg Husk x1
+0xb3a4,Heike Armor (H): Hizayoroi,0x3f12,from the start,Leather Kozane x2 | Leather Cord x1 | Lacquer x2 | Spider's Leg Husk x1
+0xd0b1,Heike Armor (H): Suneate,0x934a,from the start,Leather Kozane x2 | Leather Cord x1 | Lacquer x2 | Spider's Leg Husk x1
+0xc227,Kuro-Garasu Armor (L): Mengu,0xc5ee,unlocked by Immortal Flame,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x1
+0xbfb8,Kuro-Garasu Armor (L): Do,0xd01d,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x1
+0x7dfa,Kuro-Garasu Armor (L): Kote,0x3b3c,from the start,Iron Kozane x1 | Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0xce82,Kuro-Garasu Armor (L): Hizayoroi,0xcdb,from the start,Iron Kozane x1 | Leather Kozane x4 | Leather Cord x2 | Lacquer x1
+0x2b2a,Kuro-Garasu Armor (L): Suneate,0x4f0b,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0xc700,Foreigner's Armor (M): Kabuto,0x9358,unlocked by The Iga Escape,Iron Kozane x2 | Leather Kozane x2 | Lacquer x3 | Writhing Tongue x1
+0x8505,Foreigner's Armor (M): Do,0x15dc,from the start,Iron Kozane x2 | Leather Kozane x2 | Lacquer x3 | Writhing Tongue x1
+0x2c0,Foreigner's Armor (M): Kote,0x500c,from the start,Iron Kozane x2 | Leather Kozane x2 | Lacquer x3 | Writhing Tongue x1
+0xd2d5,Foreigner's Armor (M): Hizayoroi,0x4c46,from the start,Iron Kozane x2 | Leather Kozane x2 | Lacquer x3 | Writhing Tongue x1
+0x36d2,Foreigner's Armor (M): Suneate,0x8735,from the start,Iron Kozane x2 | Leather Kozane x2 | Lacquer x3 | Writhing Tongue x1
+0xeec,Frontline Warrior's Armor (M): Kabuto,0xb794,unlocked by The Iga Escape,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0xe3eb,Frontline Warrior's Armor (M): Do,0x32f2,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0xe28e,Frontline Warrior's Armor (M): Kote,0x8b65,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,0x5268,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0xbc27,Frontline Warrior's Armor (M): Suneate,0xfc4a,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0xb691,Battlewise Armor (M): Kabuto,0xb1e0,unlocked by The Iga Escape,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x1
+0xc67c,Battlewise Armor (M): Do,0x676b,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x1 | Lacquer x1
+0xbda2,Battlewise Armor (M): Kote,0xf3e5,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x3 | Lacquer x1
+0x1389,Battlewise Armor (M): Hizayoroi,0xb721,from the start,Iron Kozane x4 | Leather Kozane x1 | Leather Cord x1 | Lacquer x2
+0x505e,Battlewise Armor (M): Suneate,0xe36a,from the start,Iron Kozane x3 | Leather Kozane x2 | Leather Cord x2 | Lacquer x1
+0xe7c7,Brave General (H): Kabuto,0xec9c,unlocked by Immortal Flame,Leather Kozane x6 | Leather Cord x1 | Lacquer x1 | White Tiger Fur x1
+0x9548,Brave General (H): Do,0x56e2,from the start,Leather Kozane x6 | Leather Cord x1 | Lacquer x1 | White Tiger Fur x1
+0x19f5,Brave General (H): Kote,0xf67e,from the start,Leather Kozane x6 | Leather Cord x1 | Lacquer x1 | White Tiger Fur x1
+0xd515,Brave General (H): Hizayoroi,0x2c65,from the start,Leather Kozane x6 | Leather Cord x1 | Lacquer x1 | White Tiger Fur x1
+0xf83e,Brave General (H): Suneate,0x3c7d,from the start,Leather Kozane x6 | Leather Cord x1 | Lacquer x1 | White Tiger Fur x1
+0x1866,Pirate Armor (L): Mengu,0x26d0,unlocked by Isle of Demons,Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0x6a4e,Pirate Armor (L): Do,0x8804,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x2 | Lacquer x2
+0x775c,Pirate Armor (L): Kote,0xb3e3,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x2
+0xf758,Pirate Armor (L): Hizayoroi,0x31d1,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x3 | Lacquer x1
+0x718b,Pirate Armor (L): Suneate,0xe364,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x4 | Lacquer x2
+0xa4a4,Onmyo Mage's Joe: Eboshi,0xbc97,unlocked by A Defiled Holy Mountain,Iron Kozane x1 | Leather Cord x8
+0x3c60,Onmyo Mage's Joe: Joi,0x173b,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x6
+0x9c36,Onmyo Mage's Joe: Tekko,0x449c,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x4 | Lacquer x1
+0xb7c2,Onmyo Mage's Joe: Hakama,0x3493,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x6
+0xa362,Onmyo Mage's Joe: Kutsu,0x6c5b,from the start,Iron Kozane x1 | Leather Cord x7 | Lacquer x1
+0xb5cc,Oninamida Muramasa,0xcce8,from the start,Ingot x3 | Tamahagane x3 | Lacquer x1 | Umi-bozu's Eyestone x1
+0xe993,Raikiri,0xb5ce,from the start,Tamahagane x6 | Demon's Horn x1
+0x2851,Sohaya Tsurugi,0x1a48,from the start,Tamahagane x4 | Lacquer x3 | Demon's Horn x1
+0x3a28,Hikoemon Ichimonji,0x3f59,from the start,Ingot x1 | Tamahagane x3 | Lacquer x2 | White Tiger Fur x1
+0x790f,Atagi Sadamune,0xc8b1,from the start,Ingot x3 | Tamahagane x1 | Lacquer x2 | Great Centipede's Fang x1
+0x4ed2,Heshikiri Hasebe,0x7304,from the start,Ingot x3 | Tamahagane x1 | Wood x1 | Lacquer x3
+0x45f8,Furiwakegami Hiromitsu,0x10f8,from the start,Tamahagane x5 | Lacquer x3 | Demon's Horn x1
+0x6770,Nami-oyogi Kanemitsu,0x1059,from the start,Tamahagane x4 | Lacquer x4 | Nue's Claw x1
+0x9e30,Haccho Nenbutsu,0x7681,from the start,Ingot x3 | Tamahagane x5 | Bangasa Rib x1
+0x1838,Hoshi-kiri Tachi,0x4724,from the start,Tamahagane x4 | Lacquer x4 | Great Centipede's Fang x1
+0x7f66,Sozasa Monji,0x3be9,from the start,Ingot x3 | Tamahagane x2 | Lacquer x3 | Gargantuan Tail Bone x1
+0x23f7,Fudo Kuniyuki & Yagen Toshiro,0xd994,from the start,Tamahagane x3 | Wood x1 | Lacquer x2 | Spider's Leg Husk x1
+0xd6c7,Tsuruga Masamune & Hocho Toshiro,0x7c9d,from the start,Ingot x2 | Tamahagane x2 | Lacquer x3 | White Tiger Fur x1
+0x5b8,Tombo-Kiri,0x4f61,from the start,Tamahagane x4 | Wood x2 | Lacquer x2 | Nue's Claw x1
+0x4bbc,Akaoni-no-Sankaku Spear,0x1380,from the start,Ingot x1 | Tamahagane x3 | Lacquer x3 | Demon's Horn x1
+0xbf4b,Ikkoku Nagayoshi Spear,0xc1e1,from the start,Ingot x4 | Tamahagane x4 | Spider's Leg Husk x1
+0x2aee,Oni Sakon's Spear,0xb687,from the start,Ingot x4 | Tamahagane x4 | Demon's Horn x1
+0x5b11,Onikiba Kusarigama,0x932,from the start,Ingot x3 | Tamahagane x5 | Demon's Horn x1
+0xb9e9,Shishido Kusarigama,0xef5f,from the start,Ingot x3 | Tamahagane x3 | Lacquer x2 | White Tiger Fur x1
+0x5925,Gozutenno's Axe,0x5252,from the start,Ingot x3 | Tamahagane x4 | White Tiger Fur x1
+0x1265,Warrior of the West Bow,0xd905,from the start,Ingot x2 | Tamahagane x5 | Hank of Yokai Hair x1
+0x1e3d,Ravenwing Rifle,0x6648,from the start,Ingot x4 | Tamahagane x2 | Wood x2 | Raven Tengu Feather x1
+0xeadf,Taisharyu Wooden Sword,0xca6c,from the start,Tamahagane x1 | Wood x6
+0x3a65,Tengu-kiri,0x2a3b,from the start,Ingot x2 | Tamahagane x3 | Lacquer x3 | Great Centipede's Fang x1
+0x8403,Futatsu-mei Norimune & Hone-bami Toshiro,0x561a,from the start,Tamahagane x4 | Lacquer x4 | Umi-bozu's Eyestone x1
+0x44fb,Hozoin Jumonji Spear,0x2099,from the start,Ingot x3 | Tamahagane x2 | Lacquer x2 | Nue's Claw x1
+0xd04e,Axe of Judgment,0xc2fe,from the start,Ingot x3 | Tamahagane x4 | Nue's Claw x1
+0xb3c8,Kaido Axe,0x9971,from the start,Ingot x3 | Tamahagane x4 | Lacquer x1 | Raven Tengu Feather x1
+0x1c0e,Ishida Masamune,0xb6a8,from the start,Tamahagane x5 | Lacquer x3 | Nue's Claw x1
+0xda38,Unnamed Item,0x5adb,from the start,Tamahagane x3 | Lacquer x2 | Demon's Horn x1
+0xb351,Unnamed Item,0x85da,from the start,Ingot x2 | Tamahagane x2 | Lacquer x1 | Demon's Horn x1
+0x3fc2,Unnamed Item,0xcc77,from the start,Ingot x5 | Demon's Horn x1
+0xc3b9,Unnamed Item,0x11cd,from the start,Ingot x1 | Tamahagane x2 | Lacquer x2 | Demon's Horn x1
+0x40ae,Unnamed Item,0xa648,from the start,Tamahagane x1 | Wood x2 | Lacquer x2 | Demon's Horn x1
+0x6dd3,Greater Good: Kabuto,0x46ca,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x3 | Writhing Tongue x1
+0x4159,Greater Good: Do,0xf330,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x3 | Writhing Tongue x1
+0x2c08,Greater Good: Kote,0x810b,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x3 | Writhing Tongue x1
+0xec64,Greater Good: Hizayoroi,0x4e57,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x3 | Writhing Tongue x1
+0x19aa,Greater Good: Suneate,0xf1dd,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x3 | Writhing Tongue x1
+0xa608,Fanatic's Armor (M): Kabuto,0x9505,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Umi-bozu's Eyestone x1
+0x3f7b,Fanatic's Armor (M): Do,0xf25a,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Umi-bozu's Eyestone x1
+0x9d0c,Fanatic's Armor (M): Kote,0x35f8,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Umi-bozu's Eyestone x1
+0x36db,Fanatic's Armor (M): Hizayoroi,0xc84a,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Umi-bozu's Eyestone x1
+0xc1b2,Fanatic's Armor (M): Suneate,0xa9cf,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Umi-bozu's Eyestone x1
+0x9adb,Kingo's Armor (M): Kabuto,0x2bcd,from the start,Leather Kozane x3 | Leather Cord x4 | Great Centipede's Fang x1
+0x2391,Kingo's Armor (M): Do,0x6230,from the start,Leather Kozane x3 | Leather Cord x4 | Great Centipede's Fang x1
+0xc938,Kingo's Armor (M): Kote,0xf9f4,from the start,Leather Kozane x3 | Leather Cord x4 | Great Centipede's Fang x1
+0xc8f8,Kingo's Armor (M): Hizayoroi,0x31e1,from the start,Leather Kozane x3 | Leather Cord x4 | Great Centipede's Fang x1
+0xe6bf,Kingo's Armor (M): Suneate,0x7c67,from the start,Leather Kozane x3 | Leather Cord x4 | Great Centipede's Fang x1
+0x6561,Legendary Strategist's Garb: Zukin,0xf5f1,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x2
+0xb605,Legendary Strategist's Garb: Kinu,0xedff,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x2
+0x6423,Legendary Strategist's Garb: Hakama,0x87cf,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x2
+0x3f14,Legendary Strategist's Garb: Kutsu,0x246d,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x2
+0x6fba,Warrior of the West: Kabuto,0x4071,from the start,Leather Kozane x3 | Leather Cord x1 | Lacquer x4 | Demon's Horn x1
+0x7eff,Warrior of the West: Do,0x86d0,from the start,Leather Kozane x3 | Leather Cord x1 | Lacquer x4 | Demon's Horn x1
+0x38ce,Warrior of the West: Kote,0x946e,from the start,Leather Kozane x3 | Leather Cord x1 | Lacquer x4 | Demon's Horn x1
+0xc498,Warrior of the West: Hizayoroi,0xb961,from the start,Leather Kozane x3 | Leather Cord x1 | Lacquer x4 | Demon's Horn x1
+0xa580,Warrior of the West: Suneate,0x9123,from the start,Leather Kozane x3 | Leather Cord x1 | Lacquer x4 | Demon's Horn x1
+0x84b7,Yatagarasu Armor (L): Hitaiate,0xd3de,from the start,Leather Kozane x2 | Leather Cord x2 | Lacquer x4 | Gargantuan Tail Bone x1
+0xf255,Yatagarasu Armor (L): Do,0xa60a,from the start,Leather Kozane x2 | Leather Cord x2 | Lacquer x4 | Gargantuan Tail Bone x1
+0x675c,Yatagarasu Armor (L): Kote,0x42d1,from the start,Leather Kozane x2 | Leather Cord x2 | Lacquer x4 | Gargantuan Tail Bone x1
+0xbe84,Yatagarasu Armor (L): Hizayoroi,0xca09,from the start,Leather Kozane x2 | Leather Cord x2 | Lacquer x4 | Gargantuan Tail Bone x1
+0xc6c2,Yatagarasu Armor (L): Suneate,0x4bbb,from the start,Leather Kozane x2 | Leather Cord x2 | Lacquer x4 | Gargantuan Tail Bone x1
+0xc547,Obsidian Armor (H): Kabuto,0xf091,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Spider's Leg Husk x1
+0x3351,Obsidian Armor (H): Do,0x344c,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Spider's Leg Husk x1
+0x4cba,Obsidian Armor (H): Kote,0xc268,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Spider's Leg Husk x1
+0x698,Obsidian Armor (H): Hizayoroi,0x3c2e,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Spider's Leg Husk x1
+0x36c2,Obsidian Armor (H): Suneate,0xd289,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Spider's Leg Husk x1
+0xb39b,Demon King's Kisenaga: Do,0xb472,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Orochi Scale x1
+0x7bc,Demon King's Kisenaga: Kote,0xfc3,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Orochi Scale x1
+0x5182,Demon King's Kisenaga: Hizayoroi,0x2aaf,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Orochi Scale x1
+0x524c,Demon King's Kisenaga: Suneate,0xc357,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Orochi Scale x1
+0x8e99,Justice Ministry Armor (L): White Zukin,0xed1a,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x3
+0xb24c,Justice Ministry Armor (L): Do,0x849c,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x3
+0xeeb8,Justice Ministry Armor (L): Kote,0xafb2,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x3
+0xb28e,Justice Ministry Armor (L): Hizayoroi,0xc99d,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x3
+0xaba3,Justice Ministry Armor (L): Suneate,0x5a56,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x3
+0x7681,Warrior of the East: Kabuto,0xfcb9,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Hank of Yokai Hair x1
+0x22cc,Warrior of the East: Do,0x47eb,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Hank of Yokai Hair x1
+0x853c,Warrior of the East: Kote,0x3f42,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Hank of Yokai Hair x1
+0x181c,Warrior of the East: Hizayoroi,0x7e7a,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Hank of Yokai Hair x1
+0x60bd,Warrior of the East: Suneate,0x411e,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Hank of Yokai Hair x1
+0x68c4,Red Demon Armor (L): Kabuto,0xa84e,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x2 | Demon's Horn x1
+0xa5d6,Red Demon Armor (L): Do,0xd567,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x2 | Demon's Horn x1
+0x6e48,Red Demon Armor (L): Kote,0xd61a,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x2 | Demon's Horn x1
+0x85d2,Red Demon Armor (L): Hizayoroi,0x2c0d,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x2 | Demon's Horn x1
+0x1cd5,Red Demon Armor (L): Suneate,0x5211,from the start,Leather Kozane x4 | Leather Cord x2 | Lacquer x2 | Demon's Horn x1
+0x2dc5,The Raging Bull: Kabuto,0xd871,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x3 | Hank of Yokai Hair x1
+0x4340,The Raging Bull: Do,0xc0b,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x3 | Hank of Yokai Hair x1
+0xf14b,The Raging Bull: Kote,0xd0c,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x3 | Hank of Yokai Hair x1
+0x8b1b,The Raging Bull: Hizayoroi,0x66a5,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x3 | Hank of Yokai Hair x1
+0x8154,The Raging Bull: Suneate,0xb405,from the start,Iron Kozane x1 | Leather Kozane x2 | Leather Cord x3 | Hank of Yokai Hair x1
+0xf352,Armor of the Exceptional: Kabuto,0x6d5f,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Umi-bozu's Eyestone x1
+0xa55e,Armor of the Exceptional: Do,0x4cde,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Umi-bozu's Eyestone x1
+0x4173,Armor of the Exceptional: Kote,0xbbbf,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Umi-bozu's Eyestone x1
+0x8730,Armor of the Exceptional: Hizayoroi,0xb706,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Umi-bozu's Eyestone x1
+0xd83e,Armor of the Exceptional: Suneate,0x9d6c,from the start,Leather Kozane x2 | Leather Cord x3 | Lacquer x3 | Umi-bozu's Eyestone x1
+0x1fe9,Iga Jonin Apparel: Hachigane,0x5187,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Spider's Leg Husk x1
+0x8a06,Iga Jonin Apparel: Do,0x2f54,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Spider's Leg Husk x1
+0x954b,Iga Jonin Apparel: Kote,0x1799,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Spider's Leg Husk x1
+0xc60d,Iga Jonin Apparel: Hizayoroi,0x89c5,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Spider's Leg Husk x1
+0xabe3,Iga Jonin Apparel: Suneate,0xa24b,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Spider's Leg Husk x1
+0x3373,Hero's Armor (H): Kabuto,0x3b97,from the start,Iron Kozane x4 | Leather Kozane x2 | Leather Cord x1 | Gargantuan Tail Bone x1
+0xbde0,Hero's Armor (H): Do,0x3720,from the start,Iron Kozane x4 | Leather Kozane x2 | Leather Cord x1 | Gargantuan Tail Bone x1
+0xce08,Hero's Armor (H): Kote,0x9e3f,from the start,Iron Kozane x4 | Leather Kozane x2 | Leather Cord x1 | Gargantuan Tail Bone x1
+0x3e99,Hero's Armor (H): Hizayoroi,0x4baf,from the start,Iron Kozane x4 | Leather Kozane x2 | Leather Cord x1 | Gargantuan Tail Bone x1
+0xfa15,Hero's Armor (H): Suneate,0xcafb,from the start,Iron Kozane x4 | Leather Kozane x2 | Leather Cord x1 | Gargantuan Tail Bone x1
+0x55a4,Platemail Armor (M): Kabuto,0x2641,from the start,Leather Kozane x1 | Leather Cord x3 | Nue's Claw x1
+0x3d81,Platemail Armor (M): Do,0x38ed,from the start,Leather Kozane x1 | Leather Cord x3 | Nue's Claw x1
+0x5cdc,Platemail Armor (M): Kote,0x8375,from the start,Leather Kozane x1 | Leather Cord x3 | Nue's Claw x1
+0x29ff,Platemail Armor (M): Hizayoroi,0x4c37,from the start,Leather Kozane x1 | Leather Cord x3 | Nue's Claw x1
+0x30f7,Platemail Armor (M): Suneate,0x68df,from the start,Leather Kozane x1 | Leather Cord x3 | Nue's Claw x1
+0x4cdd,Saika Clan Armor (L): Kasa,0x5e23,from the start,Iron Kozane x2 | Lacquer x2 | Kappa Shell x1
+0xaf10,Saika Clan Armor (L): Do,0x8ca3,from the start,Iron Kozane x2 | Lacquer x2 | Kappa Shell x1
+0x222e,Saika Clan Armor (L): Kote,0x63d,from the start,Iron Kozane x2 | Lacquer x2 | Kappa Shell x1
+0x2baa,Saika Clan Armor (L): Hizayoroi,0xfa1e,from the start,Iron Kozane x2 | Lacquer x2 | Kappa Shell x1
+0x575a,Saika Clan Armor (L): Suneate,0xac74,from the start,Iron Kozane x2 | Lacquer x2 | Kappa Shell x1
+0x7d9d,Genius Strategist's Hachimaki,0xa253,from the start,Iron Kozane x2 | Lacquer x4 | Writhing Tongue x1
+0x817a,Genius Strategist's Garb,0xdb7d,from the start,Iron Kozane x2 | Lacquer x4 | Writhing Tongue x1
+0x5cd3,Genius Strategist's Tekko,0xac40,from the start,Iron Kozane x2 | Lacquer x4 | Writhing Tongue x1
+0xc604,Genius Strategist's Hakama,0x9062,from the start,Iron Kozane x2 | Lacquer x4 | Writhing Tongue x1
+0x889a,Genius Strategist's Geta,0x90b7,from the start,Iron Kozane x2 | Lacquer x4 | Writhing Tongue x1
+0x498f,Yagyu Garb: Kinu,0x7986,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x1 | White Tiger Fur x1
+0x2376,Yagyu Garb: Hakama,0x31b6,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x1 | White Tiger Fur x1
+0xa927,Yagyu Garb: Zori,0x2151,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x1 | White Tiger Fur x1
+0x4440,Master Swordsman's Armor (H): Kan,0xb9fe,from the start,Leather Kozane x2 | Leather Cord x2 | Kappa Shell x1
+0x3af5,Master Swordsman's Armor (H): Do,0xa981,from the start,Leather Kozane x2 | Leather Cord x2 | Kappa Shell x1
+0x8cc,Master Swordsman's Armor (H): Kote,0xde52,from the start,Leather Kozane x2 | Leather Cord x2 | Kappa Shell x1
+0x3991,Master Swordsman's Armor (H): Hizayoroi,0xa5cb,from the start,Leather Kozane x2 | Leather Cord x2 | Kappa Shell x1
+0xc864,Master Swordsman's Armor (H): Suneate,0xcd9c,from the start,Leather Kozane x2 | Leather Cord x2 | Kappa Shell x1
+0xaa32,Gallantry Armor: Kabuto,0xadb2,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0x27b6,Gallantry Armor: Do,0x1a1c,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0xe633,Gallantry Armor: Kote,0x895b,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0xb5ad,Gallantry Armor: Hizayoroi,0xe29,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0x15b5,Gallantry Armor: Suneate,0x381e,from the start,Iron Kozane x2 | Leather Kozane x3 | Leather Cord x2 | Lacquer x2
+0x4acb,Kaido Armor (H): Hachimaki,0x12a,from the start,Iron Kozane x3 | Leather Cord x2 | Lacquer x2 | Ogress's Claw x1
+0x5900,Kaido Armor (H): Do,0x8141,from the start,Iron Kozane x3 | Leather Cord x2 | Lacquer x2 | Ogress's Claw x1
+0xe964,Kaido Armor (H): Kote,0x5f47,from the start,Iron Kozane x3 | Leather Cord x2 | Lacquer x2 | Ogress's Claw x1
+0x76b7,Kaido Armor (H): Hizayoroi,0xda53,from the start,Iron Kozane x3 | Leather Cord x2 | Lacquer x2 | Ogress's Claw x1
+0xc2de,Kaido Armor (H): Suneate,0x99d9,from the start,Iron Kozane x3 | Leather Cord x2 | Lacquer x2 | Ogress's Claw x1
+0xc585,Unnamed Item,0xab61,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xf194,Unnamed Item,0x8473,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x345b,Unnamed Item,0xb02b,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xc77e,Unnamed Item,0xb83e,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xec1e,Unnamed Item,0xee4f,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xa43d,Sanada Crimson: Kabuto,0x9138,from the start,Leather Kozane x2 | Iron Kozane x1 | Lacquer x2 | Demon's Horn x1
+0xcd53,Sanada Crimson: Do,0x492a,from the start,Leather Kozane x2 | Iron Kozane x1 | Lacquer x2 | Demon's Horn x1
+0x89a5,Sanada Crimson: Kote,0xef50,from the start,Leather Kozane x2 | Iron Kozane x1 | Lacquer x2 | Demon's Horn x1
+0x1e06,Sanada Crimson: Hizayoroi,0x82e9,from the start,Leather Kozane x2 | Iron Kozane x1 | Lacquer x2 | Demon's Horn x1
+0xb578,Sanada Crimson: Suneate,0x65fc,from the start,Leather Kozane x2 | Iron Kozane x1 | Lacquer x2 | Demon's Horn x1
+0xf7b6,Gold Nioh Armor: Kabuto,0x7207,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0x26dc,Gold Nioh Armor: Do,0xaea0,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0x8a2e,Gold Nioh Armor: Kote,0xea25,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0x2afd,Gold Nioh Armor: Hizayoroi,0xf0c2,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0x1fd,Gold Nioh Armor: Suneate,0x6167,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0x1369,Onryoki Kabuto,0x532f,from the start,Tamahagane x2 | Lacquer x2 | Demon's Horn x2
+0x4e86,Hino-enma Kabuto,0x7853,from the start,Ingot x2 | Lacquer x2 | Leather Cord x2
+0x3b14,Unnamed Item,0x32b2,from the start,Tamahagane x3 | Leather Cord x2 | Lacquer x1
+0x8b75,Unnamed Item,0xb632,from the start,Ingot x4 | Lacquer x1 | Leather Cord x1
+0x4d4c,Unnamed Item,0x83dc,from the start,Wood x1 | Leather Cord x1 | Lacquer x4
+0x87cc,Shingiku Medicine,0x7944,from the start,Orochi Scale x1
+0x4505,Sacred Ash,0x7110,from the start,Great Centipede's Fang x2
+0xa372,Raven Tengu Tokko,0xf787,from the start,Raven Tengu Feather x1
+0x5717,Yokai Water Pot,0x8a8e,from the start,Demon's Horn x1
+0x488,Yokai Incense,0xe37,from the start,Spider's Leg Husk x1
+0xe22d,Sticky Pot,0xbd08,from the start,Writhing Tongue x1
+0x57e6,Daion-jin's Sake,0x332d,from the start,Raven Tengu Feather x2
+0xbea8,Saisetsu-shin's Sake,0xb8eb,from the start,Kappa Shell x3
+0x8207,Summoner's Candle,0x1f2d,from the start,Ogress's Claw x3
+0xddbe,Sacred Brush,0xe673,from the start,Hank of Yokai Hair x2
+0x9db2,Shinobi Box,0x4ead,from the start,Bangasa Rib x2
+0x8cfe,Fire Amulet,0x9f2e,unlocked by Isle of Demons,Demon's Horn x1
+0x7d78,Water Amulet,0xc225,unlocked by Isle of Demons,Demon's Horn x1
+0xf8b9,Lightning Amulet,0xbcb,unlocked by Isle of Demons,Demon's Horn x1
+0x8a5c,Wind Amulet,0x4738,unlocked by Isle of Demons,Demon's Horn x1
+0x5e34,Earth Amulet,0xbbdc,unlocked by Isle of Demons,Demon's Horn x1
+0x74cc,White Ochoko Cup,0x3b9c,from the start,Red Kappa Shell x1
+0xacbc,Tengu's Fan,0x2798,from the start,Raven Tengu Feather x2
+0x3fad,Amulet of Camaraderie,0x1b41,from the start,Namahage Horn x1
+0xfb6f,Arrowproof Amulet,0x8972,from the start,Bloodstained Blade Scraps x1
+0x6a1d,Anima Stone,0x135a,from the start,Spirit Stone Arm x1
+0x3909,Unnamed Item,0xe82e,from the start,Spider's Leg Husk x1
+0x502f,Mud Jar,0x420c,from the start,Slender Vertebra x1
+0xb709,Burning Oil Jar,0x5ea1,from the start,Fox Spirit's Pelt x1
+0xa7ce,Soul Stone,0x8a9f,from the start,Spirit Stone Arm x1
+0x5f28,Jewel of Life,0x3b2d,from the start,Fox Spirit's Pelt x3
+0xc407,Quality Tamahagane,0xeb73,unlocked by Isle of Demons,Tamahagane x10
+0x3666,High-Quality Tamahagane,0x7810,unlocked by Isle of Demons,Quality Tamahagane x7
+0x9572,Highest Quality Tamahagane,0x9d9,unlocked by Isle of Demons,High-Quality Tamahagane x5
+0xf9bb,Quality Wood,0x1daa,unlocked by Isle of Demons,Wood x10
+0xfd67,High-Quality Wood,0x36b2,unlocked by Isle of Demons,Quality Wood x7
+0x4737,Highest Quality Wood,0xde26,unlocked by Isle of Demons,High-Quality Wood x5
+0x5316,Quality Ingot,0x4024,unlocked by Isle of Demons,Ingot x10
+0x409a,High-Quality Ingot,0x8118,unlocked by Isle of Demons,Quality Ingot x7
+0x2148,Highest Quality Ingot,0x3978,unlocked by Isle of Demons,High-Quality Ingot x5
+0xcebc,Quality Lacquer,0x8ea4,unlocked by Isle of Demons,Lacquer x10
+0xb5f5,High-Quality Lacquer,0x4439,unlocked by Isle of Demons,Quality Lacquer x7
+0x4750,Highest Quality Lacquer,0x7427,unlocked by Isle of Demons,High-Quality Lacquer x5
+0x56eb,Quality Leather Cord,0xa259,unlocked by Isle of Demons,Leather Cord x10
+0xb32b,High-Quality Leather Cord,0xcdce,unlocked by Isle of Demons,Quality Leather Cord x7
+0xceec,Highest Quality Leather Cord,0x594d,unlocked by Isle of Demons,High-Quality Leather Cord x5
+0xcfa3,Quality Leather Kozane,0xfd3b,unlocked by Isle of Demons,Leather Kozane x10
+0x9b62,High-Quality Leather Kozane,0xee2c,unlocked by Isle of Demons,Quality Leather Kozane x7
+0x5eb1,Highest Quality Leather Kozane,0x7527,unlocked by Isle of Demons,High-Quality Leather Kozane x5
+0xb2a0,Quality Iron Kozane,0x2d4,unlocked by Isle of Demons,Iron Kozane x10
+0x121b,High Quality Iron Kozane,0x61f9,unlocked by Isle of Demons,Quality Iron Kozane x7
+0xdbfd,Highest Quality Iron Kozane,0xdc02,unlocked by Isle of Demons,High Quality Iron Kozane x5
+0x44ab,Ogress Mask,0xc593,from the start,Wood x3 | Lacquer x2 | Leather Cord x1 | Ogress's Claw x1
+0x54d3,Kodama Bowl,0x7caf,from the start,Wood x4 | Lacquer x3 | Kappa Shell x1
+0xc0e3,Inhabited Kodama Bowl,0x96a4,from the start,Demon's Horn x1
+0xc992,Doji-kiri Yasutsuna,0x5735,from the start,Ingot x3 | Tamahagane x3 | Lacquer x1 | Umi-bozu's Eyestone x1
+0xa244,O-Denta Mitsuyo,0x78cd,from the start,Tamahagane x6 | Demon's Horn x1
+0xab0d,Kusanagi Tsurugi,0x3ba2,from the start,Tamahagane x4 | Lacquer x3 | Demon's Horn x1
+0x86be,Juzumaru Tsunetsugu,0xec4e,from the start,Ingot x1 | Tamahagane x3 | Lacquer x2 | White Tiger Fur x1
+0x440f,Mikazuki Munechika,0x9ec2,from the start,Ingot x3 | Tamahagane x1 | Lacquer x2 | Great Centipede's Fang x1
+0x4b54,Onimaru Kunitsuna,0x29f4,from the start,Ingot x3 | Tamahagane x1 | Wood x1 | Lacquer x3
+0x3e02,Kago-tsurube Muramasa & Inoshishi-giri,0xd0bc,from the start,Tamahagane x3 | Wood x1 | Lacquer x2 | Spider's Leg Husk x1
+0x6ee,Shichisei-ken & Heishishorin-ken,0x734d,from the start,Ingot x2 | Tamahagane x2 | Lacquer x3 | White Tiger Fur x1
+0x4ba,O-Kanehira & Uguisu-maru,0x76d8,from the start,Tamahagane x3 | Wood x1 | Lacquer x2 | Spider's Leg Husk x1
+0xde6e,Shishi-o & Hone-kui,0x9a81,from the start,Ingot x2 | Tamahagane x2 | Lacquer x3 | White Tiger Fur x1
+0xff4e,Hige-kiri and Hiza-maru,0xd4a2,from the start,Tamahagane x3 | Wood x1 | Lacquer x2 | Spider's Leg Husk x1
+0x446,Hinomotogo,0xa6ec,from the start,Ingot x1 | Tamahagane x3 | Lacquer x3 | Demon's Horn x1
+0x9c00,Otegine,0x5e0b,from the start,Ingot x4 | Tamahagane x4 | Spider's Leg Husk x1
+0xe5a5,Giant Frog Spear,0x9ebb,from the start,Ingot x4 | Tamahagane x4 | Demon's Horn x1
+0xa120,Sayoarashi,0xda86,from the start,Ingot x3 | Tamahagane x5 | Demon's Horn x1
+0x2184,Shiranui,0x9d90,from the start,Ingot x3 | Tamahagane x3 | Lacquer x2 | White Tiger Fur x1
+0x9092,Pickaxe,0xa12d,from the start,Ingot x3 | Tamahagane x4 | Nue's Claw x1
+0x5be2,Mononobe Axe,0xa023,from the start,Ingot x3 | Tamahagane x4 | Lacquer x1 | Raven Tengu Feather x1
+0xae8d,Kishin Hammer,0xb5dc,from the start,Ingot x3 | Tamahagane x4 | Nue's Claw x1
+0xc310,Yoichi's Bow,0xacde,from the start,Tamahagane x3 | Wood x3 | Lacquer x1 | Writhing Tongue x1
+0xcf01,Bellowing Tenryu,0xcf53,from the start,Ingot x3 | Tamahagane x1 | Lacquer x4 | Great Centipede's Fang x1
+0x4d7,Tatenashi: Kabuto,0x4180,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x6ce8,Tatenashi: Do,0x8e58,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xa7dc,Tatenashi: Kote,0x2dba,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xce7,Tatenashi: Hizayoroi,0x6dd3,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x4c3c,Tatenashi: Suneate,0x42d3,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xfeb0,Karakawa Armor: Kabuto,0x33ef,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x27e5,Karakawa Armor: Do,0x8046,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x1c5d,Karakawa Armor: Kote,0xec3e,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xdfab,Karakawa Armor: Hizayoroi,0xa561,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0xe30b,Karakawa Armor: Suneate,0xb2d4,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x7828,One-Eyed Dragon's Armor (M): Kabuto,0x8c9,from the start,Iron Kozane x2 | Leather Cord x2 | Lacquer x3 | Gargantuan Tail Bone x1
+0xaba5,One-Eyed Dragon's Armor (M): Do,0xb410,from the start,Iron Kozane x2 | Leather Cord x2 | Lacquer x3 | Gargantuan Tail Bone x1
+0xd0bf,One-Eyed Dragon's Armor (M): Kote,0x99d5,from the start,Iron Kozane x2 | Leather Cord x2 | Lacquer x3 | Gargantuan Tail Bone x1
+0xd25f,One-Eyed Dragon's Armor (M): Hizayoroi,0xa1b3,from the start,Iron Kozane x2 | Leather Cord x2 | Lacquer x3 | Gargantuan Tail Bone x1
+0x6a98,One-Eyed Dragon's Armor (M): Suneate,0xe97,from the start,Iron Kozane x2 | Leather Cord x2 | Lacquer x3 | Gargantuan Tail Bone x1
+0x2b92,Swallowtail Armor (M): Kabuto,0x2a78,from the start,Iron Kozane x2 | Leather Kozane x3 | Lacquer x3 | Namahage Horn x1
+0xed46,Swallowtail Armor (M): Do,0xdf30,from the start,Iron Kozane x2 | Leather Kozane x3 | Lacquer x3 | Namahage Horn x1
+0x1883,Swallowtail Armor (M): Kote,0x17f1,from the start,Iron Kozane x2 | Leather Kozane x3 | Lacquer x3 | Namahage Horn x1
+0x7576,Swallowtail Armor (M): Hizayoroi,0x18ed,from the start,Iron Kozane x2 | Leather Kozane x3 | Lacquer x3 | Namahage Horn x1
+0x3369,Swallowtail Armor (M): Suneate,0x446,from the start,Iron Kozane x2 | Leather Kozane x3 | Lacquer x3 | Namahage Horn x1
+0xe19e,Kojuro's Armor (L): Hachimaki,0xa756,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Slender Vertebra x1
+0x7ce1,Kojuro's Armor (L): Do,0xfed0,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Slender Vertebra x1
+0x4726,Kojuro's Armor (L): Kote,0xe65e,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Slender Vertebra x1
+0x8193,Kojuro's Armor (L): Hizayoroi,0x55bf,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Slender Vertebra x1
+0xb6a7,Kojuro's Armor (L): Suneate,0xc57a,from the start,Leather Kozane x3 | Leather Cord x2 | Lacquer x2 | Slender Vertebra x1
+0x18c,Unrivaled Warrior's Armor: Kabuto,0xacb4,from the start,Ingot x2 | Leather Kozane x2 | Leather Cord x2 | Centipede Carapace x1
+0x903c,Unrivaled Warrior's Armor: Do,0x3c2,from the start,Ingot x2 | Leather Kozane x2 | Leather Cord x2 | Centipede Carapace x1
+0xd163,Unrivaled Warrior's Armor: Kote,0xc867,from the start,Ingot x2 | Leather Kozane x2 | Leather Cord x2 | Centipede Carapace x1
+0x3573,Unrivaled Warrior's Armor: Hizayoroi,0x4d10,from the start,Ingot x2 | Leather Kozane x2 | Leather Cord x2 | Centipede Carapace x1
+0xc2cf,Unrivaled Warrior's Armor: Suneate,0xb742,from the start,Ingot x2 | Leather Kozane x2 | Leather Cord x2 | Centipede Carapace x1
+0xccfb,Ai-ji Maedate Kabuto,0x4028,from the start,Ingot x2 | Leather Cord x2 | Lacquer x2 | Red Kappa Shell x1
+0x8d29,Suijingiri Kanemitsu,0x3f04,from the start,Ingot x2 | Tamahagane x2 | Lacquer x2 | Red Kappa Shell x1
+0x7504,Daihannya Nagamitsu & Kannagiri,0xa5cc,from the start,Tamahagane x3 | Wood x1 | Lacquer x3 | Namahage Horn x2
+0xbb6f,Shokudaikiri Mitsutada & Shinogito Shiro,0xb75d,from the start,Tamahagane x4 | Wood x1 | Lacquer x2 | Slender Vertebra x2
+0x5b8e,Dual Bloodstained Hatchets,0x60e7,from the start,Tamahagane x2 | Wood x2 | Lacquer x2 | Namahage Horn x1
+0x6d76,Great Halberd of Hihiragi,0xb996,from the start,Tamahagane x3 | Wood x3 | Lacquer x3 | Orochi Scale x1
+0x39d9,Tatewari Axe,0xdfa3,from the start,Ingot x3 | Tamahagane x4 | Wood x4 | Centipede Carapace x2
+0x1e1f,Narukami,0x4d2a,from the start,Ingot x2 | Tamahagane x2 | Lacquer x3 | Nue's Claw x2
+0xaac3,Kamui,0x1592,from the start,Tamahagane x4 | Wood x1 | Lacquer x2 | Slender Vertebra x1
+0x9922,Hotarumaru,0x7965,from the start,Tamahagane x3 | Wood x3 | Lacquer x1 | Red Kappa Shell x1
+0x56bd,Usami Nagamitsu,0x46c8,from the start,Tamahagane x5 | Wood x2 | Lacquer x3 | Centipede Carapace x2
+0xd31a,Bloodstained Cleaver,0x640b,from the start,Tamahagane x2 | Wood x1 | Lacquer x1 | Namahage Horn x1
+0x2a04,Tsunonotsuki Bow,0x2bfe,from the start,Tamahagane x4 | Wood x2 | Lacquer x1 | Namahage Horn x1
+0xc760,Vermillion Spear,0x3850,from the start,Ingot x4 | Tamahagane x1 | Lacquer x2 | Namahage Horn x1
+0x4047,Inadome-style Matchlock,0x64f3,from the start,Ingot x4 | Tamahagane x3 | Wood x2 | Slender Vertebra x1
+0x8388,Bizenden Odachi,0x9458,unlocked by Isle of Demons,Ingot x1 | Tamahagane x2 | Lacquer x1
+0xc1c1,Yamashiroden Odachi,0xd64,unlocked by The Silver Mine Writhes,Ingot x2 | Tamahagane x2 | Lacquer x1
+0x89d5,Rai Odachi,0x99dc,unlocked by Falling Snow,Ingot x2 | Tamahagane x2 | Lacquer x2
+0x5515,Rai Kuniyuki Odachi,0x7d9e,unlocked by The Defiled Castle,Ingot x3 | Tamahagane x2 | Lacquer x3
+0xe604,Jakirimaru,0xe6d5,unlocked by Sekigahara,Ingot x3 | Tamahagane x3 | Lacquer x2
+0x3bfe,Kimibanzai Tomonari,0x5dbb,unlocked by The Demon King Revealed,Ingot x3 | Tamahagane x4 | Lacquer x3
+0x6973,Wooden Sword,0x4648,from the start,Wood x6
+0xbe65,Dual Wooden Swords,0xb793,from the start,Wood x8
+0xed91,Wooden Spear,0x5b4c,from the start,Wood x7
+0xd082,Wooden Axe,0xf94d,from the start,Wood x7
+0xde9c,Wooden Kusarigama,0x33c6,from the start,Ingot x1 | Wood x5
+0x5886,Wooden Odachi,0x36eb,from the start,Wood x7
+0x28b0,Wooden Tonfa,0xf242,from the start,Wood x7
+0xa9dc,Bastard Sword,0x45d8,from the start,Ingot x5 | Tamahagane x1 | Leather Cord x1
+0xa954,Runkah,0x3ffc,from the start,Ingot x3 | Tamahagane x1 | Wood x2 | Leather Cord x1
+0x39de,Battle Axe,0x8ccb,from the start,Ingot x6 | Leather Cord x2
+0xd1e0,Touchpaper Musket,0xe4a8,from the start,Ingot x4 | Tamahagane x1 | Wood x1 | Lacquer x1
+0xeb37,Kogarasu-maru and Nuke-maru,0x522d,from the start,Tamahagane x5 | Wood x1 | Lacquer x1 | Raven Tengu Feather x1
+0x956b,Haja the Evil-Crusher,0x1a4b,from the start,Tamahagane x4 | Wood x2 | Lacquer x1
+0x4ed8,Horned Turban Kabuto,0x3fee,from the start,Ingot x2 | Iron Kozane x2 | Lacquer x2 | Umi-bozu's Eyestone x1
+0xbc0f,Khakkara Ushirodate Kabuto,0x4512,from the start,Ingot x3 | Tamahagane x2 | Lacquer x3
+0x4319,Gosu Kabuto　,0x382,from the start,Ingot x3 | Tamahagane x3 | Lacquer x2
+0x7464,Coiled Snake Kabuto,0xce9f,from the start,Ingot x3 | Tamahagane x4 | Lacquer x3
+0xe217,Fan Maedate Kabuto,0xa01,from the start,Ingot x2 | Tamahagane x2 | Lacquer x2
+0x2893,Tengu Visor,0x71ab,from the start,Tamahagane x3 | Wood x1 | Lacquer x3
+0xb634,Shuri-no-suke's Kabuto,0x1d48,from the start,Tamahagane x4 | Wood x1 | Lacquer x2
+0x613b,Koreto-hyuga's Kabuto,0xe29d,from the start,Tamahagane x2 | Wood x2 | Lacquer x2
+0x80d1,Kame-wari Shibata's Kabuto,0xea16,from the start,Ingot x2 | Leather Kozane x3 | Lacquer x1 | Demon's Horn x1
+0xf04e,Bellflower Kabuto,0xbd36,from the start,Ingot x3 | Iron Kozane x2 | Lacquer x3 | White Tiger Fur x1
+0xa69e,Usurper's Kabuto,0xb733,from the start,Ingot x2 | Iron Kozane x3 | Lacquer x2 | Bangasa Rib x1
+0x251b,Warrior Monk's Hood,0xdf28,from the start,Tamahagane x4 | Wood x1 | Lacquer x2 | Orochi Scale x1
+0xb612,Shugo-daimyo's Eboshi,0xd585,from the start,Iron Kozane x3 | Leather Cord x2 | Lacquer x4 | Hank of Yokai Hair x1
+0xe25,Nue Mask,0x97b9,from the start,Tamahagane x5 | Wood x2 | Lacquer x3
+0x193b,Rokuji-myogo Kabuto,0x913a,from the start,Tamahagane x2 | Wood x1 | Lacquer x1
+0xdf5e,Ichi-no-Tani Kabuto,0x5465,from the start,Ingot x6 | Leather Kozane x3 | Spider's Leg Husk x1
+0xfeb5,Takezo's Headband,0xabe1,from the start,Ingot x1 | Iron Kozane x3 | Leather Cord x3 | Ogress's Claw x1
+0x6316,Red Kappa Kabuto,0xb278,from the start,Ingot x1 | Tamahagane x2 | Lacquer x1 | Red Kappa Shell x2
+0x5e78,Rikishi Unit's Armor (H): Kabuto,0xa78f,from the start,Ingot x2 | Tamahagane x2 | Lacquer x1
+0x6fe2,Rikishi Unit's Armor (H): Do,0x1db7,from the start,Ingot x2 | Tamahagane x2 | Lacquer x1 | Namahage Horn x1
+0x7ee5,Rikishi Unit's Armor (H): Kote,0x6afc,from the start,Ingot x2 | Tamahagane x2 | Lacquer x2 | Namahage Horn x1
+0xb7e9,Rikishi Unit's Armor (H): Hizayoroi,0x63f6,from the start,Ingot x3 | Tamahagane x2 | Lacquer x3 | Namahage Horn x1
+0x4a81,Rikishi Unit's Armor (H): Suneate,0x6a6,from the start,Ingot x3 | Tamahagane x3 | Lacquer x2 | Namahage Horn x1
+0xfadf,Nagake Armor (M): Kabuto,0xe5c0,from the start,Ingot x1 | Tamahagane x2 | Lacquer x1
+0xaf45,Nagake Armor (M): Do,0xa2ec,from the start,Ingot x3 | Tamahagane x4 | Lacquer x3 | Slender Vertebra x1
+0x1205,Nagake Armor (M): Kote,0x4bf7,from the start,Ingot x2 | Tamahagane x2 | Lacquer x2 | Slender Vertebra x1
+0x5ac8,Nagake Armor (M): Hizayoroi,0xdf33,from the start,Tamahagane x3 | Wood x1 | Lacquer x3 | Slender Vertebra x1
+0x5dfc,Nagake Armor (M): Suneate,0xea68,from the start,Tamahagane x4 | Wood x1 | Lacquer x2 | Slender Vertebra x1
+0x59ed,Attendant's Armor (L): Kabuto,0x2a04,from the start,Ingot x4 | Tamahagane x3 | Wood x2
+0xd88d,Attendant's Armor (L): Do,0x377f,from the start,Tamahagane x2 | Wood x2 | Lacquer x2 | Slender Vertebra x1
+0x936f,Attendant's Armor (L): Kote,0xda2b,from the start,Ingot x2 | Tamahagane x3 | Lacquer x3 | Slender Vertebra x1
+0x6e27,Attendant's Armor (L): Hizayoroi,0xd3,from the start,Ingot x3 | Tamahagane x4 | Wood x4 | Slender Vertebra x1
+0xac50,Attendant's Armor (L): Suneate,0x10d9,from the start,Ingot x2 | Tamahagane x2 | Lacquer x3 | Slender Vertebra x1
+0x8f27,Whetstone,0x4942,unlocked by Yokai Country,Red Kappa Shell x1
+0x956f,Nikawa Glue,0x16a6,unlocked by Yokai Country,Slender Vertebra x1
+0x2f34,Moment Talisman,0x617,unlocked by The One-Eyed Dragon's Castle,Namahage Horn x1
+0xb70a,Himorogi Branch,0xa0f0,unlocked by Spirit Stone Huntress,Centipede Carapace x1
+0xfdea,Quality Umbracite,0x3bf5,from the start,Umbracite x3
+0xdaf0,Fabled Umbracite,0xca8c,from the start,Quality Umbracite x3
+0xd265,Divine Umbracite,0x4662,from the start,Fabled Umbracite x3
+0x1ef1,Silabar Ingot,0xd889,from the start,Silabar Ingot x1
+0xfd6a,Rosewood Tonfa,0x18c6,unlocked by Isle of Demons,Leather Cord x1 | Wood x2 | Lacquer x1
+0x3e94,Ebony Tonfa,0xb819,unlocked by The Spirit Stone Slumbers,Leather Cord x1 | Wood x3 | Lacquer x1
+0xcc73,Niya's Tonfa,0xf1ba,unlocked by The Silver Mine Writhes,Ingot x3 | Leather Cord x1 | Wood x1 | Lacquer x1
+0xb17e,Ninja's Tonfa,0x6e04,unlocked by The Demon of Mount Hiei,Ingot x2 | Leather Cord x1 | Wood x2 | Lacquer x1
+0x869,Quaking Tonfa,0x2da4,unlocked by Immortal Flame,Ingot x3 | Leather Cord x1 | Wood x1 | Lacquer x2
+0x2be2,Ueekata's Tonfa,0x4151,unlocked by The Samurai from Sawayama,Ingot x3 | Leather Cord x1 | Wood x2 | Lacquer x2
+0x4357,Anji's Tonfa,0x3ea6,from the start,Ingot x3 | Leather Cord x1 | Wood x3 | Lacquer x2
+0xb1c9,Twin Dragon Tonfa,0xd92,from the start,Ingot x3 | Wood x2 | Lacquer x2 | Orochi Scale x1
+0xf777,Yin-Yang Tonfa,0xfc09,from the start,Ingot x3 | Wood x3 | Lacquer x2 | Fox Spirit's Pelt x2
+0xedfa,Sarutobi's Gunsticks,0xeef,from the start,Ingot x3 | Leather Cord x1 | Wood x3 | Bloodstained Blade Scraps x2
+0x833e,Sekishu Kazusada,0x44c3,from the start,Ingot x3 | Tamahagane x4 | Lacquer x3 | Bloodstained Blade Scraps x2
+0xace5,Monohoshizao,0x1a89,from the start,Tamahagane x4 | Wood x3 | Lacquer x3 | Fox Spirit's Pelt x2
+0xfc2b,Isurugi,0x3a63,from the start,Ingot x3 | Tamahagane x3 | Leather Cord x2 | Great Centipede's Fang x1
+0x715a,Ame-no-mahitotsu's Axe,0x7740,from the start,Ingot x4 | Tamahagane x4 | Umi-bozu's Eyestone x1
+0x61dc,Magaragiri Kanemoto,0xa4f7,from the start,Tamahagane x2 | Wood x2 | Lacquer x2 | Bloodstained Blade Scraps x2
+0x9962,Kaikunigo,0x423e,from the start,Ingot x2 | Tamahagane x2 | Lacquer x2 | Bangasa Rib x3
+0x804a,Great Chidori-Jumonji Spear,0xa726,from the start,Tamahagane x3 | Wood x3 | Lacquer x3 | Fox Spirit's Pelt x2
+0x1d6c,Tatsuke-style Matchlock,0xb238,from the start,Ingot x4 | Tamahagane x3 | Wood x2 | Bloodstained Blade Scraps x1
+0xfdb8,Tatsuke-style Cannon,0x139e,from the start,Ingot x3 | Tamahagane x1 | Lacquer x4 | Ogress's Claw x1
+0xf0dc,Dokisai's Kabuto,0x7948,from the start,Iron Kozane x1 | Wood x3 | Lacquer x3 | Bloodstained Blade Scraps x1
+0xb64d,Black Fox Mask,0xd79b,from the start,Leather Cord x1 | Wood x3 | Lacquer x3 | Fox Spirit's Pelt x1
+0x5f2d,White Fox Mask,0x831d,from the start,Leather Cord x1 | Wood x3 | Lacquer x3 | Fox Spirit's Pelt x1
+0x9887,Suwahossho Kabuto,0x8a24,from the start,Iron Kozane x3 | Leather Kozane x3 | Lacquer x2 | Hank of Yokai Hair x2
+0x814c,Royal Horned Helm,0x8869,from the start,Ingot x4 | Tamahagane x1 | Leather Kozane x3 | Demon's Horn x2
+0x89dc,Hiraishi Armor: Kabuto,0xc386,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0xd6b1,Hiraishi Armor: Do,0x206c,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0xfee6,Hiraishi Armor: Kote,0xcf07,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0xc9aa,Hiraishi Armor: Hizayoroi,0xa350,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0x4f41,Hiraishi Armor: Suneate,0xf622,from the start,Ingot x2 | Leather Kozane x1 | Leather Cord x2 | Kappa Shell x1
+0x2aea,Scion of Virtue's Armor: Kabuto,0x3ea7,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Fox Spirit's Pelt x1
+0xa0a8,Scion of Virtue's Armor: Do,0x9226,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Fox Spirit's Pelt x1
+0xdc21,Scion of Virtue's Armor: Kote,0x4085,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Fox Spirit's Pelt x1
+0x4bff,Scion of Virtue's Armor: Hizayoroi,0xaad4,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Fox Spirit's Pelt x1
+0xcb17,Scion of Virtue's Armor: Suneate,0xbba2,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Fox Spirit's Pelt x1
+0x41b8,General of Kigetsu's Armor: Kabuto,0x8a04,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Bloodstained Blade Scraps x1
+0x31ed,General of Kigetsu's Armor: Do,0x4c7c,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Bloodstained Blade Scraps x1
+0xd5aa,General of Kigetsu's Armor: Kote,0x3303,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Bloodstained Blade Scraps x1
+0x3d00,General of Kigetsu's Armor: Hizayoroi,0x773,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Bloodstained Blade Scraps x1
+0xfef0,General of Kigetsu's Armor: Suneate,0xb664,from the start,Iron Kozane x2 | Leather Kozane x2 | Leather Cord x2 | Bloodstained Blade Scraps x1
+0xb6d7,Sarutobi Shinobi Apparel: Hachigane,0xd7e9,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Fox Spirit's Pelt x1
+0x3e32,Sarutobi Shinobi Apparel: Joi,0x5847,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Fox Spirit's Pelt x1
+0x2c9,Sarutobi Shinobi Apparel: Kote,0xd86a,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Fox Spirit's Pelt x1
+0x287c,Sarutobi Shinobi Apparel: Hakama,0x444d,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Fox Spirit's Pelt x1
+0xd517,Sarutobi Shinobi Apparel: Suneate,0x6bc1,from the start,Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Fox Spirit's Pelt x1
+0xe567,Togakushi Shinobi Apparel: Hachigane,0x2411,unlocked by The Siege of Osaka (Winter),Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x2147,Togakushi Shinobi Apparel: Joi,0x1f1f,unlocked by The Siege of Osaka (Winter),Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x17c7,Togakushi Shinobi Apparel: Kote,0xb200,unlocked by The Siege of Osaka (Winter),Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x66dc,Togakushi Shinobi Apparel: Hakama,0x9d37,unlocked by The Siege of Osaka (Winter),Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x51a9,Togakushi Shinobi Apparel: Suneate,0x5fff,unlocked by The Siege of Osaka (Winter),Iron Kozane x3 | Leather Kozane x1 | Leather Cord x2 | Lacquer x1
+0x6cfb,Tower of London Guard: Coat,0xf5ce,from the start,Iron Kozane x3 | Ingot x1 | Leather Cord x2 | Lacquer x1
+0x5a8c,Tower of London Guard: Hat,0x84fe,from the start,Iron Kozane x3 | Ingot x1 | Leather Cord x2 | Lacquer x1
+0x3b1,Tower of London Guard: Gloves,0x5f0b,from the start,Iron Kozane x3 | Ingot x1 | Leather Cord x2 | Lacquer x1
+0xc5ae,Tower of London Guard: Trousers,0xaa11,from the start,Iron Kozane x3 | Ingot x1 | Leather Cord x2 | Lacquer x1
+0x1d58,Tower of London Guard: Boots,0xed7c,from the start,Iron Kozane x3 | Ingot x1 | Leather Cord x2 | Lacquer x1
+0xea93,Breastplate,0xa5c5,from the start,Ingot x3 | Leather Kozane x2 | Leather Cord x1 | Iron Kozane x1
+0xacf7,Great Helm,0x2547,from the start,Ingot x3 | Leather Kozane x2 | Leather Cord x1 | Iron Kozane x1
+0x5b85,Gauntlets,0x1daf,from the start,Ingot x3 | Leather Kozane x2 | Leather Cord x1 | Iron Kozane x1
+0xbb78,Cuisses,0x7fb2,from the start,Ingot x3 | Leather Kozane x2 | Leather Cord x1 | Iron Kozane x1
+0xf39b,Greaves,0x67f4,from the start,Ingot x3 | Leather Kozane x2 | Leather Cord x1 | Iron Kozane x1
+0xf692,Nikkari Aoe,0x5fa3,from the start,Tamahagane x5 | Leather Cord x2 | Lacquer x2 | Hank of Yokai Hair x2
+0x3743,Dragon Sword,0x5f1f,from the start,Tamahagane x5 | Ingot x4 | Leather Cord x2 | Orochi Scale x1
+0xaee3,Dodanuki Masakuni,0xf9d4,from the start,Tamahagane x5 | Ingot x3 | Leather Cord x2 | Spirit Stone Arm x1
+0x937e,Ichigo Hitofuri & Namazu-o Toshiro,0xe31,from the start,Tamahagane x4 | Ingot x2 | Wood x3 | Fox Spirit's Tail x1
+0xbcdb,Yamauba Spear,0x13aa,from the start,Tamahagane x3 | Ingot x4 | Leather Cord x2 | Slender Vertebra x2
+0x97a,Kotaimatsu,0x6b9b,from the start,Tamahagane x2 | Wood x4 | Lacquer x2 | Spirit Stone Arm x1
+0xefc9,Genno's Hammer,0x9ab3,from the start,Ingot x6 | Leather Cord x3 | Lacquer x3 | Fox Spirit's Tail x1
+0xd1fc,Swordsmith's Hammer,0x18a7,from the start,Wood x5 | Ingot x6 | Lacquer x3 | Gargantuan Tail Bone x1
+0xc17d,Ryomen Sukuna's Axe,0x6d18,from the start,Tamahagane x4 | Ingot x3 | Lacquer x3 | Demon Bird's Beak x1
+0x582d,Yukishiro,0x34e1,from the start,Tamahagane x3 | Ingot x3 | Lacquer x2 | Spirit Stone Arm x1
+0xb254,Hayabusa Style Kusarigama,0xfe32,from the start,Tamahagane x3 | Ingot x4 | Lacquer x3 | Demon Bird's Beak x1
+0x705e,Mijinmaru,0xf038,from the start,Tamahagane x5 | Ingot x5 | Lacquer x3 | Namahage Horn x2
+0xbbac,Futsunomitama,0x2031,from the start,Tamahagane x6 | Ingot x6 | Fox Spirit's Tail x1
+0x2077,Taro Tachi,0xae24,from the start,Wood x5 | Ingot x4 | Leather Cord x3 | Great Centipede's Fang x1
+0xc07a,Jiro Tachi,0x1ab7,from the start,Wood x4 | Ingot x5 | Leather Cord x3 | Centipede Carapace x1
+0x62b2,Vajra Tonfa,0x41bb,from the start,Tamahagane x8 | Ingot x4 | Spirit Stone Arm x1
+0x9c52,Kyakuja Tonfa,0x767a,from the start,Tamahagane x6 | Ingot x4 | Lacquer x2 | Bloodstained Blade Scraps x1
+0x9907,Raishodo,0xadb,from the start,Wood x5 | Ingot x2 | Leather Cord x2 | Nue's Claw x2
+0x252f,Lightning Cannon,0x25e5,from the start,Tamahagane x5 | Ingot x4 | Lacquer x2 | Spirit Stone Arm x1
+0x980c,Moon Charm Kabuto,0xfc41,from the start,Iron Kozane x3 | Leather Kozane x4 | Leather Cord x2 | Demon Bird's Beak x1
+0xdb77,Golden Sun Kabuto,0xf2b5,from the start,Iron Kozane x2 | Leather Kozane x5 | Lacquer x2 | Spirit Stone Arm x1
+0x7f69,Ogosho's Hood,0xd2b6,from the start,Leather Cord x3 | Lacquer x1 | Ogress's Claw x1
+0xac10,Frolicking Cats Kabuto,0x589f,from the start,Leather Kozane x3 | Leather Cord x3 | Lacquer x3 | White Tiger Fur x1
+0xb8b8,Governor of Tosa's Armor (L): Kabuto,0x521,from the start,Iron Kozane x3 | Leather Kozane x2 | Leather Cord x3 | Fox Spirit's Pelt x1
+0xfce2,Governor of Tosa's Armor (L): Do,0x34e9,from the start,Iron Kozane x3 | Leather Kozane x2 | Leather Cord x3 | Fox Spirit's Pelt x1
+0xf3a5,Governor of Tosa's Armor (L): Kote,0x35ad,from the start,Iron Kozane x3 | Leather Kozane x2 | Leather Cord x3 | Fox Spirit's Pelt x1
+0x3568,Governor of Tosa's Armor (L): Hizayoroi,0xf30b,from the start,Iron Kozane x3 | Leather Kozane x2 | Leather Cord x3 | Fox Spirit's Pelt x1
+0xae99,Governor of Tosa's Armor (L): Suneate,0x2bec,from the start,Iron Kozane x3 | Leather Kozane x2 | Leather Cord x3 | Fox Spirit's Pelt x1
+0x445f,Hayabusa Shinobi Apparel: Hachigane,0x1e57,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x4 | Demon Bird's Beak x1
+0x50f6,Hayabusa Shinobi Apparel: Joi,0x9ff2,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x4 | Red Kappa Shell x1
+0x1390,Hayabusa Shinobi Apparel: Kote,0x808d,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x4 | Spirit Stone Arm x1
+0x82b9,Hayabusa Shinobi Apparel: Hakama,0x5e78,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x4 | Spider's Leg Husk x1
+0xc044,Hayabusa Shinobi Apparel: Suneate,0x3585,from the start,Iron Kozane x2 | Leather Kozane x1 | Leather Cord x4 | Fox Spirit's Tail x1
+0x55e4,Last Great General's Armor: Kabuto,0x8df9,from the start,Iron Kozane x2 | Leather Kozane x4 | Leather Cord x3 | Spirit Stone Arm x1
+0xda3a,Last Great General's Armor: Do,0x5bc8,from the start,Iron Kozane x2 | Leather Kozane x4 | Leather Cord x3 | Spirit Stone Arm x1
+0xeda9,Last Great General's Armor: Kote,0x1cd7,from the start,Iron Kozane x2 | Leather Kozane x4 | Leather Cord x3 | Spirit Stone Arm x1
+0x815f,Last Great General's Armor: Hizayoroi,0x4a36,from the start,Iron Kozane x2 | Leather Kozane x4 | Leather Cord x3 | Spirit Stone Arm x1
+0x4c7f,Last Great General's Armor: Suneate,0xa076,from the start,Iron Kozane x2 | Leather Kozane x4 | Leather Cord x3 | Spirit Stone Arm x1
+0xd7a0,Armor of the Rising Sun: Kabuto,0x72a0,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Fox Spirit's Tail x1
+0x6665,Armor of the Rising Sun: Do,0x2d5f,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Fox Spirit's Tail x1
+0x40d2,Armor of the Rising Sun: Kote,0x596e,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Fox Spirit's Tail x1
+0x2219,Armor of the Rising Sun: Hizayoroi,0xf05d,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Fox Spirit's Tail x1
+0x1cde,Armor of the Rising Sun: Suneate,0x4a39,from the start,Iron Kozane x3 | Leather Kozane x3 | Leather Cord x2 | Fox Spirit's Tail x1
+0x80e0,Child of the Sun's Armor: Kabuto,0x90a3,from the start,Iron Kozane x3 | Leather Kozane x4 | Leather Cord x1 | Demon Bird's Beak x1
+0xc791,Child of the Sun's Armor: Do,0xb171,from the start,Iron Kozane x3 | Leather Kozane x4 | Leather Cord x1 | Demon Bird's Beak x1
+0x4aae,Child of the Sun's Armor: Kote,0xa2e4,from the start,Iron Kozane x3 | Leather Kozane x4 | Leather Cord x1 | Demon Bird's Beak x1
+0xabcc,Child of the Sun's Armor: Hizayoroi,0x42f8,from the start,Iron Kozane x3 | Leather Kozane x4 | Leather Cord x1 | Demon Bird's Beak x1
+0xf959,Child of the Sun's Armor: Suneate,0xb577,from the start,Iron Kozane x3 | Leather Kozane x4 | Leather Cord x1 | Demon Bird's Beak x1
+0xeeee,Mariner's Shirt,0xa78a,from the start,Iron Kozane x4 | Leather Cord x3
+0x9929,Mariner's Pants,0x1bce,from the start,Iron Kozane x4 | Leather Cord x3
+0x2247,Mariner's Boots,0x969e,from the start,Iron Kozane x4 | Leather Cord x3
+0x2a79,Dharmachakra Kabuto,0xd700,from the start,Ingot x2 | Leather Kozane x1 | Lacquer x1 | Demon's Horn x1
+0xd321,Fujin Helmet,0xc2bf,from the start,Ingot x2 | Leather Kozane x1 | Lacquer x1 | Demon's Horn x1

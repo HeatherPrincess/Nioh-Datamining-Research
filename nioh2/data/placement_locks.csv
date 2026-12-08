@@ -1,0 +1,56 @@
+missions,map_key,row,unique_id,item,item_id,how,x,y,z,mode_mask
+In the Eye of the Beholder,0xeacb,7,0x1b1a0,Ninja's Locks,0x0bad,fixed,13548,13302,13669,0x1f
+In the Eye of the Beholder,0xeacb,10,0x1b1a3,Onmyo Mage's Locks,0xf006,fixed,15385,12998,16175,0x1f
+The High-spirited Demon,0xeada,21,0x16,Ninja's Locks,0x0bad,fixed,21700,1792,42495,0x1f
+The High-spirited Demon,0xeada,30,0x1f,Onmyo Mage's Locks,0xf006,fixed,25755,1613,41078,0x1f
+Pervading Waters,0xf37e,35,0x13c8c,Ninja's Locks,0x0bad,fixed,24982,2358,39004,0x1f
+Pervading Waters,0xf37e,41,0x13c92,Onmyo Mage's Locks,0xf006,fixed,36775,3644,21663,0x1f
+The Blighted Gate; The Mystery of Rashomon,0xf5c0,21,0x904ae,Onmyo Mage's Locks,0xf006,fixed,29113,978,41978,0x1f
+The Blighted Gate; The Mystery of Rashomon,0xf5c0,33,0x904ba,Ninja's Locks,0x0bad,fixed,30681,1111,25287,0x1f
+Blood on the Wind; The Mysterious One Night Castle,0xfe75,31,0xea80,Ninja's Locks,0x0bad,fixed,16681,1853,15580,0x1f
+Blood on the Wind; The Mysterious One Night Castle,0xfe75,48,0xea91,Onmyo Mage's Locks,0xf006,fixed,8898,2860,23765,0x1f
+The Hidden Monsters of Okehazama,0x10175,26,0x101eb,Ninja's Locks,0x0bad,fixed,19721,2236,6835,0x1f
+The Hidden Monsters of Okehazama,0x10175,54,0x10207,Onmyo Mage's Locks,0xf006,fixed,7595,1957,14660,0x1f
+The Golden Castle,0x106c9,23,0x18e88,Ninja's Locks,0x0bad,fixed,30225,703,31230,0x1f
+The Golden Castle,0x106c9,32,0x18e91,Onmyo Mage's Locks,0xf006,fixed,28643,2201,28319,0x1f
+The Way of the Ninja: Novice,0x1078d,0,0x1,Ninja's Locks,0x0bad,drop table 100%,11639,2082,19132,0x1f
+A Song to Calm the Storm,0x10822,34,0x8d5db,Onmyo Mage's Locks,0xf006,fixed,9084,2555,27826,0x1f
+A Song to Calm the Storm,0x10822,77,0x8d606,Ninja's Locks,0x0bad,fixed,19570,3244,15978,0x1f
+The Viper's Sanctum,0x10a65,18,0xbb93,Ninja's Locks,0x0bad,fixed,10893,3503,11461,0x1f
+The Viper's Sanctum,0x10a65,33,0xbba2,Onmyo Mage's Locks,0xf006,fixed,17322,2699,24260,0x1f
+A Way Out,0x10b3f,23,0x18,Onmyo Mage's Locks,0xf006,fixed,38361,4917,30627,0x1f
+A Way Out,0x10b3f,29,0x1d,Ninja's Locks,0x0bad,fixed,32264,3098,39553,0x1f
+The Way of the Warrior: Novice,0x10bc6,0,0x1,Swordsman's Locks,0xdefc,drop table 100%,10121,50,9616,0x1f
+The Shrine of Oaths,0x10d45,23,0x18,Onmyo Mage's Locks,0xf006,fixed,10185,498,19645,0x1f
+Palace of the Damned,0x112ce,9,0x9105a,Ninja's Locks,0x0bad,fixed,29141,2502,19489,0x1f
+Palace of the Damned,0x112ce,32,0x91071,Onmyo Mage's Locks,0xf006,fixed,47691,5199,46339,0x1f
+Corpses and Ice,0x1140e,23,0x12510,Onmyo Mage's Locks,0xf006,fixed,18942,3699,29732,0x1f
+Corpses and Ice,0x1140e,24,0x12511,Ninja's Locks,0x0bad,fixed,17679,3553,27104,0x1f
+The Mausoleum of Evil; Wings of the Phoenix,0x11774,65,0x182fa,Ninja's Locks,0x0bad,fixed,13794,16863,14409,0x1f
+The Mausoleum of Evil; Wings of the Phoenix,0x11774,67,0x182fc,Onmyo Mage's Locks,0xf006,fixed,13678,11524,13538,0x1f
+Bird In A Cage; The Cursed Castle Ruins,0x11d27,20,0x130c5,Ninja's Locks,0x0bad,fixed,10273,6023,11146,0x1f
+Bird In A Cage; The Cursed Castle Ruins,0x11d27,28,0x130cd,Onmyo Mage's Locks,0xf006,fixed,5314,6255,23165,0x1f
+Mountain of the Dark Lord; The Sun Sets On Mount Tenno,0x11dd6,16,0x153e9,Onmyo Mage's Locks,0xf006,fixed,17626,3306,31866,0x1f
+Mountain of the Dark Lord; The Sun Sets On Mount Tenno,0x11dd6,25,0x153f2,Ninja's Locks,0x0bad,fixed,15095,4789,33067,0x1f
+The Two Faces of Hospitality,0x11f26,22,0x16b5f,Onmyo Mage's Locks,0xf006,fixed,18525,1731,25574,0x1f
+The Two Faces of Hospitality,0x11f26,28,0x16b65,Ninja's Locks,0x0bad,fixed,12011,3603,15432,0x1f
+Dawn of the Demon; The Cradle of the Demon,0x123e8,18,0x91c1b,Ninja's Locks,0x0bad,fixed,44125,4056,48109,0x1f
+Dawn of the Demon; The Cradle of the Demon,0x123e8,57,0x91c42,Onmyo Mage's Locks,0xf006,fixed,28966,1504,16708,0x1f
+Dark Omens; The Blood Tainted Samurai,0x126e7,9,0x1d4ca,Onmyo Mage's Locks,0xf006,fixed,19136,3745,25888,0x1f
+Dark Omens; The Blood Tainted Samurai,0x126e7,11,0x1d4cc,Ninja's Locks,0x0bad,fixed,16238,2571,26586,0x1f
+The Hollow Fortress,0x129cd,23,0x10da0,Ninja's Locks,0x0bad,fixed,9447,404,7863,0x1f
+The Hollow Fortress,0x129cd,50,0x10dbb,Onmyo Mage's Locks,0xf006,fixed,15970,8508,16421,0x1f
+The Beast Born of Smoke and Flames; Traces of the Raging Blaze,0x12a67,43,0x9884,Ninja's Locks,0x0bad,fixed,37084,1638,17225,0x1f
+The Beast Born of Smoke and Flames; Traces of the Raging Blaze,0x12a67,76,0x98a5,Onmyo Mage's Locks,0xf006,fixed,28841,3929,15031,0x1f
+The Third Word,0x12ae7,20,0x34bd5,Swordsman's Locks,0xdefc,fixed,34503,1843,29566,0x0
+The Third Word,0x12ae7,23,0x34bd8,Swordsman's Locks,0xdefc,fixed,30789,1805,27273,0x0
+The Third Word,0x12ae7,56,0x34bf9,Swordsman's Locks,0xdefc,fixed,26496,2798,37338,0x0
+A Distant Dream,0x12ed0,3,0x927c4,Ninja's Locks,0x0bad,fixed,27579,250,10734,0x1f
+A Distant Dream,0x12ed0,9,0x927ca,Onmyo Mage's Locks,0xf006,fixed,21683,2021,25135,0x1f
+The Way of Onmyo: Novice,0x1320a,0,0x1,Onmyo Mage's Locks,0xf006,drop table 100%,18278,922,20125,0x1f
+Cherry Blossom Viewing in Daigo,0x13409,12,0x27,Onmyo Mage's Locks,0xf006,fixed,20132,1249,10910,0x1f
+Cherry Blossom Viewing in Daigo,0x13409,32,0x10,Ninja's Locks,0x0bad,fixed,41355,8175,44152,0x1f
+The Frenzied Blaze,0x13509,30,0x1483f,Onmyo Mage's Locks,0xf006,fixed,8263,1122,18230,0x1f
+The Frenzied Blaze,0x13509,31,0x14840,Ninja's Locks,0x0bad,fixed,15401,1635,25588,0x1f
+Ruin Draws Near,0x13827,16,0x15fa1,Onmyo Mage's Locks,0xf006,fixed,15311,1015,9489,0x1f
+Ruin Draws Near,0x13827,30,0x15faf,Ninja's Locks,0x0bad,fixed,20754,1220,15238,0x1f

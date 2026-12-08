@@ -1,0 +1,11 @@
+key,item_id,where,note
+loc-00040-0xc38fc,,,"The community sheet has one Master Samurai's Locks in this mission; this second chest (spawn value 19, not 100) may not appear"
+loc-00204-0xcd156,,,"The community sheet has one Famed Onmyo Mage's Locks in this mission; this is the second of two in the data"
+loc-00038-0xc218c,,,"The community sheet has one Young Onmyo Mage's Locks in this mission; this is the second of two in the data"
+loc-00026-0x2d6bb,,,"Not on the community sheet; this map is shared with The Weight of the World (a placeholder mission)"
+loc-00020-0x1e09f,,,"The community sheet has one Young Ninja's Locks in this mission; this is the second of two in the data"
+loc-00037-0xc15ee,,,"The community sheet has one Young Onmyo Mage's Locks in this mission; this is the second of two in the data"
+loc-00022-0x255d9,,,"Not on the community sheet: one chest lists both a Famed Onmyo Mage's and a Famed Ninja's Locks"
+loc-00144-0x1,,,"Not on the community sheet: a scripted pickup on the Dojo novice map (possibly unused)"
+loc-00145-0x1,,,"Not on the community sheet: a scripted pickup on the Dojo novice map (possibly unused)"
+loc-00146-0x1,,,"Not on the community sheet: a scripted pickup on the Dojo novice map (possibly unused)"

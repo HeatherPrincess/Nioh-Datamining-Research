@@ -1,0 +1,222 @@
+string_index,kind,text
+177,name,Main Helmet
+178,name,Main Armor
+179,name,Main Gauntlets
+180,name,Main Greaves
+181,name,Main Boots
+182,name,Test Helmet
+183,name,Test Armor
+184,name,Test Gauntlets
+185,name,Test Greaves
+186,name,Test Boots
+197,name,Artisan Armor (L): Mengu
+198,name,Artisan Armor (L): Do
+199,name,Artisan Armor (L): Kote
+200,name,Artisan Armor (L): Hizayoroi
+201,name,Artisan Armor (L): Suneate
+202,name,Ninja Armor (L): Mengu
+203,name,Ninja Armor (L): Do
+204,name,Ninja Armor (L): Kote
+205,name,Ninja Armor (L): Hizayoroi
+206,name,Ninja Armor (L): Suneate
+207,name,Swordsman's Armor (L): Mengu
+208,name,Swordsman's Armor (L): Do
+209,name,Swordsman's Armor (L): Kote
+210,name,Swordsman's Armor (L): Hizayoroi
+211,name,Swordsman's Armor (L): Suneate
+466,name,Brute's Armor (M): Kabuto
+467,name,Brute's Armor (M): Do
+468,name,Brute's Armor (M): Kote
+469,name,Brute's Armor (M): Hizayoroi
+470,name,Brute's Armor (M): Suneate
+471,name,Slayer Armor (M): Kabuto
+472,name,Slayer Armor (M): Do
+473,name,Slayer Armor (M): Kote
+474,name,Slayer Armor (M): Hizayoroi
+475,name,Slayer Armor (M): Suneate
+476,name,Steel: Kabuto (M)
+477,description,Western-style plate steel worked into the shape of a traditional Japanese helm: a hybrid design that suits William well.
+478,name,Steel: Do (M)
+479,description,Western-style plate steel worked into the shape of a traditional Japanese breastplate: a hybrid design that suits William well.
+480,name,Steel: Kote (M)
+481,description,Western-style plate steel worked into the shape of traditional Japanese gauntlets: a hybrid design that suits William well.
+482,name,Steel: Hizayoroi (M)
+483,description,Western-style plate steel worked into the shape of a traditional Japanese waist guard: a hybrid design that suits William well.
+484,name,Steel: Suneate (M)
+485,description,Western-style plate steel worked into the shape of traditional Japanese shin armor: a hybrid design that suits William well.
+942,name,Katana (70cm)
+943,name,Katana (80cm)
+944,name,Katana (90cm)
+945,name,Katana (100cm)
+946,name,Katana (110cm)
+947,name,Katana (120cm)
+948,name,Katana (130cm)
+949,name,Katana (140cm)
+950,name,Katana (150cm)
+1155,name,CLOSE COMBAT KI DAMAGE
+1156,name,Increases Ki damage of close combat attacks.
+1397,name,Restores Life when finished using a Living Weapon.
+1430,name,%d.%02d
+1433,name,+%d.%02d
+1436,name,-%d.%02d
+1439,name,%d.%02d%%
+1442,name,+%d.%02d%%
+1445,name,-%d.%02d%%
+1520,description,"A small ceramic cup for drinking sake. Using it to make an offering at a shrine will summon a Visitor. When the Visitor arrives, it will take the cup.   It is said that offering it upside down will summon a Visitor who seeks to leave their world in order to conquer another."
+2228,name,Nioh Armor: Kabuto
+2229,description,"This helm's main feature is its marvelous front crest, crafted to mimic the holy cloths that wreathe a Nioh. The visor is styled after the Niohs' furious glower as a display of its wearer's steadfast will to eradicate evil.  The Nioh Armor was forged by an unlikely blacksmith, who was both a Buddhist priest and talented craftsman. While his name has been lost to the ages, his soul lives on through this armor, and all who don it are said to transform into a Nioh, imbued with dignity and virtue worthy of a deity."
+2230,name,Nioh Armor: Do
+2231,description,"This body armor is made of overlaying metal plates that provide robust protection. The plates have been skillfully beaten to match the striking contours of a Nioh's ribs and powerful muscles.  The Nioh Armor was forged by an unlikely blacksmith, who was both a Buddhist priest and talented craftsman. While his name has been lost to the ages, his soul lives on through this armor, and all who don it are said to transform into a Nioh, imbued with dignity and virtue worthy of a deity."
+2232,name,Nioh Armor: Kote
+2233,description,"These gauntlets are made from individual iron plates shaped to fit the arm and fastened together with lengths of cord. The plates have been beaten to match the contours of a Nioh's muscular arms and seem to bristle with that same unfettered power.  The Nioh Armor was forged by an unlikely blacksmith, who was both a Buddhist priest and talented craftsman. While his name has been lost to the ages, his soul lives on through this armor, and all who don it are said to transform into a Nioh, imbued with dignity and virtue worthy of a deity."
+2234,name,Nioh Armor: Hizayoroi
+2235,description,"These thigh guards consist of two armored plates that provide protection down to the knees, and four smaller plates that guard the upper thighs. The elaborate motif takes inspiration from the armor of the Twelve Divine Generals, who seek to protect Buddhism along with the Nioh.  The Nioh Armor was forged by an unlikely blacksmith, who was both a Buddhist priest and talented craftsman. While his name has been lost to the ages, his soul lives on through this armor, and all who don it are said to transform into a Nioh, imbued with dignity and virtue worthy of a deity."
+2236,name,Nioh Armor: Suneate
+2237,description,"These greaves are made from individual iron plates shaped to fit around the legs. They provide protection for the entire lower leg, save the ankles. The plates have been beaten to match the contours of a Nioh's muscles, and appear to seethe with the power to decimate evil.  The Nioh Armor was forged by an unlikely blacksmith, who was both a Buddhist priest and talented craftsman. While his name has been lost to the ages, his soul lives on through this armor, and all who don it are said to transform into a Nioh, imbued with dignity and virtue worthy of a deity."
+2252,name,Visitor's Dragon Kabuto
+2253,description,"A helmet thought to have been made by a Visitor. The visor is decorated with facial hair, and the two horns invoke images of a great dragon. The material used to make the horns is unknown, and they radiate an odd bluish glow that fills all those who gaze upon them with an impending sense of dread.  The neck guards to the left and right are smaller than normal, and are decorated with an origami crane and a prayer card. The crane is a traditional symbol of longevity, and the card represents one's wishes to the gods; the two combine here to symbolize a long life and good fortune in battle."
+2254,name,The Good Fox Kabuto
+2255,description,"This kawari-kabuto—a family of helmets featuring fantastical designs—is modeled on a good-natured fox and is said to bring luck to its wearer. Good foxes are employed as servants of the god of rice and harvests. This particular fox is said to be a fun-loving creature, and often passes its knowledge of games on to humans as it delights in the look on peoples' faces as they enjoy themselves."
+2256,name,Nioh's Axe
+2257,description,"An axe used as a religious implement. It symbolizes the renouncement of worldly passions.  The axe was forged by an unlikely blacksmith, who was both a Buddhist priest and craftsman. He was rumored to have been the apprentice of the first Muramasa, although his name has long since been forgotten. Upon entering old age, he forged all his weapons for the hands of Nioh statues, and they bear special designs as such."
+2258,name,Nioh's Kusarigama
+2259,description,"A kusarigama used as a religious implement. No statues of deities holding kusarigama are known to exist, and the quality of the weapon's craftsmanship suggests it was originally made for battle. Theorists postulate it was once used in combat, and later repurposed for religious use, perhaps in a memorial ritual.  The kusarigama was created by an unlikely blacksmith, who was both a Buddhist priest and craftsman. He was rumored to have been the apprentice of the first Muramasa, although his name has long since been forgotten. Upon entering old age, he forged all his weapons for the hands of Nioh statues, and they bear special designs as such."
+2260,name,Nioh's Tachi
+2261,description,"A tachi used as a religious implement. It symbolizes the eradication of evil, and is said to posses the power to dispel bad karma.  The sword was forged by an unlikely blacksmith, who was both a Buddhist priest and craftsman. He was rumored to have been the apprentice of the first Muramasa, although his name has long since been forgotten. Upon entering old age, he forged all his weapons for the hands of Nioh statues, and they bear special designs as such."
+2262,name,Nioh's Spear
+2263,description,"A spear used as a religious implement. Such spears symbolize the power to exterminate Buddha's enemies.  The spear was forged by an unlikely blacksmith, who was both a Buddhist priest and craftsman. He was rumored to have been the apprentice of the first Muramasa, although his name has long since been forgotten. Upon entering old age, he forged all his weapons for the hands of Nioh statues, and they bear special designs as such."
+2264,name,Nioh's Dual Katana
+2265,description,"A pair of katana used as religious implements. Only a few examples of Nioh statues holding multiple weapons at once are known to exist. Chances are that the swords were crafted so a pair of Nioh statues could wield one each.  The swords were forged by an unlikely blacksmith, who was both a Buddhist priest and craftsman. He was rumored to have been the apprentice of the first Muramasa, although his name has long since been forgotten. Upon entering old age, he forged all his weapons for the hands of Nioh statues, and they bear special designs as such."
+2365,name,SK_SLASH_ATKUP_1
+2366,name,SK_SLASH_ATKUP_2
+2367,name,SK_SLASH_ATKUP_3
+2368,name,SK_DAIJODAN
+2369,name,Quadrisect
+2370,name,SP_STAB_ATKUP_1
+2371,name,SP_STAB_ATKUP_2
+2372,name,SP_STAB_ATKUP_3
+2373,name,SP_KAZAGURUMA
+2374,name,SP_SENKAIKERI
+2375,name,SP_KARAMETORI
+2376,name,SP_KARADAIREKAE
+2377,name,SP_YARITAKATOBI
+2378,name,SP_SHIBAGARAMI
+2379,name,NI_KAYAKU
+2380,name,NI_HOUROKU
+2381,name,ON_FIRE_ENCHANT_1
+2382,name,ON_FIRE_ENCHANT_2
+2433,name,Cracked Ochoko Cup
+2434,description,"A small ceramic cup for drinking saké, now cracked, perhaps from being carried onto a battlefield. When offered at a shrine, you can summon a Wanderer looking for battle. When the Wanderer appears, the cup will disappear."
+2437,name,Zori Sandals
+2438,description,"Humble sandals made from woven rice-straw and bamboo. Their thongs must be gripped tightly to prevent slipping off, making them excellent for foot muscle training as well."
+2591,description,"A small earthenware cup. Cracked, perhaps from being carried into battle. It is filled with a malevolent power that allows you to summon twilight, granting access to certain missions that can only be played during this witching-hour."
+2592,description,"A sword sharpening tool. When used, it increases the familiarity level of all equipped weapons by ^01~EFFECT_COLOR~%d^01~WHITE~."
+2593,description,"Glue made from boiling animal pelts and bones, intended for repairing armor. When used, it increases the familiarity level of all equipped armor by ^01~EFFECT_COLOR~%d^01~WHITE~."
+2810,name,Smithing Text
+2811,name,Smithing Text: %ls
+2830,name,Rippled Greatspear
+2831,description,A curious greatspear whose blade bears ripples like the grain of wood. It must have been forged using some special method.
+2834,name,Butterfly Fan
+2835,description,A fan with a butterfly motif that was found crumpled beneath a frozen woman. It is cold to the touch as though transmitting its previous owner's consciousness.
+2871,name,Heshikiri Hasebe
+2872,description,"A sword forged by Hasebe Kunishige, one of the ten apprentices of Sagami province's legendary swordsmith, Masamune. One story goes that Heshikiri Hasebe was to used to kill a criminal who was hiding under some shelves. Both wood and man were sliced clean in two by the weight of the blade alone, earning it a reputation for extraordinary sharpness. Said to be Oda Nobunaga's favorite sword, it was presented to Toyotomi Hideyoshi by Nobunaga himself when Hideyoshi, accompanied by Kuroda Kanbei, went for his first audience with the great shogun."
+2873,name,Furiwakegami Hiromitsu
+2874,description,"A famous sword forged by the great swordsmith Hiromitsu of Sagami province, apprentice to the legendary Masamune, and worn by Yoshikawa Hiroie. The sword's engraving, ""Furiwakegami,"" describes the flowing hair of a young maiden—""furiwake"" denotes hair falling to left and right, while ""gami"" refers to the locks of hair themselves. This unusual name symbolizes the shortening of the sword, which was reshaped from a tachi into an uchigatana, similar to how a girl grows into a beautiful young woman. A famous song of the era by Hosokawa Fujitaka, depicting just such a girl, is titled ""Furiwakegami,"" from which the sword is said to take its name."
+2926,description,This will reset your level and skills.^01~WHITE~  Are you sure you want to proceed?
+2949,name,%ls (Sword)
+2950,name,%ls (Spear)
+2951,name,%ls (Axe)
+2952,name,%ls (Dual swords)
+2953,name,%ls (Kusarigama)
+2954,name,%ls (Odachi)
+2955,name,%ls (Tonfa)
+2956,name,%ls (Rifle)
+2957,name,%ls (Bow)
+2958,name,%ls (Hand cannon)
+2959,name,%ls (Sword equipped)
+2960,name,%ls (Spear equipped)
+2961,name,%ls (Axe equipped)
+2962,name,%ls (Dual swords equipped)
+2963,name,%ls (Kusarigama equipped)
+2964,name,%ls (Odachi equipped)
+2965,name,%ls (Tonfa equipped)
+2966,name,%ls (Rifle equipped)
+2967,name,%ls (Bow equipped)
+2968,name,%ls (Hand cannon equipped)
+2969,name,%ls (When using a sword)
+2970,name,%ls (When using a spear)
+2971,name,%ls (When using an axe)
+2972,name,%ls (When using dual swords)
+2973,name,%ls (When using a kusarigama)
+2974,name,%ls (When using an odachi)
+2975,name,%ls (When using tonfa)
+2976,name,%ls (When using a rifle)
+2977,name,%ls (When using a bow)
+2978,name,%ls (When using a hand cannon)
+2979,description,%ls (When a sword is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2980,description,%ls (When a spear is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2981,description,%ls (When an axe is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2982,description,%ls (When dual swords are equipped to either melee weapon slot 1 or 2. Equipping a pair to each slot does not double the effect.)
+2983,description,%ls (When a kusarigama is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2984,description,%ls (When an odachi is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2985,description,%ls (When tonfa are equipped to either melee weapon slot 1 or 2. Equipping a pair to each slot does not double the effect.)
+2986,description,%ls (When a rifle is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2987,description,%ls (When a bow is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2988,description,%ls (When a hand cannon is equipped to either melee weapon slot 1 or 2. Equipping one to each slot does not double the effect.)
+2989,description,A set bonus obtained by wearing various pieces of equipment favored by %ls.
+2990,name,A set bonus obtained by wearing two or more pieces of %s armor.
+3155,name,%d secs
+3156,name,%d.%d secs
+3157,name,%d.%02d secs
+3166,name,Nioh Armor
+3167,name,Garnet Prayer Beads
+3168,description,A loop of small beads of red garnet held when praying to Buddha. Many people keep them on their person to ward off disaster and protect against evil. Red jewelry is thought to be particularly effective at fending off malevolent spirits.
+3169,name,Dancer's Fan
+3170,description,"A folding fan used in the performance of certain dances. Originally designed to provide respite in hot weather, fans later came to be used for a variety of purposes. The fans used in traditional dances are constructed with the distribution of the materials' weight in mind so the fan can be thrown and twirled with ease."
+3171,name,Lucky Tanuki Kabuto
+3172,description,"This kawari-kabuto (a family of helmets featuring fantastical designs) is modeled after a tanuki—an animal native to Japan and venerated for bringing good fortune. Since ancient times, the tanuki is thought to hold mystical powers and is considered to be a special animal, particularly on the island of Shikoku, where many a myth surrounds this curious creature. Some tanuki are said to be ""ujigama""—a kind of deity and shapeshifter of sorts that lives among humans to protect them. Merchants believe the animal brings prosperity in business and place tanuki statues outside their stores."
+3175,description,All prestige titles you've acquired up until now will be reset.^01~WHITE~ Are you sure you want to proceed?
+3259,name,THROWING SPEED UP (%ls)
+3260,name,Increases the speed of the throwing action when %ls are thrown.
+3269,name,THROWING SPEED UP (KUNAI)
+3270,name,Increases the speed of the throwing action when kunai are thrown.
+3339,name,KI DAMAGE (ENEMY PARALYZED)
+3340,name,Increases Ki damage against paralyzed enemies.
+3341,name,KI DAMAGE (ENEMY POISONED)
+3342,name,Increases Ki damage against poisoned enemies.
+3377,name,This item cannot be used in battles.
+3378,name,This Ninjutsu technique cannot be used in battles.
+3379,name,This Onmyo Magic technique cannot be used in battles.
+3380,name,"Additionally, enemy players can be alerted as to your whereabouts."
+3381,description,"Additionally, the distance at which you can lock on to enemy players will be reduced."
+3382,description,"Additionally, enemy players will be unable to lock on to you when you are in a smokescreen."
+3383,description,"Additionally, the distance at which enemy players can lock on to you will be reduced."
+3384,description,"Additionally, enemy players will be unable to lock on to you when you are transformed."
+3617,name,Togakushi Shinobi Apparel
+3714,name,ZERO KI BONUS (ATTACK DAMAGE x2)
+3715,name,Doubles the damage of your next attack when your Ki reaches zero.
+3788,name,IE_X_XXXX_CAP
+3794,name,Increases damage towards the specified yokai.
+3795,name,REDUCE RECURRENT DAMAGE (SCORCH & POISION)
+3796,description,Reduces recurrent damage from fire-based and poison-based status ailments.
+3803,name,ATTACK DAMAGE x2
+3854,name,Jewel of Resuscitation
+3855,description,"Prevents death. When assigned to an item shortcut, it automatically revives you when an enemy attack reduces your health to zero. It can only be used once.  A jewel spoken of in legends dating back to ancient Japan. It is believed to bring souls en route to the underworld back to their mortal coil."
+3862,name,Spider Silk Ball
+3863,description,"Covers the area in which it is thrown with strands of spider silk, impeding the movement of all those who touch it.  Silk produced by spider yokai and formed into a ball using a special technique. Its adhesive properties are not present in its ball form, but rather when it has been thrown and spread out on the ground."
+3864,name,The Art of Ninjustu: Flame Dragon
+3865,description,"Allows you to learn the ""Flame Dragon"" technique.  A tome that contains the secrets of ninjutsu."
+3879,description,"An item enhanced by Onmyo Magic that forcefully commands enemies to perform certain gestures. It does not affect enemies with strong mental resolve.  Similarly to how shikigami are given commands, this talisman allows you to give specific commands to enemies under your control."
+3986,description,"No matter how many basic shuriken you use, your inventory never depletes. However, your shuriken will no longer gain any damage bonuses from special effects."
+3987,description,"No matter how many basic shuriken you use, your inventory never depletes. However, your shuriken will only deal the minimal amount of damage."
+4003,name,LOWER ENEMY DEFENSE (%ls)
+4004,name,Lowers enemy defense when you inflict the specified status ailment.
+4037,name,The Art of Combat: %ls
+4066,description,"Temporarily nullifies damage you receive after you hit an enemy with a dash-attack, but increases the amount of Ki used by dash-attacks."
+4067,description,"Nullifies the damage of the next attack that hits you after you hit an enemy with a dash-attack, but increases the amount of Ki used by dash-attacks."
+4068,description,"Grants the specified bonus when you hit an enemy with a dash-attack, but increases the amount of Ki used by dash-attacks."
+4069,description,Nullifies the damage of the next attack that hits you after you hit an enemy with a dash-attack.
+4070,description,"Grants the specified bonus when you hit an enemy with an evasion-attack, but increases the amount of Ki used by evasion-attacks."
+4071,name,ATTACK DAMAGE x1.5
+4072,name,ATTACK DAMAGE INCREASE
+4073,name,ATTACK x2

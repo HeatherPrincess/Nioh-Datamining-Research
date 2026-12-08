@@ -1,0 +1,9 @@
+extracted/
+__pycache__/
+extract.log
+dumps/
+mapfiles/
+icons/
+ui_textures/
+textures/
+dumps_abyss/

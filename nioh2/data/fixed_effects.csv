@@ -1,0 +1,231 @@
+item_id,item,category,fixed_effects
+0x249b,Ancient Crown,Head,Ki 96; Anima 91; Life 91; Toughness 89
+0xd032,Archer's Gauntlets,Hands,Paralysis Resistance 60; Bow Damage 20; Untouched Ammo 25; Defense 30; Water Resistance 30; Other Realm Resistance 50; Equipment Drop Rate vs. Humans 50
+0xeaed,Archer's Hakama,Legs,Paralysis Resistance 80; Bow Damage 14; Untouched Ammo 15; Defense 30; Water Resistance 30; Other Realm Resistance 50; Equipment Drop Rate vs. Humans 50
+0xd4ea,Archer's Hat,Head,Paralysis Resistance 40; Bow Damage 10; Untouched Ammo 20; Defense 30; Water Resistance 30; Other Realm Resistance 50; Equipment Drop Rate vs. Yokai 50
+0x0b52,Archer's Robe,Chest,Paralysis Resistance 80; Bow Damage 16; Untouched Ammo 20; Defense 30; Water Resistance 30; Other Realm Resistance 50; Luck 50
+0x5e79,Archer's Straw Sandals,Feet,Paralysis Resistance 40; Bow Damage 10; Untouched Ammo 15; Defense 30; Water Resistance 30; Other Realm Resistance 50; Equipment Drop Rate vs. Yokai 50
+0x790f,Atagi Sadamune,Sword,Mid Attack Ki Consumption 60; Mid Guard Ki Consumption 60; Grapple Damage 60
+0x8403,Bamboo Cutter & Bone Feaster,Dual Swords,Active Skill Break 60; Mid Attack Damage 60; Block (Critical) 60
+0x9aa1,Bandit Axe,Axe,High Attack Break 60; High Attack Damage 60; Final Blow Damage 60
+0xd7cf,Barbarian's Hatchets,Hatchets,Quick Attack Ki Consumption 95; Amrita Earned 88; Active Skill Break 87; Damage Bonus (Enemies Defeated) 91
+0x3e02,Basket Blade & Boar Cutter,Dual Swords,Active Skill Ki Consumption 90; Grapple Damage 76; Strong Attack Break 74
+0xff4e,Beardcutter & Hobbler,Dual Swords,Quick Attack Damage 60; Mid Guard Ki Consumption 60; High Attack Break 60; Quick Attack Damage 60; Mid Guard Ki Consumption 60; High Attack Break 60; Quick Attack Damage 60; Mid Guard Ki Consumption 60; High Attack Break 60; Luck 89; Amrita Earned vs. Yokai 90; Grapple Damage 93; Strong Attack Ki Damage 91
+0xaa69,Bloodlust Axe,Axe,High Attack Break 60; High Attack Damage 60
+0x66d4,Bloodspider Blade,Odachi,Melee Damage vs. Yokai 87; Strong Attack Ki Damage 85; Guard Ki Consumption 91; Low Attack Ki Consumption 92
+0x45f8,Blossomed Blade,Sword,Mid Guard Ki Consumption 60; Block (Critical) 60; Melee Damage (Critical) 60
+0xde4e,Bonepile Spear,Spear,High Attack Ki Consumption 89; Grapple Damage 95; Block 85; Quick Attack Break 87
+0xc1a4,Borehole Bow,Bow,Item Drop Rate vs. Yokai 20; Amrita Earned vs. Yokai 20; Retrieve Stray Bullets & Arrows 20; Break 20; Ranged Damage 20
+0x3126,Braided Straw Helmet,Head,Elemental Damage Taken (Guarding) 60; Equipment Drop Rate 60; Lightning Resistance 60; Life 60
+0xc75c,Brawler's Cuirass,Chest,Paralysis Resistance 80; Untouched Ammo 20
+0x2640,Brawler's Gauntlets,Hands,Paralysis Resistance 60; Untouched Ammo 25
+0xe5ea,Brawler's Greaves,Feet,Paralysis Resistance 40; Untouched Ammo 15
+0xca5c,Brawler's Helmet,Head,Paralysis Resistance 40; Untouched Ammo 20
+0x3871,Brawler's Waistguard,Legs,Paralysis Resistance 80; Untouched Ammo 15
+0xa02b,Bullhead Cross Spear,Spear,Imbue Lightning 50; Break 50; Block 50; Melee Damage vs. Yokai 50; Low Attack Damage 60; Low Attack Break 60; Active Skill Ki Consumption 60
+0x01e6,Chunin's Kusarigama,Kusarigama,Strong Attack Ki Damage 36; Grapple Damage 43
+0x7464,Coiled Snake Helmet,Head,Luck 90; Ki 92; Ki Bonus (Amrita Gauge) 83
+0x4c86,Comb,Accessory / charm,Projectile Damage Taken 84; Luck 89; Extended Elemental Weapon 87; Other Realm Resistance 95
+0x5905,Crescent Moon Kusarigama,Kusarigama,Strong Attack Ki Damage 60; Low Attack Damage 60; Low Guard Ki Consumption 60
+0x16f2,Crimson Hand Cannon,Hand Cannon,Item Drop Rate vs. Yokai 20; Amrita Earned vs. Yokai 20; Retrieve Stray Bullets & Arrows 20; Break 20; Ranged Damage 20
+0xa859,Demon Horde Axe,Axe,Strong Attack Ki Consumption 50; Break 50
+0x0750,Demon Horde Cuirass,Chest,Toughness 68; Life 68
+0xf550,Demon Horde Dual Katana,Dual Swords,Strong Attack Ki Consumption 50; Break 50
+0x1f8d,Demon Horde Gauntlets,Hands,Amrita Earned 51; Projectile Damage Taken 70
+0x48dc,Demon Horde Greaves,Feet,Projectile Damage Taken 71; Dodge Ki Consumption 72
+0x6e53,Demon Horde Hatchets,Hatchets,Strong Attack Ki Consumption 50; Break 50
+0x9d02,Demon Horde Helmet,Head,Ki 62; Other Realm Resistance 71
+0x44ba,Demon Horde Katana,Sword,Strong Attack Ki Consumption 50; Break 50
+0xda60,Demon Horde Kusarigama,Kusarigama,Strong Attack Ki Consumption 50; Break 50
+0x4af9,Demon Horde Odachi,Odachi,Strong Attack Ki Consumption 50; Break 50
+0x5a50,Demon Horde Spear,Spear,Strong Attack Ki Consumption 50; Break 50
+0x6f06,Demon Horde Switchglaive,Switchglaive,Strong Attack Ki Consumption 50; Break 50
+0x0330,Demon Horde Tonfa,Tonfa,Strong Attack Ki Consumption 50; Break 50
+0x81fb,Demon Horde Waistguard,Legs,Paralysis Resistance 63; Life 75
+0x7d7b,Demon's Axe,Axe,Break 91; Melee Damage vs. Humans 85; Block 92; Active Skill Ki Consumption 94
+0x193b,Devotional Helmet,Head,Melee Damage (Critical) 100; Damage Taken vs. Yokai 50
+0xa608,Diehard's Helmet,Head,Toughness 60; Elixir Efficacy 60; Gold Earned 60
+0x6c63,Divination Board,Accessory / charm,Fall Damage Taken 10; Anima Charge (Unscathed) 50; Anima Charge (Unscathed) 88; Other Realm Resistance 92; Defense Bonus (Magic) 89; Amrita Earned 84
+0xc992,Dojikiri Yasutsuna,Sword,Melee Damage vs. Yokai 60; Break 60; Melee Ki Consumption (Critical) 60
+0x8641,Dragon Whistle,Accessory / charm,Familiarity Bonus 59; Amrita Earned 58
+0xcf01,Dragon's Roar ,Hand Cannon,Damage Bonus (Unarmored) 60; Fire Damage 60; Break 60
+0xbe65,Dual Wooden Swords,Dual Swords,Quick Attack Damage 60; High Guard Ki Consumption 60; High Attack Break 60; Final Blow Damage 60
+0x73e7,Earth Omamori Charm,Accessory / charm,Ki 60; Familiarity Bonus 60; Damage Taken (Critical) 60
+0x956b,Evil-Crusher Hammer,Axe,Break 50; Block 50; Melee Damage vs. Yokai 50; Block 20; Melee Damage (Critical) 20; Strong Attack Break 20; Guard Ki Consumption 20; Final Blow Damage 20
+0xf2a7,Fan,Accessory / charm,Luck 60; Familiarity Bonus 60; Untouched Ninjutsu 60
+0xa7b6,Fan,Accessory / charm,Luck 60; Ki 60
+0xfd82,Fire Omamori,Accessory / charm,Fire Resistance 10; Damage Taken Over Time (Fire) 50; Other Realm Resistance 50; Projectile Damage Taken 60; Damage Taken Over Time (Fire) 60; Untouched Onmyo Magic 60; Ki 60; Familiarity Bonus 60; Damage Taken (Critical) 60
+0x80a6,Firestarter Cuirass,Chest,Melee Ki Consumption (Critical) 100; Damage Bonus (Enemies Defeated) 100
+0x6881,Firestarter Gauntlets,Hands,Projectile Damage Taken 100; Elemental Damage Taken (Guarding) 100
+0x4775,Firestarter Greaves,Feet,Backstab Damage 100; Damage Taken Over Time (Fire) 100
+0xd3ee,Firestarter Hood,Head,Life 100; Water Damage 100; Fire Resistance 56; Equipment Drop Rate vs. Yokai 66
+0x576a,Firestarter Waistguard,Legs,Amrita Earned vs. Humans 100; Ki Recovery (%ls~~) 100
+0xf48f,First Samurai Cuirass,Chest,Life 32; Fall Damage Taken 38
+0x57e9,First Samurai Gauntlets,Hands,Defense 40; Equipment Drop Rate vs. Yokai 34
+0xbd9c,First Samurai Greaves,Feet,Dash Ki Consumption 37; Amrita Earned 46
+0x1de5,First Samurai Helmet,Head,Defense 39; Life 45
+0xe733,First Samurai Waistguard,Legs,Defense 39; Life 39
+0x426a,Footsoldier's Cuirass,Chest,Life 100
+0xb5a0,Footsoldier's Gauntlets,Hands,Projectile Damage Taken 100
+0x5862,Footsoldier's Greaves,Feet,Defense 100
+0xa4e5,Footsoldier's Hat,Head,Defense 100
+0x28df,Footsoldier's Waistguard,Legs,Dash Ki Consumption 100
+0x23f7,Fudo Kuniyuki & Yagen Toshiro,Dual Swords,Final Blow Damage 60; High Attack Ki Consumption 60; Block 60
+0x8ffb,Fuma Ninja Gauntlets,Hands,Amrita Earned vs. Yokai 20; Guard Ki Consumption 100
+0xde79,Fuma Ninja Greaves,Feet,Amrita Earned vs. Yokai 10; Guard Ki Consumption 100
+0xe2e8,Fuma Ninja Hakama,Legs,Amrita Earned vs. Yokai 25; Guard Ki Consumption 100
+0xd15d,Fuma Ninja Plated Headband,Head,Amrita Earned vs. Yokai 15; Guard Ki Consumption 100
+0x5df1,Fuma Ninja Robe,Chest,Amrita Earned vs. Yokai 30; Guard Ki Consumption 100
+0xaa32,Gallant Helmet,Head,Ki 51; Luck 56
+0x4598,Golden Shachi Helmet,Head,Backstab Damage Taken 90; Paralysis Resistance 93; Projectile Damage Taken 86; Toughness 89
+0x04ba,Great Kanehira Sword & Nightingale,Dual Swords,High Guard Ki Consumption 60; High Attack Break 60; Strong Attack Damage 60
+0x9c99,Haguro Ninja Hatchets,Hatchets,Strong Attack Ki Damage 87; Active Skill Ki Consumption 90; Guard Ki Consumption 81; Damage Bonus (Consecutive Attacks) 91
+0xe475,Hand Cannon,Hand Cannon,Gold Earned 89; Amrita Earned 87; Life Drain (Bullseye) 88; Damage Bonus (Familiarity) 93; Hand Cannon Damage 60; Item Drop Rate vs. Humans 60; Damage vs. Revenants 60; Active Skill Damage 60; Block 60; Final Blow Damage 60
+0x8018,Hat Helmet,Head,Gold Earned 60; Luck 60; Poison Resistance 60; Item Drop Rate vs. Humans 60
+0xabbc,Hero's Hatchets,Hatchets,Block 72; Life Drain (Quick Attack) 60; Quick Attack Damage 55; High Attack Damage 0
+0x3a28,Hikoemon Ichimonji,Sword,Melee Damage (Critical) 60; Low Attack Break 60; Low Attack Ki Consumption 60
+0x0446,Hinomotogo,Spear,Melee Damage vs. Humans 60; Strong Attack Ki Damage 60; Melee Ki Consumption (Critical) 60; Block (Critical) 60
+0xc2fb,Holy Axe,Axe,Damage Bonus (Amrita Gauge) 38; Mid Attack Ki Consumption 43
+0x4ed8,Horned Turban Helmet,Head,Luck 90; Gold Earned 77; Treasure Sensor 80
+0x44fb,Hozoin Cross Spear,Spear,Active Skill Ki Consumption 60; Mid Guard Ki Consumption 60; Grapple Damage 60
+0x5137,Hyuga Director's Helmet,Head,Onmyo Magic Power 59; Other Realm Resistance 62
+0xdf5e,Ichi-no-Tani Helmet,Head,Projectile Damage Taken 60; Defense 60; Toughness 60; Life 60
+0xe70f,Jonin's Kusarigama,Kusarigama,Low Attack Damage 60; Low Attack Break 60; Grapple Damage 60
+0x8e99,Justice Ministry White Hood,Head,Ki 70; Anima 69
+0x18b4,Kamaitachi Helmet,Head,Projectile Damage Taken 34; Other Realm Resistance 41
+0xb3c8,Kintaro's Axe,Axe,Life Drain (Active Skill) 60; Block 60; Low Attack Break 60
+0x5900,Kintaro's Cuirass,Chest,Damage Taken (Critical) 60; Backstab Damage Taken 60; Ki 60
+0xedde,Kobo Daishi's Beads,Accessory / charm,Soul Core Drop Rate 95; Familiarity Bonus 94; Damage Taken vs. Yokai 92; Untouched Onmyo Magic 89
+0x54d3,Kodama Bowl,Head,Kodama Sensor 60; Luck 60; Amrita Earned 60
+0xa0cd,Kodama Netsuke,Accessory / charm,Anima Charge (Unscathed) 45; Ki 39
+0xab0d,Kusanagi Tsurugi,Sword,Block 20; Melee Damage (Critical) 20; Strong Attack Break 20; Guard Ki Consumption 20; Final Blow Damage 20; Block (Critical) 92; Damage Bonus (Familiarity) 92; Melee Attack Ki Consumption 88; Break 91; Strong Attack Damage 94; Damage Bonus (Consecutive Attacks) 87; Active Skill Ki Consumption 91; Guard Ki Consumption 82
+0x6561,Legendary Strategist's Hood,Head,Projectile Damage Taken 60; Amrita Earned 60; Defense 60
+0xd36b,Lightning Omamori,Accessory / charm,Lightning Resistance 40; Projectile Damage Taken 60; Other Realm Resistance 50; Lightning Resistance 40; Luck 60; Ninjutsu Power 50; Ki 60; Familiarity Bonus 60; Damage Taken (Critical) 60
+0xeb37,Little Crow & Quickdraw,Dual Swords,Block 20; Melee Damage (Critical) 20; Strong Attack Break 20; Guard Ki Consumption 20; Final Blow Damage 20
+0x7157,Longbow,Bow,Damage Bonus (Enemies Defeated) 83; Equipment Drop Rate 89; Bow Damage 89; Life Drain (Bullseye) 87; Bow Damage 60; Item Drop Rate vs. Yokai 60; Amrita Earned vs. Yokai 60
+0x2517,Magatama,Accessory / charm,Damage Taken Over Time (Fire) 60
+0xcd0b,Magoroku Kanemoto Dual Katana,Dual Swords,Break 34; Final Blow Damage 33
+0x6460,Medicine Case,Accessory / charm,Poison Resistance 60; Elixir Efficacy 60; Equipment Drop Rate 60
+0x1de1,Mikawa Warrior's Helmet,Head,Toughness 41; Life 36
+0xd2f9,Million Demon Cuirass,Chest,Toughness 100
+0x0bda,Million Demon Gauntlets,Hands,Toughness 50
+0x80bb,Million Demon Greaves,Feet,Toughness 50
+0x5014,Million Demon Helmet,Head,Toughness 50
+0xe381,Million Demon Waistguard,Legs,Toughness 75
+0x5942,Mino Dual Tachi,Dual Swords,Block 60; Mid Attack Damage 60; Backstab Damage 60
+0x41b8,Moonprayer Helmet,Head,Ki 43; Toughness 38
+0x93aa,Mounted Archer Cuirass,Chest,Lightning Resistance 30; Dodge Ki Consumption (Critical) 100
+0x8fb0,Mounted Archer Gauntlets,Hands,Lightning Resistance 20; Dodge Ki Consumption (Critical) 100
+0x4d5e,Mounted Archer Greaves,Feet,Lightning Resistance 10; Dodge Ki Consumption (Critical) 100
+0x62f4,Mounted Archer Helmet,Head,Lightning Resistance 15; Dodge Ki Consumption (Critical) 100; Gold Earned 35; Projectile Damage Taken 37
+0xe0e0,Mounted Archer Waistguard,Legs,Lightning Resistance 25; Dodge Ki Consumption (Critical) 100
+0x88ad,Nanban Cuirass,Chest,Backstab Damage Taken 68; Damage Taken (Critical) 64
+0xf549,Nanban Gauntlets,Hands,Ninjutsu Power 71; Untouched Ammo 69
+0x844b,Nanban Greaves,Feet,Defense 59; Dash Ki Consumption (Critical) 63
+0xa449,Nanban Helmet,Head,Ki Bonus (Amrita Gauge) 63; Toughness 60
+0x91f3,Nanban Waistguard,Legs,Life 64; Toughness 62
+0x5b28,Night Raider Cuirass,Chest,Melee Damage vs. Unscathed Enemy 100; Life 100; Backstab Damage Taken 100; Defense 100; Defense 100; Damage Taken vs. Yokai 50
+0x3462,Night Raider Gauntlets,Hands,Melee Damage vs. Unscathed Enemy 100; Defense 100; Untouched Ammo 100; Attack 100; Amrita Earned 100; Elixir Efficacy 50
+0x9db5,Night Raider Greaves,Feet,Melee Damage vs. Unscathed Enemy 100; Dash Ki Consumption (Critical) 100; Defense 100; Life 100; Equipment Drop Rate 100; Dash Ki Consumption (Critical) 50
+0x6bae,Night Raider Helmet,Head,Melee Damage vs. Unscathed Enemy 100; Other Realm Resistance 100; Defense 100; Toughness 100; Other Realm Resistance 100; Backstab Damage Taken 50
+0x21f2,Night Raider Waistguard,Legs,Melee Damage vs. Unscathed Enemy 100; Running Speed 100; Defense 100; Dash Ki Consumption (Critical) 100; Toughness 100; Running Speed 50
+0xb5a3,Nightcrow Kusarigama,Kusarigama,Imbue Water 60; Melee Ki Damage 60; Final Blow Damage 60
+0x5fff,Ningen Mukotsu,Spear,Block 20; Melee Damage (Critical) 20; Strong Attack Break 20; Guard Ki Consumption 20; Final Blow Damage 20
+0x2b98,Omamori,Accessory / charm,Onmyo Magic Power 60; Amrita Earned vs. Yokai 60; Equipment Drop Rate 60; Backstab Damage Taken 20
+0x4b54,Onimaru Kunitsuna,Sword,Active Skill Damage 60; Block 60; Final Blow Damage 60
+0xdbdb,Onmyo Hunting Garb,Chest,Other Realm Resistance 60; Untouched Onmyo Magic 60; Item Drop Rate 60
+0xe206,Onmyo Hunting Hat,Head,Amrita Earned vs. Yokai 60; Defense 60; Life 60
+0x1c59,Ornate Gold Cuirass,Chest,Projectile Damage Taken 100
+0x106b,Ornate Gold Gauntlets,Hands,Projectile Damage Taken 50
+0x209d,Ornate Gold Greaves,Feet,Projectile Damage Taken 50
+0xe5f4,Ornate Gold Helmet,Head,Projectile Damage Taken 50
+0x1f74,Ornate Gold Waistguard,Legs,Projectile Damage Taken 75
+0x9340,Paralysis Omamori,Accessory / charm,Paralysis Resistance 30; Elemental Damage 38; Item Drop Rate 60; Luck 30; Projectile Damage Taken 60; Ninjutsu Power 60; Luck 60; Backstab Damage Taken 60
+0xe304,Pipe,Accessory / charm,Fire Resistance 100; Elemental Damage 50; Fire Resistance 68; Untouched Elixir 74; Damage Taken vs. Yokai 57; Fire Resistance 66; Gold Earned 59
+0x89a3,Poison Omamori,Accessory / charm,Item Drop Rate vs. Humans 50; Amrita Gauge Charge 100; Untouched Ninjutsu 60; Item Drop Rate 60; Projectile Damage Taken 60
+0x92d4,Prayer Beads,Accessory / charm,Damage Taken vs. Yokai 100; Defense (Yokai Shift) 100; Anima Charge (Critical) 100; Melee Ki Damage 0; Life 60; Item Drop Rate 60; Backstab Damage Taken 60; Defense Bonus (Magic) 60; Elemental Damage 60; Onmyo Magic Power 60; Damage Taken (Critical) 60
+0x51a8,Prayer Beads,Accessory / charm,Other Realm Resistance 60; Projectile Damage Taken 60; Life 60; Damage Taken Over Time (Fire) 60
+0x0ceb,Prayer Beads,Accessory / charm,Ki 41; Other Realm Resistance 40
+0x7fa8,Principal Governor's Cuirass,Chest,Water Resistance 100; Damage Bonus (Enemies Defeated) 100
+0x0a16,Principal Governor's Faceplate,Head,Water Resistance 100; Water Damage 100
+0x181b,Principal Governor's Gauntlets,Hands,Water Resistance 100; Elemental Damage Taken (Guarding) 100
+0xc5d4,Principal Governor's Greaves,Feet,Water Resistance 100; Damage Taken Over Time (Fire) 100
+0x92f8,Principal Governor's Waistguard,Legs,Water Resistance 100; Ki Recovery (%ls~~) 100
+0x8b1b,Raging Bull Waistguard,Legs,Poison Resistance 60; Life 60; Dash Ki Consumption 60
+0x463c,Raijin Helmet,Head,Life 50; Ki 50
+0xe993,Raikiri,Sword,Strong Attack Ki Consumption 60; Proficiency Bonus 60; Break 60
+0xb646,Rasetsu Kusarigama,Kusarigama,Block 20; Melee Damage (Critical) 20; Strong Attack Break 20; Guard Ki Consumption 20; Final Blow Damage 20
+0x1e3d,Ravenwing Rifle,Rifle?,Bullseye Bonus 60; Amrita Earned vs. Yokai 60; Damage Bonus (Familiarity) 60; Break 60
+0xbf4b,Realmtaker Spear,Spear,Toughness 60; Block 60; Final Blow Damage 60
+0x6e48,Red Demon Gauntlets,Hands,Attack 60; Item Drop Rate vs. Humans 60; Toughness 60
+0x68c4,Red Demon Helmet,Head,Life 60; Poison Resistance 60; Item Drop Rate vs. Humans 60
+0x4bbc,Red Demon Spear,Spear,Mid Attack Ki Consumption 60; Active Skill Damage 60; Active Skill Break 60
+0xfd3b,Ronin's Cuirass,Chest,Fire Resistance 100; Dodge Ki Consumption (Critical) 100
+0x5e9f,Ronin's Faceplate ,Head,Fire Resistance 100; Dodge Ki Consumption (Critical) 100
+0xbcea,Ronin's Gauntlets,Hands,Fire Resistance 100; Dodge Ki Consumption (Critical) 100
+0xdac9,Ronin's Greaves,Feet,Fire Resistance 100; Dodge Ki Consumption (Critical) 100
+0x9acb,Ronin's Waistguard,Legs,Fire Resistance 100; Dodge Ki Consumption (Critical) 100
+0x7edd,Rotten Rope Cutter,Kusarigama,Break 88; Gold Earned 91; Strong Attack Break 84; Active Skill Ki Consumption 86
+0x4357,Royal Tonfa,Tonfa,Melee Damage vs. Humans 60; High Attack Ki Consumption 60; Block 60
+0xaf10,Saika Clan Cuirass,Chest,Backstab Damage Taken 43; Projectile Damage Taken 41
+0x6e8f,Sakai Rifle,Rifle?,Item Drop Rate vs. Yokai 20; Amrita Earned vs. Yokai 20; Retrieve Stray Bullets & Arrows 20; Break 20; Ranged Damage 20
+0x2aee,Sakon's Spear,Spear,Melee Damage (Critical) 60; Active Skill Break 60; Strong Attack Ki Consumption 60
+0xd6a2,Samurai General's Cuirass,Chest,Fire Resistance 59; Damage Taken (Critical) 70
+0x0b69,Samurai General's Gauntlets,Hands,Fire Resistance 63; Untouched Onmyo Magic 71
+0x4a53,Samurai General's Greaves,Feet,Fire Resistance 66; Dash Ki Consumption (Critical) 69
+0x8a4d,Samurai General's Helmet,Head,Fire Resistance 67; Toughness 72
+0x4ffc,Samurai General's Waistguard,Legs,Fire Resistance 58; Dodge Ki Consumption 71
+0xcd53,Sanada's Crimson Cuirass,Chest,Defense 50; Damage Taken (Critical) 50
+0x89a5,Sanada's Crimson Gauntlets,Hands,Attack 50; Bare-Handed Attack Damage 50
+0xb578,Sanada's Crimson Greaves,Feet,Dash Ki Consumption 50; Item Drop Rate vs. Humans 50
+0xa43d,Sanada's Crimson Helmet,Head,Projectile Damage Taken 50; Life 50
+0x1e06,Sanada's Crimson Waistguard,Legs,Life 50; Amrita Earned vs. Humans 50
+0x9562,Seething Dragon,Switchglaive,Break 84; Amrita Earned 84; Life Drain (Final Blow) 92; Strong Attack Break 83
+0x666f,Senjuin Tachi,Sword,Break 50; Block 50
+0x0589,Shinobi Cuirass,Chest,Fire Resistance 56; Projectile Damage Taken 50; Toughness 63
+0xb4f9,Shinobi Faceplate,Head,Fire Resistance 68; Life 73; Elemental Damage Taken (Guarding) 75
+0x1ce7,Shinobi Gauntlets,Hands,Fire Resistance 69; Defense 70; Item Drop Rate 64
+0x0641,Shinobi Greaves,Feet,Fire Resistance 72; Running Speed 64; Toughness 70
+0xd10e,Shinobi Hakama,Legs,Fall Damage Taken 60; Defense 60
+0x41d5,Shinobi Hood,Head,Poison Resistance 60; Backstab Damage Taken 60
+0x91cd,Shinobi Robes,Chest,Ki 60; Untouched Ninjutsu 60
+0xc0c1,Shinobi Waistguard,Legs,Fire Resistance 62; Tenacity (Damage Over Time) 71; Dodge Ki Consumption 71
+0x312a,Shinto Priest's Headgear,Head,Toughness 88; Item Drop Rate 91; Elemental Damage Taken (Guarding) 82; Other Realm Resistance 92
+0xb9e9,Shishido Kusarigama,Kusarigama,Active Skill Ki Damage 60; Backstab Damage 60; Mid Attack Ki Consumption 60
+0x86b9,Shoulder Strap,Accessory / charm,Backstab Damage Taken 44; Ki 42
+0x9022,Shugendo Hermit Hatchets,Hatchets,Melee Ki Consumption (Critical) 43; Melee Damage (Critical) 46
+0x4039,Slayer's Axe,Axe,Strong Attack Damage 60; Strong Attack Break 60; Block (Critical) 60
+0x7bc4,Sohaya Deserter Ears,Head,Toughness 50
+0x852f,Sohaya Deserter Gauntlets,Hands,Toughness 50
+0x355b,Sohaya Deserter Greaves,Feet,Toughness 50
+0x8f5b,Sohaya Deserter Hakama,Legs,Toughness 75
+0x8ad9,Sohaya Deserter Robes,Chest,Toughness 100
+0x2851,Sohaya Tsurugi,Sword,Guard Ki Consumption 60; Block 60; Melee Damage (Critical) 60
+0xd3a5,Sudama Netsuke,Accessory / charm,Luck Bonus (Amrita Gauge) 42; Lightning Damage 41
+0x343d,Taima Kuniyuki,Sword,Melee Damage vs. Yokai 80; Amrita Earned 50; Break 50; Imbue Fire 50
+0xfeb5,Takezo's Headband,Head,Poison Resistance 100; Life 30; Projectile Damage Taken 100; Toughness 70
+0xb891,Tanegashima Matchlock,Rifle?,Item Drop Rate 82; Amrita Earned 93; Life Drain (Bullseye) 93; Rifle Damage 90; Rifle Damage 60; Item Drop Rate vs. Yokai 60; Amrita Earned vs. Yokai 60; Rifle Damage 60; Item Drop Rate vs. Yokai 60; Amrita Earned vs. Yokai 60; Item Drop Rate vs. Humans 41; Rifle Damage 36
+0x8737,Tanuki Helmet,Head,Other Realm Resistance 37; Life 43
+0x2893,Tengu Mask,Head,Projectile Damage Taken 60; Item Drop Rate vs. Yokai 60; Life 60
+0x3a65,Tengu Slayer,Sword,Active Skill Damage 60; Break 60; Guard Ki Consumption 60
+0xf40b,Tengu's Khakkhara,Splitstaff,Melee Damage vs. Yokai 84; Amrita Earned 84; Life Drain (Final Blow) 92; Break 83
+0x715e,Thief's Gauntlets,Hands,Amrita Earned 54; Toughness 62
+0xf256,Tokagemaru,Sword,Melee Damage (Critical) 86; Amrita Earned 90; Melee Attack Ki Consumption 88; Strong Attack Ki Damage 85
+0x05b8,Tombokiri,Spear,High Attack Damage 60; Block 60; High Attack Break 60
+0x97fa,Tsuchigumo Clawed Fists,Fists,Damage Bonus (Enemies Defeated) 84; Amrita Earned 84; Melee Attack Ki Consumption 92; Life Drain (High Attack) 83
+0xa69e,Usurper's Helmet,Head,Projectile Damage Taken 60; Backstab Damage Taken 60; Water Resistance 60
+0x3aa1,Valve Helmet,Head,Life 50; Ki 50
+0x1120,Vengeful Spirit Mask,Head,Amrita Earned vs. Humans 60; Life 60; Defense 60; Backstab Damage Taken 60
+0x0910,Warlord's Cuirass,Chest,Life 38; Defense 39
+0xf6b8,Water Omamori,Accessory / charm,Water Resistance 100; Anima Charge (Unscathed) 50; Ki 60; Familiarity Bonus 60; Damage Taken (Critical) 60; Other Realm Resistance 89; Backstab Damage Taken 88; Defense Bonus (Courage) 95; Projectile Damage Taken 98
+0xb53c,Weathered Bone & Bleached Twig,Dual Swords,Melee Damage vs. Yokai 93; Amrita Earned 85; Melee Attack Ki Consumption 88; Grapple Damage 96
+0xd9bf,White Bone Spirit Tonfa,Tonfa,High Attack Ki Consumption 88; Life Drain (High Attack) 88; Final Blow Damage 83; Guard Ki Consumption 87
+0x5f2d,White Fox Mask,Head,Onmyo Magic Power 30; Other Realm Resistance 37
+0x2184,Will-o'-Wisp Blade,Kusarigama,Damage Bonus (Agility) 60; Final Blow Damage 60; High Attack Ki Consumption 60; High Attack Break 60; Damage vs. Revenants 60
+0xed38,Wind Omamori Charm,Accessory / charm,Ki 60; Familiarity Bonus 60; Damage Taken (Critical) 60
+0xa7c1,Wise General's Pill Box,Accessory / charm,Anima Charge (Unscathed) 50; Poison Resistance 83; Water Resistance 87
+0xee61,Woman's Face Mask,Head,Amrita Earned vs. Humans 60; Item Drop Rate vs. Humans 60; Elixir Efficacy 60
+0x6973,Wooden Sword,Sword,Active Skill Ki Consumption 60; Quick Attack Damage 60
+0xad6e,Yamabushi Headgear,Head,Other Realm Resistance 16
+0x51f9,Yamabushi Robes,Chest,Lightning Resistance 33; Damage Taken (Critical) 34
+0xd5e7,Youngblood Cuirass,Chest,Soul Matching Cost 100; Life 60; Damage Taken (Critical) 60; Other Realm Resistance 60; Toughness 60

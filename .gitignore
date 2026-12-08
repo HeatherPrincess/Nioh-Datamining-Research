@@ -1,0 +1,25 @@
+# game files and anything extracted, dumped or converted from them: never commit these
+extracted/
+dumps/
+dumps_*/
+mapfiles/
+icons/
+textures/
+ui_textures/
+*.lnk
+*.g1m
+*.g1t
+*.pg1m
+*.exe
+# build output
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+# Python
+__pycache__/
+*.pyc
+# local tool settings
+.claude/
+*.log

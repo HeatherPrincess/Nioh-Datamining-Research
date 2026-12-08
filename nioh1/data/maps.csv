@@ -1,0 +1,224 @@
+file,map_key,item_placements,enemies,status,missions,unnamed_mission_ids,x_range,z_range,ps4_name,ps4_name_how
+00015,0x7ac8e,90,103,used,The Man with the Guardian Spirit,,2937..16639,3735..16200,ch01_1,same bytes
+00016,0xdd6a1,101,249,used,Isle of Demons / The Blessed Village,0x78 0x93 0x113 0x17e 0x18a 0x1aa,7527..19683,6781..34337,ch02_1,same bytes
+00017,0x27980,46,158,used,Deep in the Shadows / An Ominous Cavern,,-2033..11217,954..15477,ch02_2,same bytes
+00018,0x69859,73,263,used,The Spirit Stone Slumbers,,11769..54788,6334..22701,ch02_3,same bytes
+00019,0x3157e,74,82,used,The Silver Mine Writhes,,2668..18401,1923..17644,ch03_1,same bytes
+00020,0x15f18,42,207,used,The Ocean Roars Again / Foreboding Seas,,5889..20414,5331..28068,ch03_2,by position (changed since 1.00)
+00021,0x54dc,99,212,used,Spider Nest Castle,,5472..24888,7450..21178,ch04_1,same bytes
+00022,0xd6697,55,122,used,Falling Snow,,7345..21763,15165..35009,ch04_2,same bytes
+00023,0x9c9c,68,229,used,The Demon of Mount Hiei / The Best and the Worst,,4006..18226,988..21794,ch04_3,same bytes
+00024,0x48b84,36,72,used,The Iga Escape,,12407..21498,10489..20296,ch05_1,same bytes
+00025,0x75ade,42,157,used,Memories of Death-Lilies / The Bleeding Spider Lily,,1097..13672,2389..21015,ch05_2,same bytes
+00026,0x78c53,67,94,used,The Weight of the World / The Defiled Castle,,3420..21479,1405..9048,ch05_3,same bytes
+00027,0x6d930,36,97,used,Immortal Flame,,5967..23879,6565..19482,ch06_1,same bytes
+00028,0x85aba,32,130,used,Sekigahara,,9620..34971,18896..29536,ch06_2,same bytes
+00029,0x87a26,23,82,used,The Source of Evil,,19535..35608,17591..27521,ch06_3,same bytes
+00030,0xdcc0,36,198,used,A Defiled Holy Mountain / Evil in the Ether,,5899..24744,3297..31776,ch07_1,same bytes
+00031,0xa2927,63,190,used,The Samurai from Sawayama,,2456..13966,3427..19899,ch07_2,same bytes
+00032,0x6b0f3,33,102,used,The Demon King Revealed,,12894..31044,9960..37807,ch07_3,same bytes
+00033,0x7b7f6,35,54,used,The Queen's Eyes,,1749..16525,5551..20210,ch08_1,same bytes
+00034,0xda52,35,191,used,Yokai Country / The Murky Demon Realm,,5018..40328,5501..45649,ch09_1,same bytes
+00035,0x38bcf,50,107,used,The One-Eyed Dragon's Castle,,7999..33959,4048..20476,ch09_2,same bytes
+00036,0x38c93,1,1,used,Spirit Stone Huntress,,5018..5018,5501..5501,ch09_3,same bytes
+00037,0x139ce,81,210,used,The Siege of Osaka (Winter) / The Crimson Fortress,,11645..42211,29029..42767,ch10_1,same bytes
+00038,0xa5ed1,34,84,used,Scion of Virtue,,7200..18285,5616..21771,ch10_2,same bytes
+00039,0x5fa04,1,0,used by no mission,,,5018..5018,5501..5501,ch10_3,same bytes
+00040,0xdef23,68,176,used,The Sanada's Resolve / Unyielding Hellfire,,5018..32353,5501..33397,ch11_1,same bytes
+00041,0xc689e,16,83,used,Resentment Unleashed,,20256..33416,20316..31443,ch11_2,same bytes
+00042,0x635eb,33,77,used,The Last Samurai,,19652..29111,9443..28828,ch11_3,same bytes
+00043,0x8f02f,21,13,unnamed missions only,,0x22 0x33 0xd1 0x1c2 0x1431 0x16d1,3000..7420,1267..7000,kiktest,same bytes
+00044,0x2dd4e,22,57,used,Death to Bandits,,9084..17686,6663..35370,sub001,same bytes
+00045,0xc1e35,41,44,used,Wreathed in Flame,,8790..18854,19135..34401,sub002,same bytes
+00046,0xe1f1c,1,1,used,The Lurker in the Cemetery,,5018..5018,5501..5501,sub003,same bytes
+00047,0x1c9c9,16,42,used,The Ogress,,10503..15688,11761..19898,sub004,same bytes
+00048,0x7362e,17,23,used,"Finders, Keepers",,534..10209,8071..15586,sub005,same bytes
+00049,0x86c5a,22,29,used,Kanbei and the Overlord,,1985..9898,1244..7520,sub006,same bytes
+00050,0xfaf1,27,50,used,A Request from Ginchiyo,,10960..18862,6801..16023,sub007,same bytes
+00051,0xae457,9,24,unnamed missions only,,0x108,40745..47482,11711..16660,sub008,same bytes
+00052,0xda3ef,73,226,unnamed missions only,,0x179,11769..54788,6270..22701,sub009,same bytes
+00053,0xdcd5c,1,1,used,Invitation from the Warrior of the West,,5018..5018,5501..5501,sub010,same bytes
+00054,0x63724,1,36,used,The Guardian of the Underworld,,5018..5018,5501..5501,sub011,same bytes
+00055,0xb2ddd,1,1,unnamed missions only,,0x1d6,5018..5018,5501..5501,sub012,same bytes
+00056,0xe644e,13,32,used,The Magatama of Fire,,2789..17190,5501..17196,sub013,same bytes
+00057,0xa85fc,14,97,used,Heir to the Nioh,,5018..20384,5501..27212,sub014,same bytes
+00058,0x7ae5b,2,37,unnamed missions only,,0xc3,5018..14470,5501..24572,sub015,same bytes
+00059,0x53100,14,60,used,The Bridge of Bone,,4401..21391,11344..12702,sub016,same bytes
+00060,0xa6ca0,18,40,used,The Conspirators,,8323..19280,8830..15334,sub017,same bytes
+00061,0x7af0,1,1,unnamed missions only,,0xfd,5018..5018,5501..5501,sub018,same bytes
+00062,0xa69d,10,85,used,The Malefactors,,5018..15721,5501..19494,sub019,same bytes
+00063,0x43f3e,24,31,used,The Disappearing Ranjatai,,5018..15796,5501..19434,sub020,same bytes
+00064,0x6e228,1,1,unnamed missions only,,0x1e8,5018..5018,5501..5501,sub021,same bytes
+00065,0x3859e,1,37,used,Demon Hunting,,5018..5018,5501..5501,sub022,same bytes
+00066,0x2d30f,1,1,used,The Red Oni of the Ii,,5018..5018,5501..5501,sub023,same bytes
+00067,0xd6bbd,1,1,unnamed missions only,,0xf5,5018..5018,5501..5501,sub024,same bytes
+00068,0xc62fb,1,1,unnamed missions only,,0x1a1,5018..5018,5501..5501,sub025,same bytes
+00069,0xdd2ba,1,5,used,The Battle of Ohashi Bridge,,5018..5018,5501..5501,sub026,same bytes
+00070,0x21d41,25,81,used,The Squirming Sprite / The Three Angry Gods,,10960..18862,6790..15356,sub027,same bytes
+00071,0x51460,38,56,used,The Fallen Onmyo Mages,,3630..18226,6904..22562,sub028,same bytes
+00072,0xb9af9,30,52,used,The Missing Catalog,,3616..17957,5501..20545,sub029,same bytes
+00073,0x5d81e,1,5,used,Greater Demon Hunting,,5018..5018,5501..5501,sub030,same bytes
+00074,0xf0ecc,1,66,used,Of Withered Grass and Yokai / Where Dark Forces Gather,,14404..14404,20563..20563,sub031,same bytes
+00075,0x30b2e,1,1,used,The Giant Frog Brawl,,5018..5018,5501..5501,sub032,same bytes
+00076,0x2b24e,23,34,used,A Fiercer Flame,,14164..21521,13072..21256,sub033,same bytes
+00077,0x52439,8,37,used,The Trail of the Master,,5558..8832,11458..18292,sub034,same bytes
+00078,0xbb740,1,28,used,The Okehazama Incident,,5018..5018,5501..5501,sub035,same bytes
+00079,0x2b78e,16,26,used,The Three Souls,,10312..15821,11923..20195,sub036,same bytes
+00080,0x80806,36,55,used,The Seven Good Tidings,,1047..13862,3485..20886,sub037,same bytes
+00081,0xa6798,1,1,unnamed missions only,,0x1ca,5018..5018,5501..5501,sub038,same bytes
+00082,0xc3b5e,12,53,used,The Rising Shadows,,5018..20975,2524..9119,sub039,same bytes
+00083,0x1d7d1,1,1,unnamed missions only,,0x2,5018..5018,5501..5501,sub040,same bytes
+00084,0xc71f6,1,1,used,The Champion of the East,,5018..5018,5501..5501,sub041,same bytes
+00085,0xadc71,1,1,unnamed missions only,,0xc,5018..5018,5501..5501,sub042,same bytes
+00086,0x419e8,9,24,used,The Silent Crow,,4275..8485,5501..14664,sub043,same bytes
+00087,0x48ec7,16,129,used,The Watcher in Darkness / Bearer of Ill Tidings,,5018..14917,5039..16435,sub044,same bytes
+00088,0xc1cee,26,27,used,Desperate Retreat,,6681..16986,7103..19584,sub045,same bytes
+00089,0x77ec7,15,43,used,The Unrepentant Thief,,4632..18789,9023..15932,sub046,same bytes
+00090,0x953a,1,1,unnamed missions only,,0x139,5018..5018,5501..5501,sub047,same bytes
+00091,0xdffab,28,39,used,The Demon's Daughter,,11239..18981,7006..17049,sub048,same bytes
+00092,0x63482,1,1,unnamed missions only,,0x6e,5018..5018,5501..5501,sub049,same bytes
+00093,0x79097,1,19,used,Master of the Twin Blades,,5018..5018,5501..5501,sub050,same bytes
+00094,0xb5ffb,1,1,unnamed missions only,,0xe,5018..5018,5501..5501,sub051,same bytes
+00095,0xd785e,1,1,used,The Master Ninja,,5018..5018,5501..5501,sub052,same bytes
+00096,0xd8759,1,1,unnamed missions only,,0x16f,5018..5018,5501..5501,sub053,same bytes
+00097,0x7ac60,1,1,unnamed missions only,,0x15a,5018..5018,5501..5501,sub054,same bytes
+00098,0x1d819,10,8,used,Basic Action Controls,,5018..10731,5289..10155,sub055,same bytes
+00099,0xc752a,6,3,unnamed missions only,,0x41,5018..10207,5501..9922,sub056,same bytes
+00100,0xbbad0,6,7,used,Applied Action Controls,,5018..10735,5501..10155,sub057,same bytes
+00101,0xb2cac,14,14,used,Basic Action Controls,,5018..10735,5289..10155,sub058,same bytes
+00102,0x8a8d6,13,38,used,The Mountain of Remorse,,5018..22272,5501..32786,sub059,same bytes
+00103,0x4e79f,1,1,unnamed missions only,,0x13f,5018..5018,5501..5501,sub060,same bytes
+00104,0xec842,4,15,used,The Inheritance,,5018..15763,5501..29071,sub061,same bytes
+00105,0x39d78,6,31,used,The Ghosts of Sawayama,,9754..12604,7619..16981,sub062,same bytes
+00106,0xf1962,1,2,used,The Two Kings: Nioh,,5018..5018,5501..5501,sub063,same bytes
+00107,0x7993b,1,1,used,The Second Coming,,5018..5018,5501..5501,sub064,same bytes
+00108,0x58334,1,3,used,A Meeting on the Other Shore,,5018..5018,5501..5501,sub065,same bytes
+00109,0x8495f,1,24,used,Kuroda's Determination,,24153..24153,20448..20448,sub066,same bytes
+00110,0xd470e,1,0,used by no mission,,,5018..5018,5501..5501,sub067,same bytes
+00111,0xad126,1,0,used by no mission,,,5018..5018,5501..5501,sub068,same bytes
+00112,0x66937,1,0,used by no mission,,,5018..5018,5501..5501,sub069,same bytes
+00113,0x8431f,1,0,used by no mission,,,5018..5018,5501..5501,sub070,same bytes
+00114,0x92704,1,2,used,The Two Masters,,5018..5018,5501..5501,sub071,same bytes
+00115,0x915b4,1,9,used,Marobashi,,5018..5018,5501..5501,sub072,same bytes
+00116,0xbf80c,1,2,used,Two in the Shadows,,5018..5018,5501..5501,sub073,same bytes
+00117,0x993e9,1,25,used,Iga-Style,,5018..5018,5501..5501,sub074,same bytes
+00118,0xd415,1,7,used,Tea-Time Entertainment,,5018..5018,5501..5501,sub075,same bytes
+00119,0x53a07,1,33,used,Night Falls Again,,5018..5018,5501..5501,sub076,same bytes
+00120,0x7095a,1,16,used,Hyakki Yagyo,,5018..5018,5501..5501,sub077,same bytes
+00121,0x16a82,1,5,used,Restless Spirits,,5018..5018,5501..5501,sub078,same bytes
+00122,0x673d6,1,42,used,Secrets of the Dead,,5018..5018,5501..5501,sub079,same bytes
+00123,0x2f9f0,1,25,used,The Return of the Gourd,,5018..5018,5501..5501,sub080,same bytes
+00124,0x4412d,1,0,used by no mission,,,5018..5018,5501..5501,sub081,same bytes
+00125,0xba873,1,0,used by no mission,,,5018..5018,5501..5501,sub082,same bytes
+00126,0x45ed0,1,0,used by no mission,,,5018..5018,5501..5501,sub083,same bytes
+00127,0x3666b,1,0,used by no mission,,,5018..5018,5501..5501,sub084,same bytes
+00128,0x901d3,1,0,used by no mission,,,5018..5018,5501..5501,sub085,same bytes
+00129,0xda94b,1,0,used by no mission,,,5018..5018,5501..5501,sub086,same bytes
+00130,0xe6d77,1,0,used by no mission,,,5018..5018,5501..5501,sub087,same bytes
+00131,0x522aa,1,0,used by no mission,,,5018..5018,5501..5501,sub088,same bytes
+00132,0x3727a,1,0,used by no mission,,,5018..5018,5501..5501,sub089,same bytes
+00133,0x4b332,1,0,used by no mission,,,5018..5018,5501..5501,sub090,same bytes
+00134,0xf3d00,1,0,used by no mission,,,5018..5018,5501..5501,sub091,same bytes
+00135,0x871ad,1,0,used by no mission,,,5018..5018,5501..5501,sub092,same bytes
+00136,0xaa1aa,1,0,used by no mission,,,5018..5018,5501..5501,sub093,same bytes
+00137,0xbecc4,1,0,used by no mission,,,5018..5018,5501..5501,sub094,same bytes
+00138,0x298f4,1,0,used by no mission,,,5018..5018,5501..5501,sub095,same bytes
+00139,0x7d229,1,0,used by no mission,,,5018..5018,5501..5501,sub096,same bytes
+00140,0x9e1c7,1,0,used by no mission,,,5018..5018,5501..5501,sub097,same bytes
+00141,0xa9608,1,0,used by no mission,,,5018..5018,5501..5501,sub098,same bytes
+00142,0x5eea1,1,0,used by no mission,,,5018..5018,5501..5501,sub099,same bytes
+00143,0x3ad43,1,0,used by no mission,,,5018..5018,5501..5501,sub100,same bytes
+00144,0x88ca9,2,4,used,The Way of the Ninja: Novice,,5018..10312,5501..9458,sub101,same bytes
+00145,0xdeaaf,2,2,used,The Way of Onmyo: Novice,,5018..59425,5501..14442,sub102,same bytes
+00146,0x1c15b,2,4,used,The Way of the Warrior: Novice,,5018..10121,5501..9616,sub103,same bytes
+00147,0x29396,1,1,used,The Way of the Warrior: Adept,,5018..5018,5501..5501,sub104,same bytes
+00148,0xac7fb,46,4,unnamed missions only,,0x163,-2033..11217,954..15477,sub105,same bytes
+00149,0xe3e64,20,4,unnamed missions only,,0x199,897..9898,1244..6639,sub106,same bytes
+00150,0xe0a43,1,4,unnamed missions only,,0x1c,5018..5018,5501..5501,sub107,same bytes
+00151,0x60891,1,4,unnamed missions only,,0xf7,5018..5018,5501..5501,sub108,same bytes
+00152,0x55c79,1,1,used,The Way of the Ninja: Adept,,5018..5018,5501..5501,sub109,same bytes
+00153,0x434f0,1,9,used,The Way of Onmyo: Adept,,5018..5018,5501..5501,sub110,same bytes
+00154,0x4c92a,1,1,used,The Way of the Warrior: Veteran,,5018..5018,5501..5501,sub111,same bytes
+00155,0x31e5d,1,2,unnamed missions only,,0xc2,5018..5018,5501..5501,sub112,same bytes
+00156,0x3246c,1,2,unnamed missions only,,0x14f,5018..5018,5501..5501,sub113,same bytes
+00157,0x1cae4,1,2,unnamed missions only,,0x13d,5018..5018,5501..5501,sub114,same bytes
+00158,0xc89f5,1,2,unnamed missions only,,0x17b,5018..5018,5501..5501,sub115,same bytes
+00159,0xca914,1,1,used,The Way of the Ninja: Veteran,,5018..5018,5501..5501,sub116,same bytes
+00160,0x1ff86,1,11,used,The Way of Onmyo: Veteran,,5018..5018,5501..5501,sub117,same bytes
+00161,0x2e3a3,1,4,unnamed missions only,,0x156,5018..5018,5501..5501,sub118,same bytes
+00162,0x4cfe5,1,4,unnamed missions only,,0x6f,5018..5018,5501..5501,sub119,same bytes
+00163,0x73091,1,4,unnamed missions only,,0x136,5018..5018,5501..5501,sub120,same bytes
+00164,0x15e02,1,4,unnamed missions only,,0x13e,5018..5018,5501..5501,sub121,same bytes
+00165,0xdf32d,1,4,unnamed missions only,,0x81,5018..5018,5501..5501,sub122,same bytes
+00166,0x8f9da,1,5,unnamed missions only,,0x197,5018..5018,5501..5501,sub123,same bytes
+00167,0x88b7e,1,6,unnamed missions only,,0x63,5018..5018,5501..5501,sub124,same bytes
+00168,0x55a1b,1,2,used,Zen and Sword are One,,5018..5018,5501..5501,sub125,same bytes
+00169,0xc2d44,1,2,used,The Grimmest Blades,,5018..5018,5501..5501,sub126,same bytes
+00170,0x2d339,1,2,used,Steel Across Steel,,5018..5018,5501..5501,sub127,same bytes
+00171,0x4300a,1,2,used,The Invincible,,5018..5018,5501..5501,sub128,same bytes
+00172,0xe5fd4,1,2,used,A Clash of Sickles,,5018..5018,5501..5501,sub129,same bytes
+00173,0x11299,1,2,used,A True Ninja,,5018..5018,5501..5501,sub130,same bytes
+00174,0x75291,1,11,used,A Greater Harmony,,5018..5018,5501..5501,sub131,same bytes
+00175,0x4a956,1,0,used by no mission,,,5018..5018,5501..5501,sub132,same bytes
+00176,0x56307,1,0,used by no mission,,,5018..5018,5501..5501,sub133,same bytes
+00177,0x8c58d,1,0,used by no mission,,,5018..5018,5501..5501,sub134,same bytes
+00178,0xddd,1,0,used by no mission,,,5018..5018,5501..5501,sub135,same bytes
+00179,0xd5005,1,0,used by no mission,,,5018..5018,5501..5501,sub136,same bytes
+00180,0x7738e,1,0,used by no mission,,,5018..5018,5501..5501,sub137,same bytes
+00181,0xde447,1,0,used by no mission,,,5018..5018,5501..5501,sub138,same bytes
+00182,0x580f,1,0,used by no mission,,,5018..5018,5501..5501,sub139,same bytes
+00183,0xf1595,1,0,used by no mission,,,5018..5018,5501..5501,sub140,same bytes
+00184,0xd4936,1,1,used,Fearless in the Face of Many,,5018..5018,5501..5501,sub141,same bytes
+00185,0xc8792,1,1,used,Dancing Tonfa,,5018..5018,5501..5501,sub142,same bytes
+00186,0x598af,1,0,used by no mission,,,5018..5018,5501..5501,sub143,same bytes
+00187,0xee704,1,0,used by no mission,,,5018..5018,5501..5501,sub144,same bytes
+00188,0x17009,1,0,used by no mission,,,5018..5018,5501..5501,sub145,same bytes
+00189,0xcc70b,1,0,used by no mission,,,5018..5018,5501..5501,sub146,same bytes
+00190,0x7bf46,1,0,used by no mission,,,5018..5018,5501..5501,sub147,same bytes
+00191,0x394ce,1,0,used by no mission,,,5018..5018,5501..5501,sub148,same bytes
+00192,0x80bd9,1,0,used by no mission,,,5018..5018,5501..5501,sub149,same bytes
+00193,0x28967,1,0,used by no mission,,,5018..5018,5501..5501,sub150,same bytes
+00194,0xb4422,1,40,used,Disturbances in the North,,5118..5118,5511..5511,sub151,same bytes
+00195,0x40408,16,63,used,A Gilded Deception,,7312..20530,14788..24637,sub152,same bytes
+00196,0xdd2a0,1,25,used,Bovine Demon,,5318..5318,5531..5531,sub153,by position (changed since 1.00)
+00197,0xba6b8,18,50,used,Wandering Child,,20715..30692,18112..26903,sub154,same bytes
+00198,0x7f152,1,5,used,A Cursed Doppelganger,,5518..5518,5551..5551,sub155,by position (changed since 1.00)
+00199,0x301ff,7,54,used,Become Thy Enemy,,9399..21705,5500..17798,sub156,same bytes
+00200,0x7d1fb,1,2,used,Hands of the Dragon,,5718..5718,5571..5571,sub157,by position (changed since 1.00)
+00201,0xec6bc,1,1,used,The Dragon Returns,,5818..5818,5581..5581,sub158,by position (changed since 1.00)
+00202,0x140e1,1,2,used,Ganryu,,5918..5918,5591..5591,sub159,by position (changed since 1.00)
+00203,0x392d8,3,35,used,Crimson Will,,6018..8250,5601..19611,sub160,by position (changed since 1.00)
+00204,0x76875,28,94,used,Dance of the Yokai,,29963..41059,12151..49039,sub161,same bytes
+00205,0xb693,10,40,used,Art Imitates Life,,11938..30154,34138..42273,sub162,same bytes
+00206,0x19aa8,1,12,used,The Sparrow Flies Again,,6318..6318,5631..5631,sub163,by position (changed since 1.00)
+00207,0x9c839,15,54,used,Courage and Wisdom,,7764..21567,14868..24087,sub164,same bytes
+00208,0x1553e,18,61,used,Guardian in the Shadows,,31914..42148,25499..48210,sub165,same bytes
+00209,0x5c3e,20,52,used,A Warrior of Keen Judgment,,17380..30794,19490..30479,sub166,same bytes
+00210,0x12d21,19,67,used,The Loyalty of Demons,,17950..32336,21433..29722,sub167,same bytes
+00211,0x414aa,1,2,used,The Master Ninja,,6818..6818,5681..5681,sub168,by position (changed since 1.00)
+00212,0x6c8e5,1,100,used,The Grand Tournament,,6918..6918,5691..5691,sub169,by position (changed since 1.00)
+00213,0x29c21,1,2,used,Everlasting Duty,,7018..7018,5701..5701,sub170,by position (changed since 1.00)
+00214,0xb5beb,1,10,used,The Fare for the Afterlife,,7118..7118,5711..5711,sub171,by position (changed since 1.00)
+00215,0x2d8c1,16,30,used,Raid on the Hirano River,,6781..17749,11079..20752,sub172,same bytes
+00216,0xede33,1,102,used,The Abyss,,7218..7218,5721..5721,mugen000,guess: by order of the PS4 Abyss mission folders
+00217,0x96c76,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen001,guess: by order of the PS4 Abyss mission folders
+00218,0xaf295,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen002,guess: by order of the PS4 Abyss mission folders
+00219,0x7e32c,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen003,guess: by order of the PS4 Abyss mission folders
+00220,0x3f348,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen004,guess: by order of the PS4 Abyss mission folders
+00221,0x491e2,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen005,guess: by order of the PS4 Abyss mission folders
+00222,0x4d0ab,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen006,guess: by order of the PS4 Abyss mission folders
+00223,0xa0fa,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen007,guess: by order of the PS4 Abyss mission folders
+00224,0xef4ce,1,1,used,The Endless Tower,,7218..7218,5721..5721,mugen008,guess: by order of the PS4 Abyss mission folders
+00225,0x7ad14,23,81,used,The Endless Tower,,12755..21574,12432..22032,mugen009,guess: by order of the PS4 Abyss mission folders
+00226,0xd024b,16,76,used,The Endless Tower,,7218..20088,5721..21207,mugen010,guess: by order of the PS4 Abyss mission folders
+00227,0x39e3a,19,74,used,The Endless Tower,,6742..20408,6121..22111,mugen011,guess: by order of the PS4 Abyss mission folders
+00228,0x3626e,23,71,used,The Endless Tower,,7218..20960,5721..34508,mugen012,guess: by order of the PS4 Abyss mission folders
+00229,0x83de3,19,71,used,The Endless Tower,,7218..24886,5721..17679,mugen013,guess: by order of the PS4 Abyss mission folders
+00230,0xac3af,18,84,used,The Endless Tower,,10653..21124,1732..8419,mugen014,guess: by order of the PS4 Abyss mission folders
+00231,0x8cf1,19,93,used,The Endless Tower,,4035..12693,8114..20762,mugen015,guess: by order of the PS4 Abyss mission folders
+00232,0x774,24,123,used,The Endless Tower,,2427..20455,5721..15949,mugen016,guess: by order of the PS4 Abyss mission folders
+00233,0xe0522,16,73,used,The Endless Tower,,7218..42030,5721..32830,mugen017,guess: by order of the PS4 Abyss mission folders
+00234,0xa1b89,34,153,used,The Endless Tower,,7218..18934,5721..17430,mugen018,guess: by order of the PS4 Abyss mission folders
+00235,0x213e8,26,112,used,The Endless Tower,,12614..30211,8391..22416,mugen019,guess: by order of the PS4 Abyss mission folders
+00236,0x9794,14,140,used,The Endless Tower,,7912..19094,7095..21427,mugen020,guess: by order of the PS4 Abyss mission folders
+00237,0x78c4f,6,0,used by no mission,,,-750..750,-930..-139,houmotsuden00,guess: by order of the PS4 Abyss mission folders

@@ -1,0 +1,2774 @@
+file,missions,char_id,character,count,list_slot,drop_list
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0x25d55,Nurikabe,1,0,0x5dd35
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0xa0ce1,Lesser Umi-bozu,2,0,0xd1991
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0xe066c,Spider,2,0,0x2cf22
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0x7d77d,Dweller,1,0,0x6aa1e
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0x88f87,Outlaw,3,0,0x7d8f4
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0x3ecf4,Onryoki,1,0,0xc661c
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0xc16b3,Tachibana Ginchiyo,1,0,
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0x52868,Fuku,1,0,0xdadb2
+00275,(unnamed 0x33) / (unnamed 0x1c2) / (unnamed 0x1431) / (unnamed 0x16d1) / (unnamed 0xd1),0x76bf2,Enemy A,1,0,
+00330,Basic Action Controls,0x0,Enemy A,1,0,
+00330,Basic Action Controls,0xb3809,Ninja,2,0,
+00330,Basic Action Controls,0xc2bdc,Rogue,3,0,
+00330,Basic Action Controls,0xb689d,Rogue,1,0,
+00330,Basic Action Controls,0x96216,Dweller,1,0,
+00332,Applied Action Controls,0x0,Enemy A,1,0,
+00332,Applied Action Controls,0xb3809,Ninja,1,0,
+00332,Applied Action Controls,0x96216,Dweller,2,0,
+00332,Applied Action Controls,0xc58c2,Dweller,3,0,
+00333,Basic Action Controls,0x0,Enemy A,1,0,
+00333,Basic Action Controls,0xb3809,Ninja,3,0,
+00333,Basic Action Controls,0xc2bdc,Rogue,3,0,
+00333,Basic Action Controls,0xb689d,Rogue,1,0,
+00333,Basic Action Controls,0x96216,Dweller,3,0,
+00333,Basic Action Controls,0xc58c2,Dweller,3,0,
+00331,(unnamed 0x41),0x0,Enemy A,1,0,
+00331,(unnamed 0x41),0xc2bdc,Rogue,1,0,
+00331,(unnamed 0x41),0x96216,Dweller,1,0,
+00246,The Man with the Guardian Spirit,0xafc4b,Guard,1,2,0x9e641
+00246,The Man with the Guardian Spirit,0xafc4b,Guard,9,0,0xe794f
+00246,The Man with the Guardian Spirit,0x5d14f,Guard,7,0,0xabe7a
+00246,The Man with the Guardian Spirit,0xcb19,Guard,8,0,0xe794f
+00246,The Man with the Guardian Spirit,0x35a47,Guard,8,0,0x242ac
+00246,The Man with the Guardian Spirit,0x7e81a,Guard,1,0,0xabe7a
+00246,The Man with the Guardian Spirit,0xe07c3,Guard,5,0,0x242ac
+00246,The Man with the Guardian Spirit,0xf1a2a,Armored Soldier,4,0,0xd22cd
+00246,The Man with the Guardian Spirit,0x79217,Armored Soldier,6,0,0x251f
+00246,The Man with the Guardian Spirit,0x4728a,Derrick the Executioner,1,0,0x8a305
+00246,The Man with the Guardian Spirit,0x31e1f,Derrick the Executioner,1,0,0x8a305
+00246,The Man with the Guardian Spirit,0x31e1f,Derrick the Executioner,1,1,0xe784b
+00246,The Man with the Guardian Spirit,0x8025c,Edward Kelley,2,0,0x9b842
+00246,The Man with the Guardian Spirit,0xa08a1,Saoirse,1,0,
+00246,The Man with the Guardian Spirit,0x76bf2,Enemy A,1,0,
+00246,The Man with the Guardian Spirit,0x79217,Armored Soldier,7,1,0xc866b
+00246,The Man with the Guardian Spirit,0xafc4b,Guard,6,1,0xc6d06
+00246,The Man with the Guardian Spirit,0xe07c3,Guard,5,1,0x1ba89
+00246,The Man with the Guardian Spirit,0x5d14f,Guard,4,1,0x1d957
+00246,The Man with the Guardian Spirit,0xcb19,Guard,8,1,0xc6d06
+00246,The Man with the Guardian Spirit,0x35a47,Guard,7,1,0x1ba89
+00246,The Man with the Guardian Spirit,0x7e81a,Guard,1,1,0x1d957
+00246,The Man with the Guardian Spirit,0xf1a2a,Armored Soldier,4,1,0x3a6fd
+00246,The Man with the Guardian Spirit,0xe36d2,Guard,1,1,0x1d957
+00246,The Man with the Guardian Spirit,0x43594,Amrita Fiend,1,1,0xfb0d
+00246,The Man with the Guardian Spirit,0xc631d,Amrita Fiend,1,1,0xa182a
+00246,The Man with the Guardian Spirit,0x44f7e,Amrita Fiend,1,1,0x6989b
+00246,The Man with the Guardian Spirit,0xba390,Amrita Fiend,1,1,0x83195
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x43ecb,Outlaw,16,0,0x7d8f4
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x2ccc7,Outlaw,6,0,0x7d8f4
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xebc64,Outlaw,6,0,0x7d8f4
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x8e0f3,Dweller,1,0,0xad9c
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x1022c,Outlaw,3,0,0x7d8f4
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x65583,Outlaw,6,0,0x7d8f4
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xf02a1,Outlaw,3,0,0x7d8f4
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xddeb1,Outlaw,1,1,0x400d1
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x3f5d6,Rogue,3,0,0x9a14b
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xea4a4,Rogue,3,0,0x9a14b
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x279a5,Outlaw,6,0,0x400d1
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x516e0,Outlaw,1,0,0x7d8f4
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xaf1a1,Rogue,4,0,0x5b942
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x5f62f,Rogue,4,0,0x9a14b
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xddeb1,Outlaw,1,0,0x400d1
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x4bc5e,Rogue,2,0,0x1e21e
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x9bd5a,Yoki,5,1,0xb45a
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x5f22b,Yoki,3,1,0xb45a
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x8e0f3,Dweller,2,1,0xad9d
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xbd3aa,Dweller,5,0,0xe442
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x9faec,Rogue,1,0,0x1e21e
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x3d1e5,Rogue,2,0,0x1e21e
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x88519,Rogue,1,0,0x5b942
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x9ce7e,Rogue,1,0,0x9a14b
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x7d77d,Dweller,43,1,0xc35f3
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x9f88b,Rogue,1,0,0x1e21e
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xc1fc3,Yoki,7,1,0xda8e7
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x3ecf4,Onryoki,2,0,0xc661c
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xa40ad,Rokurokubi,3,0,0x2e6ef
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xa11a1,Rokurokubi,3,0,0x2e6ef
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x381d9,Ninken,11,0,0x71909
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x3bb06,Kappa,6,0,0x4f0d7
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xab477,Biwa Boku-boku,4,1,0x9b736
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x5f22b,Yoki,7,0,0xadf25
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x9bd5a,Yoki,6,0,0xadf25
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xc5644,Skeleton Warrior,12,0,0xb7374
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x5c483,Skeleton Warrior,3,0,0xb7374
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x21695,Wheelmonk,5,0,0x2d396
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x920f7,Skeleton Warrior,1,1,0x5e0b0
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x7d77d,Dweller,1,2,0xf1802
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x5c483,Skeleton Warrior,1,2,0xf171f
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xc5644,Skeleton Warrior,1,2,0xf171f
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xc1fc3,Yoki,2,0,0x2c045
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x920f7,Skeleton Warrior,8,0,0x1dc4a
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x540a6,Skeleton Warrior,11,0,0x768bb
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xc1398,Oni-bi,3,0,0x48b21
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x83e94,Karakasa Umbrella,4,0,0x96d83
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x7cfe2,Skeleton Warrior,2,1,0x5e0b0
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x21695,Wheelmonk,3,1,0x57b79
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x7d77d,Dweller,3,0,0x6aa1e
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x540a6,Skeleton Warrior,3,1,0xc56b5
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xe72e9,Namahage,2,0,0x9a0ff
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x7cbb4,Namahage,3,0,0x717a
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0xe72e9,Namahage,1,1,0xad5bb
+00247,Isle of Demons / The Blessed Village / (unnamed 0x113) / (unnamed 0x78) / (unnamed 0x17e),0x7cbb4,Namahage,1,1,0x132d1
+00276,Death to Bandits,0x0,Enemy A,1,0,
+00276,Death to Bandits,0x5f22b,Yoki,3,1,0xb45a
+00276,Death to Bandits,0x43ecb,Outlaw,9,0,0x7d8f4
+00276,Death to Bandits,0x9faec,Rogue,6,0,0x1e21e
+00276,Death to Bandits,0xaf1a1,Rogue,3,0,0x5b942
+00276,Death to Bandits,0x9f88b,Rogue,5,0,0x1e21e
+00276,Death to Bandits,0x3d1e5,Rogue,4,0,0x1e21e
+00276,Death to Bandits,0x2ccc7,Outlaw,1,0,0x7d8f4
+00276,Death to Bandits,0x4e382,Outlaw,4,0,0x7d8f4
+00276,Death to Bandits,0x3f5d6,Rogue,3,0,0x9a14b
+00276,Death to Bandits,0x5f62f,Rogue,3,0,0x9a14b
+00276,Death to Bandits,0xbde13,Outlaw,2,0,0x400d1
+00276,Death to Bandits,0x178e0,Outlaw,1,0,0x7d8f4
+00276,Death to Bandits,0xea4a4,Rogue,4,0,0x9a14b
+00276,Death to Bandits,0xebc64,Outlaw,1,0,0x7d8f4
+00276,Death to Bandits,0x9ce7e,Rogue,1,1,0x9f008
+00276,Death to Bandits,0x5f62f,Rogue,1,1,0x9f008
+00276,Death to Bandits,0xb485b,Rogue,1,0,0x1e21e
+00276,Death to Bandits,0x88519,Rogue,3,0,0x5b942
+00276,Death to Bandits,0xd9aec,Onyudo,1,1,0x1c4c9
+00248,Deep in the Shadows / An Ominous Cavern,0x2ccc7,Outlaw,3,0,0x7d8f4
+00248,Deep in the Shadows / An Ominous Cavern,0x9f88b,Rogue,3,0,0x1e21e
+00248,Deep in the Shadows / An Ominous Cavern,0x516e0,Outlaw,1,0,0x7d8f4
+00248,Deep in the Shadows / An Ominous Cavern,0x43ecb,Outlaw,2,0,0x7d8f4
+00248,Deep in the Shadows / An Ominous Cavern,0xea4a4,Rogue,2,0,0x9a14b
+00248,Deep in the Shadows / An Ominous Cavern,0xbde13,Outlaw,1,0,0x400d1
+00248,Deep in the Shadows / An Ominous Cavern,0x4e382,Outlaw,1,0,0x7d8f4
+00248,Deep in the Shadows / An Ominous Cavern,0xb485b,Rogue,3,0,0x1e21e
+00248,Deep in the Shadows / An Ominous Cavern,0x3f5d6,Rogue,1,1,0x9f008
+00248,Deep in the Shadows / An Ominous Cavern,0x5f62f,Rogue,4,0,0x9a14b
+00248,Deep in the Shadows / An Ominous Cavern,0xaf1a1,Rogue,4,0,0x5b942
+00248,Deep in the Shadows / An Ominous Cavern,0x3f5d6,Rogue,3,0,0x9a14b
+00248,Deep in the Shadows / An Ominous Cavern,0x3d1e5,Rogue,2,0,0x1e21e
+00248,Deep in the Shadows / An Ominous Cavern,0x7d77d,Dweller,21,0,0x6aa1e
+00248,Deep in the Shadows / An Ominous Cavern,0xbd3aa,Dweller,4,0,0xe442
+00248,Deep in the Shadows / An Ominous Cavern,0x5f22b,Yoki,2,1,0xb45a
+00248,Deep in the Shadows / An Ominous Cavern,0x920f7,Skeleton Warrior,9,0,0x1dc4a
+00248,Deep in the Shadows / An Ominous Cavern,0x5c483,Skeleton Warrior,11,0,0xb7374
+00248,Deep in the Shadows / An Ominous Cavern,0xc5644,Skeleton Warrior,12,0,0xb7374
+00248,Deep in the Shadows / An Ominous Cavern,0xbfcd9,Yoki,3,0,0x5a8d7
+00248,Deep in the Shadows / An Ominous Cavern,0x80f8b,One-Eyed Oni,3,0,0xb3775
+00248,Deep in the Shadows / An Ominous Cavern,0x9bd5a,Yoki,3,0,0xadf25
+00248,Deep in the Shadows / An Ominous Cavern,0x3bb06,Kappa,5,0,0x4f0d7
+00248,Deep in the Shadows / An Ominous Cavern,0x5f22b,Yoki,3,0,0xadf25
+00248,Deep in the Shadows / An Ominous Cavern,0x80f8b,One-Eyed Oni,3,1,0x138e5
+00248,Deep in the Shadows / An Ominous Cavern,0xab477,Biwa Boku-boku,3,0,0x32ce0
+00248,Deep in the Shadows / An Ominous Cavern,0x4847d,Biwa Boku-boku,1,0,0x5e082
+00248,Deep in the Shadows / An Ominous Cavern,0x21695,Wheelmonk,5,0,0x2d396
+00248,Deep in the Shadows / An Ominous Cavern,0x21695,Wheelmonk,2,1,0x57b79
+00248,Deep in the Shadows / An Ominous Cavern,0x5c483,Skeleton Warrior,2,2,0xf171f
+00248,Deep in the Shadows / An Ominous Cavern,0xc5644,Skeleton Warrior,2,2,0xf171f
+00248,Deep in the Shadows / An Ominous Cavern,0x7d77d,Dweller,1,2,0xf1802
+00248,Deep in the Shadows / An Ominous Cavern,0xbd3aa,Dweller,1,2,0xe442
+00248,Deep in the Shadows / An Ominous Cavern,0x9bd5a,Yoki,3,1,0xb45a
+00248,Deep in the Shadows / An Ominous Cavern,0x540a6,Skeleton Warrior,7,0,0x768bb
+00248,Deep in the Shadows / An Ominous Cavern,0x540a6,Skeleton Warrior,4,1,0xc56b5
+00248,Deep in the Shadows / An Ominous Cavern,0x94968,One-Eyed Imp,2,0,0xd486b
+00248,Deep in the Shadows / An Ominous Cavern,0x58e5e,Hino-enma,1,0,0x51926
+00248,Deep in the Shadows / An Ominous Cavern,0x25d55,Nurikabe,2,0,0x5dd35
+00248,Deep in the Shadows / An Ominous Cavern,0xd18bf,Nekomata,1,0,
+00248,Deep in the Shadows / An Ominous Cavern,0x381d9,Ninken,3,0,0x71909
+00248,Deep in the Shadows / An Ominous Cavern,0xe72e9,Namahage,3,0,0x9a0ff
+00248,Deep in the Shadows / An Ominous Cavern,0x7cbb4,Namahage,2,1,0x132d1
+00248,Deep in the Shadows / An Ominous Cavern,0x80d0e,Fox Spirit,4,0,0x9d0bd
+00277,Wreathed in Flame,0x7d77d,Dweller,11,0,0x6aa1e
+00277,Wreathed in Flame,0xbd3aa,Dweller,4,0,0xe442
+00277,Wreathed in Flame,0x9bd5a,Yoki,1,1,0xb45a
+00277,Wreathed in Flame,0x9bd5a,Yoki,1,0,0xadf25
+00277,Wreathed in Flame,0x5c483,Skeleton Warrior,3,0,0xb7374
+00277,Wreathed in Flame,0x920f7,Skeleton Warrior,6,0,0x1dc4a
+00277,Wreathed in Flame,0xc5644,Skeleton Warrior,1,0,0xb7374
+00277,Wreathed in Flame,0x5f22b,Yoki,3,0,0xadf25
+00277,Wreathed in Flame,0xbfcd9,Yoki,2,0,0x5a8d7
+00277,Wreathed in Flame,0xc1398,Oni-bi,3,0,0x48b21
+00277,Wreathed in Flame,0x21695,Wheelmonk,3,1,0x57b79
+00277,Wreathed in Flame,0x540a6,Skeleton Warrior,4,1,0xc56b5
+00277,Wreathed in Flame,0xab477,Biwa Boku-boku,2,0,0x32ce0
+00280,"Finders, Keepers",0xbde13,Outlaw,3,0,0x400d1
+00280,"Finders, Keepers",0x9f88b,Rogue,1,0,0x1e21e
+00280,"Finders, Keepers",0xddeb1,Outlaw,1,0,0x400d1
+00280,"Finders, Keepers",0x5c483,Skeleton Warrior,1,0,0xb7374
+00280,"Finders, Keepers",0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00280,"Finders, Keepers",0xea4a4,Rogue,2,0,0x9a14b
+00280,"Finders, Keepers",0x3f5d6,Rogue,1,0,0x9a14b
+00280,"Finders, Keepers",0xc1398,Oni-bi,4,0,0x48b21
+00280,"Finders, Keepers",0x178e0,Outlaw,1,0,0x7d8f4
+00280,"Finders, Keepers",0x43ecb,Outlaw,1,0,0x7d8f4
+00280,"Finders, Keepers",0x540a6,Skeleton Warrior,3,1,0xc56b5
+00280,"Finders, Keepers",0x80f8b,One-Eyed Oni,1,1,0x138e5
+00280,"Finders, Keepers",0x94968,One-Eyed Imp,1,1,0xd486b
+00280,"Finders, Keepers",0x544e6,Kappa,2,1,0xd3f1d
+00281,Kanbei and the Overlord,0x43daf,Skeleton Warrior,1,1,0xc56b5
+00281,Kanbei and the Overlord,0x7d77d,Dweller,5,0,0x6aa1e
+00281,Kanbei and the Overlord,0x47946,Yoki,1,0,0x5a8d7
+00281,Kanbei and the Overlord,0xbfcd9,Yoki,2,0,0x5a8d7
+00281,Kanbei and the Overlord,0xbd3aa,Dweller,1,0,0xe442
+00281,Kanbei and the Overlord,0x540a6,Skeleton Warrior,4,0,0x768bb
+00281,Kanbei and the Overlord,0xab477,Biwa Boku-boku,2,1,0x9b736
+00281,Kanbei and the Overlord,0xc5644,Skeleton Warrior,3,0,0xb7374
+00281,Kanbei and the Overlord,0x5c483,Skeleton Warrior,1,0,0xb7374
+00281,Kanbei and the Overlord,0x7cfe2,Skeleton Warrior,1,0,0x1dc4a
+00281,Kanbei and the Overlord,0xc1398,Oni-bi,5,0,0x48b21
+00281,Kanbei and the Overlord,0x920f7,Skeleton Warrior,1,0,0x1dc4a
+00281,Kanbei and the Overlord,0xab477,Biwa Boku-boku,1,0,0x32ce0
+00281,Kanbei and the Overlord,0xd8436,Biwa Boku-boku,1,1,0x4ad62
+00249,The Spirit Stone Slumbers,0x7d77d,Dweller,57,0,0x6aa1e
+00249,The Spirit Stone Slumbers,0x3a09f,Giant Toad,28,0,0x6c9c1
+00249,The Spirit Stone Slumbers,0x9bd5a,Yoki,10,0,0xadf25
+00249,The Spirit Stone Slumbers,0xbd3aa,Dweller,16,0,0xe442
+00249,The Spirit Stone Slumbers,0x3a09f,Giant Toad,10,1,0x6c9c1
+00249,The Spirit Stone Slumbers,0x1223f,Sentry,35,0,0x31813
+00249,The Spirit Stone Slumbers,0x94968,One-Eyed Imp,9,0,0xd486b
+00249,The Spirit Stone Slumbers,0xbfcd9,Yoki,2,0,0x5a8d7
+00249,The Spirit Stone Slumbers,0x47946,Yoki,5,0,0x5a8d7
+00249,The Spirit Stone Slumbers,0xaf1a1,Rogue,1,0,0x5b942
+00249,The Spirit Stone Slumbers,0x47946,Yoki,1,1,0x9f0ed
+00249,The Spirit Stone Slumbers,0x80f8b,One-Eyed Oni,3,0,0xb3775
+00249,The Spirit Stone Slumbers,0x86bf2,Ninja,4,0,0xdefea
+00249,The Spirit Stone Slumbers,0x7d5d,Ninja,8,0,0xdefea
+00249,The Spirit Stone Slumbers,0x764da,Outlaw,2,0,0x7d8f4
+00249,The Spirit Stone Slumbers,0xf02a1,Outlaw,1,0,0x7d8f4
+00249,The Spirit Stone Slumbers,0x2ccc7,Outlaw,1,0,0x7d8f4
+00249,The Spirit Stone Slumbers,0x7d77d,Dweller,7,2,0xf1802
+00249,The Spirit Stone Slumbers,0x2b003,Nue,1,0,0x11f23
+00249,The Spirit Stone Slumbers,0xb1577,Tachibana Muneshige,1,0,0xc447a
+00249,The Spirit Stone Slumbers,0x5c483,Skeleton Warrior,3,2,0xf171f
+00249,The Spirit Stone Slumbers,0x920f7,Skeleton Warrior,7,2,0x1dc4a
+00249,The Spirit Stone Slumbers,0x540a6,Skeleton Warrior,5,2,0x342c9
+00249,The Spirit Stone Slumbers,0x5c483,Skeleton Warrior,1,0,0xb7374
+00249,The Spirit Stone Slumbers,0xc5644,Skeleton Warrior,5,2,0xf171f
+00249,The Spirit Stone Slumbers,0x80f8b,One-Eyed Oni,4,1,0x138e5
+00249,The Spirit Stone Slumbers,0x5f22b,Yoki,1,0,0xadf25
+00249,The Spirit Stone Slumbers,0x3bb06,Kappa,1,0,0x4f0d7
+00249,The Spirit Stone Slumbers,0xc1398,Oni-bi,5,0,0x48b21
+00249,The Spirit Stone Slumbers,0x52868,Fuku,1,0,0xdadb2
+00249,The Spirit Stone Slumbers,0x31649,One-Eyed Imp,1,0,0x1b968
+00249,The Spirit Stone Slumbers,0xc16b3,Tachibana Ginchiyo,2,0,
+00249,The Spirit Stone Slumbers,0x25d55,Nurikabe,1,0,0x5dd35
+00249,The Spirit Stone Slumbers,0xd18bf,Nekomata,1,0,
+00249,The Spirit Stone Slumbers,0x5f22b,Yoki,1,2,0xadf25
+00249,The Spirit Stone Slumbers,0x9bd5a,Yoki,1,1,0xb45a
+00249,The Spirit Stone Slumbers,0x540a6,Skeleton Warrior,1,0,0x768bb
+00249,The Spirit Stone Slumbers,0x5f22b,Yoki,1,1,0xb45a
+00249,The Spirit Stone Slumbers,0x80d0e,Fox Spirit,10,0,0x9d0bd
+00249,The Spirit Stone Slumbers,0x91bb8,Fox Spirit,3,0,0x52db3
+00249,The Spirit Stone Slumbers,0x9bd4f,Onmyo Mage,1,2,0xef4d
+00249,The Spirit Stone Slumbers,0x849f3,Onmyo Mage,1,2,0x56500
+00249,The Spirit Stone Slumbers,0x99bce,Onmyo Mage,1,0,0xef4d
+00249,The Spirit Stone Slumbers,0x849f3,Onmyo Mage,1,0,0x56500
+00249,The Spirit Stone Slumbers,0x234d1,Onmyo Mage,1,0,0x56500
+00249,The Spirit Stone Slumbers,0x9bd4f,Onmyo Mage,1,0,0xef4d
+00282,A Request from Ginchiyo,0xc16b3,Tachibana Ginchiyo,1,0,
+00282,A Request from Ginchiyo,0x25d55,Nurikabe,1,0,0x5dd35
+00282,A Request from Ginchiyo,0xc5644,Skeleton Warrior,6,0,0xb7374
+00282,A Request from Ginchiyo,0x5c483,Skeleton Warrior,4,0,0xb7374
+00282,A Request from Ginchiyo,0x920f7,Skeleton Warrior,4,0,0x1dc4a
+00282,A Request from Ginchiyo,0x540a6,Skeleton Warrior,6,0,0x768bb
+00282,A Request from Ginchiyo,0x1223f,Sentry,12,0,0x31813
+00282,A Request from Ginchiyo,0x7d77d,Dweller,4,0,0x6aa1e
+00282,A Request from Ginchiyo,0xbd3aa,Dweller,2,0,0xe442
+00282,A Request from Ginchiyo,0x21695,Wheelmonk,3,0,0x2d396
+00282,A Request from Ginchiyo,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00282,A Request from Ginchiyo,0x9bd5a,Yoki,1,0,0xadf25
+00282,A Request from Ginchiyo,0x5f22b,Yoki,2,1,0xb45a
+00282,A Request from Ginchiyo,0x80f8b,One-Eyed Oni,2,0,0xb3775
+00282,A Request from Ginchiyo,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00285,Invitation from the Warrior of the West,0x519e6,Tachibana Muneshige,1,0,0xc447a
+00378,The Way of the Warrior: Novice,0x0,Enemy A,1,0,
+00378,The Way of the Warrior: Novice,0xc2bdc,Rogue,1,0,
+00378,The Way of the Warrior: Novice,0xb689d,Rogue,1,0,
+00378,The Way of the Warrior: Novice,0x6d1b,Marume Nagayoshi,1,0,0x8dac0
+00376,The Way of the Ninja: Novice,0xb689d,Rogue,1,0,
+00376,The Way of the Ninja: Novice,0xc2bdc,Rogue,1,0,
+00376,The Way of the Ninja: Novice,0xcb6b2,Hattori Hanzo,2,0,0x27b30
+00377,The Way of Onmyo: Novice,0x1223f,Sentry,1,0,0x31813
+00377,The Way of Onmyo: Novice,0x52868,Fuku,1,0,0xdadb2
+00302,The Squirming Sprite / The Three Angry Gods,0x25d55,Nurikabe,1,0,0x5dd35
+00302,The Squirming Sprite / The Three Angry Gods,0x426b8,Onyudo,1,1,0xea9fd
+00302,The Squirming Sprite / The Three Angry Gods,0xc8fe3,Oni-bi,6,0,0x17529
+00302,The Squirming Sprite / The Three Angry Gods,0x4c2c4,Onyudo,1,1,0x6257b
+00302,The Squirming Sprite / The Three Angry Gods,0x3d03c,Oni-bi,2,0,0xe4b41
+00302,The Squirming Sprite / The Three Angry Gods,0xd9aec,Onyudo,1,1,0x1c4c9
+00302,The Squirming Sprite / The Three Angry Gods,0xc1398,Oni-bi,4,0,0x48b21
+00302,The Squirming Sprite / The Three Angry Gods,0x5c483,Skeleton Warrior,2,0,0xb7374
+00302,The Squirming Sprite / The Three Angry Gods,0x540a6,Skeleton Warrior,7,0,0x768bb
+00302,The Squirming Sprite / The Three Angry Gods,0xbd3aa,Dweller,4,0,0xe442
+00302,The Squirming Sprite / The Three Angry Gods,0x1223f,Sentry,13,0,0x31813
+00302,The Squirming Sprite / The Three Angry Gods,0x7d77d,Dweller,4,0,0x6aa1e
+00302,The Squirming Sprite / The Three Angry Gods,0xc5644,Skeleton Warrior,5,0,0xb7374
+00302,The Squirming Sprite / The Three Angry Gods,0x920f7,Skeleton Warrior,6,0,0x1dc4a
+00302,The Squirming Sprite / The Three Angry Gods,0x9bd5a,Yoki,4,0,0xadf25
+00302,The Squirming Sprite / The Three Angry Gods,0x5f22b,Yoki,3,0,0xadf25
+00302,The Squirming Sprite / The Three Angry Gods,0x43594,Amrita Fiend,1,1,0xfb0d
+00302,The Squirming Sprite / The Three Angry Gods,0xf1311,Amrita Fiend,1,1,0x6989b
+00302,The Squirming Sprite / The Three Angry Gods,0xba390,Amrita Fiend,1,1,0x83195
+00302,The Squirming Sprite / The Three Angry Gods,0x53951,Raven Tengu,1,1,0x159b0
+00302,The Squirming Sprite / The Three Angry Gods,0x53951,Raven Tengu,6,0,0x80723
+00302,The Squirming Sprite / The Three Angry Gods,0x80f8b,One-Eyed Oni,2,0,0xb3775
+00302,The Squirming Sprite / The Three Angry Gods,0x74ab9,Biwa Boku-boku,1,0,0x2fd0e
+00302,The Squirming Sprite / The Three Angry Gods,0xab477,Biwa Boku-boku,1,0,0x32ce0
+00302,The Squirming Sprite / The Three Angry Gods,0x94968,One-Eyed Imp,1,0,0xd486b
+00302,The Squirming Sprite / The Three Angry Gods,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00302,The Squirming Sprite / The Three Angry Gods,0x4847d,Biwa Boku-boku,1,0,0x5e082
+00286,The Guardian of the Underworld,0x0,Enemy A,1,0,
+00286,The Guardian of the Underworld,0x99395,Dweller,6,1,0xc35f3
+00286,The Guardian of the Underworld,0x21695,Wheelmonk,3,0,0x2d396
+00286,The Guardian of the Underworld,0xc1398,Oni-bi,4,0,0x48b21
+00286,The Guardian of the Underworld,0x7d77d,Dweller,4,0,0x6aa1e
+00286,The Guardian of the Underworld,0x8e0f3,Dweller,3,0,0xad9c
+00286,The Guardian of the Underworld,0x9bd5a,Yoki,1,0,0xadf25
+00286,The Guardian of the Underworld,0x47946,Yoki,1,0,0x5a8d7
+00286,The Guardian of the Underworld,0xbd3aa,Dweller,9,0,0xe442
+00286,The Guardian of the Underworld,0xc1fc3,Yoki,1,0,0x2c045
+00286,The Guardian of the Underworld,0xb84a1,Oni-bi,1,0,0xb7961
+00286,The Guardian of the Underworld,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00286,The Guardian of the Underworld,0x94968,One-Eyed Imp,1,1,0xd486b
+00250,The Silver Mine Writhes,0x43a76,Great Centipede,1,0,0x49092
+00250,The Silver Mine Writhes,0x99395,Dweller,25,3,0x77ac
+00250,The Silver Mine Writhes,0x99395,Dweller,11,0,0x6aa1e
+00250,The Silver Mine Writhes,0x9bd5a,Yoki,3,0,0xadf25
+00250,The Silver Mine Writhes,0xbd3aa,Dweller,6,3,0x77ac
+00250,The Silver Mine Writhes,0xbfcd9,Yoki,1,0,0x5a8d7
+00250,The Silver Mine Writhes,0x9bd5a,Yoki,2,1,0xb45a
+00250,The Silver Mine Writhes,0x47946,Yoki,2,0,0x5a8d7
+00250,The Silver Mine Writhes,0x21695,Wheelmonk,1,1,0x57b79
+00250,The Silver Mine Writhes,0x920f7,Skeleton Warrior,2,0,0x1dc4a
+00250,The Silver Mine Writhes,0x21695,Wheelmonk,5,0,0x2d396
+00250,The Silver Mine Writhes,0x5f22b,Yoki,2,0,0xadf25
+00250,The Silver Mine Writhes,0xd18bf,Nekomata,1,0,
+00250,The Silver Mine Writhes,0x3bb06,Kappa,3,0,0x4f0d7
+00250,The Silver Mine Writhes,0x8e0f3,Dweller,3,0,0xad9c
+00250,The Silver Mine Writhes,0x5f22b,Yoki,1,1,0xb45a
+00250,The Silver Mine Writhes,0xc1fc3,Yoki,2,0,0x2c045
+00250,The Silver Mine Writhes,0xc1fc3,Yoki,2,1,0xda8e7
+00250,The Silver Mine Writhes,0x65fb9,Flying Bolt,1,1,0x15ec3
+00250,The Silver Mine Writhes,0x540a6,Skeleton Warrior,1,0,0x768bb
+00250,The Silver Mine Writhes,0x74ab9,Biwa Boku-boku,1,0,0x2fd0e
+00250,The Silver Mine Writhes,0xb9a43,Dweller,3,3,0xac444
+00250,The Silver Mine Writhes,0xb9a43,Dweller,2,0,0xac444
+00250,The Silver Mine Writhes,0x7cbb4,Namahage,1,1,0x132d1
+00288,The Magatama of Fire,0x0,Enemy A,1,0,
+00288,The Magatama of Fire,0x920f7,Skeleton Warrior,2,0,0x1dc4a
+00288,The Magatama of Fire,0x5c483,Skeleton Warrior,4,0,0xb7374
+00288,The Magatama of Fire,0x7d77d,Dweller,7,0,0x6aa1e
+00288,The Magatama of Fire,0xd9aec,Onyudo,2,1,0x1c4c9
+00288,The Magatama of Fire,0x47946,Yoki,1,0,0x5a8d7
+00288,The Magatama of Fire,0x540a6,Skeleton Warrior,3,0,0x768bb
+00288,The Magatama of Fire,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00288,The Magatama of Fire,0x9bd5a,Yoki,2,0,0xadf25
+00288,The Magatama of Fire,0x5f22b,Yoki,1,1,0xb45a
+00288,The Magatama of Fire,0xc5644,Skeleton Warrior,3,0,0xb7374
+00288,The Magatama of Fire,0xbfcd9,Yoki,1,0,0x5a8d7
+00288,The Magatama of Fire,0x5f22b,Yoki,1,0,0xadf25
+00288,The Magatama of Fire,0xbd3aa,Dweller,1,0,0xe442
+00288,The Magatama of Fire,0x47946,Yoki,1,1,0x9f0ed
+00251,The Ocean Roars Again / Foreboding Seas,0x279a5,Outlaw,7,0,0x400d1
+00251,The Ocean Roars Again / Foreboding Seas,0x65583,Outlaw,13,0,0x7d8f4
+00251,The Ocean Roars Again / Foreboding Seas,0xa0ce1,Lesser Umi-bozu,46,0,0xd1991
+00251,The Ocean Roars Again / Foreboding Seas,0x3d1e5,Rogue,1,0,0x1e21e
+00251,The Ocean Roars Again / Foreboding Seas,0x516e0,Outlaw,1,0,0x7d8f4
+00251,The Ocean Roars Again / Foreboding Seas,0x9f88b,Rogue,4,0,0x1e21e
+00251,The Ocean Roars Again / Foreboding Seas,0x5f62f,Rogue,3,0,0x9a14b
+00251,The Ocean Roars Again / Foreboding Seas,0xaf1a1,Rogue,2,0,0x5b942
+00251,The Ocean Roars Again / Foreboding Seas,0x2ccc7,Outlaw,1,0,0x7d8f4
+00251,The Ocean Roars Again / Foreboding Seas,0x3f5d6,Rogue,1,0,0x9a14b
+00251,The Ocean Roars Again / Foreboding Seas,0x1022c,Outlaw,3,0,0x7d8f4
+00251,The Ocean Roars Again / Foreboding Seas,0x9bd5a,Yoki,1,1,0xb45a
+00251,The Ocean Roars Again / Foreboding Seas,0x920f7,Skeleton Warrior,19,0,0x1dc4a
+00251,The Ocean Roars Again / Foreboding Seas,0xc5644,Skeleton Warrior,13,0,0xb7374
+00251,The Ocean Roars Again / Foreboding Seas,0x4bc5e,Rogue,4,0,0x1e21e
+00251,The Ocean Roars Again / Foreboding Seas,0x540a6,Skeleton Warrior,3,1,0xc56b5
+00251,The Ocean Roars Again / Foreboding Seas,0x5f22b,Yoki,12,0,0xadf25
+00251,The Ocean Roars Again / Foreboding Seas,0x49117,Rogue,4,0,0x1e21e
+00251,The Ocean Roars Again / Foreboding Seas,0x9bd5a,Yoki,7,0,0xadf25
+00251,The Ocean Roars Again / Foreboding Seas,0x5c483,Skeleton Warrior,16,0,0xb7374
+00251,The Ocean Roars Again / Foreboding Seas,0x3bb06,Kappa,1,0,0x4f0d7
+00251,The Ocean Roars Again / Foreboding Seas,0x25d55,Nurikabe,1,0,0x5dd35
+00251,The Ocean Roars Again / Foreboding Seas,0xaada2,Umi-bozu,1,0,0x481f9
+00251,The Ocean Roars Again / Foreboding Seas,0x52868,Fuku,1,0,0xdadb2
+00251,The Ocean Roars Again / Foreboding Seas,0xd18bf,Nekomata,1,0,
+00251,The Ocean Roars Again / Foreboding Seas,0x540a6,Skeleton Warrior,5,0,0x768bb
+00251,The Ocean Roars Again / Foreboding Seas,0x5f22b,Yoki,3,1,0xb45a
+00251,The Ocean Roars Again / Foreboding Seas,0x80f8b,One-Eyed Oni,2,1,0x138e5
+00251,The Ocean Roars Again / Foreboding Seas,0x191df,Rogue,3,0,0x9a14b
+00251,The Ocean Roars Again / Foreboding Seas,0xe72e9,Namahage,1,1,0xad5bb
+00251,The Ocean Roars Again / Foreboding Seas,0xe72e9,Namahage,1,0,0x9a0ff
+00251,The Ocean Roars Again / Foreboding Seas,0x7cbb4,Namahage,1,1,0x132d1
+00251,The Ocean Roars Again / Foreboding Seas,0xc8fe3,Oni-bi,2,1,0x17529
+00251,The Ocean Roars Again / Foreboding Seas,0xbfcd9,Yoki,3,0,0x5a8d7
+00251,The Ocean Roars Again / Foreboding Seas,0x47946,Yoki,5,0,0x5a8d7
+00251,The Ocean Roars Again / Foreboding Seas,0x4847d,Biwa Boku-boku,1,0,0x5e082
+00251,The Ocean Roars Again / Foreboding Seas,0x21695,Wheelmonk,3,1,0x57b79
+00251,The Ocean Roars Again / Foreboding Seas,0x21695,Wheelmonk,3,0,0x2d396
+00251,The Ocean Roars Again / Foreboding Seas,0x4847d,Biwa Boku-boku,2,1,0x867cf
+00251,The Ocean Roars Again / Foreboding Seas,0xa0ce1,Lesser Umi-bozu,1,1,0xd1991
+00251,The Ocean Roars Again / Foreboding Seas,0x300cf,Rokurokubi,1,0,0x2e6ef
+00251,The Ocean Roars Again / Foreboding Seas,0x9ca3c,Rokurokubi,4,0,0x2e6ef
+00289,Heir to the Nioh,0x0,Enemy A,1,0,
+00289,Heir to the Nioh,0x7d77d,Dweller,13,0,0x6aa1e
+00289,Heir to the Nioh,0xc8fe3,Oni-bi,4,0,0x17529
+00289,Heir to the Nioh,0x21695,Wheelmonk,5,0,0x2d396
+00289,Heir to the Nioh,0x9bd5a,Yoki,5,0,0xadf25
+00289,Heir to the Nioh,0xbd3aa,Dweller,4,0,0xe442
+00289,Heir to the Nioh,0xa0ce1,Lesser Umi-bozu,34,0,0xd1991
+00289,Heir to the Nioh,0xc1fc3,Yoki,2,0,0x2c045
+00289,Heir to the Nioh,0x80f8b,One-Eyed Oni,3,0,0xb3775
+00289,Heir to the Nioh,0x72f30,One-Eyed Imp,1,1,0x138e5
+00289,Heir to the Nioh,0x5f22b,Yoki,2,0,0xadf25
+00289,Heir to the Nioh,0x53951,Raven Tengu,2,0,0x80723
+00289,Heir to the Nioh,0xe64f0,Biwa Boku-boku,1,0,0xd00b2
+00289,Heir to the Nioh,0x2a5e8,Yoki,2,1,0xb45a
+00289,Heir to the Nioh,0x47946,Yoki,4,0,0x5a8d7
+00289,Heir to the Nioh,0xc1398,Oni-bi,2,0,0x48b21
+00289,Heir to the Nioh,0x920f7,Skeleton Warrior,1,0,0x1dc4a
+00289,Heir to the Nioh,0x426b8,Onyudo,2,1,0xea9fd
+00289,Heir to the Nioh,0xbfcd9,Yoki,3,0,0x5a8d7
+00289,Heir to the Nioh,0x7d77d,Dweller,1,1,0xc35f3
+00289,Heir to the Nioh,0x4847d,Biwa Boku-boku,1,0,0x5e082
+00289,Heir to the Nioh,0x426b8,Onyudo,3,0,0x534ab
+00289,Heir to the Nioh,0xc1fc3,Yoki,1,1,0xda8e7
+00291,The Bridge of Bone,0x5c483,Skeleton Warrior,2,0,0xb7374
+00291,The Bridge of Bone,0xbfcd9,Yoki,4,0,0x5a8d7
+00291,The Bridge of Bone,0x920f7,Skeleton Warrior,3,0,0x1dc4a
+00291,The Bridge of Bone,0x9bd5a,Yoki,1,0,0xadf25
+00291,The Bridge of Bone,0xc1398,Oni-bi,7,0,0x48b21
+00291,The Bridge of Bone,0x5f22b,Yoki,2,0,0xadf25
+00291,The Bridge of Bone,0x8a4d9,Oni-bi,5,0,0x8b624
+00291,The Bridge of Bone,0x94968,One-Eyed Imp,5,0,0xd486b
+00291,The Bridge of Bone,0x80f8b,One-Eyed Oni,5,0,0xb3775
+00291,The Bridge of Bone,0x540a6,Skeleton Warrior,3,0,0x768bb
+00291,The Bridge of Bone,0x3d03c,Oni-bi,4,0,0xe4b41
+00291,The Bridge of Bone,0xa0ce1,Lesser Umi-bozu,2,0,0xd1991
+00291,The Bridge of Bone,0xf1311,Amrita Fiend,2,0,0xe4095
+00291,The Bridge of Bone,0x21695,Wheelmonk,2,0,0x2d396
+00291,The Bridge of Bone,0x4c2c4,Onyudo,4,0,0x66b3a
+00291,The Bridge of Bone,0xc5644,Skeleton Warrior,2,0,0xb7374
+00291,The Bridge of Bone,0x7cfe2,Skeleton Warrior,2,0,0x1dc4a
+00291,The Bridge of Bone,0x44f7e,Amrita Fiend,1,0,0xe4095
+00291,The Bridge of Bone,0x998b6,Mudman,2,0,0xdcb80
+00291,The Bridge of Bone,0xe64f0,Biwa Boku-boku,2,0,0xd00b2
+00292,The Conspirators,0x9f88b,Rogue,2,0,0x1e21e
+00292,The Conspirators,0x97c4c,Outlaw,2,0,0x7d8f4
+00292,The Conspirators,0xea4a4,Rogue,1,0,0x9a14b
+00292,The Conspirators,0x9faec,Rogue,2,0,0x1e21e
+00292,The Conspirators,0x2ac1b,Outlaw,3,0,0x400d1
+00292,The Conspirators,0x9ce7e,Rogue,2,0,0x9a14b
+00292,The Conspirators,0x3d1e5,Rogue,1,0,0x1e21e
+00292,The Conspirators,0xebc64,Outlaw,1,0,0x7d8f4
+00292,The Conspirators,0x5f62f,Rogue,1,0,0x9a14b
+00292,The Conspirators,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00292,The Conspirators,0x65583,Outlaw,2,0,0x7d8f4
+00292,The Conspirators,0xb485b,Rogue,1,0,0x1e21e
+00292,The Conspirators,0x2c506,Rogue,1,0,0x1e21e
+00292,The Conspirators,0x1022c,Outlaw,1,0,0x7d8f4
+00292,The Conspirators,0x3f5d6,Rogue,1,0,0x9a14b
+00292,The Conspirators,0x65fb9,Flying Bolt,2,1,0x15ec3
+00292,The Conspirators,0xc8fe3,Oni-bi,2,0,0x17529
+00292,The Conspirators,0x5c483,Skeleton Warrior,1,0,0xb7374
+00292,The Conspirators,0xa0ce1,Lesser Umi-bozu,7,0,0xd1991
+00292,The Conspirators,0x7d5d,Ninja,1,0,0xdefea
+00292,The Conspirators,0x86bf2,Ninja,1,0,0xdefea
+00292,The Conspirators,0xc1fc3,Yoki,2,1,0xda8e7
+00292,The Conspirators,0x98c17,Ninja,1,0,0xdefea
+00279,The Ogress,0x7d77d,Dweller,6,0,0x6aa1e
+00279,The Ogress,0x9bd5a,Yoki,2,0,0xadf25
+00279,The Ogress,0xc1398,Oni-bi,12,0,0x48b21
+00279,The Ogress,0xc8fe3,Oni-bi,7,0,0x17529
+00279,The Ogress,0xbd3aa,Dweller,3,0,0xe442
+00279,The Ogress,0xc1fc3,Yoki,1,1,0xda8e7
+00279,The Ogress,0x94968,One-Eyed Imp,1,1,0xd486b
+00279,The Ogress,0x83e94,Karakasa Umbrella,5,0,0x96d83
+00279,The Ogress,0x94968,One-Eyed Imp,1,0,0xd486b
+00279,The Ogress,0x5f22b,Yoki,1,0,0xadf25
+00279,The Ogress,0xe64f0,Biwa Boku-boku,1,0,0xd00b2
+00279,The Ogress,0x25d55,Nurikabe,1,0,0x5dd35
+00279,The Ogress,0x65fb9,Flying Bolt,1,1,0x15ec3
+00301,The Battle of Ohashi Bridge,0x0,Enemy A,1,0,
+00301,The Battle of Ohashi Bridge,0xa87a4,Revenant,1,0,0xc014
+00301,The Battle of Ohashi Bridge,0x53951,Raven Tengu,1,1,0x159b0
+00301,The Battle of Ohashi Bridge,0x3d03c,Oni-bi,2,0,0xe4b41
+00379,The Way of the Warrior: Adept,0x6d1b,Marume Nagayoshi,1,0,0x8dac0
+00384,The Way of the Ninja: Adept,0xcb6b2,Hattori Hanzo,1,0,0x27b30
+00385,The Way of Onmyo: Adept,0x52868,Fuku,1,0,0xdadb2
+00385,The Way of Onmyo: Adept,0x94968,One-Eyed Imp,1,0,0xd486b
+00385,The Way of Onmyo: Adept,0x8a4d9,Oni-bi,2,0,0x8b624
+00385,The Way of Onmyo: Adept,0xc8fe3,Oni-bi,1,0,0x17529
+00385,The Way of Onmyo: Adept,0x83e94,Karakasa Umbrella,3,0,0x96d83
+00385,The Way of Onmyo: Adept,0xd9aec,Onyudo,1,0,0x8314b
+00252,Spider Nest Castle,0x3f5d6,Rogue,1,0,0x9a14b
+00252,Spider Nest Castle,0x4e382,Outlaw,1,0,0x7d8f4
+00252,Spider Nest Castle,0x43ecb,Outlaw,1,0,0x7d8f4
+00252,Spider Nest Castle,0xd67a5,Spider,67,0,0x2cf22
+00252,Spider Nest Castle,0x920f7,Skeleton Warrior,18,0,0x1dc4a
+00252,Spider Nest Castle,0x449ab,Onyudo,1,0,0x68d8e
+00252,Spider Nest Castle,0x5f22b,Yoki,1,0,0xadf25
+00252,Spider Nest Castle,0x5c483,Skeleton Warrior,7,0,0xb7374
+00252,Spider Nest Castle,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00252,Spider Nest Castle,0xc5644,Skeleton Warrior,10,0,0xb7374
+00252,Spider Nest Castle,0x540a6,Skeleton Warrior,8,0,0x768bb
+00252,Spider Nest Castle,0x449ab,Onyudo,2,1,0x78b31
+00252,Spider Nest Castle,0xebc64,Outlaw,1,0,0x7d8f4
+00252,Spider Nest Castle,0x21695,Wheelmonk,3,0,0x2d396
+00252,Spider Nest Castle,0x9bd5a,Yoki,3,0,0xadf25
+00252,Spider Nest Castle,0xc1fc3,Yoki,1,1,0xda8e7
+00252,Spider Nest Castle,0xe64f0,Biwa Boku-boku,4,0,0xd00b2
+00252,Spider Nest Castle,0x7cfe2,Skeleton Warrior,1,0,0x1dc4a
+00252,Spider Nest Castle,0x64e6,Amrita Fiend,1,1,0xbbf07
+00252,Spider Nest Castle,0x9d29,Amrita Fiend,3,0,0x2bc6e
+00252,Spider Nest Castle,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00252,Spider Nest Castle,0x9d29,Amrita Fiend,1,1,0xbbf07
+00252,Spider Nest Castle,0x64e6,Amrita Fiend,3,0,0x2bc6e
+00252,Spider Nest Castle,0x3bb06,Kappa,2,0,0x4f0d7
+00252,Spider Nest Castle,0x9f95d,Spider,6,1,0x53984
+00252,Spider Nest Castle,0x3e020,Joro-Gumo,7,0,0x2a44f
+00252,Spider Nest Castle,0xd18bf,Nekomata,1,0,
+00252,Spider Nest Castle,0xa8548,Spider,53,0,0xb0d00
+00252,Spider Nest Castle,0x7cbb4,Namahage,1,0,0x717a
+00252,Spider Nest Castle,0xe72e9,Namahage,1,0,0x9a0ff
+00295,The Disappearing Ranjatai,0x0,Enemy A,1,0,
+00295,The Disappearing Ranjatai,0x9f88b,Rogue,2,0,0x1e21e
+00295,The Disappearing Ranjatai,0x3f5d6,Rogue,1,0,0x9a14b
+00295,The Disappearing Ranjatai,0xab477,Biwa Boku-boku,1,1,0x9b736
+00295,The Disappearing Ranjatai,0xb485b,Rogue,2,0,0x1e21e
+00295,The Disappearing Ranjatai,0x49117,Rogue,2,0,0x1e21e
+00295,The Disappearing Ranjatai,0x3d1e5,Rogue,2,0,0x1e21e
+00295,The Disappearing Ranjatai,0x47946,Yoki,2,1,0x9f0ed
+00295,The Disappearing Ranjatai,0x9faec,Rogue,1,0,0x1e21e
+00295,The Disappearing Ranjatai,0xea4a4,Rogue,2,0,0x9a14b
+00295,The Disappearing Ranjatai,0x5f62f,Rogue,2,0,0x9a14b
+00295,The Disappearing Ranjatai,0x9ce7e,Rogue,2,0,0x9a14b
+00295,The Disappearing Ranjatai,0xaf1a1,Rogue,1,0,0x5b942
+00295,The Disappearing Ranjatai,0x7d77d,Dweller,3,0,0x6aa1e
+00295,The Disappearing Ranjatai,0x86bf2,Ninja,1,0,0xdefea
+00295,The Disappearing Ranjatai,0x7d5d,Ninja,1,0,0xdefea
+00295,The Disappearing Ranjatai,0x98c17,Ninja,1,0,0xdefea
+00295,The Disappearing Ranjatai,0x25d55,Nurikabe,1,0,0x5dd35
+00295,The Disappearing Ranjatai,0x5da43,Rogue,1,0,0x5b942
+00295,The Disappearing Ranjatai,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00297,Demon Hunting,0x0,Enemy A,1,0,
+00297,Demon Hunting,0x9bd5a,Yoki,1,0,0xadf25
+00297,Demon Hunting,0xc1398,Oni-bi,14,0,0x48b21
+00297,Demon Hunting,0xc1fc3,Yoki,1,0,0x2c045
+00297,Demon Hunting,0xba390,Amrita Fiend,2,0,0xcb4d9
+00297,Demon Hunting,0xbfcd9,Yoki,1,0,0x5a8d7
+00297,Demon Hunting,0x21695,Wheelmonk,3,0,0x2d396
+00297,Demon Hunting,0xc8fe3,Oni-bi,10,0,0x17529
+00297,Demon Hunting,0x3ecf4,Onryoki,1,0,0xc661c
+00297,Demon Hunting,0x47946,Yoki,1,0,0x5a8d7
+00297,Demon Hunting,0x5f22b,Yoki,2,0,0xadf25
+00253,Falling Snow,0x7d77d,Dweller,7,1,0xc35f3
+00253,Falling Snow,0x5c483,Skeleton Warrior,7,0,0xb7374
+00253,Falling Snow,0xc5644,Skeleton Warrior,13,0,0xb7374
+00253,Falling Snow,0x920f7,Skeleton Warrior,17,0,0x1dc4a
+00253,Falling Snow,0x426b8,Onyudo,3,1,0xea9fd
+00253,Falling Snow,0x5f22b,Yoki,3,0,0xadf25
+00253,Falling Snow,0xc1398,Oni-bi,7,0,0x48b21
+00253,Falling Snow,0xc8fe3,Oni-bi,3,0,0x17529
+00253,Falling Snow,0x83e94,Karakasa Umbrella,2,0,0x96d83
+00253,Falling Snow,0x4847d,Biwa Boku-boku,3,0,0x5e082
+00253,Falling Snow,0x43594,Amrita Fiend,4,0,0x1439f
+00253,Falling Snow,0x9bd5a,Yoki,3,0,0xadf25
+00253,Falling Snow,0x3bf11,Snowclops,5,0,0xb3775
+00253,Falling Snow,0x3bf11,Snowclops,1,1,0x138e5
+00253,Falling Snow,0x45b12,One-Eyed Imp,3,0,0xd486b
+00253,Falling Snow,0x65fb9,Flying Bolt,5,0,0x95a5d
+00253,Falling Snow,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00253,Falling Snow,0x540a6,Skeleton Warrior,5,0,0x768bb
+00253,Falling Snow,0x5c483,Skeleton Warrior,1,1,0x88dae
+00253,Falling Snow,0x43594,Amrita Fiend,1,1,0xfb0d
+00253,Falling Snow,0x25d55,Nurikabe,1,0,0x5dd35
+00253,Falling Snow,0x88bc6,Usura-hicho,5,0,
+00253,Falling Snow,0x3bb06,Kappa,2,0,0x4f0d7
+00253,Falling Snow,0xd18bf,Nekomata,1,0,
+00253,Falling Snow,0x28eec,Princess Noh,1,0,0xdb826
+00253,Falling Snow,0x7d77d,Dweller,1,0,0x6aa1e
+00253,Falling Snow,0x5f22b,Yoki,2,1,0xb45a
+00253,Falling Snow,0x7cbb4,Namahage,5,0,0x717a
+00253,Falling Snow,0xe72e9,Namahage,2,0,0x9a0ff
+00253,Falling Snow,0x650e2,Red Kappa,4,0,0x5061e
+00253,Falling Snow,0xe72e9,Namahage,2,1,0xad5bb
+00253,Falling Snow,0x7cbb4,Namahage,1,1,0x132d1
+00253,Falling Snow,0x65fb9,Flying Bolt,1,1,0x15ec3
+00294,The Malefactors,0x0,Enemy A,1,0,
+00294,The Malefactors,0x8f0a0,Revenant,3,0,0x11893
+00294,The Malefactors,0x7d77d,Dweller,3,0,0x6aa1e
+00294,The Malefactors,0x5c483,Skeleton Warrior,5,0,0xb7374
+00294,The Malefactors,0x540a6,Skeleton Warrior,2,0,0x768bb
+00294,The Malefactors,0xd67a5,Spider,5,0,0x2cf22
+00294,The Malefactors,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00294,The Malefactors,0x65fb9,Flying Bolt,1,1,0x15ec3
+00294,The Malefactors,0xc5644,Skeleton Warrior,5,0,0xb7374
+00294,The Malefactors,0x83e94,Karakasa Umbrella,1,0,0x96d83
+00294,The Malefactors,0x920f7,Skeleton Warrior,3,0,0x1dc4a
+00294,The Malefactors,0x9f95d,Spider,1,0,0x90760
+00294,The Malefactors,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00294,The Malefactors,0x21695,Wheelmonk,2,1,0x57b79
+00294,The Malefactors,0xa8548,Spider,50,0,0xb0d00
+00298,The Red Oni of the Ii,0x704e3,Ii Naomasa,1,0,0x70357
+00254,The Demon of Mount Hiei / The Best and the Worst,0x7d77d,Dweller,38,0,0x6aa1e
+00254,The Demon of Mount Hiei / The Best and the Worst,0xbd3aa,Dweller,13,0,0xe442
+00254,The Demon of Mount Hiei / The Best and the Worst,0x80d0e,Fox Spirit,12,0,0x9d0bd
+00254,The Demon of Mount Hiei / The Best and the Worst,0x737a5,Onyudo,8,0,0x4c801
+00254,The Demon of Mount Hiei / The Best and the Worst,0x5c483,Skeleton Warrior,17,0,0xb7374
+00254,The Demon of Mount Hiei / The Best and the Worst,0x1223f,Sentry,4,0,0x31813
+00254,The Demon of Mount Hiei / The Best and the Worst,0x83e94,Karakasa Umbrella,1,0,0x96d83
+00254,The Demon of Mount Hiei / The Best and the Worst,0xd5eb2,Onmyo Mage,19,0,0x69437
+00254,The Demon of Mount Hiei / The Best and the Worst,0xc5644,Skeleton Warrior,12,0,0xb7374
+00254,The Demon of Mount Hiei / The Best and the Worst,0x3a09f,Giant Toad,1,0,0x6c9c1
+00254,The Demon of Mount Hiei / The Best and the Worst,0x80f8b,One-Eyed Oni,5,1,0x138e5
+00254,The Demon of Mount Hiei / The Best and the Worst,0x9bd5a,Yoki,3,1,0xb45a
+00254,The Demon of Mount Hiei / The Best and the Worst,0x920f7,Skeleton Warrior,17,0,0x1dc4a
+00254,The Demon of Mount Hiei / The Best and the Worst,0x9bd5a,Yoki,6,0,0xadf25
+00254,The Demon of Mount Hiei / The Best and the Worst,0xb84a1,Oni-bi,2,0,0xb7961
+00254,The Demon of Mount Hiei / The Best and the Worst,0xccd06,Amrita Fiend,7,0,0x6e11c
+00254,The Demon of Mount Hiei / The Best and the Worst,0x80f8b,One-Eyed Oni,2,0,0xb3775
+00254,The Demon of Mount Hiei / The Best and the Worst,0x91bb8,Fox Spirit,4,0,0x52db3
+00254,The Demon of Mount Hiei / The Best and the Worst,0xefb5d,Nue,1,0,0x3a936
+00254,The Demon of Mount Hiei / The Best and the Worst,0x25d55,Nurikabe,2,0,0x5dd35
+00254,The Demon of Mount Hiei / The Best and the Worst,0x980f2,White Tiger,1,0,0x154dd
+00254,The Demon of Mount Hiei / The Best and the Worst,0x3bb06,Kappa,3,0,0x4f0d7
+00254,The Demon of Mount Hiei / The Best and the Worst,0x52868,Fuku,2,0,0xdadb2
+00254,The Demon of Mount Hiei / The Best and the Worst,0xcc50b,Tenkai,2,0,
+00254,The Demon of Mount Hiei / The Best and the Worst,0xd18bf,Nekomata,1,0,
+00254,The Demon of Mount Hiei / The Best and the Worst,0x737a5,Onyudo,5,1,0xc85ac
+00254,The Demon of Mount Hiei / The Best and the Worst,0xccd06,Amrita Fiend,6,1,0xa182a
+00254,The Demon of Mount Hiei / The Best and the Worst,0x540a6,Skeleton Warrior,2,0,0x768bb
+00254,The Demon of Mount Hiei / The Best and the Worst,0x91bb8,Fox Spirit,1,1,0x1e0c9
+00254,The Demon of Mount Hiei / The Best and the Worst,0xe72e9,Namahage,1,1,0xad5bb
+00254,The Demon of Mount Hiei / The Best and the Worst,0x7cbb4,Namahage,1,0,0x717a
+00254,The Demon of Mount Hiei / The Best and the Worst,0xe72e9,Namahage,1,0,0x9a0ff
+00254,The Demon of Mount Hiei / The Best and the Worst,0x7cbb4,Namahage,1,1,0x132d1
+00254,The Demon of Mount Hiei / The Best and the Worst,0xbfcd9,Yoki,2,0,0x5a8d7
+00254,The Demon of Mount Hiei / The Best and the Worst,0x43ecb,Outlaw,1,0,0x7d8f4
+00254,The Demon of Mount Hiei / The Best and the Worst,0x4e382,Outlaw,1,0,0x7d8f4
+00254,The Demon of Mount Hiei / The Best and the Worst,0x47946,Yoki,5,0,0x5a8d7
+00254,The Demon of Mount Hiei / The Best and the Worst,0x53951,Raven Tengu,1,1,0x159b0
+00254,The Demon of Mount Hiei / The Best and the Worst,0x21695,Wheelmonk,2,0,0x2d396
+00254,The Demon of Mount Hiei / The Best and the Worst,0x409f1,Onmyo Mage,1,0,0x56500
+00254,The Demon of Mount Hiei / The Best and the Worst,0x17ba6,Oni-bi,2,0,
+00254,The Demon of Mount Hiei / The Best and the Worst,0x53951,Raven Tengu,1,0,0x80723
+00254,The Demon of Mount Hiei / The Best and the Worst,0xc631d,Amrita Fiend,1,0,0x6e11c
+00254,The Demon of Mount Hiei / The Best and the Worst,0x94968,One-Eyed Imp,1,0,0xd486b
+00254,The Demon of Mount Hiei / The Best and the Worst,0xa070a,One-Eyed Oni,2,0,
+00254,The Demon of Mount Hiei / The Best and the Worst,0x920f7,Skeleton Warrior,1,1,0x5e0b0
+00254,The Demon of Mount Hiei / The Best and the Worst,0xb1835,Biwa Boku-boku,2,0,0xe701a
+00254,The Demon of Mount Hiei / The Best and the Worst,0x21695,Wheelmonk,2,1,0x57b79
+00254,The Demon of Mount Hiei / The Best and the Worst,0x55a28,Onmyo Mage,3,0,0xef4d
+00305,Greater Demon Hunting,0x0,Enemy A,1,0,
+00305,Greater Demon Hunting,0x78073,Onryoki,1,0,0xc661c
+00305,Greater Demon Hunting,0x3e0e2,Sakata Kintoki,1,0,0xcdeac
+00305,Greater Demon Hunting,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00305,Greater Demon Hunting,0x923d4,Yoki,1,0,0xaf833
+00303,The Fallen Onmyo Mages,0x25d55,Nurikabe,2,0,0x5dd35
+00303,The Fallen Onmyo Mages,0x7d5d,Ninja,5,0,0xdefea
+00303,The Fallen Onmyo Mages,0x2641d,Onmyo Mage,16,0,0x69437
+00303,The Fallen Onmyo Mages,0x53951,Raven Tengu,2,1,0x159b0
+00303,The Fallen Onmyo Mages,0x86bf2,Ninja,4,0,0xdefea
+00303,The Fallen Onmyo Mages,0x36a54,Ninja,2,0,0xdefea
+00303,The Fallen Onmyo Mages,0xc631d,Amrita Fiend,2,0,0x6e11c
+00303,The Fallen Onmyo Mages,0x737a5,Onyudo,6,1,0xc85ac
+00303,The Fallen Onmyo Mages,0xccd06,Amrita Fiend,2,0,0x6e11c
+00303,The Fallen Onmyo Mages,0x5c483,Skeleton Warrior,2,0,0xb7374
+00303,The Fallen Onmyo Mages,0xb84a1,Oni-bi,2,0,0xb7961
+00303,The Fallen Onmyo Mages,0xc5644,Skeleton Warrior,1,0,0xb7374
+00303,The Fallen Onmyo Mages,0x2641d,Onmyo Mage,1,1,0x69437
+00303,The Fallen Onmyo Mages,0x98c17,Ninja,4,0,0xdefea
+00303,The Fallen Onmyo Mages,0x80d0e,Fox Spirit,5,0,0x9d0bd
+00304,The Missing Catalog,0x0,Enemy A,1,0,
+00304,The Missing Catalog,0x5f62f,Rogue,3,0,0x9a14b
+00304,The Missing Catalog,0xebc64,Outlaw,2,0,0x7d8f4
+00304,The Missing Catalog,0x178e0,Outlaw,2,0,0x7d8f4
+00304,The Missing Catalog,0xf02a1,Outlaw,2,0,0x7d8f4
+00304,The Missing Catalog,0x9faec,Rogue,2,0,0x1e21e
+00304,The Missing Catalog,0x9f88b,Rogue,2,0,0x1e21e
+00304,The Missing Catalog,0xaf1a1,Rogue,3,0,0x5b942
+00304,The Missing Catalog,0x86bf2,Ninja,3,0,0xdefea
+00304,The Missing Catalog,0x65583,Outlaw,2,0,0x7d8f4
+00304,The Missing Catalog,0x7d5d,Ninja,2,0,0xdefea
+00304,The Missing Catalog,0x88519,Rogue,1,0,0x5b942
+00304,The Missing Catalog,0x4e382,Outlaw,2,0,0x7d8f4
+00304,The Missing Catalog,0x43ecb,Outlaw,3,0,0x7d8f4
+00304,The Missing Catalog,0xb20a6,Outlaw,1,0,0x7d8f4
+00304,The Missing Catalog,0xea4a4,Rogue,2,0,0x9a14b
+00304,The Missing Catalog,0x9bd5a,Yoki,1,1,0xb45a
+00304,The Missing Catalog,0x5c483,Skeleton Warrior,3,0,0xb7374
+00304,The Missing Catalog,0xc5644,Skeleton Warrior,1,0,0xb7374
+00304,The Missing Catalog,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00304,The Missing Catalog,0xccd06,Amrita Fiend,1,0,0x6e11c
+00304,The Missing Catalog,0x3f5d6,Rogue,1,0,0x9a14b
+00304,The Missing Catalog,0x4d683,Rogue,2,0,0x1e21e
+00304,The Missing Catalog,0x65fb9,Flying Bolt,1,1,0x15ec3
+00304,The Missing Catalog,0xb84a1,Oni-bi,2,0,0xb7961
+00304,The Missing Catalog,0x49117,Rogue,1,0,0x1e21e
+00304,The Missing Catalog,0x9bd5a,Yoki,1,0,0xadf25
+00304,The Missing Catalog,0xccd06,Amrita Fiend,1,1,0xa182a
+00304,The Missing Catalog,0x9ce7e,Rogue,1,0,0x9a14b
+00304,The Missing Catalog,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00304,The Missing Catalog,0x920f7,Skeleton Warrior,1,0,0x1dc4a
+00311,The Three Souls,0x94968,One-Eyed Imp,3,1,0xd486b
+00311,The Three Souls,0x25d55,Nurikabe,1,0,0x5dd35
+00311,The Three Souls,0x7d77d,Dweller,3,0,0x6aa1e
+00311,The Three Souls,0x53951,Raven Tengu,2,1,0x159b0
+00311,The Three Souls,0x64e6,Amrita Fiend,2,0,0x2bc6e
+00311,The Three Souls,0x920f7,Skeleton Warrior,3,0,0x1dc4a
+00311,The Three Souls,0x5c483,Skeleton Warrior,2,0,0xb7374
+00311,The Three Souls,0x540a6,Skeleton Warrior,3,0,0x768bb
+00311,The Three Souls,0xc5644,Skeleton Warrior,2,0,0xb7374
+00311,The Three Souls,0x83e94,Karakasa Umbrella,2,0,0x96d83
+00311,The Three Souls,0x449ab,Onyudo,1,1,0x78b31
+00311,The Three Souls,0x449ab,Onyudo,1,0,0x68d8e
+00311,The Three Souls,0x64e6,Amrita Fiend,1,1,0xbbf07
+00255,The Iga Escape,0x86bf2,Ninja,11,0,0xdefea
+00255,The Iga Escape,0x7d5d,Ninja,12,0,0xdefea
+00255,The Iga Escape,0x36a54,Ninja,6,0,0xdefea
+00255,The Iga Escape,0x98c17,Ninja,10,0,0xdefea
+00255,The Iga Escape,0xf1311,Amrita Fiend,1,0,0xe4095
+00255,The Iga Escape,0xc1fc3,Yoki,1,0,0x2c045
+00255,The Iga Escape,0x44f7e,Amrita Fiend,2,0,0xe4095
+00255,The Iga Escape,0xc1fc3,Yoki,7,1,0xda8e7
+00255,The Iga Escape,0x302d6,Ninja,2,0,0xdefea
+00255,The Iga Escape,0xd67a5,Spider,11,0,0x2cf22
+00255,The Iga Escape,0x3bb06,Kappa,2,0,0x4f0d7
+00255,The Iga Escape,0x25d55,Nurikabe,1,0,0x5dd35
+00255,The Iga Escape,0x3a09f,Giant Toad,1,0,0x6c9c1
+00255,The Iga Escape,0x1e8dd,Hattori Hanzo,1,0,0x27b30
+00255,The Iga Escape,0x381d9,Ninken,4,0,0x71909
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x4c2c4,Onyudo,3,0,0x66b3a
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xbd3aa,Dweller,1,0,0xe442
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x449ab,Onyudo,2,0,0x68d8e
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xd6481,Onyudo,1,0,0xdf212
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xd9aec,Onyudo,8,0,0x8314b
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x426b8,Onyudo,1,0,0x534ab
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x737a5,Onyudo,1,0,0x4c801
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xc1398,Oni-bi,7,0,0x48b21
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x5c483,Skeleton Warrior,5,0,0xb7374
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xc5644,Skeleton Warrior,4,0,0xb7374
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x540a6,Skeleton Warrior,4,0,0x768bb
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x920f7,Skeleton Warrior,2,0,0x1dc4a
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x7d5d,Ninja,3,0,0xdefea
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x86bf2,Ninja,3,0,0xdefea
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x98c17,Ninja,1,0,0xdefea
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xc1fc3,Yoki,1,0,0x2c045
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xc8fe3,Oni-bi,2,0,0x17529
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xe64f0,Biwa Boku-boku,1,0,0xd00b2
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x4847d,Biwa Boku-boku,1,0,0x5e082
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x21695,Wheelmonk,2,0,0x2d396
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x94968,One-Eyed Imp,2,0,0xd486b
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xab477,Biwa Boku-boku,1,0,0x32ce0
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x47946,Yoki,1,0,0x5a8d7
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x9ca3c,Rokurokubi,1,0,0x2e6ef
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x381d9,Ninken,1,0,0x71909
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0x7cbb4,Namahage,1,0,0x717a
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xe72e9,Namahage,1,0,0x9a0ff
+00306,Of Withered Grass and Yokai / Where Dark Forces Gather,0xb3ac,Yoki,1,0,0xaf833
+00308,A Fiercer Flame,0xc1fc3,Yoki,4,1,0xda8e7
+00308,A Fiercer Flame,0x98c17,Ninja,5,0,0xdefea
+00308,A Fiercer Flame,0x86bf2,Ninja,3,0,0xdefea
+00308,A Fiercer Flame,0x7d5d,Ninja,5,0,0xdefea
+00308,A Fiercer Flame,0xd67a5,Spider,7,0,0x2cf22
+00308,A Fiercer Flame,0xd9aec,Onyudo,2,1,0x1c4c9
+00308,A Fiercer Flame,0x36a54,Ninja,3,0,0xdefea
+00308,A Fiercer Flame,0xd9aec,Onyudo,1,0,0x8314b
+00308,A Fiercer Flame,0xba390,Amrita Fiend,1,0,0xcb4d9
+00308,A Fiercer Flame,0x302d6,Ninja,2,0,0xdefea
+00308,A Fiercer Flame,0x6f359,Amrita Fiend,1,1,0x83195
+00386,The Way of the Warrior: Veteran,0x6d1b,Marume Nagayoshi,1,0,0x8dac0
+00391,The Way of the Ninja: Veteran,0xcb6b2,Hattori Hanzo,1,0,0x27b30
+00392,The Way of Onmyo: Veteran,0x52868,Fuku,1,0,0xdadb2
+00392,The Way of Onmyo: Veteran,0xc1398,Oni-bi,3,0,0x48b21
+00392,The Way of Onmyo: Veteran,0x94968,One-Eyed Imp,1,0,0xd486b
+00392,The Way of Onmyo: Veteran,0xc8fe3,Oni-bi,1,0,0x17529
+00392,The Way of Onmyo: Veteran,0x3d03c,Oni-bi,1,0,0xe4b41
+00392,The Way of Onmyo: Veteran,0x53951,Raven Tengu,1,0,0x80723
+00392,The Way of Onmyo: Veteran,0x83e94,Karakasa Umbrella,2,0,0x96d83
+00392,The Way of Onmyo: Veteran,0x80d0e,Fox Spirit,1,0,0x9d0bd
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x7d77d,Dweller,19,0,0x6aa1e
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x9bd5a,Yoki,2,1,0xb45a
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xbd3aa,Dweller,8,0,0xe442
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x47946,Yoki,3,0,0x5a8d7
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x21695,Wheelmonk,2,0,0x2d396
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x80f8b,One-Eyed Oni,2,0,0xb3775
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xa0ce1,Lesser Umi-bozu,4,0,0xd1991
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xbfcd9,Yoki,1,0,0x5a8d7
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x83e94,Karakasa Umbrella,6,0,0x96d83
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x9bd5a,Yoki,1,0,0xadf25
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x80f8b,One-Eyed Oni,2,1,0x138e5
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x94968,One-Eyed Imp,1,1,0xd486b
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x94968,One-Eyed Imp,5,0,0xd486b
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x5f22b,Yoki,2,0,0xadf25
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x5c483,Skeleton Warrior,3,0,0xb7374
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xc5644,Skeleton Warrior,3,0,0xb7374
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x540a6,Skeleton Warrior,5,1,0xc56b5
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x3bb06,Kappa,4,0,0x4f0d7
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x53951,Raven Tengu,3,1,0x159b0
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x1576,Ogress,1,0,0x43829
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x920f7,Skeleton Warrior,6,0,0x1dc4a
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x21695,Wheelmonk,1,1,0x57b79
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x5f22b,Yoki,1,1,0xb45a
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xe72e9,Namahage,1,1,0xad5bb
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x381d9,Ninken,3,0,0x71909
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x7cbb4,Namahage,1,0,0x717a
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x7cbb4,Namahage,1,1,0x132d1
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x540a6,Skeleton Warrior,3,0,0x768bb
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x1223f,Sentry,6,0,0x31813
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x7cfe2,Skeleton Warrior,4,0,0x1dc4a
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x4c2c4,Onyudo,4,1,0x6257b
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x8e0f3,Dweller,5,0,0xad9c
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x44f7e,Amrita Fiend,3,0,0xe4095
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xd67a5,Spider,4,0,0x2cf22
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xc8fe3,Oni-bi,3,0,0x17529
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x998b6,Mudman,5,0,0xdcb80
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xbab6e,Skeleton Warrior,6,0,0x1dc4a
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x3d03c,Oni-bi,6,0,0xe4b41
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xf1311,Amrita Fiend,3,0,0xe4095
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x74ab9,Biwa Boku-boku,4,0,0x2fd0e
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x53951,Raven Tengu,1,0,0x80723
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0x3e390,Onryoki,1,1,0xe9c38
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xa11a1,Rokurokubi,5,0,0x2e6ef
+00256,Memories of Death-Lilies / The Bleeding Spider Lily,0xdc2d5,Rokurokubi,3,0,0x2e6ef
+00309,The Trail of the Master,0xc1fc3,Yoki,1,1,0xda8e7
+00309,The Trail of the Master,0xd9aec,Onyudo,2,1,0x1c4c9
+00309,The Trail of the Master,0xbd3aa,Dweller,2,0,0xe442
+00309,The Trail of the Master,0xc1398,Oni-bi,2,0,0x48b21
+00309,The Trail of the Master,0xb84a1,Oni-bi,1,0,0xb7961
+00309,The Trail of the Master,0x8e0f3,Dweller,4,0,0xad9c
+00309,The Trail of the Master,0x7d5d,Ninja,2,0,0xdefea
+00309,The Trail of the Master,0x98c17,Ninja,2,0,0xdefea
+00309,The Trail of the Master,0x7d77d,Dweller,5,0,0x6aa1e
+00309,The Trail of the Master,0x86bf2,Ninja,1,0,0xdefea
+00309,The Trail of the Master,0x3d03c,Oni-bi,3,0,0xe4b41
+00309,The Trail of the Master,0xa0ce1,Lesser Umi-bozu,3,0,0xd1991
+00309,The Trail of the Master,0x9bd5a,Yoki,1,0,0xadf25
+00309,The Trail of the Master,0x5f22b,Yoki,1,1,0xb45a
+00309,The Trail of the Master,0x3bb06,Kappa,2,0,0x4f0d7
+00309,The Trail of the Master,0x25d55,Nurikabe,1,0,0x5dd35
+00309,The Trail of the Master,0xe64f0,Biwa Boku-boku,1,0,0xd00b2
+00309,The Trail of the Master,0x65fb9,Flying Bolt,1,1,0x15ec3
+00309,The Trail of the Master,0x53951,Raven Tengu,1,1,0x159b0
+00309,The Trail of the Master,0x5bfba,Enemy A,1,0,
+00312,The Seven Good Tidings,0x94968,One-Eyed Imp,2,0,0xd486b
+00312,The Seven Good Tidings,0x5c483,Skeleton Warrior,7,0,0xb7374
+00312,The Seven Good Tidings,0xab477,Biwa Boku-boku,1,0,0x32ce0
+00312,The Seven Good Tidings,0x920f7,Skeleton Warrior,3,0,0x1dc4a
+00312,The Seven Good Tidings,0x7d77d,Dweller,5,0,0x6aa1e
+00312,The Seven Good Tidings,0x65fb9,Flying Bolt,2,1,0x15ec3
+00312,The Seven Good Tidings,0x83e94,Karakasa Umbrella,3,0,0x96d83
+00312,The Seven Good Tidings,0xbd3aa,Dweller,3,0,0xe442
+00312,The Seven Good Tidings,0x65fb9,Flying Bolt,1,0,0x95a5d
+00312,The Seven Good Tidings,0x53951,Raven Tengu,1,0,0x80723
+00312,The Seven Good Tidings,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00312,The Seven Good Tidings,0x3bb06,Kappa,1,1,0x4f0d7
+00312,The Seven Good Tidings,0xa0ce1,Lesser Umi-bozu,4,0,0xd1991
+00312,The Seven Good Tidings,0xd9aec,Onyudo,2,0,0x8314b
+00312,The Seven Good Tidings,0x3bb06,Kappa,1,0,0x4f0d7
+00312,The Seven Good Tidings,0xc5644,Skeleton Warrior,4,0,0xb7374
+00312,The Seven Good Tidings,0x86bf2,Ninja,5,0,0xdefea
+00312,The Seven Good Tidings,0x53951,Raven Tengu,1,1,0x159b0
+00312,The Seven Good Tidings,0x540a6,Skeleton Warrior,1,0,0x768bb
+00312,The Seven Good Tidings,0x302d6,Ninja,1,0,0xdefea
+00312,The Seven Good Tidings,0x98c17,Ninja,2,0,0xdefea
+00312,The Seven Good Tidings,0x7d5d,Ninja,2,0,0xdefea
+00312,The Seven Good Tidings,0xd9aec,Onyudo,1,1,0x1c4c9
+00257,The Weight of the World / The Defiled Castle,0x7d77d,Dweller,5,0,0x6aa1e
+00257,The Weight of the World / The Defiled Castle,0x64e6,Amrita Fiend,3,1,0xbbf07
+00257,The Weight of the World / The Defiled Castle,0x540a6,Skeleton Warrior,1,0,0x768bb
+00257,The Weight of the World / The Defiled Castle,0x998b6,Mudman,8,0,0xdcb80
+00257,The Weight of the World / The Defiled Castle,0xbd3aa,Dweller,5,0,0xe442
+00257,The Weight of the World / The Defiled Castle,0x5c483,Skeleton Warrior,4,0,0xb7374
+00257,The Weight of the World / The Defiled Castle,0xbab6e,Skeleton Warrior,4,0,0x1dc4a
+00257,The Weight of the World / The Defiled Castle,0x9bd5a,Yoki,4,0,0xadf25
+00257,The Weight of the World / The Defiled Castle,0xc5644,Skeleton Warrior,2,0,0xb7374
+00257,The Weight of the World / The Defiled Castle,0x920f7,Skeleton Warrior,4,0,0x1dc4a
+00257,The Weight of the World / The Defiled Castle,0x83e94,Karakasa Umbrella,3,0,0x96d83
+00257,The Weight of the World / The Defiled Castle,0x47946,Yoki,2,0,0x5a8d7
+00257,The Weight of the World / The Defiled Castle,0xbfcd9,Yoki,2,0,0x5a8d7
+00257,The Weight of the World / The Defiled Castle,0x449ab,Onyudo,2,1,0x78b31
+00257,The Weight of the World / The Defiled Castle,0xa3d8f,Yoki,1,0,0x2c045
+00257,The Weight of the World / The Defiled Castle,0x5f22b,Yoki,2,0,0xadf25
+00257,The Weight of the World / The Defiled Castle,0x78c15,Warrior,6,0,0xc39a6
+00257,The Weight of the World / The Defiled Castle,0x8fe22,Warrior,5,0,0xc39a6
+00257,The Weight of the World / The Defiled Castle,0x269a1,Warrior,3,0,0x4e86f
+00257,The Weight of the World / The Defiled Castle,0x78e1e,Warrior,1,0,0xdef52
+00257,The Weight of the World / The Defiled Castle,0x7d9aa,Warrior,1,0,0x966db
+00257,The Weight of the World / The Defiled Castle,0xb571f,Warrior,1,0,0xc39a6
+00257,The Weight of the World / The Defiled Castle,0xc049c,Warrior,1,0,0x227d9
+00257,The Weight of the World / The Defiled Castle,0x970,Warrior,3,0,0xc39a6
+00257,The Weight of the World / The Defiled Castle,0x45706,Warrior,3,0,0xc39a6
+00257,The Weight of the World / The Defiled Castle,0xd513a,Outlaw,1,0,0x5b942
+00257,The Weight of the World / The Defiled Castle,0x25d55,Nurikabe,1,0,0x5dd35
+00257,The Weight of the World / The Defiled Castle,0xbca2f,Honda Tadakatsu,1,0,0x39a66
+00257,The Weight of the World / The Defiled Castle,0x54542,Okatsu,1,0,0x7c2e4
+00257,The Weight of the World / The Defiled Castle,0x3bb06,Kappa,3,0,0x4f0d7
+00257,The Weight of the World / The Defiled Castle,0xe3a3f,Ryunoshin,1,0,
+00257,The Weight of the World / The Defiled Castle,0x76bf2,Enemy A,1,0,
+00257,The Weight of the World / The Defiled Castle,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00257,The Weight of the World / The Defiled Castle,0x5f22b,Yoki,1,1,0xb45a
+00257,The Weight of the World / The Defiled Castle,0x300cf,Rokurokubi,3,0,0x2e6ef
+00257,The Weight of the World / The Defiled Castle,0x64e6,Amrita Fiend,2,0,0x2bc6e
+00257,The Weight of the World / The Defiled Castle,0xb967c,Rokurokubi,2,0,0x2e6ef
+00310,The Okehazama Incident,0x0,Enemy A,1,0,
+00310,The Okehazama Incident,0x920f7,Skeleton Warrior,4,0,0x1dc4a
+00310,The Okehazama Incident,0x5c483,Skeleton Warrior,3,0,0xb7374
+00310,The Okehazama Incident,0x31d7f,Revenant,4,0,0x11893
+00310,The Okehazama Incident,0xc8fe3,Oni-bi,4,0,0x17529
+00310,The Okehazama Incident,0xc5644,Skeleton Warrior,3,0,0xb7374
+00310,The Okehazama Incident,0xa0ce1,Lesser Umi-bozu,2,0,0xd1991
+00310,The Okehazama Incident,0x540a6,Skeleton Warrior,4,0,0x768bb
+00310,The Okehazama Incident,0xc1398,Oni-bi,2,0,0x48b21
+00310,The Okehazama Incident,0xd23e0,Revenant,1,0,0x5884b
+00307,The Giant Frog Brawl,0x3a09f,Giant Toad,1,0,0x6c9c1
+00314,The Rising Shadows,0x0,Enemy A,1,0,
+00314,The Rising Shadows,0x86bf2,Ninja,7,0,0xdefea
+00314,The Rising Shadows,0x7d5d,Ninja,2,0,0xdefea
+00314,The Rising Shadows,0x2641d,Onmyo Mage,6,0,0x69437
+00314,The Rising Shadows,0xc3a3a,Onmyo Mage,1,0,0xef4d
+00314,The Rising Shadows,0xc1fc3,Yoki,2,1,0xda8e7
+00314,The Rising Shadows,0x98c17,Ninja,3,0,0xdefea
+00314,The Rising Shadows,0x998b6,Mudman,5,0,0xdcb80
+00314,The Rising Shadows,0x47946,Yoki,2,0,0x5a8d7
+00314,The Rising Shadows,0xd76dd,Onmyo Mage,2,0,0x56500
+00314,The Rising Shadows,0x9d29,Amrita Fiend,2,1,0xbbf07
+00314,The Rising Shadows,0xc1fc3,Yoki,2,0,0x2c045
+00314,The Rising Shadows,0xbd3aa,Dweller,2,0,0xe442
+00314,The Rising Shadows,0x7d77d,Dweller,1,0,0x6aa1e
+00314,The Rising Shadows,0xbfcd9,Yoki,1,0,0x5a8d7
+00314,The Rising Shadows,0x36a54,Ninja,4,0,0xdefea
+00314,The Rising Shadows,0x302d6,Ninja,2,0,0xdefea
+00314,The Rising Shadows,0x86bf2,Ninja,1,1,0x4d9c6
+00314,The Rising Shadows,0x21695,Wheelmonk,2,1,0x57b79
+00314,The Rising Shadows,0x80d0e,Fox Spirit,5,0,0x9d0bd
+00316,The Champion of the East,0x92894,Honda Tadakatsu,1,0,0x39a66
+00321,The Unrepentant Thief,0x3c7f3,Sengoku Hidehisa,1,0,0xcdeac
+00321,The Unrepentant Thief,0x544e6,Kappa,3,0,0x4f0d7
+00321,The Unrepentant Thief,0x21695,Wheelmonk,4,0,0x2d396
+00321,The Unrepentant Thief,0x43ecb,Outlaw,1,0,0x7d8f4
+00321,The Unrepentant Thief,0x65583,Outlaw,1,0,0x7d8f4
+00321,The Unrepentant Thief,0x178e0,Outlaw,1,0,0x7d8f4
+00321,The Unrepentant Thief,0x764da,Outlaw,1,0,0x7d8f4
+00321,The Unrepentant Thief,0xa0ce1,Lesser Umi-bozu,8,0,0xd1991
+00321,The Unrepentant Thief,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00321,The Unrepentant Thief,0xc8fe3,Oni-bi,2,0,0x17529
+00321,The Unrepentant Thief,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00321,The Unrepentant Thief,0x5c483,Skeleton Warrior,4,0,0xb7374
+00321,The Unrepentant Thief,0xc1398,Oni-bi,1,0,0x48b21
+00321,The Unrepentant Thief,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00321,The Unrepentant Thief,0xe64f0,Biwa Boku-boku,2,0,0xd00b2
+00321,The Unrepentant Thief,0xc5644,Skeleton Warrior,1,0,0xb7374
+00321,The Unrepentant Thief,0x540a6,Skeleton Warrior,4,0,0x768bb
+00321,The Unrepentant Thief,0x3f5d6,Rogue,2,0,0x9a14b
+00321,The Unrepentant Thief,0x5da43,Rogue,1,0,0x5b942
+00321,The Unrepentant Thief,0x65fb9,Flying Bolt,1,1,0x15ec3
+00258,Immortal Flame,0x64e16,Warrior,3,0,0x966db
+00258,Immortal Flame,0x5776b,Amrita Fiend,12,0,0xadf25
+00258,Immortal Flame,0x230a3,Warrior,3,0,0x227d9
+00258,Immortal Flame,0xb9a43,Dweller,6,0,0xac444
+00258,Immortal Flame,0x7d77d,Dweller,13,0,0x6aa1e
+00258,Immortal Flame,0x5da43,Rogue,2,0,0x5b942
+00258,Immortal Flame,0xc7d3d,Saika Clan,3,0,0xc553a
+00258,Immortal Flame,0xd9aec,Onyudo,1,0,0x8314b
+00258,Immortal Flame,0x6b02b,Warrior,1,0,0x227d9
+00258,Immortal Flame,0x3c7d,Saika Clan,3,0,0xc553a
+00258,Immortal Flame,0x30e58,Rogue,4,0,0x9a14b
+00258,Immortal Flame,0xa52e6,Saika Clan,2,0,0xc553a
+00258,Immortal Flame,0x3b853,Saika Clan,4,0,0xc553a
+00258,Immortal Flame,0x21695,Wheelmonk,3,1,0x57b79
+00258,Immortal Flame,0xc1398,Oni-bi,7,0,0x48b21
+00258,Immortal Flame,0x88519,Rogue,1,0,0x5b942
+00258,Immortal Flame,0x9e0f3,Saika Clan,1,0,0xc553a
+00258,Immortal Flame,0x9ce7e,Rogue,1,0,0x9a14b
+00258,Immortal Flame,0xb485b,Rogue,1,0,0x1e21e
+00258,Immortal Flame,0x489d7,Saika Clan,1,0,0xc553a
+00258,Immortal Flame,0x21695,Wheelmonk,2,0,0x2d396
+00258,Immortal Flame,0x5776b,Amrita Fiend,2,1,0xb45a
+00258,Immortal Flame,0x3bb06,Kappa,3,0,0x4f0d7
+00258,Immortal Flame,0x25d55,Nurikabe,1,0,0x5dd35
+00258,Immortal Flame,0x4d45,Saika Magoichi,1,0,0xc8e69
+00258,Immortal Flame,0xae0fc,Warrior,1,0,0x227d9
+00258,Immortal Flame,0x6f359,Amrita Fiend,2,1,0x83195
+00258,Immortal Flame,0x6f359,Amrita Fiend,4,0,0xcb4d9
+00258,Immortal Flame,0x381d9,Ninken,9,0,0x71909
+00318,The Silent Crow,0x0,Enemy A,1,0,
+00318,The Silent Crow,0x5c483,Skeleton Warrior,4,0,0xb7374
+00318,The Silent Crow,0xc5644,Skeleton Warrior,3,0,0xb7374
+00318,The Silent Crow,0x5f22b,Yoki,1,0,0xadf25
+00318,The Silent Crow,0x920f7,Skeleton Warrior,3,0,0x1dc4a
+00318,The Silent Crow,0x21695,Wheelmonk,2,0,0x2d396
+00318,The Silent Crow,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00318,The Silent Crow,0x65fb9,Flying Bolt,1,0,0x95a5d
+00318,The Silent Crow,0x9bd5a,Yoki,1,0,0xadf25
+00318,The Silent Crow,0x540a6,Skeleton Warrior,3,0,0x768bb
+00318,The Silent Crow,0x21695,Wheelmonk,1,1,0x57b79
+00318,The Silent Crow,0x58e5e,Hino-enma,1,0,0x51926
+00318,The Silent Crow,0x4d45,Saika Magoichi,1,0,0xc8e69
+00318,The Silent Crow,0x65fb9,Flying Bolt,1,1,0x15ec3
+00400,Zen and Sword are One,0x0,Enemy A,1,0,
+00400,Zen and Sword are One,0xcb37a,Yagyu Sekishusai,1,0,0x60169
+00401,The Grimmest Blades,0x0,Enemy A,1,0,
+00401,The Grimmest Blades,0x278ac,Ashikaga Yoshiteru,1,0,0x8548e
+00402,Steel Across Steel,0x0,Enemy A,1,0,
+00402,Steel Across Steel,0xcbcee,Hozoin Inei,1,0,0xb707b
+00403,The Invincible,0x0,Enemy A,1,0,
+00403,The Invincible,0x68f96,Sakata Kintoki,1,0,0xcdeac
+00404,A Clash of Sickles,0x0,Enemy A,1,0,
+00404,A Clash of Sickles,0x6fffc,Shisenin Kosen,1,0,0x5de89
+00259,Sekigahara,0xddb11,Warrior,7,0,0x227d9
+00259,Sekigahara,0x6b02b,Warrior,8,0,0x227d9
+00259,Sekigahara,0x62380,Warrior,8,0,0x966db
+00259,Sekigahara,0x230a3,Warrior,12,0,0x227d9
+00259,Sekigahara,0x59505,Warrior,6,0,0xc39a6
+00259,Sekigahara,0x7913b,Warrior,3,0,
+00259,Sekigahara,0x3ce62,Warrior,6,0,
+00259,Sekigahara,0x31dc,Warrior,2,0,
+00259,Sekigahara,0xd580c,Warrior,11,0,
+00259,Sekigahara,0xf1b3,Warrior,3,0,
+00259,Sekigahara,0x64e16,Warrior,19,0,0x966db
+00259,Sekigahara,0x4763c,Warrior,1,0,0xc39a6
+00259,Sekigahara,0x4763c,Warrior,1,1,0xc39a6
+00259,Sekigahara,0x7066e,Warrior,2,0,0x227d9
+00259,Sekigahara,0xab9c8,Warrior,3,0,0xdef52
+00259,Sekigahara,0xc8c40,Rogue,1,0,0x227d9
+00259,Sekigahara,0x3be4,Warrior,1,0,0xc39a6
+00259,Sekigahara,0x87614,Rogue,1,1,0x5feed
+00259,Sekigahara,0x9c45b,Warrior,1,1,0x5feed
+00259,Sekigahara,0x72b80,Warrior,3,0,0x227d9
+00259,Sekigahara,0x59505,Warrior,1,1,0x5feed
+00259,Sekigahara,0x87614,Rogue,1,0,0xc39a6
+00259,Sekigahara,0xeb89c,Otani Yoshitsugu,1,0,0x6c04d
+00259,Sekigahara,0xb736,Shima Sakon,1,0,0x5d377
+00259,Sekigahara,0x3bb06,Kappa,4,0,0x4f0d7
+00259,Sekigahara,0x99bce,Onmyo Mage,4,0,0xef4d
+00259,Sekigahara,0x2e2e8,Harinobo,8,0,0x8eae6
+00259,Sekigahara,0x47258,Onmyo Mage,5,0,0x56500
+00259,Sekigahara,0x91bb8,Fox Spirit,3,1,0x1e0c9
+00259,Sekigahara,0x80d0e,Fox Spirit,1,0,0x9d0bd
+00259,Sekigahara,0x80d0e,Fox Spirit,2,1,0x5e25b
+00320,Desperate Retreat,0x64e16,Warrior,6,0,0x966db
+00320,Desperate Retreat,0x18c14,Warrior,3,0,0x227d9
+00320,Desperate Retreat,0xae0fc,Warrior,1,0,0x227d9
+00320,Desperate Retreat,0x6b02b,Warrior,2,0,0x227d9
+00320,Desperate Retreat,0xddb11,Warrior,1,0,0x227d9
+00320,Desperate Retreat,0x62380,Warrior,1,0,0x966db
+00320,Desperate Retreat,0x68dbb,Warrior,1,0,0x4e86f
+00320,Desperate Retreat,0x7066e,Warrior,2,0,0x227d9
+00320,Desperate Retreat,0x59505,Warrior,1,0,0xc39a6
+00320,Desperate Retreat,0x4763c,Warrior,1,0,0xc39a6
+00320,Desperate Retreat,0xef69e,Warrior,3,0,0xdef52
+00320,Desperate Retreat,0x230a3,Warrior,1,0,0x227d9
+00320,Desperate Retreat,0x9c45b,Warrior,1,1,0x5feed
+00320,Desperate Retreat,0x704e3,Ii Naomasa,2,0,0x70357
+00320,Desperate Retreat,0xf1b3,Warrior,1,0,
+00341,Kuroda's Determination,0x72b80,Warrior,1,0,0x227d9
+00341,Kuroda's Determination,0xd580c,Warrior,2,0,
+00341,Kuroda's Determination,0x6b02b,Warrior,1,0,0x227d9
+00341,Kuroda's Determination,0x3ce62,Warrior,1,0,
+00341,Kuroda's Determination,0x5a239,Kuroda Nagamasa,3,0,
+00341,Kuroda's Determination,0x7d77d,Dweller,1,0,0x6aa1e
+00341,Kuroda's Determination,0x5c483,Skeleton Warrior,1,0,0xb7374
+00341,Kuroda's Determination,0x8e0f3,Dweller,1,0,0xad9c
+00341,Kuroda's Determination,0xbab6e,Skeleton Warrior,4,0,0x1dc4a
+00341,Kuroda's Determination,0x53951,Raven Tengu,3,0,0x80723
+00341,Kuroda's Determination,0x7cfe2,Skeleton Warrior,4,0,0x1dc4a
+00341,Kuroda's Determination,0x3ecf4,Onryoki,1,0,0xc661c
+00341,Kuroda's Determination,0xc5644,Skeleton Warrior,1,0,0xb7374
+00260,The Source of Evil,0x540a6,Skeleton Warrior,6,0,0x768bb
+00260,The Source of Evil,0x5c483,Skeleton Warrior,11,0,0xb7374
+00260,The Source of Evil,0xc5644,Skeleton Warrior,7,0,0xb7374
+00260,The Source of Evil,0x920f7,Skeleton Warrior,8,0,0x1dc4a
+00260,The Source of Evil,0xab790,Yoki,1,1,0xa6617
+00260,The Source of Evil,0xa0ce1,Lesser Umi-bozu,8,0,0xd1991
+00260,The Source of Evil,0xbab6e,Skeleton Warrior,3,0,0x1dc4a
+00260,The Source of Evil,0xab790,Yoki,1,0,0xaa601
+00260,The Source of Evil,0x80f8b,One-Eyed Oni,4,0,0xb3775
+00260,The Source of Evil,0xc1fc3,Yoki,2,0,0x2c045
+00260,The Source of Evil,0x7cfe2,Skeleton Warrior,1,0,0x1dc4a
+00260,The Source of Evil,0x21695,Wheelmonk,4,0,0x2d396
+00260,The Source of Evil,0x9bd5a,Yoki,1,0,0xadf25
+00260,The Source of Evil,0x80f8b,One-Eyed Oni,2,1,0x138e5
+00260,The Source of Evil,0x3e390,Onryoki,3,1,0xe9c38
+00260,The Source of Evil,0xf242d,Gasha-dokuro,1,0,0x6a13e
+00260,The Source of Evil,0x24500,Gasha-dokuro,1,0,0x6a13e
+00260,The Source of Evil,0xcc50b,Tenkai,3,0,
+00260,The Source of Evil,0x1e8dd,Hattori Hanzo,1,0,0x27b30
+00260,The Source of Evil,0x76bf2,Enemy A,1,0,
+00260,The Source of Evil,0xc42f2,Enemy A,1,0,
+00260,The Source of Evil,0x44c87,Oni-bi,4,1,0xbff1d
+00260,The Source of Evil,0x7cbb4,Namahage,2,1,0x132d1
+00260,The Source of Evil,0xe72e9,Namahage,2,0,0x9a0ff
+00260,The Source of Evil,0xe72e9,Namahage,1,1,0xad5bb
+00260,The Source of Evil,0x3e390,Onryoki,1,0,0xc661c
+00260,The Source of Evil,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00260,The Source of Evil,0xbab6e,Skeleton Warrior,1,2,0x1dc4a
+00323,The Demon's Daughter,0x25d55,Nurikabe,1,0,0x5dd35
+00323,The Demon's Daughter,0x4bc5e,Rogue,4,0,0x1e21e
+00323,The Demon's Daughter,0x9faec,Rogue,1,0,0x1e21e
+00323,The Demon's Daughter,0xa91db,Rogue,1,0,0x9a14b
+00323,The Demon's Daughter,0x49117,Rogue,2,0,0x1e21e
+00323,The Demon's Daughter,0x2c506,Rogue,1,0,0x1e21e
+00323,The Demon's Daughter,0xb485b,Rogue,2,0,0x1e21e
+00323,The Demon's Daughter,0x5da43,Rogue,3,0,0x5b942
+00323,The Demon's Daughter,0x8ed82,Outlaw,3,0,0x7d8f4
+00323,The Demon's Daughter,0x3f5d6,Rogue,2,0,0x9a14b
+00323,The Demon's Daughter,0x5f62f,Rogue,2,0,0x9a14b
+00323,The Demon's Daughter,0x98c17,Ninja,3,0,0xdefea
+00323,The Demon's Daughter,0x1223f,Sentry,3,0,0x31813
+00323,The Demon's Daughter,0x88519,Rogue,5,0,0x5b942
+00323,The Demon's Daughter,0x9f88b,Rogue,1,0,0x1e21e
+00323,The Demon's Daughter,0x7d5d,Ninja,2,0,0xdefea
+00323,The Demon's Daughter,0x9ce7e,Rogue,1,1,0x9f008
+00323,The Demon's Daughter,0x285c9,Tama,1,0,
+00323,The Demon's Daughter,0xea4a4,Rogue,1,0,0x9a14b
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x0,Enemy A,1,0,
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x9e0f3,Saika Clan,7,0,0xc553a
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xcc097,Onmyo Mage,4,0,0x69437
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x3c7d,Saika Clan,6,0,0xc553a
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x47258,Onmyo Mage,1,0,0x56500
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x80f8b,One-Eyed Oni,4,1,0x138e5
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x3b853,Saika Clan,2,0,0xc553a
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x9bd4f,Onmyo Mage,1,0,0xef4d
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xa070a,One-Eyed Oni,6,0,
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xd5eb2,Onmyo Mage,2,0,0x69437
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xcaae,Oni-bi,1,0,
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xc5644,Skeleton Warrior,4,0,0xb7374
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x6f2c0,Onmyo Mage,1,0,0x69437
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x920f7,Skeleton Warrior,1,0,0x1dc4a
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x7d77d,Dweller,1,0,0x6aa1e
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x5c483,Skeleton Warrior,2,0,0xb7374
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x3ecf4,Onryoki,1,0,0xc661c
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xa52e6,Saika Clan,5,0,0xc553a
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x25d55,Nurikabe,2,0,0x5dd35
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x4d45,Saika Magoichi,2,0,0xc8e69
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x849f3,Onmyo Mage,1,0,0x56500
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x21695,Wheelmonk,2,0,0x2d396
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x64e6,Amrita Fiend,2,0,0x2bc6e
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x43594,Amrita Fiend,2,0,0x1439f
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x53951,Raven Tengu,2,1,0x159b0
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x74ab9,Biwa Boku-boku,2,0,0x2fd0e
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x540a6,Skeleton Warrior,2,0,0x768bb
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x17b97,Onmyo Mage,1,0,0x69437
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x234d1,Onmyo Mage,1,0,0x56500
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x21695,Wheelmonk,1,1,0x57b79
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x17453,Oni-bi,2,0,
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x64e6,Amrita Fiend,1,1,0xbbf07
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xd67a5,Spider,5,0,0x2cf22
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x99bce,Onmyo Mage,2,0,0xef4d
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x33c13,Onmyo Mage,1,0,0x69437
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x7a85,Biwa Boku-boku,1,0,0x677ce
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x3e020,Joro-Gumo,1,0,0x2a44f
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xedbd6,Oni-bi,2,0,
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x80f8b,One-Eyed Oni,2,0,0xb3775
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xa8548,Spider,27,0,0xb0d00
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0xc1398,Oni-bi,3,0,0x48b21
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x8a4d9,Oni-bi,3,0,0x8b624
+00319,The Watcher in Darkness / Bearer of Ill Tidings,0x80d0e,Fox Spirit,7,0,0x9d0bd
+00325,Master of the Twin Blades,0xc5644,Skeleton Warrior,1,0,0xb7374
+00325,Master of the Twin Blades,0x5c483,Skeleton Warrior,1,0,0xb7374
+00325,Master of the Twin Blades,0x540a6,Skeleton Warrior,2,0,0x768bb
+00325,Master of the Twin Blades,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00325,Master of the Twin Blades,0xc631d,Amrita Fiend,2,0,0x6e11c
+00325,Master of the Twin Blades,0x6f359,Amrita Fiend,1,0,0xcb4d9
+00325,Master of the Twin Blades,0x21695,Wheelmonk,1,0,0x2d396
+00325,Master of the Twin Blades,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00325,Master of the Twin Blades,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00325,Master of the Twin Blades,0xe64f0,Biwa Boku-boku,3,0,0xd00b2
+00325,Master of the Twin Blades,0x2b003,Nue,1,0,0x11f23
+00325,Master of the Twin Blades,0x7879a,Miyamoto Musashi,1,0,0xcdeac
+00261,A Defiled Holy Mountain / Evil in the Ether,0x43ecb,Outlaw,2,0,0x7d8f4
+00261,A Defiled Holy Mountain / Evil in the Ether,0x4e382,Outlaw,1,0,0x7d8f4
+00261,A Defiled Holy Mountain / Evil in the Ether,0x65583,Outlaw,2,0,0x7d8f4
+00261,A Defiled Holy Mountain / Evil in the Ether,0xebc64,Outlaw,1,0,0x7d8f4
+00261,A Defiled Holy Mountain / Evil in the Ether,0x93e76,Rogue,1,0,0x227d9
+00261,A Defiled Holy Mountain / Evil in the Ether,0x47946,Yoki,2,1,0x9f0ed
+00261,A Defiled Holy Mountain / Evil in the Ether,0x7d77d,Dweller,8,0,0x6aa1e
+00261,A Defiled Holy Mountain / Evil in the Ether,0xb485b,Rogue,3,0,0x1e21e
+00261,A Defiled Holy Mountain / Evil in the Ether,0xbde13,Outlaw,7,0,0x400d1
+00261,A Defiled Holy Mountain / Evil in the Ether,0x652bb,Ninja,7,0,0xdefea
+00261,A Defiled Holy Mountain / Evil in the Ether,0x47946,Yoki,7,0,0x5a8d7
+00261,A Defiled Holy Mountain / Evil in the Ether,0xbd3aa,Dweller,4,0,0xe442
+00261,A Defiled Holy Mountain / Evil in the Ether,0xa91db,Rogue,4,0,0x9a14b
+00261,A Defiled Holy Mountain / Evil in the Ether,0xea4a4,Rogue,5,0,0x9a14b
+00261,A Defiled Holy Mountain / Evil in the Ether,0xa9ba7,Rogue,2,0,0x227d9
+00261,A Defiled Holy Mountain / Evil in the Ether,0x3bb06,Kappa,6,0,0x4f0d7
+00261,A Defiled Holy Mountain / Evil in the Ether,0xb9a43,Dweller,4,0,0xac444
+00261,A Defiled Holy Mountain / Evil in the Ether,0x3f5d6,Rogue,5,0,0x9a14b
+00261,A Defiled Holy Mountain / Evil in the Ether,0x53951,Raven Tengu,5,0,0x80723
+00261,A Defiled Holy Mountain / Evil in the Ether,0x4c2c4,Onyudo,3,1,0x6257b
+00261,A Defiled Holy Mountain / Evil in the Ether,0x8ed82,Outlaw,6,0,0x7d8f4
+00261,A Defiled Holy Mountain / Evil in the Ether,0x3d1e5,Rogue,2,0,0x1e21e
+00261,A Defiled Holy Mountain / Evil in the Ether,0x21695,Wheelmonk,6,1,0x57b79
+00261,A Defiled Holy Mountain / Evil in the Ether,0x53951,Raven Tengu,5,1,0x159b0
+00261,A Defiled Holy Mountain / Evil in the Ether,0x2af22,Rogue,1,0,0x227d9
+00261,A Defiled Holy Mountain / Evil in the Ether,0xebe4e,Rogue,2,0,0x227d9
+00261,A Defiled Holy Mountain / Evil in the Ether,0x4c2c4,Onyudo,1,0,0x66b3a
+00261,A Defiled Holy Mountain / Evil in the Ether,0xc9d62,Ishida Mitsunari,1,0,0x572eb
+00261,A Defiled Holy Mountain / Evil in the Ether,0x2e2e8,Harinobo,2,0,0x8eae6
+00261,A Defiled Holy Mountain / Evil in the Ether,0xc5644,Skeleton Warrior,4,0,0xb7374
+00261,A Defiled Holy Mountain / Evil in the Ether,0x540a6,Skeleton Warrior,8,0,0x768bb
+00261,A Defiled Holy Mountain / Evil in the Ether,0x74ab9,Biwa Boku-boku,6,0,0x2fd0e
+00261,A Defiled Holy Mountain / Evil in the Ether,0xab790,Yoki,3,1,0xa6617
+00261,A Defiled Holy Mountain / Evil in the Ether,0xbab6e,Skeleton Warrior,3,0,0x1dc4a
+00261,A Defiled Holy Mountain / Evil in the Ether,0x21695,Wheelmonk,3,0,0x2d396
+00261,A Defiled Holy Mountain / Evil in the Ether,0x94968,One-Eyed Imp,2,0,0xd486b
+00261,A Defiled Holy Mountain / Evil in the Ether,0x5c483,Skeleton Warrior,1,0,0xb7374
+00261,A Defiled Holy Mountain / Evil in the Ether,0x80f8b,One-Eyed Oni,4,1,0x138e5
+00261,A Defiled Holy Mountain / Evil in the Ether,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00261,A Defiled Holy Mountain / Evil in the Ether,0x65fb9,Flying Bolt,1,1,0x15ec3
+00261,A Defiled Holy Mountain / Evil in the Ether,0x7cfe2,Skeleton Warrior,12,0,0x1dc4a
+00261,A Defiled Holy Mountain / Evil in the Ether,0x5f22b,Yoki,5,0,0xadf25
+00261,A Defiled Holy Mountain / Evil in the Ether,0xab790,Yoki,2,0,0xaa601
+00261,A Defiled Holy Mountain / Evil in the Ether,0xc1398,Oni-bi,2,0,0x48b21
+00261,A Defiled Holy Mountain / Evil in the Ether,0x88519,Rogue,6,0,0x5b942
+00261,A Defiled Holy Mountain / Evil in the Ether,0x5da43,Rogue,2,0,0x5b942
+00261,A Defiled Holy Mountain / Evil in the Ether,0x5f62f,Rogue,1,0,0x9a14b
+00261,A Defiled Holy Mountain / Evil in the Ether,0x7cbb4,Namahage,1,1,0x132d1
+00261,A Defiled Holy Mountain / Evil in the Ether,0xe72e9,Namahage,2,1,0xad5bb
+00261,A Defiled Holy Mountain / Evil in the Ether,0x7cbb4,Namahage,5,0,0x717a
+00261,A Defiled Holy Mountain / Evil in the Ether,0xe72e9,Namahage,4,0,0x9a0ff
+00261,A Defiled Holy Mountain / Evil in the Ether,0x381d9,Ninken,6,0,0x71909
+00261,A Defiled Holy Mountain / Evil in the Ether,0xbab6e,Skeleton Warrior,1,2,0x1dc4a
+00261,A Defiled Holy Mountain / Evil in the Ether,0x7cfe2,Skeleton Warrior,1,2,0x1dc4a
+00261,A Defiled Holy Mountain / Evil in the Ether,0x540a6,Skeleton Warrior,1,2,0x342c9
+00261,A Defiled Holy Mountain / Evil in the Ether,0x9ca3c,Rokurokubi,2,0,0x2e6ef
+00261,A Defiled Holy Mountain / Evil in the Ether,0x71e9d,Rokurokubi,2,0,0x2e6ef
+00261,A Defiled Holy Mountain / Evil in the Ether,0xa11a1,Rokurokubi,1,0,0x2e6ef
+00261,A Defiled Holy Mountain / Evil in the Ether,0x65fb9,Flying Bolt,1,0,0x95a5d
+00405,A True Ninja,0x0,Enemy A,1,0,
+00405,A True Ninja,0xc1fa8,Okatsu,1,0,0x7c2e4
+00406,A Greater Harmony,0x0,Enemy A,1,0,
+00406,A Greater Harmony,0x2641d,Onmyo Mage,2,0,0x69437
+00406,A Greater Harmony,0x1223f,Sentry,2,0,0x31813
+00406,A Greater Harmony,0x737a5,Onyudo,1,0,0x4c801
+00406,A Greater Harmony,0xccd06,Amrita Fiend,1,0,0x6e11c
+00406,A Greater Harmony,0x2b003,Nue,1,0,0x11f23
+00406,A Greater Harmony,0xcc50b,Tenkai,1,0,
+00406,A Greater Harmony,0x80d0e,Fox Spirit,2,0,0x9d0bd
+00334,The Mountain of Remorse,0x0,Enemy A,1,0,
+00334,The Mountain of Remorse,0x5c483,Skeleton Warrior,4,0,0xb7374
+00334,The Mountain of Remorse,0x21695,Wheelmonk,1,1,0x57b79
+00334,The Mountain of Remorse,0x540a6,Skeleton Warrior,2,0,0x768bb
+00334,The Mountain of Remorse,0x7cfe2,Skeleton Warrior,1,0,0x1dc4a
+00334,The Mountain of Remorse,0x53951,Raven Tengu,1,0,0x80723
+00334,The Mountain of Remorse,0xbd3aa,Dweller,1,0,0xe442
+00334,The Mountain of Remorse,0xc5644,Skeleton Warrior,3,0,0xb7374
+00334,The Mountain of Remorse,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00334,The Mountain of Remorse,0x94968,One-Eyed Imp,1,0,0xd486b
+00334,The Mountain of Remorse,0xc1fc3,Yoki,1,0,0x2c045
+00334,The Mountain of Remorse,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00334,The Mountain of Remorse,0x21695,Wheelmonk,1,0,0x2d396
+00334,The Mountain of Remorse,0x53951,Raven Tengu,1,1,0x159b0
+00334,The Mountain of Remorse,0x80d0e,Fox Spirit,2,0,0x9d0bd
+00334,The Mountain of Remorse,0xba390,Amrita Fiend,2,0,0xcb4d9
+00334,The Mountain of Remorse,0xc1398,Oni-bi,1,0,0x48b21
+00334,The Mountain of Remorse,0x43594,Amrita Fiend,2,0,0x1439f
+00334,The Mountain of Remorse,0xc8fe3,Oni-bi,1,0,0x17529
+00334,The Mountain of Remorse,0x3ecf4,Onryoki,1,0,0xc661c
+00334,The Mountain of Remorse,0x3d03c,Oni-bi,6,0,0xe4b41
+00334,The Mountain of Remorse,0x44f7e,Amrita Fiend,3,0,0xe4095
+00262,The Samurai from Sawayama,0x5776b,Amrita Fiend,6,0,0xadf25
+00262,The Samurai from Sawayama,0xb9a43,Dweller,10,0,0xac444
+00262,The Samurai from Sawayama,0x21695,Wheelmonk,5,0,0x2d396
+00262,The Samurai from Sawayama,0xd67a5,Spider,7,0,0x2cf22
+00262,The Samurai from Sawayama,0x2e2e8,Harinobo,12,0,0x8eae6
+00262,The Samurai from Sawayama,0x1e939,Amrita Fiend,3,0,0xadf25
+00262,The Samurai from Sawayama,0xc631d,Amrita Fiend,3,0,0x6e11c
+00262,The Samurai from Sawayama,0x43594,Amrita Fiend,2,0,0x1439f
+00262,The Samurai from Sawayama,0x7d77d,Dweller,3,0,0x6aa1e
+00262,The Samurai from Sawayama,0xc1fc3,Yoki,1,1,0xda8e7
+00262,The Samurai from Sawayama,0x920f7,Skeleton Warrior,5,0,0x1dc4a
+00262,The Samurai from Sawayama,0xba390,Amrita Fiend,1,0,0xcb4d9
+00262,The Samurai from Sawayama,0xccd06,Amrita Fiend,2,0,0x6e11c
+00262,The Samurai from Sawayama,0x9f95d,Spider,2,1,0x53984
+00262,The Samurai from Sawayama,0x81e23,Amrita Fiend,3,0,0x1439f
+00262,The Samurai from Sawayama,0xab790,Yoki,2,1,0xa6617
+00262,The Samurai from Sawayama,0xbd3aa,Dweller,1,0,0xe442
+00262,The Samurai from Sawayama,0x6f359,Amrita Fiend,1,0,0xcb4d9
+00262,The Samurai from Sawayama,0xc5644,Skeleton Warrior,2,0,0xb7374
+00262,The Samurai from Sawayama,0x5c483,Skeleton Warrior,2,0,0xb7374
+00262,The Samurai from Sawayama,0x7cfe2,Skeleton Warrior,6,0,0x1dc4a
+00262,The Samurai from Sawayama,0x21695,Wheelmonk,1,1,0x57b79
+00262,The Samurai from Sawayama,0x80f8b,One-Eyed Oni,2,1,0x138e5
+00262,The Samurai from Sawayama,0x25d55,Nurikabe,1,0,0x5dd35
+00262,The Samurai from Sawayama,0x3bb06,Kappa,3,0,0x4f0d7
+00262,The Samurai from Sawayama,0xc23a2,Obsidian Samurai,1,0,0x7746f
+00262,The Samurai from Sawayama,0xc1398,Oni-bi,11,0,0x48b21
+00262,The Samurai from Sawayama,0xc8fe3,Oni-bi,10,0,0x17529
+00262,The Samurai from Sawayama,0x3d03c,Oni-bi,10,0,0xe4b41
+00262,The Samurai from Sawayama,0xb84a1,Oni-bi,10,0,0xb7961
+00262,The Samurai from Sawayama,0x8a4d9,Oni-bi,10,0,0x8b624
+00262,The Samurai from Sawayama,0xa8548,Spider,50,0,0xb0d00
+00262,The Samurai from Sawayama,0xc1fc3,Yoki,1,0,0x2c045
+00262,The Samurai from Sawayama,0x5776b,Amrita Fiend,1,1,0xb45a
+00336,The Inheritance,0x540a6,Skeleton Warrior,3,0,0x768bb
+00336,The Inheritance,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00336,The Inheritance,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00336,The Inheritance,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00336,The Inheritance,0x21695,Wheelmonk,2,0,0x2d396
+00336,The Inheritance,0x5c483,Skeleton Warrior,1,0,0xb7374
+00336,The Inheritance,0xc5644,Skeleton Warrior,1,0,0xb7374
+00336,The Inheritance,0x53951,Raven Tengu,1,0,0x80723
+00336,The Inheritance,0xab3f3,Revenant,1,0,0x8ab11
+00337,The Ghosts of Sawayama,0x2641d,Onmyo Mage,4,0,0x69437
+00337,The Ghosts of Sawayama,0x3be4,Warrior,1,0,0xc39a6
+00337,The Ghosts of Sawayama,0x18c14,Warrior,1,0,0x227d9
+00337,The Ghosts of Sawayama,0x21695,Wheelmonk,2,0,0x2d396
+00337,The Ghosts of Sawayama,0xc3a3a,Onmyo Mage,2,0,0xef4d
+00337,The Ghosts of Sawayama,0x1223f,Sentry,7,0,0x31813
+00337,The Ghosts of Sawayama,0xd76dd,Onmyo Mage,1,0,0x56500
+00337,The Ghosts of Sawayama,0x64e6,Amrita Fiend,1,0,0x2bc6e
+00337,The Ghosts of Sawayama,0x652bb,Ninja,1,0,0xdefea
+00337,The Ghosts of Sawayama,0x98c17,Ninja,1,0,0xdefea
+00337,The Ghosts of Sawayama,0x9d29,Amrita Fiend,1,0,0x2bc6e
+00337,The Ghosts of Sawayama,0xa070a,One-Eyed Oni,3,0,
+00337,The Ghosts of Sawayama,0x21695,Wheelmonk,1,1,0x57b79
+00337,The Ghosts of Sawayama,0x9d29,Amrita Fiend,1,1,0xbbf07
+00337,The Ghosts of Sawayama,0xeb89c,Otani Yoshitsugu,1,0,0x6c04d
+00337,The Ghosts of Sawayama,0x80d0e,Fox Spirit,3,0,0x9d0bd
+00263,The Demon King Revealed,0x5c483,Skeleton Warrior,4,0,0xb7374
+00263,The Demon King Revealed,0x80d0e,Fox Spirit,5,0,0x9d0bd
+00263,The Demon King Revealed,0xbab6e,Skeleton Warrior,6,0,0x1dc4a
+00263,The Demon King Revealed,0xc1fc3,Yoki,4,1,0xda8e7
+00263,The Demon King Revealed,0x540a6,Skeleton Warrior,12,0,0x768bb
+00263,The Demon King Revealed,0xba390,Amrita Fiend,4,0,0xcb4d9
+00263,The Demon King Revealed,0xab790,Yoki,3,0,0xaa601
+00263,The Demon King Revealed,0xd9aec,Onyudo,5,0,0x8314b
+00263,The Demon King Revealed,0xc1398,Oni-bi,4,0,0x48b21
+00263,The Demon King Revealed,0x80f8b,One-Eyed Oni,2,1,0x138e5
+00263,The Demon King Revealed,0x920f7,Skeleton Warrior,3,0,0x1dc4a
+00263,The Demon King Revealed,0x6f359,Amrita Fiend,1,0,0xcb4d9
+00263,The Demon King Revealed,0xc1fc3,Yoki,2,0,0x2c045
+00263,The Demon King Revealed,0x53951,Raven Tengu,5,0,0x80723
+00263,The Demon King Revealed,0x80f8b,One-Eyed Oni,4,0,0xb3775
+00263,The Demon King Revealed,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00263,The Demon King Revealed,0x25d55,Nurikabe,1,0,0x5dd35
+00263,The Demon King Revealed,0x3ecf4,Onryoki,1,1,0xe9c38
+00263,The Demon King Revealed,0x58e5e,Hino-enma,1,1,0x880f6
+00263,The Demon King Revealed,0x2b003,Nue,1,0,0x11f23
+00263,The Demon King Revealed,0x3e020,Joro-Gumo,1,1,0x94005
+00263,The Demon King Revealed,0xf36b5,Oda Nobunaga,1,0,0x94dd1
+00263,The Demon King Revealed,0x8025c,Edward Kelley,2,0,0x9b842
+00263,The Demon King Revealed,0x9d1cc,Yamata-no-Orochi,3,0,0xb5714
+00263,The Demon King Revealed,0xa09c8,Yamata-no-Orochi,1,0,0xb5714
+00263,The Demon King Revealed,0x1dc1c,Yamata-no-Orochi,1,0,0xb5714
+00263,The Demon King Revealed,0xd16c1,Yamata-no-Orochi,1,0,0xb5714
+00263,The Demon King Revealed,0xd294c,Yamata-no-Orochi,1,0,0xb5714
+00263,The Demon King Revealed,0x8f795,Yamata-no-Orochi,1,0,0xb5714
+00263,The Demon King Revealed,0x1e8dd,Hattori Hanzo,1,0,0x27b30
+00263,The Demon King Revealed,0x31530,Okatsu,1,0,0x7c2e4
+00263,The Demon King Revealed,0x92d5d,Enemy A,1,0,
+00263,The Demon King Revealed,0x76bed,Enemy A,1,0,0xb5714
+00263,The Demon King Revealed,0x53951,Raven Tengu,1,1,0x159b0
+00263,The Demon King Revealed,0x9ca3c,Rokurokubi,5,0,0x2e6ef
+00263,The Demon King Revealed,0x71e9d,Rokurokubi,4,0,0x2e6ef
+00263,The Demon King Revealed,0xca1f0,Rokurokubi,3,0,0x2e6ef
+00263,The Demon King Revealed,0xe72e9,Namahage,1,1,0xad5bb
+00263,The Demon King Revealed,0x7cbb4,Namahage,1,1,0x132d1
+00263,The Demon King Revealed,0xe72e9,Namahage,1,0,0x9a0ff
+00338,The Two Kings: Nioh,0x92894,Honda Tadakatsu,1,0,0x39a66
+00338,The Two Kings: Nioh,0x519e6,Tachibana Muneshige,1,0,0xc447a
+00340,A Meeting on the Other Shore,0x0,Enemy A,1,0,
+00340,A Meeting on the Other Shore,0xf36b5,Oda Nobunaga,1,0,0x94dd1
+00340,A Meeting on the Other Shore,0x28eec,Princess Noh,1,0,0xdb826
+00346,The Two Masters,0x500ca,Yagyu Sekishusai,1,0,0x60169
+00346,The Two Masters,0x4ffc4,Hozoin Inei,1,1,0x55307
+00347,Marobashi,0x0,Enemy A,1,0,
+00347,Marobashi,0xa744,Marume Nagayoshi,1,0,0x8dac0
+00347,Marobashi,0x949c8,Ashikaga Yoshiteru,1,0,0x8548e
+00347,Marobashi,0x4ffc4,Hozoin Inei,1,0,0xb707b
+00347,Marobashi,0x479f7,Sakata Kintoki,1,0,0xcdeac
+00347,Marobashi,0x62393,Shisenin Kosen,1,0,0x5de89
+00347,Marobashi,0x500ca,Yagyu Sekishusai,1,1,0x8edfc
+00347,Marobashi,0x1c3d5,Marume Nagayoshi,1,0,0x8dac0
+00347,Marobashi,0x58aeb,Hattori Hanzo,1,0,0x27b30
+00348,Two in the Shadows,0x732f,Hattori Hanzo,1,0,0x27b30
+00348,Two in the Shadows,0xab18,Okatsu,1,1,0xd3442
+00349,Iga-Style,0x709f4,Revenant,3,0,0x6afa
+00349,Iga-Style,0x7d5d,Ninja,1,0,0xdefea
+00349,Iga-Style,0x98c17,Ninja,2,0,0xdefea
+00349,Iga-Style,0x36a54,Ninja,5,0,0xdefea
+00349,Iga-Style,0x302d6,Ninja,5,0,0xdefea
+00349,Iga-Style,0xab18,Okatsu,1,1,0xd3442
+00349,Iga-Style,0x8d87e,Giant Toad,1,1,0x2f389
+00349,Iga-Style,0x732f,Hattori Hanzo,1,0,0x27b30
+00349,Iga-Style,0x652bb,Ninja,3,0,0xdefea
+00349,Iga-Style,0xab790,Yoki,1,0,0xaa601
+00349,Iga-Style,0xd67a5,Spider,2,0,0x2cf22
+00350,Tea-Time Entertainment,0x84cf8,Nue,1,1,0x1c9e9
+00350,Tea-Time Entertainment,0x53951,Raven Tengu,2,0,0x80723
+00350,Tea-Time Entertainment,0x8e374,Magatsu Warrior,2,0,0xb863c
+00350,Tea-Time Entertainment,0xc8fe3,Oni-bi,2,0,0x17529
+00351,Night Falls Again,0x2641d,Onmyo Mage,4,0,0x69437
+00351,Night Falls Again,0xd76dd,Onmyo Mage,1,0,0x56500
+00351,Night Falls Again,0x540a6,Skeleton Warrior,2,0,0x768bb
+00351,Night Falls Again,0x94968,One-Eyed Imp,2,0,0xd486b
+00351,Night Falls Again,0x21695,Wheelmonk,2,0,0x2d396
+00351,Night Falls Again,0xc1398,Oni-bi,2,0,0x48b21
+00351,Night Falls Again,0x83e94,Karakasa Umbrella,2,0,0x96d83
+00351,Night Falls Again,0x5c483,Skeleton Warrior,1,0,0xb7374
+00351,Night Falls Again,0xc8fe3,Oni-bi,1,0,0x17529
+00351,Night Falls Again,0xb84a1,Oni-bi,1,0,0xb7961
+00351,Night Falls Again,0x53951,Raven Tengu,1,0,0x80723
+00351,Night Falls Again,0x7cfe2,Skeleton Warrior,2,0,0x1dc4a
+00351,Night Falls Again,0xc1fc3,Yoki,1,0,0x2c045
+00351,Night Falls Again,0xc5644,Skeleton Warrior,1,0,0xb7374
+00351,Night Falls Again,0x57d86,Revenant,1,0,0x467b5
+00351,Night Falls Again,0x709f4,Revenant,1,1,0xb1798
+00351,Night Falls Again,0x709f4,Revenant,1,2,0xa7cad
+00351,Night Falls Again,0xc3a3a,Onmyo Mage,2,0,0xef4d
+00351,Night Falls Again,0x920f7,Skeleton Warrior,1,0,0x1dc4a
+00351,Night Falls Again,0x5378c,Onryoki,1,0,0xc661c
+00351,Night Falls Again,0x80d0e,Fox Spirit,2,0,0x9d0bd
+00351,Night Falls Again,0x8e374,Magatsu Warrior,1,0,0xb863c
+00352,Hyakki Yagyo,0x0,Enemy A,1,0,
+00352,Hyakki Yagyo,0xef886,Ogress,1,1,0x1e6b2
+00352,Hyakki Yagyo,0xc0ea9,Joro-Gumo,1,1,0x94005
+00352,Hyakki Yagyo,0x51be1,Hino-enma,1,1,0x880f6
+00352,Hyakki Yagyo,0x817bb,Hundred Eyes,1,1,0x3aa3
+00352,Hyakki Yagyo,0x65fb9,Flying Bolt,2,0,0x95a5d
+00352,Hyakki Yagyo,0xd67a5,Spider,1,0,0x2cf22
+00352,Hyakki Yagyo,0x9f95d,Spider,1,0,0x90760
+00352,Hyakki Yagyo,0x83e94,Karakasa Umbrella,4,0,0x96d83
+00352,Hyakki Yagyo,0x35511,Derrick the Executioner,1,1,0x9792e
+00352,Hyakki Yagyo,0xc74b2,Amrita Fiend,2,0,0xadf25
+00353,Restless Spirits,0x0,Enemy A,1,0,
+00353,Restless Spirits,0xdbee7,Otani Yoshitsugu,1,1,0x345b9
+00353,Restless Spirits,0xacaf3,Ishida Mitsunari,1,1,0x5a145
+00353,Restless Spirits,0xac39a,Shima Sakon,1,1,0x63f3d
+00353,Restless Spirits,0x7cfe2,Skeleton Warrior,1,1,0x5e0b0
+00354,Secrets of the Dead,0x152f6,Revenant,1,0,0x86d87
+00354,Secrets of the Dead,0xd67a5,Spider,2,0,0x2cf22
+00354,Secrets of the Dead,0x9f95d,Spider,4,0,0x90760
+00354,Secrets of the Dead,0x83e94,Karakasa Umbrella,5,0,0x96d83
+00354,Secrets of the Dead,0x65fb9,Flying Bolt,1,0,0x95a5d
+00354,Secrets of the Dead,0x5c483,Skeleton Warrior,3,0,0xb7374
+00354,Secrets of the Dead,0xc5644,Skeleton Warrior,4,0,0xb7374
+00354,Secrets of the Dead,0x53951,Raven Tengu,3,0,0x80723
+00354,Secrets of the Dead,0xc1398,Oni-bi,6,0,0x48b21
+00354,Secrets of the Dead,0x8a4d9,Oni-bi,3,0,0x8b624
+00354,Secrets of the Dead,0x21695,Wheelmonk,3,0,0x2d396
+00354,Secrets of the Dead,0xd9aec,Onyudo,2,0,0x8314b
+00354,Secrets of the Dead,0x540a6,Skeleton Warrior,1,0,0x768bb
+00354,Secrets of the Dead,0x3c8a,Yoki,1,0,0x2c045
+00354,Secrets of the Dead,0xb3ac,Yoki,1,0,0xaf833
+00354,Secrets of the Dead,0x2e2e8,Harinobo,1,0,0x8eae6
+00354,Secrets of the Dead,0x8e374,Magatsu Warrior,1,0,0xb863c
+00355,The Return of the Gourd,0x540a6,Skeleton Warrior,2,0,0x768bb
+00355,The Return of the Gourd,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00355,The Return of the Gourd,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00355,The Return of the Gourd,0x709f4,Revenant,3,0,0x6afa
+00355,The Return of the Gourd,0xf3a30,Revenant,1,0,0xd85e2
+00355,The Return of the Gourd,0x9b0b4,Revenant,1,0,0x2e9d0
+00355,The Return of the Gourd,0xab3f3,Revenant,1,0,0x8ab11
+00355,The Return of the Gourd,0xe7ce2,Oda Nobunaga,1,1,0xf08b1
+00355,The Return of the Gourd,0x2135d,Obsidian Samurai,1,1,0x985c0
+00355,The Return of the Gourd,0x1ccbe,Princess Noh,1,1,0x92f8d
+00355,The Return of the Gourd,0x5c483,Skeleton Warrior,4,0,0xb7374
+00355,The Return of the Gourd,0xc5644,Skeleton Warrior,2,0,0xb7374
+00355,The Return of the Gourd,0x8e374,Magatsu Warrior,2,0,0xb863c
+00355,The Return of the Gourd,0x920f7,Skeleton Warrior,2,0,0x1dc4a
+00264,The Queen's Eyes,0xafc4b,Guard,3,1,0xc6d06
+00264,The Queen's Eyes,0xe36d2,Guard,4,1,0x1d957
+00264,The Queen's Eyes,0x79217,Armored Soldier,10,1,0xc866b
+00264,The Queen's Eyes,0xe07c3,Guard,2,1,0x1ba89
+00264,The Queen's Eyes,0xf1a2a,Armored Soldier,8,1,0x3a6fd
+00264,The Queen's Eyes,0xcb19,Guard,3,1,0xc6d06
+00264,The Queen's Eyes,0x35a47,Guard,4,1,0x1ba89
+00264,The Queen's Eyes,0x5d14f,Guard,2,1,0x1d957
+00264,The Queen's Eyes,0x7e81a,Guard,4,1,0x1d957
+00264,The Queen's Eyes,0x3160c,Guard,1,1,0x1d957
+00264,The Queen's Eyes,0x38685,Amrita Fiend,1,2,0x1e380
+00264,The Queen's Eyes,0xc74b2,Amrita Fiend,1,2,0x1e380
+00264,The Queen's Eyes,0x35511,Derrick the Executioner,1,0,0x25cb
+00264,The Queen's Eyes,0x6e50e,Clone Kelley,4,0,0x8b3d3
+00264,The Queen's Eyes,0xca387,Hundred Eyes,1,0,0x1b7c2
+00264,The Queen's Eyes,0xc7af5,John Dee,1,0,
+00264,The Queen's Eyes,0x76bf2,Enemy A,1,0,
+00264,The Queen's Eyes,0x64e6,Amrita Fiend,1,1,0xbbf07
+00264,The Queen's Eyes,0xc631d,Amrita Fiend,2,1,0xa182a
+00265,Yokai Country / The Murky Demon Realm,0x653f0,Warrior,1,0,0x966db
+00265,Yokai Country / The Murky Demon Realm,0x21a61,Warrior,1,0,0x227d9
+00265,Yokai Country / The Murky Demon Realm,0x42094,Rogue,2,0,0x227d9
+00265,Yokai Country / The Murky Demon Realm,0x7b2ef,Warrior,5,0,0x227d9
+00265,Yokai Country / The Murky Demon Realm,0xa11a1,Rokurokubi,1,1,0x8b58
+00265,Yokai Country / The Murky Demon Realm,0xe95a9,Warrior,3,0,0xc39a6
+00265,Yokai Country / The Murky Demon Realm,0xe0194,Warrior,2,0,0x966db
+00265,Yokai Country / The Murky Demon Realm,0xbe98a,Red Kappa,10,0,0x9ff6
+00265,Yokai Country / The Murky Demon Realm,0x650e2,Red Kappa,6,0,0x5061e
+00265,Yokai Country / The Murky Demon Realm,0x83e94,Karakasa Umbrella,7,0,0x96d83
+00265,Yokai Country / The Murky Demon Realm,0xa0ce1,Lesser Umi-bozu,3,0,0xd1991
+00265,Yokai Country / The Murky Demon Realm,0x426b8,Onyudo,3,1,0xea9fd
+00265,Yokai Country / The Murky Demon Realm,0x650e2,Red Kappa,2,1,0xdabe3
+00265,Yokai Country / The Murky Demon Realm,0xbe98a,Red Kappa,6,1,0x7c095
+00265,Yokai Country / The Murky Demon Realm,0x71e9d,Rokurokubi,12,0,0x2e6ef
+00265,Yokai Country / The Murky Demon Realm,0x9ca3c,Rokurokubi,12,0,0x2e6ef
+00265,Yokai Country / The Murky Demon Realm,0xa40ad,Rokurokubi,1,0,0x2e6ef
+00265,Yokai Country / The Murky Demon Realm,0xbb17f,Warrior,3,0,0xdef52
+00265,Yokai Country / The Murky Demon Realm,0x426b8,Onyudo,1,0,0x534ab
+00265,Yokai Country / The Murky Demon Realm,0xa11a1,Rokurokubi,7,0,0x2e6ef
+00265,Yokai Country / The Murky Demon Realm,0x7cbb4,Namahage,5,1,0x132d1
+00265,Yokai Country / The Murky Demon Realm,0xdc9b6,Rogue,4,0,0xc39a6
+00265,Yokai Country / The Murky Demon Realm,0xca1f0,Rokurokubi,2,0,0x2e6ef
+00265,Yokai Country / The Murky Demon Realm,0xe72e9,Namahage,12,0,0x9a0ff
+00265,Yokai Country / The Murky Demon Realm,0x7cbb4,Namahage,15,0,0x717a
+00265,Yokai Country / The Murky Demon Realm,0x3bb06,Kappa,3,0,0x4f0d7
+00265,Yokai Country / The Murky Demon Realm,0x25d55,Nurikabe,1,0,0x5dd35
+00265,Yokai Country / The Murky Demon Realm,0xa568d,Date Shigezane,1,0,0x1583e
+00265,Yokai Country / The Murky Demon Realm,0xa568d,Date Shigezane,1,1,0x53507
+00265,Yokai Country / The Murky Demon Realm,0x21695,Wheelmonk,3,0,0x2d396
+00265,Yokai Country / The Murky Demon Realm,0x923d4,Yoki,10,0,0xaf833
+00265,Yokai Country / The Murky Demon Realm,0x3bf11,Snowclops,3,1,0x138e5
+00265,Yokai Country / The Murky Demon Realm,0x3bf11,Snowclops,3,0,0xb3775
+00265,Yokai Country / The Murky Demon Realm,0x998b6,Mudman,5,0,0xdcb80
+00265,Yokai Country / The Murky Demon Realm,0xe72e9,Namahage,2,1,0xad5bb
+00265,Yokai Country / The Murky Demon Realm,0x91b77,Snowclops,1,0,0xb3775
+00265,Yokai Country / The Murky Demon Realm,0x4847d,Biwa Boku-boku,4,0,0x5e082
+00265,Yokai Country / The Murky Demon Realm,0x21695,Wheelmonk,4,1,0x57b79
+00265,Yokai Country / The Murky Demon Realm,0xccfac,Warrior,2,0,0x227d9
+00265,Yokai Country / The Murky Demon Realm,0x300cf,Rokurokubi,1,0,0x2e6ef
+00265,Yokai Country / The Murky Demon Realm,0xc8fe3,Oni-bi,1,0,0x17529
+00265,Yokai Country / The Murky Demon Realm,0x53951,Raven Tengu,1,1,0x159b0
+00265,Yokai Country / The Murky Demon Realm,0xb967c,Rokurokubi,1,0,0x2e6ef
+00265,Yokai Country / The Murky Demon Realm,0x85d09,Warrior,1,0,0xdef52
+00265,Yokai Country / The Murky Demon Realm,0x80d0e,Fox Spirit,6,0,0x9d0bd
+00265,Yokai Country / The Murky Demon Realm,0x91bb8,Fox Spirit,2,0,0x52db3
+00265,Yokai Country / The Murky Demon Realm,0x381d9,Ninken,6,0,0x71909
+00265,Yokai Country / The Murky Demon Realm,0x2e2e8,Harinobo,3,0,0x8eae6
+00266,The One-Eyed Dragon's Castle,0x80008,Warrior,7,0,0x4e86f
+00266,The One-Eyed Dragon's Castle,0xdc2d5,Rokurokubi,3,0,0x2e6ef
+00266,The One-Eyed Dragon's Castle,0x31f43,Warrior,4,0,0x227d9
+00266,The One-Eyed Dragon's Castle,0x7cbb4,Namahage,1,1,0x132d1
+00266,The One-Eyed Dragon's Castle,0x653f0,Warrior,8,0,0x966db
+00266,The One-Eyed Dragon's Castle,0xa3f22,Warrior,1,0,0x4e86f
+00266,The One-Eyed Dragon's Castle,0xe72e9,Namahage,1,1,0xad5bb
+00266,The One-Eyed Dragon's Castle,0x99fc7,Warrior,1,0,0x227d9
+00266,The One-Eyed Dragon's Castle,0x7b2ef,Warrior,3,0,0x227d9
+00266,The One-Eyed Dragon's Castle,0x7cbb4,Namahage,4,0,0x717a
+00266,The One-Eyed Dragon's Castle,0xe72e9,Namahage,3,0,0x9a0ff
+00266,The One-Eyed Dragon's Castle,0xa11a1,Rokurokubi,7,0,0x2e6ef
+00266,The One-Eyed Dragon's Castle,0x4401d,Rogue,3,0,0x227d9
+00266,The One-Eyed Dragon's Castle,0xe95a9,Warrior,2,0,0xc39a6
+00266,The One-Eyed Dragon's Castle,0x71e9d,Rokurokubi,2,0,0x2e6ef
+00266,The One-Eyed Dragon's Castle,0x1c861,Warrior,3,0,0xc39a6
+00266,The One-Eyed Dragon's Castle,0x53951,Raven Tengu,1,1,0x159b0
+00266,The One-Eyed Dragon's Castle,0x3bf11,Snowclops,2,0,0xb3775
+00266,The One-Eyed Dragon's Castle,0x71e9d,Rokurokubi,1,1,0x8b58
+00266,The One-Eyed Dragon's Castle,0x86bf2,Ninja,8,0,0xdefea
+00266,The One-Eyed Dragon's Castle,0xccfac,Warrior,2,0,0x227d9
+00266,The One-Eyed Dragon's Castle,0x98c17,Ninja,6,0,0xdefea
+00266,The One-Eyed Dragon's Castle,0xb3ac,Yoki,4,1,0xdf72c
+00266,The One-Eyed Dragon's Castle,0x7d5d,Ninja,1,0,0xdefea
+00266,The One-Eyed Dragon's Castle,0x36a54,Ninja,7,0,0xdefea
+00266,The One-Eyed Dragon's Castle,0x25d55,Nurikabe,1,0,0x5dd35
+00266,The One-Eyed Dragon's Castle,0xc6117,Katakura Shigenaga,1,0,0x3f890
+00266,The One-Eyed Dragon's Castle,0x16edb,Date Masamune,1,0,0x15e19
+00266,The One-Eyed Dragon's Castle,0xd18bf,Nekomata,1,0,
+00266,The One-Eyed Dragon's Castle,0xbb17f,Warrior,1,0,0xdef52
+00266,The One-Eyed Dragon's Castle,0xa11a1,Rokurokubi,1,1,0x8b58
+00266,The One-Eyed Dragon's Castle,0x8bffd,Warrior,1,0,0x227d9
+00266,The One-Eyed Dragon's Castle,0x3bf11,Snowclops,1,1,0x138e5
+00266,The One-Eyed Dragon's Castle,0xe95a9,Warrior,1,1,0xc39a6
+00266,The One-Eyed Dragon's Castle,0x3bb06,Kappa,3,0,0x4f0d7
+00266,The One-Eyed Dragon's Castle,0x65fb9,Flying Bolt,3,1,0x15ec3
+00266,The One-Eyed Dragon's Castle,0x381d9,Ninken,4,1,0x9213f
+00266,The One-Eyed Dragon's Castle,0x381d9,Ninken,1,0,0x71909
+00266,The One-Eyed Dragon's Castle,0xc8fe3,Oni-bi,2,1,0x17529
+00267,Spirit Stone Huntress,0xbba64,Maria,1,0,0xc662e
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x1d0a5,Sarutobi Sasuke,1,0,0xf40f9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x76bf2,Enemy A,3,0,
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x381d9,Ninken,21,0,0x71909
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xaf1a1,Rogue,1,0,0x5b942
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x5da43,Rogue,1,0,0x5b942
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x7d77d,Dweller,7,0,0x6aa1e
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xc8685,Warrior,1,0,0x227d9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x5c483,Skeleton Warrior,7,0,0xb7374
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x90c51,Warrior,5,0,0xc39a6
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x8fb90,Warrior,2,0,0x227d9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x8f35c,Warrior,2,0,0x227d9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xc5644,Skeleton Warrior,5,0,0xb7374
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xc1398,Oni-bi,12,0,0x48b21
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x3bebc,Warrior,2,0,0x227d9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xa624,Warrior,3,0,0xdef52
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x33e99,Rogue,2,0,0x227d9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xb9a43,Dweller,22,0,0xac444
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xbd3aa,Dweller,7,0,0xe442
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x35d5e,Namahage,1,1,0x132d1
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x540a6,Skeleton Warrior,10,0,0x768bb
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x70df5,Warrior,1,0,0xc39a6
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x95463,Namahage,3,1,0xad5bb
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xbab6e,Skeleton Warrior,8,0,0x1dc4a
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x6f41,Warrior,3,0,0x966db
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xb85c8,Ninja,1,0,0xdefea
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x9366a,Ninja,2,0,0xdefea
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x35d5e,Namahage,3,0,0x717a
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x9a79f,Ninja,1,0,0xdefea
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x9d60d,Ninja,1,0,0xdefea
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x95463,Namahage,3,0,0x9a0ff
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x7cfe2,Skeleton Warrior,6,0,0x1dc4a
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x99fc7,Warrior,11,0,0x227d9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x36a82,Katakura Shigenaga,1,0,0x3f890
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x25d55,Nurikabe,1,0,0x5dd35
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x3bb06,Kappa,3,0,0x4f0d7
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xd18bf,Nekomata,1,0,
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xe2db6,Rokurokubi,4,0,0x2e6ef
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x28109,Rokurokubi,2,0,0x2e6ef
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xe2db6,Rokurokubi,2,1,0x8b58
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x923d4,Yoki,5,0,0xaf833
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xd9aec,Onyudo,2,0,0x8314b
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x21695,Wheelmonk,5,0,0x2d396
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xd9aec,Onyudo,3,1,0x1c4c9
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xa582,Rokurokubi,5,0,0x2e6ef
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xad3c3,Rokurokubi,3,0,0x2e6ef
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x83e94,Karakasa Umbrella,4,0,0x96d83
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0xa582,Rokurokubi,1,1,0x8b58
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x3bf11,Snowclops,1,0,0xb3775
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x45b12,One-Eyed Imp,1,0,0xd486b
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x923d4,Yoki,1,1,0xdf72c
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x53951,Raven Tengu,2,0,0x80723
+00268,The Siege of Osaka (Winter) / The Crimson Fortress,0x53951,Raven Tengu,3,1,0x159b0
+00269,Scion of Virtue,0x42293,Ninja,1,0,0xdefea
+00269,Scion of Virtue,0xb85c8,Ninja,4,0,0xdefea
+00269,Scion of Virtue,0x2e2e8,Harinobo,4,0,0x8eae6
+00269,Scion of Virtue,0x381d9,Ninken,10,0,0x71909
+00269,Scion of Virtue,0x35d5e,Namahage,1,1,0x132d1
+00269,Scion of Virtue,0x2a56e,Rokurokubi,2,0,0x2e6ef
+00269,Scion of Virtue,0x9a79f,Ninja,4,0,0xdefea
+00269,Scion of Virtue,0x6fd88,Rokurokubi,1,0,0x2e6ef
+00269,Scion of Virtue,0x95463,Namahage,3,1,0xad5bb
+00269,Scion of Virtue,0x7ab6a,Warrior,3,0,0x227d9
+00269,Scion of Virtue,0x9d60d,Ninja,5,0,0xdefea
+00269,Scion of Virtue,0x6f41,Warrior,6,0,0x966db
+00269,Scion of Virtue,0xa15f1,Warrior,3,0,0xdef52
+00269,Scion of Virtue,0x76b74,Warrior,3,0,0x227d9
+00269,Scion of Virtue,0x8f35c,Warrior,2,0,0x227d9
+00269,Scion of Virtue,0xb9a43,Dweller,2,0,0xac444
+00269,Scion of Virtue,0xb50d5,Warrior,2,0,0x227d9
+00269,Scion of Virtue,0x439f7,Warrior,4,0,0x966db
+00269,Scion of Virtue,0x2a56e,Rokurokubi,1,1,0x8b58
+00269,Scion of Virtue,0xc8685,Warrior,1,0,0x227d9
+00269,Scion of Virtue,0x256c7,Warrior,1,2,0xdd70a
+00269,Scion of Virtue,0x67a87,Warrior,1,4,0x90d28
+00269,Scion of Virtue,0x318a5,Warrior,1,1,0x7fbd0
+00269,Scion of Virtue,0x81168,Warrior,1,3,0x65ab7
+00269,Scion of Virtue,0x3e917,Warrior,1,0,0xc0283
+00269,Scion of Virtue,0xdac7b,Ninja,1,0,0xc0283
+00269,Scion of Virtue,0xaa1a5,Ninja,1,5,0x2296b
+00269,Scion of Virtue,0x8ba17,Ninja,1,0,0xc0283
+00269,Scion of Virtue,0xc3fc4,Ninja,1,0,0xc0283
+00269,Scion of Virtue,0x9c28d,Sanada Yukimura,1,0,0x3675b
+00269,Scion of Virtue,0x25d55,Nurikabe,1,1,0x5dd35
+00269,Scion of Virtue,0x6fd88,Rokurokubi,1,1,0x8b58
+00269,Scion of Virtue,0x3bb06,Kappa,3,0,0x4f0d7
+00269,Scion of Virtue,0x923d4,Yoki,4,0,0xaf833
+00269,Scion of Virtue,0x35d5e,Namahage,2,0,0x717a
+00269,Scion of Virtue,0x95463,Namahage,1,0,0x9a0ff
+00271,The Sanada's Resolve / Unyielding Hellfire,0x0,Enemy A,1,0,
+00271,The Sanada's Resolve / Unyielding Hellfire,0x439f7,Warrior,12,0,0x966db
+00271,The Sanada's Resolve / Unyielding Hellfire,0x76bf2,Enemy A,9,0,
+00271,The Sanada's Resolve / Unyielding Hellfire,0xb9a43,Dweller,9,0,0xac444
+00271,The Sanada's Resolve / Unyielding Hellfire,0x8f35c,Warrior,6,0,0x227d9
+00271,The Sanada's Resolve / Unyielding Hellfire,0x381d9,Ninken,6,0,0x71909
+00271,The Sanada's Resolve / Unyielding Hellfire,0x7f6b4,Ninja,3,0,0xdefea
+00271,The Sanada's Resolve / Unyielding Hellfire,0xc8685,Warrior,6,0,0x227d9
+00271,The Sanada's Resolve / Unyielding Hellfire,0xbc0bb,Warrior,3,0,0x4e86f
+00271,The Sanada's Resolve / Unyielding Hellfire,0x8fb90,Warrior,7,0,0x227d9
+00271,The Sanada's Resolve / Unyielding Hellfire,0x2a56e,Rokurokubi,1,1,0x8b58
+00271,The Sanada's Resolve / Unyielding Hellfire,0xbd3aa,Dweller,2,0,0xe442
+00271,The Sanada's Resolve / Unyielding Hellfire,0x9a79f,Ninja,3,0,0xdefea
+00271,The Sanada's Resolve / Unyielding Hellfire,0x7d77d,Dweller,3,0,0x6aa1e
+00271,The Sanada's Resolve / Unyielding Hellfire,0x35d5e,Namahage,2,0,0x717a
+00271,The Sanada's Resolve / Unyielding Hellfire,0xb50d5,Warrior,7,0,0x227d9
+00271,The Sanada's Resolve / Unyielding Hellfire,0xab790,Yoki,2,1,0xa6617
+00271,The Sanada's Resolve / Unyielding Hellfire,0xb85c8,Ninja,3,0,0xdefea
+00271,The Sanada's Resolve / Unyielding Hellfire,0x35d5e,Namahage,2,1,0x132d1
+00271,The Sanada's Resolve / Unyielding Hellfire,0x33e99,Rogue,1,0,0x227d9
+00271,The Sanada's Resolve / Unyielding Hellfire,0x2a56e,Rokurokubi,13,0,0x2e6ef
+00271,The Sanada's Resolve / Unyielding Hellfire,0x25d55,Nurikabe,1,0,0x5dd35
+00271,The Sanada's Resolve / Unyielding Hellfire,0x256c7,Warrior,1,2,0xdd70a
+00271,The Sanada's Resolve / Unyielding Hellfire,0x67a87,Warrior,1,4,0x90d28
+00271,The Sanada's Resolve / Unyielding Hellfire,0x318a5,Warrior,1,1,0x7fbd0
+00271,The Sanada's Resolve / Unyielding Hellfire,0x81168,Warrior,1,3,0x65ab7
+00271,The Sanada's Resolve / Unyielding Hellfire,0x3e917,Warrior,1,0,0xc0283
+00271,The Sanada's Resolve / Unyielding Hellfire,0xdac7b,Ninja,1,1,0x64cc5
+00271,The Sanada's Resolve / Unyielding Hellfire,0xaa1a5,Ninja,1,5,0x2296b
+00271,The Sanada's Resolve / Unyielding Hellfire,0x8ba17,Ninja,1,0,0xc0283
+00271,The Sanada's Resolve / Unyielding Hellfire,0xc3fc4,Ninja,1,0,0xc0283
+00271,The Sanada's Resolve / Unyielding Hellfire,0x832aa,Sanada Yukimura,1,1,0x1b938
+00271,The Sanada's Resolve / Unyielding Hellfire,0x1d0a5,Sarutobi Sasuke,1,1,0xf40f9
+00271,The Sanada's Resolve / Unyielding Hellfire,0x42293,Ninja,2,0,0xdefea
+00271,The Sanada's Resolve / Unyielding Hellfire,0xb325a,Warrior,1,0,0x4e86f
+00271,The Sanada's Resolve / Unyielding Hellfire,0x8e374,Magatsu Warrior,4,1,0xc1006
+00271,The Sanada's Resolve / Unyielding Hellfire,0x6f41,Warrior,1,0,0x966db
+00271,The Sanada's Resolve / Unyielding Hellfire,0x76b74,Warrior,1,0,0x227d9
+00271,The Sanada's Resolve / Unyielding Hellfire,0x3bb06,Kappa,7,0,0x4f0d7
+00271,The Sanada's Resolve / Unyielding Hellfire,0x9bd5a,Yoki,2,0,0xadf25
+00271,The Sanada's Resolve / Unyielding Hellfire,0x74ab9,Biwa Boku-boku,9,0,0x2fd0e
+00271,The Sanada's Resolve / Unyielding Hellfire,0x95463,Namahage,1,0,0x9a0ff
+00271,The Sanada's Resolve / Unyielding Hellfire,0x53951,Raven Tengu,2,1,0x159b0
+00271,The Sanada's Resolve / Unyielding Hellfire,0x923d4,Yoki,2,1,0xdf72c
+00271,The Sanada's Resolve / Unyielding Hellfire,0x5f22b,Yoki,1,0,0xadf25
+00271,The Sanada's Resolve / Unyielding Hellfire,0xbab6e,Skeleton Warrior,9,0,0x1dc4a
+00271,The Sanada's Resolve / Unyielding Hellfire,0xc5644,Skeleton Warrior,5,0,0xb7374
+00271,The Sanada's Resolve / Unyielding Hellfire,0x2e2e8,Harinobo,6,0,0x8eae6
+00271,The Sanada's Resolve / Unyielding Hellfire,0x540a6,Skeleton Warrior,5,0,0x768bb
+00271,The Sanada's Resolve / Unyielding Hellfire,0x6fd88,Rokurokubi,1,0,0x2e6ef
+00271,The Sanada's Resolve / Unyielding Hellfire,0x920f7,Skeleton Warrior,2,0,0x1dc4a
+00271,The Sanada's Resolve / Unyielding Hellfire,0x7cfe2,Skeleton Warrior,2,0,0x1dc4a
+00272,Resentment Unleashed,0xceaf4,Date Masamune,2,0,0x15e19
+00272,Resentment Unleashed,0x39f2e,Date Shigezane,2,0,
+00272,Resentment Unleashed,0xd18bf,Nekomata,1,0,
+00272,Resentment Unleashed,0x21a61,Warrior,1,0,0x227d9
+00272,Resentment Unleashed,0x99fc7,Warrior,1,0,0x227d9
+00272,Resentment Unleashed,0xdea21,Warrior,1,0,0x227d9
+00272,Resentment Unleashed,0x42094,Rogue,1,0,0x227d9
+00272,Resentment Unleashed,0xab790,Yoki,6,0,0xaa601
+00272,Resentment Unleashed,0x540a6,Skeleton Warrior,11,0,0x768bb
+00272,Resentment Unleashed,0x35d5e,Namahage,9,0,0x717a
+00272,Resentment Unleashed,0xc10b3,Onmoraki,3,0,
+00272,Resentment Unleashed,0x5411e,Onmoraki,1,0,0xd30f0
+00272,Resentment Unleashed,0x76bf2,Enemy A,8,0,
+00272,Resentment Unleashed,0x8e374,Magatsu Warrior,2,0,0xb863c
+00272,Resentment Unleashed,0x7cfe2,Skeleton Warrior,6,0,0x1dc4a
+00272,Resentment Unleashed,0x923d4,Yoki,5,0,0xaf833
+00272,Resentment Unleashed,0x8e374,Magatsu Warrior,3,1,0xc1006
+00272,Resentment Unleashed,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00272,Resentment Unleashed,0x95463,Namahage,5,0,0x9a0ff
+00272,Resentment Unleashed,0xc5644,Skeleton Warrior,2,0,0xb7374
+00272,Resentment Unleashed,0x5c483,Skeleton Warrior,1,0,0xb7374
+00272,Resentment Unleashed,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00272,Resentment Unleashed,0xab790,Yoki,1,1,0xa6617
+00272,Resentment Unleashed,0x25d55,Nurikabe,1,1,0x5dd35
+00272,Resentment Unleashed,0x95463,Namahage,1,1,0xad5bb
+00272,Resentment Unleashed,0x53951,Raven Tengu,3,0,0x80723
+00272,Resentment Unleashed,0x53951,Raven Tengu,1,1,0x159b0
+00272,Resentment Unleashed,0x381d9,Ninken,2,0,0x71909
+00273,The Last Samurai,0x8e374,Magatsu Warrior,6,1,0xc1006
+00273,The Last Samurai,0x2e2e8,Harinobo,1,1,0x8eae6
+00273,The Last Samurai,0x923d4,Yoki,1,1,0xdf72c
+00273,The Last Samurai,0xc5644,Skeleton Warrior,5,0,0xb7374
+00273,The Last Samurai,0xab790,Yoki,3,0,0xaa601
+00273,The Last Samurai,0xbab6e,Skeleton Warrior,7,0,0x1dc4a
+00273,The Last Samurai,0x91bb8,Fox Spirit,2,1,0x1e0c9
+00273,The Last Samurai,0x35d5e,Namahage,1,1,0x132d1
+00273,The Last Samurai,0x2e2e8,Harinobo,3,0,0x8eae6
+00273,The Last Samurai,0x923d4,Yoki,7,0,0xaf833
+00273,The Last Samurai,0x95463,Namahage,1,0,0x9a0ff
+00273,The Last Samurai,0x8e374,Magatsu Warrior,6,0,0xb863c
+00273,The Last Samurai,0x35d5e,Namahage,3,0,0x717a
+00273,The Last Samurai,0xe2db6,Rokurokubi,1,0,0x2e6ef
+00273,The Last Samurai,0x80d0e,Fox Spirit,6,0,0x9d0bd
+00273,The Last Samurai,0xb9a43,Dweller,6,0,0xac444
+00273,The Last Samurai,0xbd8a7,Revenant,1,0,0x1faf
+00273,The Last Samurai,0x31d42,Revenant,1,0,0x41b4b
+00273,The Last Samurai,0xc4245,Revenant,1,0,0xab661
+00273,The Last Samurai,0xb32f8,Revenant,1,0,0xd7a24
+00273,The Last Samurai,0x25d55,Nurikabe,1,0,0x5dd35
+00273,The Last Samurai,0xf1e6,Sanada Yukimura,1,0,
+00273,The Last Samurai,0xeb89c,Otani Yoshitsugu,1,0,0x6c04d
+00273,The Last Samurai,0xb2941,Ishida Mitsunari,1,0,0x572eb
+00273,The Last Samurai,0x90484,Toyotomi Hideyori,1,0,0x9683a
+00273,The Last Samurai,0xc9aaf,Nine-Tailed Fox,1,0,0xbb97
+00273,The Last Samurai,0xd999c,Enemy A,1,0,0xbb97
+00273,The Last Samurai,0x3bb06,Kappa,3,0,0x4f0d7
+00273,The Last Samurai,0x91bb8,Fox Spirit,4,0,0x52db3
+00426,Disturbances in the North,0xbd3aa,Dweller,2,0,0xe442
+00426,Disturbances in the North,0x650e2,Red Kappa,3,0,0x5061e
+00426,Disturbances in the North,0x8e0f3,Dweller,1,0,0xad9c
+00426,Disturbances in the North,0xbe98a,Red Kappa,4,0,0x9ff6
+00426,Disturbances in the North,0x43594,Amrita Fiend,1,0,0x1439f
+00426,Disturbances in the North,0xe72e9,Namahage,1,0,0x9a0ff
+00426,Disturbances in the North,0xc8fe3,Oni-bi,1,0,0x17529
+00426,Disturbances in the North,0xb84a1,Oni-bi,2,0,0xb7961
+00426,Disturbances in the North,0x47946,Yoki,1,0,0x5a8d7
+00426,Disturbances in the North,0xbcb51,One-Eyed Oni,1,0,0xb3775
+00426,Disturbances in the North,0x7d77d,Dweller,1,0,0x6aa1e
+00426,Disturbances in the North,0x71e9d,Rokurokubi,1,0,0x2e6ef
+00426,Disturbances in the North,0x9ca3c,Rokurokubi,1,0,0x2e6ef
+00426,Disturbances in the North,0xb1835,Biwa Boku-boku,1,0,0xe701a
+00426,Disturbances in the North,0xb663a,Revenant,1,0,0xb0c6
+00426,Disturbances in the North,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00426,Disturbances in the North,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00426,Disturbances in the North,0x920f7,Skeleton Warrior,1,0,0x1dc4a
+00426,Disturbances in the North,0x7cbb4,Namahage,1,0,0x717a
+00426,Disturbances in the North,0xa11a1,Rokurokubi,1,0,0x2e6ef
+00426,Disturbances in the North,0x426b8,Onyudo,1,0,0x534ab
+00426,Disturbances in the North,0x5c483,Skeleton Warrior,1,0,0xb7374
+00426,Disturbances in the North,0x80d0e,Fox Spirit,2,0,0x9d0bd
+00426,Disturbances in the North,0x91bb8,Fox Spirit,1,0,0x52db3
+00426,Disturbances in the North,0xb9a43,Dweller,2,0,0xac444
+00426,Disturbances in the North,0x3c8a,Yoki,1,0,0x2c045
+00426,Disturbances in the North,0x8e374,Magatsu Warrior,1,0,0xb863c
+00426,Disturbances in the North,0xc1398,Oni-bi,1,0,0x48b21
+00427,A Gilded Deception,0x5f6a,Revenant,1,0,0x14ba1
+00427,A Gilded Deception,0x94727,Revenant,1,0,0x14ba1
+00427,A Gilded Deception,0x3ff22,Revenant,1,0,0x14ba1
+00427,A Gilded Deception,0x7fd52,Revenant,1,0,0x180c7
+00427,A Gilded Deception,0xc8fe3,Oni-bi,4,0,0x17529
+00427,A Gilded Deception,0xe72e9,Namahage,4,0,0x9a0ff
+00427,A Gilded Deception,0x920f7,Skeleton Warrior,9,0,0x1dc4a
+00427,A Gilded Deception,0x3bf11,Snowclops,1,0,0xb3775
+00427,A Gilded Deception,0x7cbb4,Namahage,5,0,0x717a
+00427,A Gilded Deception,0xc5644,Skeleton Warrior,2,0,0xb7374
+00427,A Gilded Deception,0x5c483,Skeleton Warrior,1,0,0xb7374
+00427,A Gilded Deception,0xc1fc3,Yoki,1,1,0xda8e7
+00427,A Gilded Deception,0x45b12,One-Eyed Imp,1,0,0xd486b
+00427,A Gilded Deception,0x65fb9,Flying Bolt,2,0,0x95a5d
+00427,A Gilded Deception,0xa11a1,Rokurokubi,1,1,0x8b58
+00427,A Gilded Deception,0xc1fc3,Yoki,2,0,0x2c045
+00427,A Gilded Deception,0x540a6,Skeleton Warrior,3,0,0x768bb
+00427,A Gilded Deception,0x3bf11,Snowclops,1,1,0x138e5
+00427,A Gilded Deception,0x9ca3c,Rokurokubi,1,1,0x8b58
+00427,A Gilded Deception,0x83e94,Karakasa Umbrella,3,0,0x96d83
+00427,A Gilded Deception,0x7cfe2,Skeleton Warrior,1,0,0x1dc4a
+00427,A Gilded Deception,0x71e9d,Rokurokubi,1,0,0x2e6ef
+00427,A Gilded Deception,0x426b8,Onyudo,2,1,0xea9fd
+00427,A Gilded Deception,0x21695,Wheelmonk,1,0,0x2d396
+00427,A Gilded Deception,0x53951,Raven Tengu,1,0,0x80723
+00427,A Gilded Deception,0x2e2e8,Harinobo,2,0,0x8eae6
+00427,A Gilded Deception,0x8e374,Magatsu Warrior,2,1,0xc1006
+00427,A Gilded Deception,0xab477,Biwa Boku-boku,1,0,0x32ce0
+00427,A Gilded Deception,0xbab6e,Skeleton Warrior,7,0,0x1dc4a
+00428,Bovine Demon,0xcafc,Revenant,1,0,0x7b22
+00428,Bovine Demon,0x53019,Revenant,1,0,0xbd2fb
+00428,Bovine Demon,0x775fe,Revenant,1,0,0x16632
+00428,Bovine Demon,0x53951,Raven Tengu,1,0,0x80723
+00428,Bovine Demon,0x45b12,One-Eyed Imp,2,0,0xd486b
+00428,Bovine Demon,0x5f22b,Yoki,1,0,0xadf25
+00428,Bovine Demon,0xe72e9,Namahage,1,0,0x9a0ff
+00428,Bovine Demon,0x7cbb4,Namahage,1,0,0x717a
+00428,Bovine Demon,0xb3ac,Yoki,2,0,0xaf833
+00428,Bovine Demon,0x426b8,Onyudo,1,0,0x534ab
+00428,Bovine Demon,0x83e94,Karakasa Umbrella,2,0,0x96d83
+00428,Bovine Demon,0xc8fe3,Oni-bi,3,0,0x17529
+00428,Bovine Demon,0x3bf11,Snowclops,1,0,0xb3775
+00428,Bovine Demon,0xa2346,Yoki,1,0,0x2c045
+00428,Bovine Demon,0x3c8a,Yoki,2,0,0x2c045
+00428,Bovine Demon,0x8e374,Magatsu Warrior,1,0,0xb863c
+00428,Bovine Demon,0x65fb9,Flying Bolt,1,0,0x95a5d
+00428,Bovine Demon,0xb1835,Biwa Boku-boku,1,0,0xe701a
+00428,Bovine Demon,0x7cfe2,Skeleton Warrior,1,0,0x1dc4a
+00429,Wandering Child,0x36eb8,Outlaw,2,0,0x400d1
+00429,Wandering Child,0xa19d9,Outlaw,4,0,0x400d1
+00429,Wandering Child,0xea4a4,Rogue,3,0,0x9a14b
+00429,Wandering Child,0x98c17,Ninja,2,0,0xdefea
+00429,Wandering Child,0x30e58,Rogue,2,0,0x9a14b
+00429,Wandering Child,0x9ce7e,Rogue,5,0,0x9a14b
+00429,Wandering Child,0x86bf2,Ninja,3,0,0xdefea
+00429,Wandering Child,0x3f5d6,Rogue,3,0,0x9a14b
+00429,Wandering Child,0x4e382,Outlaw,2,0,0x7d8f4
+00429,Wandering Child,0x43ecb,Outlaw,1,0,0x7d8f4
+00429,Wandering Child,0x4d683,Rogue,1,0,0x1e21e
+00429,Wandering Child,0xebc64,Outlaw,1,0,0x7d8f4
+00429,Wandering Child,0xe72e9,Namahage,1,0,0x9a0ff
+00429,Wandering Child,0xbde13,Outlaw,1,0,0x400d1
+00429,Wandering Child,0x191df,Rogue,1,0,0x9a14b
+00429,Wandering Child,0x7cbb4,Namahage,1,0,0x717a
+00429,Wandering Child,0x7d5d,Ninja,3,0,0xdefea
+00429,Wandering Child,0xb967c,Rokurokubi,1,0,0x2e6ef
+00429,Wandering Child,0x300cf,Rokurokubi,1,0,0x2e6ef
+00429,Wandering Child,0xdc2d5,Rokurokubi,1,0,0x2e6ef
+00429,Wandering Child,0x36a54,Ninja,1,0,0xdefea
+00429,Wandering Child,0xca1f0,Rokurokubi,1,0,0x2e6ef
+00429,Wandering Child,0x381d9,Ninken,2,0,0x71909
+00429,Wandering Child,0x652bb,Ninja,3,0,0xdefea
+00429,Wandering Child,0xe00c9,Warrior,1,0,0xc39a6
+00429,Wandering Child,0x8e374,Magatsu Warrior,3,0,0xb863c
+00430,A Cursed Doppelganger,0x10152,Date Shigezane,1,0,0x1583e
+00430,A Cursed Doppelganger,0xe72e9,Namahage,1,0,0x9a0ff
+00430,A Cursed Doppelganger,0x9ca3c,Rokurokubi,1,0,0x2e6ef
+00430,A Cursed Doppelganger,0x7cbb4,Namahage,1,0,0x717a
+00430,A Cursed Doppelganger,0x71e9d,Rokurokubi,1,0,0x2e6ef
+00431,Become Thy Enemy,0x83e94,Karakasa Umbrella,7,0,0x96d83
+00431,Become Thy Enemy,0x920f7,Skeleton Warrior,2,0,0x1dc4a
+00431,Become Thy Enemy,0xbab6e,Skeleton Warrior,7,0,0x1dc4a
+00431,Become Thy Enemy,0xc5644,Skeleton Warrior,1,0,0xb7374
+00431,Become Thy Enemy,0x540a6,Skeleton Warrior,1,0,0x768bb
+00431,Become Thy Enemy,0x5c483,Skeleton Warrior,1,0,0xb7374
+00431,Become Thy Enemy,0xa11a1,Rokurokubi,3,0,0x2e6ef
+00431,Become Thy Enemy,0x21695,Wheelmonk,1,1,0x57b79
+00431,Become Thy Enemy,0x9ca3c,Rokurokubi,3,0,0x2e6ef
+00431,Become Thy Enemy,0x71e9d,Rokurokubi,2,0,0x2e6ef
+00431,Become Thy Enemy,0x81e23,Amrita Fiend,2,1,0xfb0d
+00431,Become Thy Enemy,0xc5644,Skeleton Warrior,1,1,0x88dae
+00431,Become Thy Enemy,0x923d4,Yoki,1,1,0xdf72c
+00431,Become Thy Enemy,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00431,Become Thy Enemy,0x5c483,Skeleton Warrior,2,1,0x88dae
+00431,Become Thy Enemy,0x7cfe2,Skeleton Warrior,2,0,0x1dc4a
+00431,Become Thy Enemy,0x21695,Wheelmonk,1,0,0x2d396
+00431,Become Thy Enemy,0x426b8,Onyudo,4,1,0xea9fd
+00431,Become Thy Enemy,0x3ecf4,Onryoki,1,0,0xc661c
+00431,Become Thy Enemy,0x7cbb4,Namahage,1,0,0x717a
+00431,Become Thy Enemy,0x3bb06,Kappa,3,0,0x4f0d7
+00431,Become Thy Enemy,0x2e2e8,Harinobo,2,0,0x8eae6
+00431,Become Thy Enemy,0x9f95d,Spider,2,0,0x90760
+00431,Become Thy Enemy,0x9f95d,Spider,2,1,0x53984
+00431,Become Thy Enemy,0xb9a43,Dweller,1,0,0xac444
+00432,Hands of the Dragon,0xc6117,Katakura Shigenaga,1,0,0x3f890
+00432,Hands of the Dragon,0xa8e12,Date Shigezane,1,2,0xc0b4d
+00433,The Dragon Returns,0x5ff72,Date Masamune,1,0,0x15e19
+00434,Ganryu,0xc46c2,Sasaki Kojiro,1,0,0x84f0e
+00434,Ganryu,0xc46c2,Sasaki Kojiro,1,1,0x1242b
+00435,Crimson Will,0x9d60d,Ninja,2,0,0xdefea
+00435,Crimson Will,0x381d9,Ninken,5,0,0x71909
+00435,Crimson Will,0x95463,Namahage,2,0,0x9a0ff
+00435,Crimson Will,0xe2db6,Rokurokubi,1,0,0x2e6ef
+00435,Crimson Will,0x2a56e,Rokurokubi,1,0,0x2e6ef
+00435,Crimson Will,0x3bebc,Warrior,1,0,0x227d9
+00435,Crimson Will,0xc8fe3,Oni-bi,1,0,0x17529
+00435,Crimson Will,0xc1398,Oni-bi,1,0,0x48b21
+00435,Crimson Will,0x540a6,Skeleton Warrior,1,0,0x768bb
+00435,Crimson Will,0xd9aec,Onyudo,1,0,0x8314b
+00435,Crimson Will,0x779b6,Revenant,1,0,0xa6ee
+00435,Crimson Will,0x42293,Ninja,1,0,0xdefea
+00435,Crimson Will,0x59cdc,Revenant,1,0,0xcefef
+00435,Crimson Will,0xab477,Biwa Boku-boku,1,0,0x32ce0
+00435,Crimson Will,0xbc0bb,Warrior,1,0,0x4e86f
+00435,Crimson Will,0x9a79f,Ninja,2,0,0xdefea
+00435,Crimson Will,0xa582,Rokurokubi,2,0,0x2e6ef
+00435,Crimson Will,0x35d5e,Namahage,1,0,0x717a
+00435,Crimson Will,0x426b8,Onyudo,1,0,0x534ab
+00435,Crimson Will,0xb85c8,Ninja,2,0,0xdefea
+00435,Crimson Will,0x7f6b4,Ninja,2,0,0xdefea
+00435,Crimson Will,0xab790,Yoki,2,0,0xaa601
+00435,Crimson Will,0xb3ac,Yoki,1,0,0xaf833
+00435,Crimson Will,0x8e374,Magatsu Warrior,1,0,0xb863c
+00436,Dance of the Yokai,0x849f3,Onmyo Mage,3,0,0x56500
+00436,Dance of the Yokai,0x80d0e,Fox Spirit,8,2,0x77791
+00436,Dance of the Yokai,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00436,Dance of the Yokai,0x540a6,Skeleton Warrior,5,0,0x768bb
+00436,Dance of the Yokai,0x234d1,Onmyo Mage,6,0,0x56500
+00436,Dance of the Yokai,0x1223f,Sentry,2,0,0x31813
+00436,Dance of the Yokai,0xa070a,One-Eyed Oni,2,0,
+00436,Dance of the Yokai,0x9bd4f,Onmyo Mage,5,0,0xef4d
+00436,Dance of the Yokai,0x47258,Onmyo Mage,5,0,0x56500
+00436,Dance of the Yokai,0x91bb8,Fox Spirit,3,3,0x63f
+00436,Dance of the Yokai,0x99bce,Onmyo Mage,7,0,0xef4d
+00436,Dance of the Yokai,0x7cfe2,Skeleton Warrior,2,0,0x1dc4a
+00436,Dance of the Yokai,0xc1398,Oni-bi,5,0,0x48b21
+00436,Dance of the Yokai,0xbd3aa,Dweller,2,0,0xe442
+00436,Dance of the Yokai,0x94968,One-Eyed Imp,3,0,0xd486b
+00436,Dance of the Yokai,0x53951,Raven Tengu,3,0,0x80723
+00436,Dance of the Yokai,0x80f8b,One-Eyed Oni,3,0,0xb3775
+00436,Dance of the Yokai,0x91bb8,Fox Spirit,2,2,0xd7c80
+00436,Dance of the Yokai,0x21695,Wheelmonk,2,1,0x57b79
+00436,Dance of the Yokai,0x21695,Wheelmonk,2,0,0x2d396
+00436,Dance of the Yokai,0x25d55,Nurikabe,1,0,0x5dd35
+00436,Dance of the Yokai,0xc8fe3,Oni-bi,1,0,0x17529
+00436,Dance of the Yokai,0x7d77d,Dweller,1,0,0x6aa1e
+00436,Dance of the Yokai,0x849f3,Onmyo Mage,1,1,0x4cd64
+00436,Dance of the Yokai,0x9bd4f,Onmyo Mage,1,1,0x3db61
+00436,Dance of the Yokai,0x53951,Raven Tengu,1,1,0x159b0
+00436,Dance of the Yokai,0x923d4,Yoki,5,0,0xaf833
+00436,Dance of the Yokai,0x45b12,One-Eyed Imp,1,3,0xd486b
+00436,Dance of the Yokai,0x923d4,Yoki,1,2,0xaf833
+00436,Dance of the Yokai,0x80d0e,Fox Spirit,2,0,0x9d0bd
+00436,Dance of the Yokai,0x8e374,Magatsu Warrior,1,3,0xb863c
+00436,Dance of the Yokai,0x45b12,One-Eyed Imp,3,0,0xd486b
+00436,Dance of the Yokai,0x3bf11,Snowclops,3,0,0xb3775
+00437,Art Imitates Life,0x95463,Namahage,2,0,0x9a0ff
+00437,Art Imitates Life,0x80d0e,Fox Spirit,4,0,0x9d0bd
+00437,Art Imitates Life,0x923d4,Yoki,1,1,0xdf72c
+00437,Art Imitates Life,0x2e2e8,Harinobo,5,0,0x8eae6
+00437,Art Imitates Life,0xb9a43,Dweller,6,0,0xac444
+00437,Art Imitates Life,0x2a56e,Rokurokubi,1,0,0x2e6ef
+00437,Art Imitates Life,0xa582,Rokurokubi,1,0,0x2e6ef
+00437,Art Imitates Life,0xe9a30,Rokurokubi,1,0,0x2e6ef
+00437,Art Imitates Life,0x35d5e,Namahage,1,1,0x132d1
+00437,Art Imitates Life,0x923d4,Yoki,2,0,0xaf833
+00437,Art Imitates Life,0x9bd5a,Yoki,2,0,0xadf25
+00437,Art Imitates Life,0x5f22b,Yoki,1,0,0xadf25
+00437,Art Imitates Life,0xe2db6,Rokurokubi,1,0,0x2e6ef
+00437,Art Imitates Life,0x65fb9,Flying Bolt,1,0,0x95a5d
+00437,Art Imitates Life,0x3bf11,Snowclops,1,0,0xb3775
+00437,Art Imitates Life,0x91bb8,Fox Spirit,2,0,0x52db3
+00437,Art Imitates Life,0x4847d,Biwa Boku-boku,3,0,0x5e082
+00437,Art Imitates Life,0x3ecf4,Onryoki,1,1,0xe9c38
+00437,Art Imitates Life,0x3bb06,Kappa,1,0,0x4f0d7
+00437,Art Imitates Life,0x8e374,Magatsu Warrior,3,0,0xb863c
+00438,The Sparrow Flies Again,0xc6117,Katakura Shigenaga,1,0,0x3f890
+00438,The Sparrow Flies Again,0xa568d,Date Shigezane,1,0,0x1583e
+00438,The Sparrow Flies Again,0x35f99,Date Masamune,1,1,0x430a6
+00438,The Sparrow Flies Again,0x80008,Warrior,3,0,0x4e86f
+00438,The Sparrow Flies Again,0x653f0,Warrior,3,0,0x966db
+00438,The Sparrow Flies Again,0x85d09,Warrior,3,0,0xdef52
+00439,Courage and Wisdom,0x8ccce,Katakura Shigenaga,1,0,0x3f890
+00439,Courage and Wisdom,0x99fc7,Warrior,1,0,0x227d9
+00439,Courage and Wisdom,0x53951,Raven Tengu,2,0,0x80723
+00439,Courage and Wisdom,0x4847d,Biwa Boku-boku,3,0,0x5e082
+00439,Courage and Wisdom,0x80d0e,Fox Spirit,3,0,0x9d0bd
+00439,Courage and Wisdom,0x91bb8,Fox Spirit,4,0,0x52db3
+00439,Courage and Wisdom,0xbab6e,Skeleton Warrior,4,0,0x1dc4a
+00439,Courage and Wisdom,0xb9a43,Dweller,4,0,0xac444
+00439,Courage and Wisdom,0x7cbb4,Namahage,2,1,0x132d1
+00439,Courage and Wisdom,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00439,Courage and Wisdom,0x7cbb4,Namahage,4,0,0x717a
+00439,Courage and Wisdom,0xb3ac,Yoki,2,0,0xaf833
+00439,Courage and Wisdom,0xc8fe3,Oni-bi,1,0,0x17529
+00439,Courage and Wisdom,0xb3ac,Yoki,1,1,0xdf72c
+00439,Courage and Wisdom,0x540a6,Skeleton Warrior,4,0,0x768bb
+00439,Courage and Wisdom,0x53951,Raven Tengu,1,1,0x159b0
+00439,Courage and Wisdom,0x3ecf4,Onryoki,1,1,0xe9c38
+00439,Courage and Wisdom,0xe72e9,Namahage,1,1,0xad5bb
+00439,Courage and Wisdom,0xc5644,Skeleton Warrior,1,0,0xb7374
+00439,Courage and Wisdom,0x8e374,Magatsu Warrior,1,1,0xc1006
+00439,Courage and Wisdom,0x81e23,Amrita Fiend,2,0,0x1439f
+00439,Courage and Wisdom,0x21695,Wheelmonk,3,0,0x2d396
+00439,Courage and Wisdom,0x43594,Amrita Fiend,1,0,0x1439f
+00439,Courage and Wisdom,0x21695,Wheelmonk,1,1,0x57b79
+00439,Courage and Wisdom,0x43594,Amrita Fiend,1,1,0xfb0d
+00439,Courage and Wisdom,0x8e374,Magatsu Warrior,1,0,0xb863c
+00439,Courage and Wisdom,0x5cb39,Nurarihyon,1,0,
+00440,Guardian in the Shadows,0x8d15e,Fuku,1,0,0xdadb2
+00440,Guardian in the Shadows,0x2641d,Onmyo Mage,1,0,0x69437
+00440,Guardian in the Shadows,0x302d6,Ninja,2,0,0xdefea
+00440,Guardian in the Shadows,0x71e9d,Rokurokubi,2,1,0x8b58
+00440,Guardian in the Shadows,0x3afc0,Onmyo Mage,6,0,0x56500
+00440,Guardian in the Shadows,0x55a28,Onmyo Mage,2,0,0xef4d
+00440,Guardian in the Shadows,0x426b8,Onyudo,2,0,0x534ab
+00440,Guardian in the Shadows,0x97407,Onmyo Mage,5,0,0xef4d
+00440,Guardian in the Shadows,0x409f1,Onmyo Mage,3,0,0x56500
+00440,Guardian in the Shadows,0xcf675,Onmyo Mage,4,0,0xef4d
+00440,Guardian in the Shadows,0x98c17,Ninja,4,0,0xdefea
+00440,Guardian in the Shadows,0x86bf2,Ninja,3,0,0xdefea
+00440,Guardian in the Shadows,0x71e9d,Rokurokubi,2,0,0x2e6ef
+00440,Guardian in the Shadows,0x923d4,Yoki,3,0,0xaf833
+00440,Guardian in the Shadows,0x426b8,Onyudo,2,1,0xea9fd
+00440,Guardian in the Shadows,0x7d5d,Ninja,1,0,0xdefea
+00440,Guardian in the Shadows,0x35d5e,Namahage,1,0,0x717a
+00440,Guardian in the Shadows,0x65fb9,Flying Bolt,1,0,0x95a5d
+00440,Guardian in the Shadows,0x83e94,Karakasa Umbrella,2,0,0x96d83
+00440,Guardian in the Shadows,0x65fb9,Flying Bolt,2,1,0x15ec3
+00440,Guardian in the Shadows,0x95463,Namahage,1,1,0xad5bb
+00440,Guardian in the Shadows,0x923d4,Yoki,1,1,0xdf72c
+00440,Guardian in the Shadows,0x36a54,Ninja,2,0,0xdefea
+00440,Guardian in the Shadows,0x2b003,Nue,1,1,0x1c9e9
+00440,Guardian in the Shadows,0x21695,Wheelmonk,2,0,0x2d396
+00440,Guardian in the Shadows,0x21695,Wheelmonk,3,1,0x57b79
+00440,Guardian in the Shadows,0x8e374,Magatsu Warrior,1,1,0xc1006
+00440,Guardian in the Shadows,0x8e374,Magatsu Warrior,1,0,0xb863c
+00441,A Warrior of Keen Judgment,0x8752f,Tachibana Muneshige,1,0,0xc447a
+00441,A Warrior of Keen Judgment,0x2641d,Onmyo Mage,1,0,0x69437
+00441,A Warrior of Keen Judgment,0x381d9,Ninken,9,0,0x71909
+00441,A Warrior of Keen Judgment,0xe9a30,Rokurokubi,1,0,0x2e6ef
+00441,A Warrior of Keen Judgment,0x35d5e,Namahage,2,1,0x132d1
+00441,A Warrior of Keen Judgment,0xb9a43,Dweller,2,0,0xac444
+00441,A Warrior of Keen Judgment,0x9a79f,Ninja,1,0,0xdefea
+00441,A Warrior of Keen Judgment,0xb85c8,Ninja,2,0,0xdefea
+00441,A Warrior of Keen Judgment,0x9366a,Ninja,2,0,0xdefea
+00441,A Warrior of Keen Judgment,0x923d4,Yoki,1,1,0xdf72c
+00441,A Warrior of Keen Judgment,0x9d60d,Ninja,1,0,0xdefea
+00441,A Warrior of Keen Judgment,0x95463,Namahage,3,0,0x9a0ff
+00441,A Warrior of Keen Judgment,0xa582,Rokurokubi,5,0,0x2e6ef
+00441,A Warrior of Keen Judgment,0xbab6e,Skeleton Warrior,3,0,0x1dc4a
+00441,A Warrior of Keen Judgment,0x53951,Raven Tengu,1,1,0x159b0
+00441,A Warrior of Keen Judgment,0x2e2e8,Harinobo,4,0,0x8eae6
+00441,A Warrior of Keen Judgment,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00441,A Warrior of Keen Judgment,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00441,A Warrior of Keen Judgment,0x923d4,Yoki,1,0,0xaf833
+00441,A Warrior of Keen Judgment,0x35d5e,Namahage,1,0,0x717a
+00441,A Warrior of Keen Judgment,0x7cfe2,Skeleton Warrior,2,0,0x1dc4a
+00441,A Warrior of Keen Judgment,0x65fb9,Flying Bolt,1,1,0x15ec3
+00441,A Warrior of Keen Judgment,0x3c8a,Yoki,3,0,0x2c045
+00441,A Warrior of Keen Judgment,0x65fb9,Flying Bolt,1,0,0x95a5d
+00441,A Warrior of Keen Judgment,0x8e374,Magatsu Warrior,2,1,0xc1006
+00442,The Loyalty of Demons,0x5efd8,Shima Sakon,1,1,0x63f3d
+00442,The Loyalty of Demons,0xb85c8,Ninja,1,0,0xdefea
+00442,The Loyalty of Demons,0x6f41,Warrior,4,0,0x966db
+00442,The Loyalty of Demons,0x35d5e,Namahage,4,0,0x717a
+00442,The Loyalty of Demons,0xc8685,Warrior,1,0,0x227d9
+00442,The Loyalty of Demons,0x45706,Warrior,1,0,0xc39a6
+00442,The Loyalty of Demons,0x21751,Warrior,1,0,0x227d9
+00442,The Loyalty of Demons,0xe0e72,Warrior,1,0,0x227d9
+00442,The Loyalty of Demons,0x324d6,Warrior,1,0,0xdef52
+00442,The Loyalty of Demons,0x7f6b4,Ninja,2,0,0xdefea
+00442,The Loyalty of Demons,0x381d9,Ninken,6,0,0x71909
+00442,The Loyalty of Demons,0xb9a43,Dweller,4,0,0xac444
+00442,The Loyalty of Demons,0xc1fc3,Yoki,1,1,0xda8e7
+00442,The Loyalty of Demons,0xa624,Warrior,1,0,0xdef52
+00442,The Loyalty of Demons,0x70df5,Warrior,3,0,0xc39a6
+00442,The Loyalty of Demons,0x6a082,Warrior,2,0,0x227d9
+00442,The Loyalty of Demons,0x95463,Namahage,1,1,0xad5bb
+00442,The Loyalty of Demons,0x9d60d,Ninja,1,0,0xdefea
+00442,The Loyalty of Demons,0x95463,Namahage,2,0,0x9a0ff
+00442,The Loyalty of Demons,0x6fd88,Rokurokubi,1,0,0x2e6ef
+00442,The Loyalty of Demons,0x35d5e,Namahage,1,1,0x132d1
+00442,The Loyalty of Demons,0x9e21a,Warrior,1,0,0x4e86f
+00442,The Loyalty of Demons,0x90c51,Warrior,1,0,0xc39a6
+00442,The Loyalty of Demons,0x8f35c,Warrior,1,0,0x227d9
+00442,The Loyalty of Demons,0x9366a,Ninja,1,0,0xdefea
+00442,The Loyalty of Demons,0xa582,Rokurokubi,1,1,0x8b58
+00442,The Loyalty of Demons,0xe2db6,Rokurokubi,1,1,0x8b58
+00442,The Loyalty of Demons,0x3bebc,Warrior,1,0,0x227d9
+00442,The Loyalty of Demons,0xe72e9,Namahage,2,0,0x9a0ff
+00442,The Loyalty of Demons,0x7cbb4,Namahage,1,0,0x717a
+00442,The Loyalty of Demons,0x8e374,Magatsu Warrior,2,1,0xc1006
+00442,The Loyalty of Demons,0x8e374,Magatsu Warrior,1,0,0xb863c
+00442,The Loyalty of Demons,0x21695,Wheelmonk,2,0,0x2d396
+00442,The Loyalty of Demons,0x53951,Raven Tengu,1,1,0x159b0
+00442,The Loyalty of Demons,0xa582,Rokurokubi,2,0,0x2e6ef
+00442,The Loyalty of Demons,0xad3c3,Rokurokubi,1,0,0x2e6ef
+00442,The Loyalty of Demons,0x439f7,Warrior,1,0,0x966db
+00442,The Loyalty of Demons,0x2a56e,Rokurokubi,1,0,0x2e6ef
+00442,The Loyalty of Demons,0xab790,Yoki,1,0,0xaa601
+00442,The Loyalty of Demons,0xe9a30,Rokurokubi,2,0,0x2e6ef
+00442,The Loyalty of Demons,0xb3ac,Yoki,1,0,0xaf833
+00442,The Loyalty of Demons,0x3c8a,Yoki,1,0,0x2c045
+00442,The Loyalty of Demons,0x3e390,Onryoki,1,1,0xe9c38
+00443,The Master Ninja,0x0,Enemy A,1,0,
+00443,The Master Ninja,0xc0c0,Jin Hayabusa,1,0,0x726af
+00444,The Grand Tournament,0x2ccc7,Outlaw,1,0,0x7d8f4
+00444,The Grand Tournament,0xf02a1,Outlaw,1,0,0x7d8f4
+00444,The Grand Tournament,0x178e0,Outlaw,1,0,0x7d8f4
+00444,The Grand Tournament,0xbde13,Outlaw,1,0,0x400d1
+00444,The Grand Tournament,0x43ecb,Outlaw,1,0,0x7d8f4
+00444,The Grand Tournament,0x4bc5e,Rogue,1,0,0x1e21e
+00444,The Grand Tournament,0x9f88b,Rogue,1,0,0x1e21e
+00444,The Grand Tournament,0xb485b,Rogue,1,0,0x1e21e
+00444,The Grand Tournament,0x191df,Rogue,1,0,0x9a14b
+00444,The Grand Tournament,0xa91db,Rogue,1,0,0x9a14b
+00444,The Grand Tournament,0x7d77d,Dweller,2,0,0x6aa1e
+00444,The Grand Tournament,0xbfcd9,Yoki,2,0,0x5a8d7
+00444,The Grand Tournament,0x8e0f3,Dweller,1,0,0xad9c
+00444,The Grand Tournament,0x8a4d9,Oni-bi,3,0,0x8b624
+00444,The Grand Tournament,0x47946,Yoki,2,0,0x5a8d7
+00444,The Grand Tournament,0xbd3aa,Dweller,2,0,0xe442
+00444,The Grand Tournament,0x5f22b,Yoki,1,0,0xadf25
+00444,The Grand Tournament,0xa0ce1,Lesser Umi-bozu,2,0,0xd1991
+00444,The Grand Tournament,0xc1398,Oni-bi,4,0,0x48b21
+00444,The Grand Tournament,0x9bd5a,Yoki,1,0,0xadf25
+00444,The Grand Tournament,0x2e2e8,Harinobo,1,0,0x8eae6
+00444,The Grand Tournament,0x998b6,Mudman,2,0,0xdcb80
+00444,The Grand Tournament,0xf0b71,Ryunoshin,1,0,0x3fd31
+00444,The Grand Tournament,0xc8fe3,Oni-bi,3,0,0x17529
+00444,The Grand Tournament,0x21695,Wheelmonk,2,0,0x2d396
+00444,The Grand Tournament,0xd9aec,Onyudo,1,0,0x8314b
+00444,The Grand Tournament,0xba390,Amrita Fiend,1,0,0xcb4d9
+00444,The Grand Tournament,0x426b8,Onyudo,1,0,0x534ab
+00444,The Grand Tournament,0x650e2,Red Kappa,1,0,0x5061e
+00444,The Grand Tournament,0x80d0e,Fox Spirit,3,0,0x9d0bd
+00444,The Grand Tournament,0xbe98a,Red Kappa,1,0,0x9ff6
+00444,The Grand Tournament,0x234d1,Onmyo Mage,1,0,0x56500
+00444,The Grand Tournament,0x65fb9,Flying Bolt,1,0,0x95a5d
+00444,The Grand Tournament,0xcf675,Onmyo Mage,1,0,0xef4d
+00444,The Grand Tournament,0x83e94,Karakasa Umbrella,2,0,0x96d83
+00444,The Grand Tournament,0x409f1,Onmyo Mage,1,0,0x56500
+00444,The Grand Tournament,0x97407,Onmyo Mage,1,0,0xef4d
+00444,The Grand Tournament,0x94968,One-Eyed Imp,2,0,0xd486b
+00444,The Grand Tournament,0xb84a1,Oni-bi,2,0,0xb7961
+00444,The Grand Tournament,0x91bb8,Fox Spirit,2,0,0x52db3
+00444,The Grand Tournament,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00444,The Grand Tournament,0xe7ddf,Fuku,1,0,0xdadb2
+00444,The Grand Tournament,0xd67a5,Spider,3,0,0x2cf22
+00444,The Grand Tournament,0xa8548,Spider,2,0,0xb0d00
+00444,The Grand Tournament,0x9f95d,Spider,1,0,0x90760
+00444,The Grand Tournament,0xc1fc3,Yoki,2,0,0x2c045
+00444,The Grand Tournament,0x3d03c,Oni-bi,1,0,0xe4b41
+00444,The Grand Tournament,0x53951,Raven Tengu,2,0,0x80723
+00444,The Grand Tournament,0x5c483,Skeleton Warrior,3,0,0xb7374
+00444,The Grand Tournament,0xc5644,Skeleton Warrior,1,0,0xb7374
+00444,The Grand Tournament,0x71e9d,Rokurokubi,2,0,0x2e6ef
+00444,The Grand Tournament,0x540a6,Skeleton Warrior,1,0,0x768bb
+00444,The Grand Tournament,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00444,The Grand Tournament,0x7cbb4,Namahage,1,0,0x717a
+00444,The Grand Tournament,0x7d5d,Ninja,1,0,0xdefea
+00444,The Grand Tournament,0x98c17,Ninja,1,0,0xdefea
+00444,The Grand Tournament,0x652bb,Ninja,1,0,0xdefea
+00444,The Grand Tournament,0x302d6,Ninja,2,0,0xdefea
+00444,The Grand Tournament,0x381d9,Ninken,3,0,0x71909
+00444,The Grand Tournament,0x732f,Hattori Hanzo,1,0,0x27b30
+00444,The Grand Tournament,0xe72e9,Namahage,1,0,0x9a0ff
+00444,The Grand Tournament,0x923d4,Yoki,1,0,0xaf833
+00444,The Grand Tournament,0xab790,Yoki,1,0,0xaa601
+00444,The Grand Tournament,0x8e374,Magatsu Warrior,1,0,0xb863c
+00444,The Grand Tournament,0x704e3,Ii Naomasa,1,0,0x70357
+00444,The Grand Tournament,0x519e6,Tachibana Muneshige,1,0,0xc447a
+00444,The Grand Tournament,0x92894,Honda Tadakatsu,1,0,0x39a66
+00444,The Grand Tournament,0xdb591,Miyamoto Musashi,1,0,0x4f264
+00444,The Grand Tournament,0xc46c2,Sasaki Kojiro,1,0,0x84f0e
+00445,Everlasting Duty,0x8589e,Nine-Tailed Fox,1,0,0xbb97
+00445,Everlasting Duty,0xb7d5b,Toyotomi Hideyori,1,1,0xd161
+00446,The Fare for the Afterlife,0x0,Enemy A,1,0,
+00446,The Fare for the Afterlife,0x67a87,Warrior,1,4,0x90d28
+00446,The Fare for the Afterlife,0x318a5,Warrior,1,1,0x7fbd0
+00446,The Fare for the Afterlife,0xdac7b,Ninja,1,1,0x64cc5
+00446,The Fare for the Afterlife,0x81168,Warrior,1,3,0x65ab7
+00446,The Fare for the Afterlife,0x1d0a5,Sarutobi Sasuke,1,0,0xf40f9
+00446,The Fare for the Afterlife,0x14358,Sanada Yukimura,1,1,0x1b938
+00446,The Fare for the Afterlife,0xab477,Biwa Boku-boku,3,0,0x32ce0
+00447,Raid on the Hirano River,0x5efd8,Shima Sakon,1,1,0x63f3d
+00447,Raid on the Hirano River,0xa91db,Rogue,2,0,0x9a14b
+00447,Raid on the Hirano River,0x652bb,Ninja,3,0,0xdefea
+00447,Raid on the Hirano River,0xde03a,Rogue,3,0,0x4e86f
+00447,Raid on the Hirano River,0xa9ba7,Rogue,1,0,0x227d9
+00447,Raid on the Hirano River,0x302d6,Ninja,4,0,0xdefea
+00447,Raid on the Hirano River,0x88519,Rogue,1,0,0x5b942
+00447,Raid on the Hirano River,0x381d9,Ninken,6,0,0x71909
+00447,Raid on the Hirano River,0xd2abb,Rogue,2,0,0x9a14b
+00447,Raid on the Hirano River,0x23b44,Rogue,1,0,0x9a14b
+00447,Raid on the Hirano River,0x4d683,Rogue,3,0,0x1e21e
+00447,Raid on the Hirano River,0x30e58,Rogue,1,0,0x9a14b
+00447,Raid on the Hirano River,0x191df,Rogue,1,0,0x9a14b
+00447,Raid on the Hirano River,0xa790b,Rogue,1,0,0x1e21e
+00416,Fearless in the Face of Many,0xd5e11,Marume Nagayoshi,1,0,0x8dac0
+00417,Dancing Tonfa,0x76b59,Hattori Hanzo,1,0,0x27b30
+00448,The Abyss,0x6540a,Dweller,4,5,0x6aa1e
+00448,The Abyss,0x35511,Derrick the Executioner,1,2,0x8039f
+00448,The Abyss,0x5378c,Onryoki,4,0,0xc661c
+00448,The Abyss,0x51be1,Hino-enma,2,0,0x51926
+00448,The Abyss,0x84cf8,Nue,2,0,0x11f23
+00448,The Abyss,0x31c59,Tachibana Muneshige,2,0,0xc447a
+00448,The Abyss,0xab191,Tachibana Muneshige,2,0,0xc447a
+00448,The Abyss,0xc0ea9,Joro-Gumo,2,0,0x2a44f
+00448,The Abyss,0x1ccbe,Princess Noh,2,0,0xdb826
+00448,The Abyss,0xd52a2,White Tiger,2,0,0x154dd
+00448,The Abyss,0x8d87e,Giant Toad,2,0,0x6c9c1
+00448,The Abyss,0xef886,Ogress,2,0,0x43829
+00448,The Abyss,0x92596,Honda Tadakatsu,2,0,0x39a66
+00448,The Abyss,0xab18,Okatsu,2,0,0x7c2e4
+00448,The Abyss,0xb7e20,Saika Magoichi,2,0,0xc8e69
+00448,The Abyss,0xac39a,Shima Sakon,2,0,0x5d377
+00448,The Abyss,0xdbee7,Otani Yoshitsugu,2,0,0x6c04d
+00448,The Abyss,0xacaf3,Ishida Mitsunari,2,0,0x572eb
+00448,The Abyss,0x2135d,Obsidian Samurai,2,0,0x7746f
+00448,The Abyss,0xe7ce2,Oda Nobunaga,2,0,0x94dd1
+00448,The Abyss,0xbe134,Edward Kelley,1,1,0xa7755
+00448,The Abyss,0x817bb,Hundred Eyes,2,0,0x1b7c2
+00448,The Abyss,0x10152,Date Shigezane,2,0,0x1583e
+00448,The Abyss,0x2edcb,Date Shigezane,2,2,0xc0b4d
+00448,The Abyss,0xadee3,Date Masamune,2,0,0x15e19
+00448,The Abyss,0x8dccd,Maria,2,0,0xc662e
+00448,The Abyss,0x5beb4,Sarutobi Sasuke,2,0,0xf40f9
+00448,The Abyss,0x14358,Sanada Yukimura,1,1,0x1b938
+00448,The Abyss,0x2c928,Onmoraki,2,0,0xd30f0
+00448,The Abyss,0xb7d5b,Toyotomi Hideyori,1,0,0x9683a
+00448,The Abyss,0x8589e,Nine-Tailed Fox,2,0,0xbb97
+00448,The Abyss,0x669e6,Shima Sakon,2,0,0x5d377
+00448,The Abyss,0xc0c0,Jin Hayabusa,2,0,0x726af
+00448,The Abyss,0x35511,Derrick the Executioner,1,0,0x25cb
+00448,The Abyss,0xbe134,Edward Kelley,1,0,0x9b842
+00448,The Abyss,0x14358,Sanada Yukimura,1,0,0x3675b
+00448,The Abyss,0x90484,Toyotomi Hideyori,1,0,0x9683a
+00448,The Abyss,0x732f,Hattori Hanzo,1,0,0x27b30
+00448,The Abyss,0x58aeb,Hattori Hanzo,1,0,0x27b30
+00448,The Abyss,0xa744,Marume Nagayoshi,1,0,0x8dac0
+00448,The Abyss,0x1c3d5,Marume Nagayoshi,1,0,0x8dac0
+00448,The Abyss,0x949c8,Ashikaga Yoshiteru,1,0,0x8548e
+00448,The Abyss,0x4ffc4,Hozoin Inei,1,0,0xb707b
+00448,The Abyss,0x479f7,Sakata Kintoki,1,0,0xcdeac
+00448,The Abyss,0x62393,Shisenin Kosen,1,0,0x5de89
+00448,The Abyss,0x500ca,Yagyu Sekishusai,1,0,0x60169
+00448,The Abyss,0xdb591,Miyamoto Musashi,1,0,0x4f264
+00448,The Abyss,0xc46c2,Sasaki Kojiro,1,0,0x84f0e
+00448,The Abyss,0xafdab,Ii Naomasa,1,0,0x70357
+00448,The Abyss,0xe7ddf,Fuku,1,0,0xdadb2
+00448,The Abyss,0xf0b71,Ryunoshin,1,0,0x3fd31
+00448,The Abyss,0xbab6e,Skeleton Warrior,3,0,0x1dc4a
+00448,The Abyss,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00448,The Abyss,0xe6302,Warrior,3,0,0x966db
+00448,The Abyss,0x324d6,Warrior,3,0,0xdef52
+00448,The Abyss,0x36a54,Ninja,3,0,0xdefea
+00448,The Abyss,0x302d6,Ninja,3,0,0xdefea
+00449,The Endless Tower,0x0,Enemy A,1,0,
+00450,The Endless Tower,0x0,Enemy A,1,0,
+00451,The Endless Tower,0x0,Enemy A,1,0,
+00452,The Endless Tower,0x0,Enemy A,1,0,
+00453,The Endless Tower,0x0,Enemy A,1,0,
+00454,The Endless Tower,0x0,Enemy A,1,0,
+00455,The Endless Tower,0x0,Enemy A,1,0,
+00456,The Endless Tower,0x0,Enemy A,1,0,
+00457,The Endless Tower,0xc1fc3,Yoki,3,1,0xda8e7
+00457,The Endless Tower,0x86bf2,Ninja,4,0,0xdefea
+00457,The Endless Tower,0x7d5d,Ninja,5,0,0xdefea
+00457,The Endless Tower,0x302d6,Ninja,3,0,0xdefea
+00457,The Endless Tower,0x65fb9,Flying Bolt,2,1,0x15ec3
+00457,The Endless Tower,0xa0ce1,Lesser Umi-bozu,4,0,0xd1991
+00457,The Endless Tower,0x36a54,Ninja,2,0,0xdefea
+00457,The Endless Tower,0x98c17,Ninja,9,0,0xdefea
+00457,The Endless Tower,0x65fb9,Flying Bolt,1,0,0x95a5d
+00457,The Endless Tower,0x21695,Wheelmonk,1,1,0x57b79
+00457,The Endless Tower,0x923d4,Yoki,2,0,0xaf833
+00457,The Endless Tower,0x540a6,Skeleton Warrior,3,0,0x768bb
+00457,The Endless Tower,0x21695,Wheelmonk,4,0,0x2d396
+00457,The Endless Tower,0xc1fc3,Yoki,2,0,0x2c045
+00457,The Endless Tower,0xc5644,Skeleton Warrior,1,0,0xb7374
+00457,The Endless Tower,0x5c483,Skeleton Warrior,1,0,0xb7374
+00457,The Endless Tower,0x74ab9,Biwa Boku-boku,2,0,0x2fd0e
+00457,The Endless Tower,0x3bb06,Kappa,2,0,0x4f0d7
+00457,The Endless Tower,0x732f,Hattori Hanzo,2,0,0x27b30
+00457,The Endless Tower,0x652bb,Ninja,6,0,0xdefea
+00457,The Endless Tower,0x2e2e8,Harinobo,3,0,0x8eae6
+00457,The Endless Tower,0xe72e9,Namahage,1,0,0x9a0ff
+00457,The Endless Tower,0x7cbb4,Namahage,1,0,0x717a
+00457,The Endless Tower,0x381d9,Ninken,6,0,0x71909
+00457,The Endless Tower,0xab790,Yoki,4,1,0xa6617
+00457,The Endless Tower,0x8e374,Magatsu Warrior,2,1,0xc1006
+00457,The Endless Tower,0x8e374,Magatsu Warrior,1,0,0xb863c
+00457,The Endless Tower,0x4c2c4,Onyudo,1,0,0x66b3a
+00457,The Endless Tower,0xb84a1,Oni-bi,1,0,0xb7961
+00457,The Endless Tower,0xa11a1,Rokurokubi,1,0,0x2e6ef
+00457,The Endless Tower,0xab790,Yoki,1,0,0xaa601
+00458,The Endless Tower,0x0,Enemy A,1,0,
+00458,The Endless Tower,0xd67a5,Spider,16,0,0x2cf22
+00458,The Endless Tower,0xa8548,Spider,3,0,0xb0d00
+00458,The Endless Tower,0x9f95d,Spider,4,0,0x90760
+00458,The Endless Tower,0x540a6,Skeleton Warrior,5,0,0x768bb
+00458,The Endless Tower,0xbab6e,Skeleton Warrior,2,0,0x1dc4a
+00458,The Endless Tower,0xc5644,Skeleton Warrior,6,0,0xb7374
+00458,The Endless Tower,0xc1fc3,Yoki,3,0,0x2c045
+00458,The Endless Tower,0x53951,Raven Tengu,1,0,0x80723
+00458,The Endless Tower,0x9f95d,Spider,2,1,0x53984
+00458,The Endless Tower,0x53951,Raven Tengu,3,1,0x159b0
+00458,The Endless Tower,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00458,The Endless Tower,0xe72e9,Namahage,1,1,0xad5bb
+00458,The Endless Tower,0x3bb06,Kappa,3,0,0x4f0d7
+00458,The Endless Tower,0xca1f0,Rokurokubi,3,0,0x2e6ef
+00458,The Endless Tower,0x9ca3c,Rokurokubi,4,0,0x2e6ef
+00458,The Endless Tower,0x7cbb4,Namahage,2,0,0x717a
+00458,The Endless Tower,0x923d4,Yoki,1,0,0xaf833
+00458,The Endless Tower,0xab790,Yoki,2,0,0xaa601
+00458,The Endless Tower,0x8e374,Magatsu Warrior,1,0,0xb863c
+00458,The Endless Tower,0xdc2d5,Rokurokubi,2,0,0x2e6ef
+00458,The Endless Tower,0xe72e9,Namahage,1,0,0x9a0ff
+00458,The Endless Tower,0x8e374,Magatsu Warrior,4,1,0xc1006
+00458,The Endless Tower,0xab477,Biwa Boku-boku,2,0,0x32ce0
+00458,The Endless Tower,0x7a85,Biwa Boku-boku,1,0,0x677ce
+00458,The Endless Tower,0x500ca,Yagyu Sekishusai,2,0,0x60169
+00459,The Endless Tower,0x65fb9,Flying Bolt,3,1,0x15ec3
+00459,The Endless Tower,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00459,The Endless Tower,0xc1fc3,Yoki,1,1,0xda8e7
+00459,The Endless Tower,0xa0ce1,Lesser Umi-bozu,13,0,0xd1991
+00459,The Endless Tower,0x540a6,Skeleton Warrior,4,0,0x768bb
+00459,The Endless Tower,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00459,The Endless Tower,0xc5644,Skeleton Warrior,2,0,0xb7374
+00459,The Endless Tower,0xbd3aa,Dweller,2,0,0xe442
+00459,The Endless Tower,0x5c483,Skeleton Warrior,3,0,0xb7374
+00459,The Endless Tower,0x8e0f3,Dweller,1,0,0xad9c
+00459,The Endless Tower,0x80f8b,One-Eyed Oni,2,0,0xb3775
+00459,The Endless Tower,0x7d77d,Dweller,2,0,0x6aa1e
+00459,The Endless Tower,0xc1fc3,Yoki,2,0,0x2c045
+00459,The Endless Tower,0x94968,One-Eyed Imp,2,0,0xd486b
+00459,The Endless Tower,0xdb591,Miyamoto Musashi,2,0,0x4f264
+00459,The Endless Tower,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00459,The Endless Tower,0xd9cb6,Skeleton Warrior,1,0,0x1e87d
+00459,The Endless Tower,0x4847d,Biwa Boku-boku,2,0,0x5e082
+00459,The Endless Tower,0x3bb06,Kappa,2,0,0x4f0d7
+00459,The Endless Tower,0xa11a1,Rokurokubi,4,0,0x2e6ef
+00459,The Endless Tower,0xa11a1,Rokurokubi,2,1,0x8b58
+00459,The Endless Tower,0x2e2e8,Harinobo,8,0,0x8eae6
+00459,The Endless Tower,0xab790,Yoki,1,1,0xa6617
+00459,The Endless Tower,0xab790,Yoki,2,0,0xaa601
+00459,The Endless Tower,0x8e374,Magatsu Warrior,1,1,0xc1006
+00459,The Endless Tower,0x8e374,Magatsu Warrior,2,0,0xb863c
+00459,The Endless Tower,0x9bd5a,Yoki,1,0,0xadf25
+00459,The Endless Tower,0x65fb9,Flying Bolt,1,0,0x95a5d
+00459,The Endless Tower,0x923d4,Yoki,1,0,0xaf833
+00459,The Endless Tower,0x9ca3c,Rokurokubi,1,0,0x2e6ef
+00460,The Endless Tower,0x0,Enemy A,1,0,
+00460,The Endless Tower,0x81e23,Amrita Fiend,2,0,0x1439f
+00460,The Endless Tower,0x45b12,One-Eyed Imp,6,0,0xd486b
+00460,The Endless Tower,0xc5644,Skeleton Warrior,4,0,0xb7374
+00460,The Endless Tower,0xbab6e,Skeleton Warrior,4,0,0x1dc4a
+00460,The Endless Tower,0x7d77d,Dweller,4,0,0x6aa1e
+00460,The Endless Tower,0x3bf11,Snowclops,4,0,0xb3775
+00460,The Endless Tower,0xc8fe3,Oni-bi,7,0,0x17529
+00460,The Endless Tower,0x540a6,Skeleton Warrior,5,0,0x768bb
+00460,The Endless Tower,0x65fb9,Flying Bolt,2,0,0x95a5d
+00460,The Endless Tower,0xe72e9,Namahage,3,0,0x9a0ff
+00460,The Endless Tower,0xc1398,Oni-bi,2,0,0x48b21
+00460,The Endless Tower,0x3d03c,Oni-bi,1,0,0xe4b41
+00460,The Endless Tower,0x8e374,Magatsu Warrior,3,0,0xb863c
+00460,The Endless Tower,0x4ffc4,Hozoin Inei,2,0,0xb707b
+00460,The Endless Tower,0x65fb9,Flying Bolt,1,1,0x15ec3
+00460,The Endless Tower,0x3bf11,Snowclops,2,1,0x138e5
+00460,The Endless Tower,0xc1fc3,Yoki,1,1,0xda8e7
+00460,The Endless Tower,0x43594,Amrita Fiend,1,0,0x1439f
+00460,The Endless Tower,0xa3d8f,Yoki,1,1,0xda8e7
+00460,The Endless Tower,0xc1fc3,Yoki,1,0,0x2c045
+00460,The Endless Tower,0x3bb06,Kappa,3,0,0x4f0d7
+00460,The Endless Tower,0xca1f0,Rokurokubi,3,0,0x2e6ef
+00460,The Endless Tower,0x9ca3c,Rokurokubi,2,0,0x2e6ef
+00460,The Endless Tower,0x7cbb4,Namahage,1,0,0x717a
+00460,The Endless Tower,0xab790,Yoki,1,1,0xa6617
+00460,The Endless Tower,0xab790,Yoki,1,0,0xaa601
+00460,The Endless Tower,0x4847d,Biwa Boku-boku,3,0,0x5e082
+00461,The Endless Tower,0x0,Enemy A,1,0,
+00461,The Endless Tower,0x2af22,Rogue,1,0,0x227d9
+00461,The Endless Tower,0x7d5d,Ninja,2,0,0xdefea
+00461,The Endless Tower,0xde03a,Rogue,1,0,0x4e86f
+00461,The Endless Tower,0x3d03c,Oni-bi,2,0,0xe4b41
+00461,The Endless Tower,0x53951,Raven Tengu,3,0,0x80723
+00461,The Endless Tower,0xa790b,Rogue,2,0,0x1e21e
+00461,The Endless Tower,0xebe4e,Rogue,1,0,0x227d9
+00461,The Endless Tower,0xc1fc3,Yoki,2,0,0x2c045
+00461,The Endless Tower,0x302d6,Ninja,2,0,0xdefea
+00461,The Endless Tower,0x80d0e,Fox Spirit,6,0,0x9d0bd
+00461,The Endless Tower,0x9ce7e,Rogue,2,0,0x9a14b
+00461,The Endless Tower,0x7d77d,Dweller,4,0,0x6aa1e
+00461,The Endless Tower,0xea4a4,Rogue,1,0,0x9a14b
+00461,The Endless Tower,0x4c2c4,Onyudo,2,1,0x6257b
+00461,The Endless Tower,0x3f5d6,Rogue,2,0,0x9a14b
+00461,The Endless Tower,0x3d1e5,Rogue,2,0,0x1e21e
+00461,The Endless Tower,0x47946,Yoki,1,0,0x5a8d7
+00461,The Endless Tower,0x53951,Raven Tengu,1,1,0x159b0
+00461,The Endless Tower,0x47946,Yoki,1,1,0x9f0ed
+00461,The Endless Tower,0x3bb06,Kappa,3,0,0x4f0d7
+00461,The Endless Tower,0x91bb8,Fox Spirit,1,1,0x1e0c9
+00461,The Endless Tower,0xa91db,Rogue,4,0,0x9a14b
+00461,The Endless Tower,0xca1f0,Rokurokubi,1,0,0x2e6ef
+00461,The Endless Tower,0x652bb,Ninja,2,0,0xdefea
+00461,The Endless Tower,0x7cbb4,Namahage,3,0,0x717a
+00461,The Endless Tower,0xab790,Yoki,1,0,0xaa601
+00461,The Endless Tower,0x91bb8,Fox Spirit,1,0,0x52db3
+00461,The Endless Tower,0x8e374,Magatsu Warrior,1,0,0xb863c
+00461,The Endless Tower,0x9ca3c,Rokurokubi,3,0,0x2e6ef
+00461,The Endless Tower,0xb9a43,Dweller,3,0,0xac444
+00461,The Endless Tower,0x650e2,Red Kappa,1,0,0x5061e
+00461,The Endless Tower,0xe72e9,Namahage,1,1,0xad5bb
+00461,The Endless Tower,0x8e374,Magatsu Warrior,2,1,0xc1006
+00461,The Endless Tower,0x74ab9,Biwa Boku-boku,3,0,0x2fd0e
+00461,The Endless Tower,0x62393,Shisenin Kosen,2,0,0x5de89
+00462,The Endless Tower,0x64e6,Amrita Fiend,2,1,0xbbf07
+00462,The Endless Tower,0x8a4d9,Oni-bi,4,0,0x8b624
+00462,The Endless Tower,0xbd3aa,Dweller,6,0,0xe442
+00462,The Endless Tower,0x998b6,Mudman,11,0,0xdcb80
+00462,The Endless Tower,0x7d77d,Dweller,17,0,0x6aa1e
+00462,The Endless Tower,0x449ab,Onyudo,1,1,0x78b31
+00462,The Endless Tower,0x21695,Wheelmonk,1,1,0x57b79
+00462,The Endless Tower,0x449ab,Onyudo,2,0,0x68d8e
+00462,The Endless Tower,0xbab6e,Skeleton Warrior,3,0,0x1dc4a
+00462,The Endless Tower,0x540a6,Skeleton Warrior,3,0,0x768bb
+00462,The Endless Tower,0x21695,Wheelmonk,3,0,0x2d396
+00462,The Endless Tower,0x5c483,Skeleton Warrior,2,0,0xb7374
+00462,The Endless Tower,0x540a6,Skeleton Warrior,1,1,0xc56b5
+00462,The Endless Tower,0xc5644,Skeleton Warrior,1,0,0xb7374
+00462,The Endless Tower,0x64e6,Amrita Fiend,4,0,0x2bc6e
+00462,The Endless Tower,0xf0b71,Ryunoshin,2,0,0x3fd31
+00462,The Endless Tower,0x7a85,Biwa Boku-boku,2,0,0x677ce
+00462,The Endless Tower,0x3bb06,Kappa,2,0,0x4f0d7
+00462,The Endless Tower,0xe72e9,Namahage,2,1,0xad5bb
+00462,The Endless Tower,0x7cbb4,Namahage,3,0,0x717a
+00462,The Endless Tower,0xb967c,Rokurokubi,1,0,0x2e6ef
+00462,The Endless Tower,0xa11a1,Rokurokubi,1,0,0x2e6ef
+00462,The Endless Tower,0xa11a1,Rokurokubi,1,1,0x8b58
+00462,The Endless Tower,0x381d9,Ninken,3,0,0x71909
+00462,The Endless Tower,0x8e374,Magatsu Warrior,1,1,0xc1006
+00462,The Endless Tower,0x8e374,Magatsu Warrior,2,0,0xb863c
+00462,The Endless Tower,0x7cfe2,Skeleton Warrior,1,0,0x1dc4a
+00462,The Endless Tower,0x71e9d,Rokurokubi,2,0,0x2e6ef
+00463,The Endless Tower,0xd5eb2,Onmyo Mage,14,0,0x69437
+00463,The Endless Tower,0x80d0e,Fox Spirit,9,0,0x9d0bd
+00463,The Endless Tower,0x65fb9,Flying Bolt,2,1,0x15ec3
+00463,The Endless Tower,0x53951,Raven Tengu,3,0,0x80723
+00463,The Endless Tower,0xccd06,Amrita Fiend,2,0,0x6e11c
+00463,The Endless Tower,0xa070a,One-Eyed Oni,1,0,
+00463,The Endless Tower,0x17ba6,Oni-bi,4,0,
+00463,The Endless Tower,0x7cfe2,Skeleton Warrior,4,0,0x1dc4a
+00463,The Endless Tower,0x65fb9,Flying Bolt,1,0,0x95a5d
+00463,The Endless Tower,0x91bb8,Fox Spirit,1,1,0x1e0c9
+00463,The Endless Tower,0xc631d,Amrita Fiend,1,1,0xa182a
+00463,The Endless Tower,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00463,The Endless Tower,0x53951,Raven Tengu,1,1,0x159b0
+00463,The Endless Tower,0xc631d,Amrita Fiend,2,0,0x6e11c
+00463,The Endless Tower,0x3bb06,Kappa,2,0,0x4f0d7
+00463,The Endless Tower,0xb1835,Biwa Boku-boku,3,0,0xe701a
+00463,The Endless Tower,0xe7ddf,Fuku,2,0,0xdadb2
+00463,The Endless Tower,0xb967c,Rokurokubi,2,0,0x2e6ef
+00463,The Endless Tower,0xa11a1,Rokurokubi,3,0,0x2e6ef
+00463,The Endless Tower,0x47258,Onmyo Mage,11,0,0x56500
+00463,The Endless Tower,0x9bd4f,Onmyo Mage,5,0,0xef4d
+00463,The Endless Tower,0xe72e9,Namahage,1,1,0xad5bb
+00463,The Endless Tower,0x7cbb4,Namahage,3,0,0x717a
+00463,The Endless Tower,0x8e374,Magatsu Warrior,4,0,0xb863c
+00463,The Endless Tower,0x8e374,Magatsu Warrior,1,1,0xc1006
+00463,The Endless Tower,0xe72e9,Namahage,1,0,0x9a0ff
+00463,The Endless Tower,0x5c483,Skeleton Warrior,1,0,0xb7374
+00463,The Endless Tower,0xb84a1,Oni-bi,2,0,0xb7961
+00463,The Endless Tower,0xc5644,Skeleton Warrior,2,0,0xb7374
+00463,The Endless Tower,0x540a6,Skeleton Warrior,1,0,0x768bb
+00463,The Endless Tower,0x94968,One-Eyed Imp,1,0,0xd486b
+00463,The Endless Tower,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00463,The Endless Tower,0x737a5,Onyudo,1,0,0x4c801
+00464,The Endless Tower,0x0,Enemy A,1,0,
+00464,The Endless Tower,0x25d55,Nurikabe,1,1,0x5dd35
+00464,The Endless Tower,0x479f7,Sakata Kintoki,2,0,0xcdeac
+00464,The Endless Tower,0x53951,Raven Tengu,4,1,0x159b0
+00464,The Endless Tower,0xd9aec,Onyudo,4,1,0x1c4c9
+00464,The Endless Tower,0x21695,Wheelmonk,3,1,0x57b79
+00464,The Endless Tower,0x3bb06,Kappa,3,0,0x4f0d7
+00464,The Endless Tower,0xab477,Biwa Boku-boku,3,0,0x32ce0
+00464,The Endless Tower,0x9e0f3,Saika Clan,1,0,0xc553a
+00464,The Endless Tower,0x3b853,Saika Clan,1,0,0xc553a
+00464,The Endless Tower,0x3c7d,Saika Clan,6,0,0xc553a
+00464,The Endless Tower,0xa52e6,Saika Clan,5,0,0xc553a
+00464,The Endless Tower,0x489d7,Saika Clan,8,0,0xc553a
+00464,The Endless Tower,0xc7d3d,Saika Clan,14,0,0xc553a
+00464,The Endless Tower,0xb9a43,Dweller,26,0,0xac444
+00464,The Endless Tower,0xdc2d5,Rokurokubi,2,0,0x2e6ef
+00464,The Endless Tower,0x7cbb4,Namahage,2,0,0x717a
+00464,The Endless Tower,0xe72e9,Namahage,1,0,0x9a0ff
+00464,The Endless Tower,0x21695,Wheelmonk,7,0,0x2d396
+00464,The Endless Tower,0x8e374,Magatsu Warrior,2,1,0xc1006
+00464,The Endless Tower,0xc1398,Oni-bi,15,0,0x48b21
+00464,The Endless Tower,0xc1fc3,Yoki,3,0,0x2c045
+00464,The Endless Tower,0xd9aec,Onyudo,4,0,0x8314b
+00464,The Endless Tower,0xab790,Yoki,2,0,0xaa601
+00464,The Endless Tower,0x300cf,Rokurokubi,2,0,0x2e6ef
+00464,The Endless Tower,0x8e374,Magatsu Warrior,1,0,0xb863c
+00465,The Endless Tower,0x0,Enemy A,1,0,
+00465,The Endless Tower,0xcc097,Onmyo Mage,3,0,0x69437
+00465,The Endless Tower,0xc5644,Skeleton Warrior,3,0,0xb7374
+00465,The Endless Tower,0x80d0e,Fox Spirit,6,0,0x9d0bd
+00465,The Endless Tower,0xd5eb2,Onmyo Mage,2,0,0x69437
+00465,The Endless Tower,0x94968,One-Eyed Imp,1,0,0xd486b
+00465,The Endless Tower,0x83e94,Karakasa Umbrella,4,0,0x96d83
+00465,The Endless Tower,0x17b97,Onmyo Mage,3,0,0x69437
+00465,The Endless Tower,0x21695,Wheelmonk,1,0,0x2d396
+00465,The Endless Tower,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00465,The Endless Tower,0x91bb8,Fox Spirit,5,0,0x52db3
+00465,The Endless Tower,0x540a6,Skeleton Warrior,3,0,0x768bb
+00465,The Endless Tower,0x33c13,Onmyo Mage,2,0,0x69437
+00465,The Endless Tower,0x6f2c0,Onmyo Mage,2,0,0x69437
+00465,The Endless Tower,0x65fb9,Flying Bolt,1,0,0x95a5d
+00465,The Endless Tower,0x65fb9,Flying Bolt,2,1,0x15ec3
+00465,The Endless Tower,0x91bb8,Fox Spirit,3,1,0x1e0c9
+00465,The Endless Tower,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00465,The Endless Tower,0xe7ddf,Fuku,2,0,0xdadb2
+00465,The Endless Tower,0xa11a1,Rokurokubi,4,0,0x2e6ef
+00465,The Endless Tower,0xca1f0,Rokurokubi,1,0,0x2e6ef
+00465,The Endless Tower,0x7cbb4,Namahage,1,0,0x717a
+00465,The Endless Tower,0x97407,Onmyo Mage,2,0,0xef4d
+00465,The Endless Tower,0xcf675,Onmyo Mage,1,0,0xef4d
+00465,The Endless Tower,0x99bce,Onmyo Mage,1,0,0xef4d
+00465,The Endless Tower,0x234d1,Onmyo Mage,2,0,0x56500
+00465,The Endless Tower,0x849f3,Onmyo Mage,1,0,0x56500
+00465,The Endless Tower,0x8e374,Magatsu Warrior,2,0,0xb863c
+00465,The Endless Tower,0x9bd4f,Onmyo Mage,2,0,0xef4d
+00465,The Endless Tower,0x409f1,Onmyo Mage,1,0,0x56500
+00465,The Endless Tower,0x47258,Onmyo Mage,2,0,0x56500
+00465,The Endless Tower,0x8e374,Magatsu Warrior,1,1,0xc1006
+00465,The Endless Tower,0x4847d,Biwa Boku-boku,3,0,0x5e082
+00465,The Endless Tower,0x3bb06,Kappa,3,0,0x4f0d7
+00466,The Endless Tower,0x0,Enemy A,1,0,
+00466,The Endless Tower,0x7d77d,Dweller,17,0,0x6aa1e
+00466,The Endless Tower,0x5c483,Skeleton Warrior,1,0,0xb7374
+00466,The Endless Tower,0xbab6e,Skeleton Warrior,1,0,0x1dc4a
+00466,The Endless Tower,0x3d1e5,Rogue,7,0,0x1e21e
+00466,The Endless Tower,0x3f5d6,Rogue,7,0,0x9a14b
+00466,The Endless Tower,0x7d5d,Ninja,11,0,0xdefea
+00466,The Endless Tower,0xc5644,Skeleton Warrior,6,0,0xb7374
+00466,The Endless Tower,0x540a6,Skeleton Warrior,10,0,0x768bb
+00466,The Endless Tower,0xc1fc3,Yoki,6,0,0x2c045
+00466,The Endless Tower,0x21695,Wheelmonk,1,0,0x2d396
+00466,The Endless Tower,0xd9aec,Onyudo,5,0,0x8314b
+00466,The Endless Tower,0xa744,Marume Nagayoshi,4,0,0x8dac0
+00466,The Endless Tower,0x9ca3c,Rokurokubi,1,0,0x2e6ef
+00466,The Endless Tower,0xdc2d5,Rokurokubi,5,0,0x2e6ef
+00466,The Endless Tower,0x650e2,Red Kappa,1,0,0x5061e
+00466,The Endless Tower,0xa91db,Rogue,2,0,0x9a14b
+00466,The Endless Tower,0x7cbb4,Namahage,5,0,0x717a
+00466,The Endless Tower,0x98c17,Ninja,1,0,0xdefea
+00466,The Endless Tower,0xab790,Yoki,3,0,0xaa601
+00466,The Endless Tower,0xa3d8f,Yoki,1,0,0x2c045
+00466,The Endless Tower,0x8e374,Magatsu Warrior,2,0,0xb863c
+00466,The Endless Tower,0x302d6,Ninja,1,0,0xdefea
+00466,The Endless Tower,0xd9aec,Onyudo,2,1,0x1c4c9
+00466,The Endless Tower,0xc1fc3,Yoki,3,1,0xda8e7
+00466,The Endless Tower,0x80f8b,One-Eyed Oni,1,1,0x138e5
+00466,The Endless Tower,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00466,The Endless Tower,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00466,The Endless Tower,0x9ce7e,Rogue,1,0,0x9a14b
+00466,The Endless Tower,0xea4a4,Rogue,2,0,0x9a14b
+00466,The Endless Tower,0xab96a,Rogue,2,0,0x9a14b
+00466,The Endless Tower,0x1223f,Sentry,4,0,0x31813
+00466,The Endless Tower,0x5f62f,Rogue,2,0,0x9a14b
+00466,The Endless Tower,0x1c3d5,Marume Nagayoshi,3,0,0x8dac0
+00466,The Endless Tower,0x25d55,Nurikabe,1,1,0x5dd35
+00466,The Endless Tower,0x74ab9,Biwa Boku-boku,3,0,0x2fd0e
+00466,The Endless Tower,0x3bb06,Kappa,3,0,0x4f0d7
+00466,The Endless Tower,0x71e9d,Rokurokubi,2,1,0x8b58
+00466,The Endless Tower,0xb9a43,Dweller,16,0,0xac444
+00466,The Endless Tower,0xe72e9,Namahage,1,1,0xad5bb
+00466,The Endless Tower,0x71e9d,Rokurokubi,1,0,0x2e6ef
+00466,The Endless Tower,0x381d9,Ninken,1,0,0x71909
+00466,The Endless Tower,0xab790,Yoki,1,1,0xa6617
+00466,The Endless Tower,0x8e374,Magatsu Warrior,2,1,0xc1006
+00467,The Endless Tower,0x1223f,Sentry,5,0,0x31813
+00467,The Endless Tower,0x53951,Raven Tengu,2,0,0x80723
+00467,The Endless Tower,0x7cfe2,Skeleton Warrior,11,0,0x1dc4a
+00467,The Endless Tower,0xc5644,Skeleton Warrior,3,0,0xb7374
+00467,The Endless Tower,0x540a6,Skeleton Warrior,2,1,0xc56b5
+00467,The Endless Tower,0x80d0e,Fox Spirit,8,0,0x9d0bd
+00467,The Endless Tower,0xa0ce1,Lesser Umi-bozu,6,0,0xd1991
+00467,The Endless Tower,0xd5eb2,Onmyo Mage,8,0,0x69437
+00467,The Endless Tower,0x53951,Raven Tengu,3,1,0x159b0
+00467,The Endless Tower,0x540a6,Skeleton Warrior,3,0,0x768bb
+00467,The Endless Tower,0xbfcd9,Yoki,1,0,0x5a8d7
+00467,The Endless Tower,0xbfcd9,Yoki,2,1,0x9f0ed
+00467,The Endless Tower,0xe9a30,Rokurokubi,10,0,0x2e6ef
+00467,The Endless Tower,0xe2db6,Rokurokubi,4,0,0x2e6ef
+00467,The Endless Tower,0x95463,Namahage,2,1,0xad5bb
+00467,The Endless Tower,0x35d5e,Namahage,2,0,0x717a
+00467,The Endless Tower,0x95463,Namahage,2,0,0x9a0ff
+00467,The Endless Tower,0x2e2e8,Harinobo,6,0,0x8eae6
+00467,The Endless Tower,0x47258,Onmyo Mage,4,0,0x56500
+00467,The Endless Tower,0xcf675,Onmyo Mage,4,0,0xef4d
+00467,The Endless Tower,0xab790,Yoki,1,0,0xaa601
+00467,The Endless Tower,0xab790,Yoki,2,1,0xa6617
+00467,The Endless Tower,0x8e374,Magatsu Warrior,7,0,0xb863c
+00467,The Endless Tower,0x8e374,Magatsu Warrior,3,1,0xc1006
+00467,The Endless Tower,0x3bb06,Kappa,3,0,0x4f0d7
+00467,The Endless Tower,0xb1835,Biwa Boku-boku,3,0,0xe701a
+00467,The Endless Tower,0xc46c2,Sasaki Kojiro,2,0,0x84f0e
+00467,The Endless Tower,0x47946,Yoki,2,0,0x5a8d7
+00467,The Endless Tower,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00468,The Endless Tower,0x9bd5a,Yoki,4,0,0xadf25
+00468,The Endless Tower,0xc1fc3,Yoki,3,0,0x2c045
+00468,The Endless Tower,0x9ce7e,Rogue,3,0,0x9a14b
+00468,The Endless Tower,0xc1fc3,Yoki,3,1,0xda8e7
+00468,The Endless Tower,0x98c17,Ninja,6,0,0xdefea
+00468,The Endless Tower,0xea4a4,Rogue,4,0,0x9a14b
+00468,The Endless Tower,0x7cfe2,Skeleton Warrior,3,0,0x1dc4a
+00468,The Endless Tower,0x30e58,Rogue,3,0,0x9a14b
+00468,The Endless Tower,0xc5644,Skeleton Warrior,1,0,0xb7374
+00468,The Endless Tower,0x5f22b,Yoki,4,0,0xadf25
+00468,The Endless Tower,0x3f5d6,Rogue,3,0,0x9a14b
+00468,The Endless Tower,0x5f62f,Rogue,1,0,0x9a14b
+00468,The Endless Tower,0x7d5d,Ninja,5,0,0xdefea
+00468,The Endless Tower,0x5f22b,Yoki,1,1,0xb45a
+00468,The Endless Tower,0x21695,Wheelmonk,1,0,0x2d396
+00468,The Endless Tower,0x7d77d,Dweller,1,0,0x6aa1e
+00468,The Endless Tower,0xbd3aa,Dweller,14,0,0xe442
+00468,The Endless Tower,0x21695,Wheelmonk,2,1,0x57b79
+00468,The Endless Tower,0x3bb06,Kappa,1,0,0x4f0d7
+00468,The Endless Tower,0xab477,Biwa Boku-boku,3,0,0x32ce0
+00468,The Endless Tower,0x949c8,Ashikaga Yoshiteru,2,0,0x8548e
+00468,The Endless Tower,0xa91db,Rogue,7,0,0x9a14b
+00468,The Endless Tower,0x9ca3c,Rokurokubi,5,0,0x2e6ef
+00468,The Endless Tower,0x7cbb4,Namahage,6,0,0x717a
+00468,The Endless Tower,0xe72e9,Namahage,4,0,0x9a0ff
+00468,The Endless Tower,0xe72e9,Namahage,1,1,0xad5bb
+00468,The Endless Tower,0x652bb,Ninja,8,0,0xdefea
+00468,The Endless Tower,0xab790,Yoki,5,0,0xaa601
+00468,The Endless Tower,0xab790,Yoki,1,1,0xa6617
+00468,The Endless Tower,0x381d9,Ninken,5,0,0x71909
+00468,The Endless Tower,0x8e374,Magatsu Warrior,4,0,0xb863c
+00468,The Endless Tower,0x8e374,Magatsu Warrior,1,1,0xc1006
+00468,The Endless Tower,0x5da43,Rogue,1,0,0x5b942
+00468,The Endless Tower,0x86bf2,Ninja,2,0,0xdefea
+00468,The Endless Tower,0x923d4,Yoki,5,0,0xaf833
+00468,The Endless Tower,0xdc2d5,Rokurokubi,4,0,0x2e6ef
+00468,The Endless Tower,0x88519,Rogue,1,0,0x5b942
+00468,The Endless Tower,0x71e9d,Rokurokubi,4,0,0x2e6ef
+00468,The Endless Tower,0xe066c,Spider,1,0,0x2cf22
+00468,The Endless Tower,0x80f8b,One-Eyed Oni,1,0,0xb3775
+00468,The Endless Tower,0x191df,Rogue,3,0,0x9a14b
+00468,The Endless Tower,0x9f95d,Spider,3,0,0x90760
+00469,The Endless Tower,0x0,Enemy A,1,0,
+00469,The Endless Tower,0x9bd5a,Yoki,2,0,0xadf25
+00469,The Endless Tower,0xc1fc3,Yoki,2,0,0x2c045
+00469,The Endless Tower,0x5f62f,Rogue,1,1,0x9f008
+00469,The Endless Tower,0x53951,Raven Tengu,1,1,0x159b0
+00469,The Endless Tower,0x98c17,Ninja,1,0,0xdefea
+00469,The Endless Tower,0xea4a4,Rogue,2,0,0x9a14b
+00469,The Endless Tower,0x7cfe2,Skeleton Warrior,2,0,0x1dc4a
+00469,The Endless Tower,0x540a6,Skeleton Warrior,1,0,0x768bb
+00469,The Endless Tower,0x5f22b,Yoki,1,0,0xadf25
+00469,The Endless Tower,0x3f5d6,Rogue,1,0,0x9a14b
+00469,The Endless Tower,0x7d5d,Ninja,2,0,0xdefea
+00469,The Endless Tower,0x5f22b,Yoki,1,1,0xb45a
+00469,The Endless Tower,0x21695,Wheelmonk,1,0,0x2d396
+00469,The Endless Tower,0x7d77d,Dweller,1,0,0x6aa1e
+00380,(unnamed 0x163),0x0,Enemy A,1,0,
+00380,(unnamed 0x163),0x5f62f,Rogue,1,0,0x9a14b
+00380,(unnamed 0x163),0x9faec,Rogue,1,0,0x1e21e
+00380,(unnamed 0x163),0x3bb06,Kappa,1,0,0x4f0d7
+00381,(unnamed 0x199),0x0,Enemy A,1,0,
+00381,(unnamed 0x199),0xea4a4,Rogue,1,0,0x9a14b
+00381,(unnamed 0x199),0x9f88b,Rogue,1,0,0x1e21e
+00381,(unnamed 0x199),0x57d86,Revenant,1,0,0x467b5
+00382,(unnamed 0x1c),0x0,Enemy A,1,0,
+00382,(unnamed 0x1c),0x3f5d6,Rogue,1,0,0x9a14b
+00382,(unnamed 0x1c),0x3d1e5,Rogue,1,0,0x1e21e
+00382,(unnamed 0x1c),0xc861e,Mujina,1,0,0xc9b2b
+00383,(unnamed 0xf7),0x0,Enemy A,1,0,
+00383,(unnamed 0xf7),0x5f62f,Rogue,1,0,0x9a14b
+00383,(unnamed 0xf7),0x9f88b,Rogue,1,0,0x1e21e
+00383,(unnamed 0xf7),0x1223f,Sentry,1,0,0x31813
+00387,(unnamed 0xc2),0x0,Enemy A,1,0,
+00387,(unnamed 0xc2),0x5f62f,Rogue,1,0,0x9a14b
+00388,(unnamed 0x14f),0x0,Enemy A,1,0,
+00388,(unnamed 0x14f),0xea4a4,Rogue,1,0,0x9a14b
+00389,(unnamed 0x13d),0x0,Enemy A,1,0,
+00389,(unnamed 0x13d),0x3f5d6,Rogue,1,0,0x9a14b
+00390,(unnamed 0x17b),0x0,Enemy A,1,0,
+00390,(unnamed 0x17b),0x5f62f,Rogue,1,0,0x9a14b
+00393,(unnamed 0x156),0x0,Enemy A,1,0,
+00393,(unnamed 0x156),0x9f88b,Rogue,1,0,0x1e21e
+00393,(unnamed 0x156),0xea4a4,Rogue,1,0,0x9a14b
+00393,(unnamed 0x156),0x3bb06,Kappa,1,0,0x4f0d7
+00394,(unnamed 0x6f),0x0,Enemy A,1,0,
+00394,(unnamed 0x6f),0x9f88b,Rogue,1,0,0x1e21e
+00394,(unnamed 0x6f),0x3f5d6,Rogue,1,0,0x9a14b
+00394,(unnamed 0x6f),0x3bb06,Kappa,1,0,0x4f0d7
+00395,(unnamed 0x136),0x0,Enemy A,1,0,
+00395,(unnamed 0x136),0x3d1e5,Rogue,1,0,0x1e21e
+00395,(unnamed 0x136),0x5f62f,Rogue,1,0,0x9a14b
+00395,(unnamed 0x136),0x3bb06,Kappa,1,0,0x4f0d7
+00396,(unnamed 0x13e),0x0,Enemy A,1,0,
+00396,(unnamed 0x13e),0x9faec,Rogue,1,0,0x1e21e
+00396,(unnamed 0x13e),0x5f62f,Rogue,1,0,0x9a14b
+00396,(unnamed 0x13e),0x3bb06,Kappa,1,0,0x4f0d7
+00397,(unnamed 0x81),0x0,Enemy A,1,0,
+00397,(unnamed 0x81),0x9f88b,Rogue,1,0,0x1e21e
+00397,(unnamed 0x81),0x5f62f,Rogue,1,0,0x9a14b
+00397,(unnamed 0x81),0x3bb06,Kappa,1,0,0x4f0d7
+00398,(unnamed 0x197),0x0,Enemy A,1,0,
+00398,(unnamed 0x197),0x7d5d,Ninja,2,0,0xdefea
+00398,(unnamed 0x197),0x86bf2,Ninja,1,0,0xdefea
+00398,(unnamed 0x197),0xcb6b2,Hattori Hanzo,1,0,0x27b30
+00399,(unnamed 0x63),0x0,Enemy A,1,0,
+00399,(unnamed 0x63),0x2641d,Onmyo Mage,2,0,0x69437
+00399,(unnamed 0x63),0x94968,One-Eyed Imp,1,0,0xd486b
+00399,(unnamed 0x63),0x80f8b,One-Eyed Oni,1,0,0xb3775
+00399,(unnamed 0x63),0x52868,Fuku,1,0,0xdadb2
+00278,The Lurker in the Cemetery,0x0,Enemy A,1,0,
+00283,(unnamed 0x108),0xe64f0,Biwa Boku-boku,4,0,0xd00b2
+00283,(unnamed 0x108),0xc5644,Skeleton Warrior,1,0,0xb7374
+00283,(unnamed 0x108),0x540a6,Skeleton Warrior,2,0,0x768bb
+00283,(unnamed 0x108),0x920f7,Skeleton Warrior,2,0,0x1dc4a
+00283,(unnamed 0x108),0x1223f,Sentry,15,0,0x31813
+00284,(unnamed 0x179),0x7d77d,Dweller,215,0,0x6aa1e
+00284,(unnamed 0x179),0x7d77d,Dweller,11,1,0xc35f3
+00287,(unnamed 0x1d6),0x0,Enemy A,1,0,
+00290,(unnamed 0xc3),0xbde13,Outlaw,6,0,0x400d1
+00290,(unnamed 0xc3),0x9f88b,Rogue,5,0,0x1e21e
+00290,(unnamed 0xc3),0x1022c,Outlaw,1,0,0x7d8f4
+00290,(unnamed 0xc3),0x65583,Outlaw,2,0,0x7d8f4
+00290,(unnamed 0xc3),0x3f5d6,Rogue,1,0,0x9a14b
+00290,(unnamed 0xc3),0x3d1e5,Rogue,2,0,0x1e21e
+00290,(unnamed 0xc3),0xaf1a1,Rogue,2,0,0x5b942
+00290,(unnamed 0xc3),0x4e382,Outlaw,3,0,0x7d8f4
+00290,(unnamed 0xc3),0x5f62f,Rogue,4,0,0x9a14b
+00290,(unnamed 0xc3),0x43ecb,Outlaw,1,0,0x7d8f4
+00290,(unnamed 0xc3),0x2ccc7,Outlaw,1,0,0x7d8f4
+00290,(unnamed 0xc3),0xea4a4,Rogue,2,0,0x9a14b
+00290,(unnamed 0xc3),0xe64f0,Biwa Boku-boku,1,0,0xd00b2
+00290,(unnamed 0xc3),0xa0ce1,Lesser Umi-bozu,6,0,0xd1991
+00293,(unnamed 0xfd),0x0,Enemy A,1,0,
+00296,(unnamed 0x1e8),0x0,Enemy A,1,0,
+00299,(unnamed 0xf5),0x0,Enemy A,1,0,
+00300,(unnamed 0x1a1),0x0,Enemy A,1,0,
+00313,(unnamed 0x1ca),0x0,Enemy A,1,0,
+00315,(unnamed 0x2),0x0,Enemy A,1,0,
+00317,(unnamed 0xc),0x0,Enemy A,1,0,
+00322,(unnamed 0x139),0x0,Enemy A,1,0,
+00324,(unnamed 0x6e),0x0,Enemy A,1,0,
+00326,(unnamed 0xe),0x0,Enemy A,1,0,
+00327,The Master Ninja,0x0,Enemy A,1,0,
+00328,(unnamed 0x16f),0x0,Enemy A,1,0,
+00329,(unnamed 0x15a),0x0,Enemy A,1,0,
+00335,(unnamed 0x13f) / (unnamed 0x1aa) / (unnamed 0x93) / (unnamed 0x18a),0x0,Enemy A,1,0,
+00339,The Second Coming,0x0,Enemy A,1,0,

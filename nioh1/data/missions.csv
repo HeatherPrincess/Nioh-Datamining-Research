@@ -1,0 +1,849 @@
+row,mission_id,name,objective,client
+0,0x33,,,
+1,0xdb,,,
+2,0x16a,,,
+3,0x1cf,,,
+4,0x1c2,,,
+5,0x1431,,,
+6,0x16d1,,,
+7,0x9e,,,
+8,0x12c,,,
+9,0x22,,,
+10,0xd1,,,
+11,0x117,,,
+12,0x109,Basic Action Controls,"Follow the instructions, and get a feel for the controls.",William
+13,0x74,Applied Action Controls,"Follow the instructions, and get a feel for the controls.",William
+14,0x15d,Basic Action Controls,"Follow the instructions, and get a feel for the controls.",William
+15,0x1410,Dojo: Spring,,
+16,0x1d4d,"Usuki, the Fishing Village",,
+17,0x228a,Dazaifu Shrine,,
+18,0x1e19,Sangaku Ruins,,
+19,0x15f8,Ship Graveyard,,
+20,0xeb7,The Underworld,,
+21,0x1ba5,Itsukushima,,
+22,0x134f,Ohashi Bridge,,
+23,0x919,The Meadow,,
+24,0x1000,Iwami Silver Mine,,
+25,0x18fb,Mount Shigisan,,
+26,0x1b49,Chusonji Temple,,
+27,0x13d8,Lakeside,,
+28,0x41,,"Follow the instructions, and get a feel for the controls.",William
+29,0x65,The Man with the Guardian Spirit,Escape the Tower of London.,William
+30,0xd4,Isle of Demons,Investigate the mysteries of the deserted fishing village.,William
+31,0x198,Death to Bandits,Defeat the outlaw leader.,Hattori Hanzo
+32,0x172,Deep in the Shadows,Search for the missing Kuroda Nagamasa in the caves.,Kuroda Kanbei
+33,0xbf,Wreathed in Flame,Defeat the fire ring yokai.,Okatsu
+34,0xe4,"Finders, Keepers","Explore the caves, and search for Heshikiri Hasebe.",Kuroda Nagamasa
+35,0x1bd,Kanbei and the Overlord,"Explore the caves, and search for Heshikiri Hasebe.",Kuroda Kanbei
+36,0xf1,The Spirit Stone Slumbers,Search for the missing Tachibana Muneshige in Dazaifu.,Hattori Hanzo
+37,0x9,A Request from Ginchiyo,Find a gift for Tachibana Muneshige with Ginchiyo.,Okatsu
+38,0xfb,Invitation from the Warrior of the West,Duel with Tachibana Muneshige.,Hattori Hanzo
+39,0x8f,The Way of the Warrior: Novice,Learn the way of the warrior from Marume Nagayoshi.,Marume Nagayoshi
+40,0x80,The Way of the Ninja: Novice,Learn the way of the ninja from Hattori Hanzo.,Hattori Hanzo
+41,0xcc,The Way of Onmyo: Novice,Learn the way of Onmyo from Fuku.,Fuku
+42,0x131,The Blessed Village,Traverse the encroaching darkness.,William
+43,0x1ab,An Ominous Cavern,Traverse the encroaching darkness.,William
+44,0x247d,The Squirming Sprite,Traverse the encroaching darkness.,William
+45,0x1c5,The Guardian of the Underworld,Eliminate the yokai.,Fuku
+46,0x1c6,The Silver Mine Writhes,"Investigate the mysteries of the Iwami Silver Mine, and obtain Yoshikawa Hiroie's assistance.",Kikkawa Hiroie
+47,0x3,The Three Angry Gods,Defeat the yokai wreaking havoc at the ruins.,Okatsu
+48,0x112,The Magatama of Fire,Find Kagatsuchi's Magatama.,Senji Tome
+49,0x173,The Ocean Roars Again,"Defeat the yokai inhabiting Itsukushima, and obtain Kobayakawa Hideaki's assistance.",Kobayakawa Hideaki
+50,0x88,Heir to the Nioh,"Defeat the yokai, and retrieve Yoshikawa Hiroie's sword.",Kikkawa Hiroie
+51,0xb3,The Bridge of Bone,Eliminate the yokai.,Kobayakawa Hideaki
+52,0x1ce,The Conspirators,"Defeat the outlaws, and retrieve Kobayakawa Hideaki's sword.",Kobayakawa Hideaki
+53,0x1e9,Foreboding Seas,Traverse the encroaching darkness.,William
+54,0x110,The Ogress,Investigate the mysteries of the temple ruins.,Okatsu
+55,0xb7,The Battle of Ohashi Bridge,Defeat the yokai.,Hattori Hanzo
+56,0xa3,The Way of the Warrior: Adept,Fight with %ls.,Marume Nagayoshi
+57,0x7c,The Way of the Ninja: Adept,Fight with Hattori Hanzo.,Hattori Hanzo
+58,0x1e1,The Way of Onmyo: Adept,Defeat Fuku's hired hands.,Fuku
+59,0x2c,Spider Nest Castle,"Investigate the mysteries of Yamashiro, and earn Ii Naomasa's trust.",Ii Naomasa
+60,0x158,The Disappearing Ranjatai,Search for the Ranjatai.,Matsunaga Hisahide
+61,0xee,Demon Hunting,Eliminate the yokai.,Ii Naomasa
+62,0x42,Falling Snow,"Investigate Honnoji Temple, which is encased in ice.",Hattori Hanzo
+63,0x1ae,The Malefactors,Defeat the yokai.,Matsunaga Hisahide
+64,0x196,The Red Oni of the Ii,Duel with Ii Naomasa.,Ii Naomasa
+65,0x1b9,The Demon of Mount Hiei,"Make haste to Mount Hiei, and put a stop to Kelley's plan.",Tenkai
+66,0x1a3,Greater Demon Hunting,Defeat the large oni and the mysterious samurai.,Fuku
+67,0x119,The Fallen Onmyo Mages,Defeat the Onmyo Mages.,Tenkai
+68,0x1c9,The Missing Catalog,Go after the stolen scroll.,Okatsu
+69,0x177,The Best and the Worst,Traverse the encroaching darkness.,William
+70,0x143,The Three Souls,Search for the missing children.,Okatsu
+71,0x3d,The Iga Escape,Pass through the hidden village and Iga.,Hattori Hanzo
+72,0xbb,Of Withered Grass and Yokai,Eliminate the yokai.,Hattori Hanzo
+73,0x56,A Fiercer Flame,Find Kagatsuchi's Magatama.,Senji Tome
+74,0xa4,The Way of the Warrior: Veteran,Fight with %ls.,Marume Nagayoshi
+75,0xb,The Way of the Ninja: Veteran,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+76,0x7e,The Way of Onmyo: Veteran,Defeat Fuku's hired hands.,Fuku
+77,0xdf,Memories of Death-Lilies,Investigate the mysteries of Futamata.,Hattori Hanzo
+78,0x47,The Trail of the Master,Find Senji Tome's missing grandfather.,Senji Tome
+79,0x189,The Seven Good Tidings,Search for the people you have been asked to find.,Fuku
+80,0x1b5,The Weight of the World,,Hattori Hanzo
+81,0x145,The Okehazama Incident,Eliminate the yokai.,Okatsu
+82,0x12e,The Defiled Castle,"Infiltrate Edo Castle, and put a stop to Kelley's plan.",Hattori Hanzo
+83,0x10b,The Giant Frog Brawl,Duel with the giant frog.,Hattori Hanzo
+84,0x25,The Rising Shadows,Defeat the outlaws.,Hattori Hanzo
+85,0x84,The Champion of the East,Duel with Honda Tadakatsu.,Honda Tadakatsu
+86,0x14d,The Bleeding Spider Lily,Traverse the encroaching darkness.,William
+87,0x11b,Where Dark Forces Gather,Traverse the encroaching darkness.,William
+88,0x10f,The Unrepentant Thief,Capture the criminals with Sengoku Hidehisa.,Hattori Hanzo
+89,0x2f,Immortal Flame,"Head to the burning tower, and rescue Torii Mototada.",Hattori Hanzo
+90,0x16c,The Silent Crow,Investigate the mysteries of the bathhouse.,Hattori Hanzo
+91,0x1e4,Zen and Sword are One,Fight with %ls.,Yagyu Sekishusai
+92,0x49,The Grimmest Blades,Fight with %ls.,Ashikaga Yoshiteru
+93,0x180,Steel Across Steel,Fight with %ls.,Hozoin Inei
+94,0xf4,The Invincible,Fight with %ls.,Sakata Kintoki
+95,0x90,A Clash of Sickles,Fight with %ls.,Shisenin Kosen
+96,0xf2,Sekigahara,Follow Kelley's movements through the battlefield.,Hattori Hanzo
+97,0x1d5,Desperate Retreat,Defeat the remaining members of Shimazu's army.,Tokugawa Ieyasu
+98,0x2a,Kuroda's Determination,Pursue the fervent arbitrator Kuroda Nagamasa.,Hattori Hanzo
+99,0x20,The Source of Evil,"Defeat Gasha-dokuro, and quell the encroaching darkness.",Tenkai
+100,0x1f3,The Demon's Daughter,Rescue the imprisoned girl.,Hattori Hanzo
+101,0x1c7,The Watcher in Darkness,Defeat the Onmyo Mages' leader.,Tenkai
+102,0x200,Bearer of Ill Tidings,Traverse the encroaching darkness.,William
+103,0x1c1,Master of the Twin Blades,Deal with the yokai causing trouble.,Ashikaga Yoshiteru
+104,0x31,A Defiled Holy Mountain,Pursue Kelley as he flees to Mount Ibuki.,Tenkai
+105,0x187,A True Ninja,Fight with %ls.,Okatsu
+106,0x9b,A Greater Harmony,Defeat Tenkai's underlings.,Tenkai
+107,0x1bb,The Mountain of Remorse,Bring back the man's mother.,Hattori Hanzo
+108,0xb2,The Samurai from Sawayama,"Explore beneath Sawayama Castle, and defeat the yokai.",Ii Naomasa
+109,0x6d,The Inheritance,Find the item that Tenkai lost.,Tenkai
+110,0x1c8,The Ghosts of Sawayama,Destroy the crystals that have appeared in Sawayama.,Ii Naomasa
+111,0xe1,The Demon King Revealed,Settle the score with Kelley.,William
+112,0x167,The Two Kings: Nioh,Duel with the warriors of the east and west.,Hattori Hanzo
+113,0xc0,A Meeting on the Other Shore,Duel with Nobunaga and Princess Noh.,Tenkai
+114,0x46,Evil in the Ether,Traverse the encroaching darkness.,William
+115,0x1ec5,The Two Masters,Duel with Inei and Sekishusai.,Hozoin Inei
+116,0x256e,Marobashi,Duel with all of the masters.,Yagyu Sekishusai
+117,0x152b,Two in the Shadows,Duel with Okatsu and Hanzo.,Okatsu
+118,0x24d5,Iga-Style,Defeat the Iga ninjas.,Hattori Hanzo
+119,0x25f2,Tea-Time Entertainment,Eliminate the yokai to entertain Hisahide.,Matsunaga Hisahide
+120,0x50b,Night Falls Again,Eliminate the remaining Onmyo Mages.,Tenkai
+121,0x46f,Hyakki Yagyo,Eliminate the group of large yokai.,Fuku
+122,0x8cd,Restless Spirits,Defeat the wandering souls.,Tenkai
+123,0xeed,Secrets of the Dead,Fight with Muramasa.,Senji Tome
+124,0xe91,The Return of the Gourd,Defeat the resurrected vassals of the Oda clan.,Hattori Hanzo
+125,0x176,The Queen's Eyes,Settle the score with all ringleaders.,William
+126,0x236a,Yokai Country,"Track down Hanzo, who was last seen in Tono.",Nekomata
+127,0x229e,The Murky Demon Realm,Traverse the encroaching darkness.,William
+128,0xd7e,The One-Eyed Dragon's Castle,Storm Aoba Castle and put a stop to Date Masamune's rebellion.,Nekomata
+129,0x5b6,Spirit Stone Huntress,Go in pursuit of Maria.,Nekomata
+130,0x5a5,The Siege of Osaka (Winter),Search the battlefield for a way into the Sanada Maru.,Hattori Hanzo
+131,0x79c,The Crimson Fortress,Search the battlefield for a way into the Sanada Maru.,William
+132,0x73e,Scion of Virtue,Advance to the Sanada Maru and find Maria.,Nekomata
+133,0x1c07,The Sanada's Resolve,"Defeat the Sanada army, and clear a path to Osaka Castle.",Date Shigezane
+134,0x1554,Unyielding Hellfire,"Defeat the Sanada army, and clear a path to Osaka Castle.",William
+135,0x173a,Resentment Unleashed,"Defeat the yokai, and proceed to Osaka Castle.",Nekomata
+136,0x1620,The Last Samurai,"Put a stop to Maria's evil plans, and bring an end to the war.",Hattori Hanzo
+137,0x1f39,Disturbances in the North,Eliminate the yokai.,Fuku
+138,0x390,A Gilded Deception,Eliminate the yokai.,Tenkai
+139,0xa5c,Bovine Demon,Eliminate the yokai.,Hattori Hanzo
+140,0x14c2,Wandering Child,Rescue the captured Kodama from the outlaws.,Nekomata
+141,0x15b3,A Cursed Doppelganger,Defeat Shigezane's evil spirit.,Date Shigezane
+142,0x11af,Become Thy Enemy,Eliminate the yokai.,Date Masamune
+143,0x151a,Hands of the Dragon,Duel with Shigezane and Shigenaga.,Katakura Shigenaga
+144,0x2247,The Dragon Returns,Duel with Date Masamune.,Date Masamune
+145,0x9e9,Ganryu,Fight with the mysterious samurai.,Hattori Hanzo
+146,0xf90,Crimson Will,Eliminate the yokai.,Hattori Hanzo
+147,0x2082,Dance of the Yokai,Eliminate the yokai.,Nekomata
+148,0x21c2,Art Imitates Life,Search for the artist on the battlefield.,Katakura Shigenaga
+149,0x255a,The Sparrow Flies Again,Defeat the remnants of the Date clan.,Katakura Shigenaga
+150,0x15a3,Courage and Wisdom,Find the lost child.,Katakura Shigenaga
+151,0x204e,Guardian in the Shadows,Duel with the evil Onmyo mages.,Fuku
+152,0x1d26,A Warrior of Keen Judgment,Help Muneshige find what Tokugawa Hidetada is looking for.,Tachibana Muneshige
+153,0x2586,The Loyalty of Demons,Eliminate the yokai.,Hattori Hanzo
+154,0x20c2,The Master Ninja,Fight with the mysterious ninja.,Hattori Hanzo
+155,0xcd6,The Grand Tournament,Overcome one hundred opponents.,Nekomata
+156,0x1092,Everlasting Duty,Eliminate the yokai.,Tenkai
+157,0x188a,The Fare for the Afterlife,Defeat the remnants of the Sanada clan.,Nekomata
+158,0x2658,Raid on the Hirano River,Defeat the mysterious general.,Kuroda Nagamasa
+159,0x1bd4,Fearless in the Face of Many,Fight with a determined Marume Nagayoshi.,Marume Nagayoshi
+160,0x34e,Dancing Tonfa,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+161,0xf4f,The Man with the Guardian Spirit,Escape the Tower of London.,William
+162,0x10bf,Isle of Demons,Investigate the mysteries of the deserted fishing village.,William
+163,0x3aa,Death to Bandits,Defeat the outlaw leader.,Hattori Hanzo
+164,0x886,Deep in the Shadows,Search for the missing Kuroda Nagamasa in the caves.,Kuroda Kanbei
+165,0x1601,Wreathed in Flame,Defeat the fire ring yokai.,Okatsu
+166,0x3e4,"Finders, Keepers","Explore the caves, and search for Heshikiri Hasebe.",Kuroda Nagamasa
+167,0x25a5,Kanbei and the Overlord,"Explore the caves, and search for Heshikiri Hasebe.",Kuroda Kanbei
+168,0xf3a,The Spirit Stone Slumbers,Search for the missing Tachibana Muneshige in Dazaifu.,Hattori Hanzo
+169,0x1d12,A Request from Ginchiyo,Find a gift for Tachibana Muneshige with Ginchiyo.,Okatsu
+170,0x1c23,Invitation from the Warrior of the West,Duel with Tachibana Muneshige.,Hattori Hanzo
+171,0x9fe,The Blessed Village,Traverse the encroaching darkness.,William
+172,0x1036,An Ominous Cavern,Traverse the encroaching darkness.,William
+173,0x104a,The Squirming Sprite,Traverse the encroaching darkness.,William
+174,0x1f5e,The Guardian of the Underworld,Eliminate the yokai.,Fuku
+175,0xf4c,The Silver Mine Writhes,"Investigate the mysteries of the Iwami Silver Mine, and obtain Yoshikawa Hiroie's assistance.",Kikkawa Hiroie
+176,0x1812,The Three Angry Gods,Defeat the yokai wreaking havoc at the ruins.,Okatsu
+177,0x632,The Magatama of Fire,Find Kagatsuchi's Magatama.,Senji Tome
+178,0xc82,The Ocean Roars Again,"Defeat the yokai inhabiting Itsukushima, and obtain Kobayakawa Hideaki's assistance.",Kobayakawa Hideaki
+179,0x61f,Heir to the Nioh,"Defeat the yokai, and retrieve Yoshikawa Hiroie's sword.",Kikkawa Hiroie
+180,0x1843,The Bridge of Bone,Eliminate the yokai.,Kobayakawa Hideaki
+181,0x134b,The Conspirators,"Defeat the outlaws, and retrieve Kobayakawa Hideaki's sword.",Kobayakawa Hideaki
+182,0x8a5,Foreboding Seas,Traverse the encroaching darkness.,William
+183,0x1c92,The Ogress,Investigate the mysteries of the temple ruins.,Okatsu
+184,0x235e,The Battle of Ohashi Bridge,Defeat the yokai.,Hattori Hanzo
+185,0x192c,Spider Nest Castle,"Investigate the mysteries of Yamashiro, and earn Ii Naomasa's trust.",Ii Naomasa
+186,0x5e8,The Disappearing Ranjatai,Search for the Ranjatai.,Matsunaga Hisahide
+187,0x21ab,Demon Hunting,Eliminate the yokai.,Ii Naomasa
+188,0x1c45,Falling Snow,"Investigate Honnoji Temple, which is encased in ice.",Hattori Hanzo
+189,0x3a7,The Malefactors,Defeat the yokai.,Matsunaga Hisahide
+190,0xbf3,The Red Oni of the Ii,Duel with Ii Naomasa.,Ii Naomasa
+191,0x585,The Demon of Mount Hiei,"Make haste to Mount Hiei, and put a stop to Kelley's plan.",Tenkai
+192,0x1cdf,Greater Demon Hunting,Defeat the large oni and the mysterious samurai.,Fuku
+193,0x1d7,The Fallen Onmyo Mages,Defeat the Onmyo Mages.,Tenkai
+194,0x537,The Missing Catalog,Go after the stolen scroll.,Okatsu
+195,0x9f3,The Best and the Worst,Traverse the encroaching darkness.,William
+196,0x79,The Three Souls,Search for the missing children.,Okatsu
+197,0x190a,The Iga Escape,Pass through the hidden village and Iga.,Hattori Hanzo
+198,0x2697,Of Withered Grass and Yokai,Eliminate the yokai.,Hattori Hanzo
+199,0x10f6,A Fiercer Flame,Find Kagatsuchi's Magatama.,Senji Tome
+200,0x2d5,The Way of the Warrior: Veteran,Fight with %ls.,Marume Nagayoshi
+201,0x23ad,The Way of the Ninja: Veteran,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+202,0x261,The Way of Onmyo: Veteran,Defeat Fuku's hired hands.,Fuku
+203,0x1f12,Memories of Death-Lilies,Investigate the mysteries of Futamata.,Hattori Hanzo
+204,0x1372,The Trail of the Master,Find Senji Tome's missing grandfather.,Senji Tome
+205,0xe13,The Seven Good Tidings,Search for the people you have been asked to find.,Fuku
+206,0x16ac,The Giant Frog Brawl,Duel with the giant frog.,Hattori Hanzo
+207,0xea1,The Okehazama Incident,Eliminate the yokai.,Okatsu
+208,0xb22,The Defiled Castle,"Infiltrate Edo Castle, and put a stop to Kelley's plan.",Hattori Hanzo
+209,0x17ec,The Rising Shadows,Defeat the outlaws.,Hattori Hanzo
+210,0x190f,The Champion of the East,Duel with Honda Tadakatsu.,Honda Tadakatsu
+211,0x12e4,The Bleeding Spider Lily,Traverse the encroaching darkness.,William
+212,0xa87,Where Dark Forces Gather,Traverse the encroaching darkness.,William
+213,0x75e,The Unrepentant Thief,Capture the criminals with Sengoku Hidehisa.,Hattori Hanzo
+214,0x1b4b,Immortal Flame,"Head to the burning tower, and rescue Torii Mototada.",Hattori Hanzo
+215,0xbda,The Silent Crow,Investigate the mysteries of the bathhouse.,Hattori Hanzo
+216,0xa9e,Zen and Sword are One,Fight with %ls.,Yagyu Sekishusai
+217,0x11d2,The Grimmest Blades,Fight with %ls.,Ashikaga Yoshiteru
+218,0xc95,Steel Across Steel,Fight with %ls.,Hozoin Inei
+219,0xfd4,The Invincible,Fight with %ls.,Sakata Kintoki
+220,0x2a9,A Clash of Sickles,Fight with %ls.,Shisenin Kosen
+221,0xbbf,Sekigahara,Follow Kelley's movements through the battlefield.,Hattori Hanzo
+222,0x1818,Desperate Retreat,Defeat the remaining members of Shimazu's army.,Tokugawa Ieyasu
+223,0xd9a,Kuroda's Determination,Pursue the fervent arbitrator Kuroda Nagamasa.,Hattori Hanzo
+224,0x20e,The Source of Evil,"Defeat Gasha-dokuro, and quell the encroaching darkness.",Tenkai
+225,0x10d8,The Demon's Daughter,Rescue the imprisoned girl.,Hattori Hanzo
+226,0xa14,The Watcher in Darkness,Defeat the Onmyo Mages' leader.,Tenkai
+227,0x1fbd,Bearer of Ill Tidings,Traverse the encroaching darkness.,William
+228,0x26a3,Master of the Twin Blades,Deal with the yokai causing trouble.,Ashikaga Yoshiteru
+229,0x85f,A Defiled Holy Mountain,Pursue Kelley as he flees to Mount Ibuki.,Tenkai
+230,0x2174,A True Ninja,Fight with %ls.,Okatsu
+231,0x1899,A Greater Harmony,Defeat Tenkai's underlings.,Tenkai
+232,0xd00,The Mountain of Remorse,Bring back the man's mother.,Hattori Hanzo
+233,0x20df,The Samurai from Sawayama,"Explore beneath Sawayama Castle, and defeat the yokai.",Ii Naomasa
+234,0xf92,The Inheritance,Find the item that Tenkai lost.,Tenkai
+235,0x19fc,The Ghosts of Sawayama,Destroy the crystals that have appeared in Sawayama.,Ii Naomasa
+236,0x131d,The Demon King Revealed,Settle the score with Kelley.,William
+237,0x208e,The Two Kings: Nioh,Duel with the warriors of the east and west.,Hattori Hanzo
+238,0xb4f,A Meeting on the Other Shore,Duel with Nobunaga and Princess Noh.,Tenkai
+239,0x1921,Evil in the Ether,Traverse the encroaching darkness.,William
+240,0x1a89,The Queen's Eyes,Settle the score with all ringleaders.,William
+241,0x715,The Two Masters,Duel with Inei and Sekishusai.,Hozoin Inei
+242,0x1369,Marobashi,Duel with all of the masters.,Yagyu Sekishusai
+243,0x1435,Two in the Shadows,Duel with Okatsu and Hanzo.,Okatsu
+244,0x26c0,Iga-Style,Defeat the Iga ninjas.,Hattori Hanzo
+245,0x1951,Tea-Time Entertainment,Eliminate the yokai to entertain Hisahide.,Matsunaga Hisahide
+246,0xebc,Night Falls Again,Eliminate the remaining Onmyo Mages.,Tenkai
+247,0xb23,Hyakki Yagyo,Eliminate the group of large yokai.,Fuku
+248,0x1bde,Restless Spirits,Defeat the wandering souls.,Tenkai
+249,0x19c7,Secrets of the Dead,Fight with Muramasa.,Senji Tome
+250,0x27d,The Return of the Gourd,Defeat the resurrected vassals of the Oda clan.,Hattori Hanzo
+251,0x17d4,Yokai Country,"Track down Hanzo, who was last seen in Tono.",Nekomata
+252,0x52c,The Murky Demon Realm,Traverse the encroaching darkness.,William
+253,0x2025,The One-Eyed Dragon's Castle,Storm Aoba Castle and put a stop to Date Masamune's rebellion.,Nekomata
+254,0x7f9,Spirit Stone Huntress,Go in pursuit of Maria.,Nekomata
+255,0x111c,The Siege of Osaka (Winter),Search the battlefield for a way into the Sanada Maru.,Hattori Hanzo
+256,0x1a71,The Crimson Fortress,Search the battlefield for a way into the Sanada Maru.,William
+257,0xb5d,Scion of Virtue,Advance to the Sanada Maru and find Maria.,Nekomata
+258,0x3b,The Sanada's Resolve,"Defeat the Sanada army, and clear a path to Osaka Castle.",Date Shigezane
+259,0xc14,Unyielding Hellfire,"Defeat the Sanada army, and clear a path to Osaka Castle.",William
+260,0x8e4,Resentment Unleashed,"Defeat the yokai, and proceed to Osaka Castle.",Nekomata
+261,0x198e,The Last Samurai,"Put a stop to Maria's evil plans, and bring an end to the war.",Hattori Hanzo
+262,0xc1a,Disturbances in the North,Eliminate the yokai.,Fuku
+263,0x18dc,A Gilded Deception,Eliminate the yokai.,Tenkai
+264,0x5cf,Bovine Demon,Eliminate the yokai.,Hattori Hanzo
+265,0x2db,Wandering Child,Rescue the captured Kodama from the outlaws.,Nekomata
+266,0x411,A Cursed Doppelganger,Defeat Shigezane's evil spirit.,Date Shigezane
+267,0x1380,Become Thy Enemy,Eliminate the yokai.,Date Masamune
+268,0x2149,Hands of the Dragon,Duel with Shigezane and Shigenaga.,Katakura Shigenaga
+269,0x13bb,The Dragon Returns,Duel with Date Masamune.,Date Masamune
+270,0x10d9,Ganryu,Fight with the mysterious samurai.,Hattori Hanzo
+271,0x10fa,Crimson Will,Eliminate the yokai.,Hattori Hanzo
+272,0x1df1,Dance of the Yokai,Eliminate the yokai.,Nekomata
+273,0x1aae,Art Imitates Life,Search for the artist on the battlefield.,Katakura Shigenaga
+274,0xf01,The Sparrow Flies Again,Defeat the remnants of the Date clan.,Katakura Shigenaga
+275,0xe50,Courage and Wisdom,Find the lost child.,Katakura Shigenaga
+276,0x2136,Guardian in the Shadows,Duel with the evil Onmyo mages.,Fuku
+277,0x1bc,A Warrior of Keen Judgment,Help Muneshige find what Tokugawa Hidetada is looking for.,Tachibana Muneshige
+278,0x2635,The Loyalty of Demons,Eliminate the yokai.,Hattori Hanzo
+279,0xf6b,The Master Ninja,Fight with the mysterious ninja.,Hattori Hanzo
+280,0xb01,The Grand Tournament,Overcome one hundred opponents.,Nekomata
+281,0xfac,Everlasting Duty,Eliminate the yokai.,Tenkai
+282,0xeb4,The Fare for the Afterlife,Defeat the remnants of the Sanada clan.,Nekomata
+283,0xbc2,Raid on the Hirano River,Defeat the mysterious general.,Kuroda Nagamasa
+284,0x55c,Fearless in the Face of Many,Fight with a determined Marume Nagayoshi.,Marume Nagayoshi
+285,0x1ca0,Dancing Tonfa,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+286,0xc39,The Man with the Guardian Spirit,Escape the Tower of London.,William
+287,0x22a,Isle of Demons,Investigate the mysteries of the deserted fishing village.,William
+288,0x2661,Death to Bandits,Defeat the outlaw leader.,Hattori Hanzo
+289,0x6d2,Deep in the Shadows,Search for the missing Kuroda Nagamasa in the caves.,Kuroda Kanbei
+290,0xe4a,Wreathed in Flame,Defeat the fire ring yokai.,Okatsu
+291,0x10af,"Finders, Keepers","Explore the caves, and search for Heshikiri Hasebe.",Kuroda Nagamasa
+292,0x148b,Kanbei and the Overlord,"Explore the caves, and search for Heshikiri Hasebe.",Kuroda Kanbei
+293,0x1fff,The Spirit Stone Slumbers,Search for the missing Tachibana Muneshige in Dazaifu.,Hattori Hanzo
+294,0x2187,A Request from Ginchiyo,Find a gift for Tachibana Muneshige with Ginchiyo.,Okatsu
+295,0x1b8d,Invitation from the Warrior of the West,Duel with Tachibana Muneshige.,Hattori Hanzo
+296,0xeba,The Blessed Village,Traverse the encroaching darkness.,William
+297,0x1409,An Ominous Cavern,Traverse the encroaching darkness.,William
+298,0xb21,The Squirming Sprite,Traverse the encroaching darkness.,William
+299,0xe5c,The Guardian of the Underworld,Eliminate the yokai.,Fuku
+300,0x456,The Silver Mine Writhes,"Investigate the mysteries of the Iwami Silver Mine, and obtain Yoshikawa Hiroie's assistance.",Kikkawa Hiroie
+301,0xd6c,The Three Angry Gods,Defeat the yokai wreaking havoc at the ruins.,Okatsu
+302,0x24f0,The Magatama of Fire,Find Kagatsuchi's Magatama.,Senji Tome
+303,0x6f2,The Ocean Roars Again,"Defeat the yokai inhabiting Itsukushima, and obtain Kobayakawa Hideaki's assistance.",Kobayakawa Hideaki
+304,0x15a1,Heir to the Nioh,"Defeat the yokai, and retrieve Yoshikawa Hiroie's sword.",Kikkawa Hiroie
+305,0x1937,The Bridge of Bone,Eliminate the yokai.,Kobayakawa Hideaki
+306,0xf99,The Conspirators,"Defeat the outlaws, and retrieve Kobayakawa Hideaki's sword.",Kobayakawa Hideaki
+307,0x2696,Foreboding Seas,Traverse the encroaching darkness.,William
+308,0x219b,The Ogress,Investigate the mysteries of the temple ruins.,Okatsu
+309,0x1ded,The Battle of Ohashi Bridge,Defeat the yokai.,Hattori Hanzo
+310,0x684,Spider Nest Castle,"Investigate the mysteries of Yamashiro, and earn Ii Naomasa's trust.",Ii Naomasa
+311,0x1565,The Disappearing Ranjatai,Search for the Ranjatai.,Matsunaga Hisahide
+312,0x20ef,Demon Hunting,Eliminate the yokai.,Ii Naomasa
+313,0x327,Falling Snow,"Investigate Honnoji Temple, which is encased in ice.",Hattori Hanzo
+314,0x1ab9,The Malefactors,Defeat the yokai.,Matsunaga Hisahide
+315,0x21b0,The Red Oni of the Ii,Duel with Ii Naomasa.,Ii Naomasa
+316,0x1579,The Demon of Mount Hiei,"Make haste to Mount Hiei, and put a stop to Kelley's plan.",Tenkai
+317,0xa1d,Greater Demon Hunting,Defeat the large oni and the mysterious samurai.,Fuku
+318,0x1ed3,The Fallen Onmyo Mages,Defeat the Onmyo Mages.,Tenkai
+319,0x16bf,The Missing Catalog,Go after the stolen scroll.,Okatsu
+320,0x391,The Best and the Worst,Traverse the encroaching darkness.,William
+321,0x1e77,The Three Souls,Search for the missing children.,Okatsu
+322,0x1d7f,The Iga Escape,Pass through the hidden village and Iga.,Hattori Hanzo
+323,0x1929,Of Withered Grass and Yokai,Eliminate the yokai.,Hattori Hanzo
+324,0x1c26,A Fiercer Flame,Find Kagatsuchi's Magatama.,Senji Tome
+325,0x1b41,The Way of the Warrior: Veteran,Fight with %ls.,Marume Nagayoshi
+326,0x2092,The Way of the Ninja: Veteran,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+327,0x64b,The Way of Onmyo: Veteran,Defeat Fuku's hired hands.,Fuku
+328,0x642,Memories of Death-Lilies,Investigate the mysteries of Futamata.,Hattori Hanzo
+329,0x19b0,The Trail of the Master,Find Senji Tome's missing grandfather.,Senji Tome
+330,0xe65,The Seven Good Tidings,Search for the people you have been asked to find.,Fuku
+331,0x1607,The Giant Frog Brawl,Duel with the giant frog.,Hattori Hanzo
+332,0x70b,The Okehazama Incident,Eliminate the yokai.,Okatsu
+333,0x64a,The Defiled Castle,"Infiltrate Edo Castle, and put a stop to Kelley's plan.",Hattori Hanzo
+334,0x104c,The Rising Shadows,Defeat the outlaws.,Hattori Hanzo
+335,0x26bb,The Champion of the East,Duel with Honda Tadakatsu.,Honda Tadakatsu
+336,0x10b1,The Bleeding Spider Lily,Traverse the encroaching darkness.,William
+337,0x32f,Where Dark Forces Gather,Traverse the encroaching darkness.,William
+338,0x23ff,The Unrepentant Thief,Capture the criminals with Sengoku Hidehisa.,Hattori Hanzo
+339,0x245e,Immortal Flame,"Head to the burning tower, and rescue Torii Mototada.",Hattori Hanzo
+340,0x1397,The Silent Crow,Investigate the mysteries of the bathhouse.,Hattori Hanzo
+341,0x10d0,Zen and Sword are One,Fight with %ls.,Yagyu Sekishusai
+342,0x1004,The Grimmest Blades,Fight with %ls.,Ashikaga Yoshiteru
+343,0x444,Steel Across Steel,Fight with %ls.,Hozoin Inei
+344,0xb27,The Invincible,Fight with %ls.,Sakata Kintoki
+345,0xe8c,A Clash of Sickles,Fight with %ls.,Shisenin Kosen
+346,0x252b,Sekigahara,Follow Kelley's movements through the battlefield.,Hattori Hanzo
+347,0x18b5,Desperate Retreat,Defeat the remaining members of Shimazu's army.,Tokugawa Ieyasu
+348,0x1468,Kuroda's Determination,Pursue the fervent arbitrator Kuroda Nagamasa.,Hattori Hanzo
+349,0x132e,The Source of Evil,"Defeat Gasha-dokuro, and quell the encroaching darkness.",Tenkai
+350,0xdf9,The Demon's Daughter,Rescue the imprisoned girl.,Hattori Hanzo
+351,0xec4,The Watcher in Darkness,Defeat the Onmyo Mages' leader.,Tenkai
+352,0x1925,Bearer of Ill Tidings,Traverse the encroaching darkness.,William
+353,0xbe3,Master of the Twin Blades,Deal with the yokai causing trouble.,Ashikaga Yoshiteru
+354,0x18e0,A Defiled Holy Mountain,Pursue Kelley as he flees to Mount Ibuki.,Tenkai
+355,0x18c2,A True Ninja,Fight with %ls.,Okatsu
+356,0x2119,A Greater Harmony,Defeat Tenkai's underlings.,Tenkai
+357,0x828,The Mountain of Remorse,Bring back the man's mother.,Hattori Hanzo
+358,0x1b32,The Samurai from Sawayama,"Explore beneath Sawayama Castle, and defeat the yokai.",Ii Naomasa
+359,0x26aa,The Inheritance,Find the item that Tenkai lost.,Tenkai
+360,0x10a4,The Ghosts of Sawayama,Destroy the crystals that have appeared in Sawayama.,Ii Naomasa
+361,0x179a,The Demon King Revealed,Settle the score with Kelley.,William
+362,0xb92,The Two Kings: Nioh,Duel with the warriors of the east and west.,Hattori Hanzo
+363,0x12ae,A Meeting on the Other Shore,Duel with Nobunaga and Princess Noh.,Tenkai
+364,0xd80,Evil in the Ether,Traverse the encroaching darkness.,William
+365,0x24bd,The Queen's Eyes,Settle the score with all ringleaders.,William
+366,0x9db,The Two Masters,Duel with Inei and Sekishusai.,Hozoin Inei
+367,0x25ad,Marobashi,Duel with all of the masters.,Yagyu Sekishusai
+368,0x2d6,Two in the Shadows,Duel with Okatsu and Hanzo.,Okatsu
+369,0x11ab,Iga-Style,Defeat the Iga ninjas.,Hattori Hanzo
+370,0x22bc,Tea-Time Entertainment,Eliminate the yokai to entertain Hisahide.,Matsunaga Hisahide
+371,0x1ec3,Night Falls Again,Eliminate the remaining Onmyo Mages.,Tenkai
+372,0x197e,Hyakki Yagyo,Eliminate the group of large yokai.,Fuku
+373,0x1fd4,Restless Spirits,Defeat the wandering souls.,Tenkai
+374,0x1d09,Secrets of the Dead,Fight with Muramasa.,Senji Tome
+375,0x1968,The Return of the Gourd,Defeat the resurrected vassals of the Oda clan.,Hattori Hanzo
+376,0x180d,Yokai Country,"Track down Hanzo, who was last seen in Tono.",Nekomata
+377,0xe18,The Murky Demon Realm,Traverse the encroaching darkness.,William
+378,0x14fe,The One-Eyed Dragon's Castle,Storm Aoba Castle and put a stop to Date Masamune's rebellion.,Nekomata
+379,0xe3e,Spirit Stone Huntress,Go in pursuit of Maria.,Nekomata
+380,0x153f,The Siege of Osaka (Winter),Search the battlefield for a way into the Sanada Maru.,Hattori Hanzo
+381,0xdf5,The Crimson Fortress,Search the battlefield for a way into the Sanada Maru.,William
+382,0x1bc5,Scion of Virtue,Advance to the Sanada Maru and find Maria.,Nekomata
+383,0x1f2d,The Sanada's Resolve,"Defeat the Sanada army, and clear a path to Osaka Castle.",Date Shigezane
+384,0xe21,Unyielding Hellfire,"Defeat the Sanada army, and clear a path to Osaka Castle.",William
+385,0x1ec9,Resentment Unleashed,"Defeat the yokai, and proceed to Osaka Castle.",Nekomata
+386,0x438,The Last Samurai,"Put a stop to Maria's evil plans, and bring an end to the war.",Hattori Hanzo
+387,0x184,Disturbances in the North,Eliminate the yokai.,Fuku
+388,0x265a,A Gilded Deception,Eliminate the yokai.,Tenkai
+389,0x1428,Bovine Demon,Eliminate the yokai.,Hattori Hanzo
+390,0x1dbd,Wandering Child,Rescue the captured Kodama from the outlaws.,Nekomata
+391,0x1a25,A Cursed Doppelganger,Defeat Shigezane's evil spirit.,Date Shigezane
+392,0x119d,Become Thy Enemy,Eliminate the yokai.,Date Masamune
+393,0xad1,Hands of the Dragon,Duel with Shigezane and Shigenaga.,Katakura Shigenaga
+394,0x8bd,The Dragon Returns,Duel with Date Masamune.,Date Masamune
+395,0xb8f,Ganryu,Fight with the mysterious samurai.,Hattori Hanzo
+396,0x1e70,Crimson Will,Eliminate the yokai.,Hattori Hanzo
+397,0x23d3,Dance of the Yokai,Eliminate the yokai.,Nekomata
+398,0x1a76,Art Imitates Life,Search for the artist on the battlefield.,Katakura Shigenaga
+399,0x26d,The Sparrow Flies Again,Defeat the remnants of the Date clan.,Katakura Shigenaga
+400,0xda4,Courage and Wisdom,Find the lost child.,Katakura Shigenaga
+401,0x2147,Guardian in the Shadows,Duel with the evil Onmyo mages.,Fuku
+402,0x760,A Warrior of Keen Judgment,Help Muneshige find what Tokugawa Hidetada is looking for.,Tachibana Muneshige
+403,0x2074,The Loyalty of Demons,Eliminate the yokai.,Hattori Hanzo
+404,0x1198,The Master Ninja,Fight with the mysterious ninja.,Hattori Hanzo
+405,0x260d,The Grand Tournament,Overcome one hundred opponents.,Nekomata
+406,0xf4e,Everlasting Duty,Eliminate the yokai.,Tenkai
+407,0x1dcf,The Fare for the Afterlife,Defeat the remnants of the Sanada clan.,Nekomata
+408,0x10fc,Raid on the Hirano River,Defeat the mysterious general.,Kuroda Nagamasa
+409,0x217d,Fearless in the Face of Many,Fight with a determined Marume Nagayoshi.,Marume Nagayoshi
+410,0x224f,Dancing Tonfa,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+411,0xf2f,The Man with the Guardian Spirit,Escape the Tower of London.,William
+412,0x1e81,Isle of Demons,Investigate the mysteries of the deserted fishing village.,William
+413,0x24fb,Death to Bandits,Defeat the outlaw leader.,Hattori Hanzo
+414,0x219a,Deep in the Shadows,Search for the missing Kuroda Nagamasa in the caves.,Kuroda Kanbei
+415,0x1673,Wreathed in Flame,Defeat the fire ring yokai.,Okatsu
+416,0x322,"Finders, Keepers","Explore the caves, and search for Heshikiri Hasebe.",Kuroda Nagamasa
+417,0x754,Kanbei and the Overlord,"Explore the caves, and search for Heshikiri Hasebe.",Kuroda Kanbei
+418,0x19dd,The Spirit Stone Slumbers,Search for the missing Tachibana Muneshige in Dazaifu.,Hattori Hanzo
+419,0x2101,A Request from Ginchiyo,Find a gift for Tachibana Muneshige with Ginchiyo.,Okatsu
+420,0x1892,Invitation from the Warrior of the West,Duel with Tachibana Muneshige.,Hattori Hanzo
+421,0x14fa,The Blessed Village,Traverse the encroaching darkness.,William
+422,0x457,An Ominous Cavern,Traverse the encroaching darkness.,William
+423,0xa00,The Squirming Sprite,Traverse the encroaching darkness.,William
+424,0x625,The Guardian of the Underworld,Eliminate the yokai.,Fuku
+425,0x7b8,The Silver Mine Writhes,"Investigate the mysteries of the Iwami Silver Mine, and obtain Yoshikawa Hiroie's assistance.",Kikkawa Hiroie
+426,0x42e,The Three Angry Gods,Defeat the yokai wreaking havoc at the ruins.,Okatsu
+427,0x1a35,The Magatama of Fire,Find Kagatsuchi's Magatama.,Senji Tome
+428,0x254f,The Ocean Roars Again,"Defeat the yokai inhabiting Itsukushima, and obtain Kobayakawa Hideaki's assistance.",Kobayakawa Hideaki
+429,0xe2a,Heir to the Nioh,"Defeat the yokai, and retrieve Yoshikawa Hiroie's sword.",Kikkawa Hiroie
+430,0x1f21,The Bridge of Bone,Eliminate the yokai.,Kobayakawa Hideaki
+431,0x83c,The Conspirators,"Defeat the outlaws, and retrieve Kobayakawa Hideaki's sword.",Kobayakawa Hideaki
+432,0x1d8d,Foreboding Seas,Traverse the encroaching darkness.,William
+433,0x24e8,The Ogress,Investigate the mysteries of the temple ruins.,Okatsu
+434,0xd4d,The Battle of Ohashi Bridge,Defeat the yokai.,Hattori Hanzo
+435,0x2576,Spider Nest Castle,"Investigate the mysteries of Yamashiro, and earn Ii Naomasa's trust.",Ii Naomasa
+436,0x1862,The Disappearing Ranjatai,Search for the Ranjatai.,Matsunaga Hisahide
+437,0x9ec,Demon Hunting,Eliminate the yokai.,Ii Naomasa
+438,0x242b,Falling Snow,"Investigate Honnoji Temple, which is encased in ice.",Hattori Hanzo
+439,0x23b4,The Malefactors,Defeat the yokai.,Matsunaga Hisahide
+440,0x2235,The Red Oni of the Ii,Duel with Ii Naomasa.,Ii Naomasa
+441,0xfa3,The Demon of Mount Hiei,"Make haste to Mount Hiei, and put a stop to Kelley's plan.",Tenkai
+442,0x15f,Greater Demon Hunting,Defeat the large oni and the mysterious samurai.,Fuku
+443,0x783,The Fallen Onmyo Mages,Defeat the Onmyo Mages.,Tenkai
+444,0x1282,The Missing Catalog,Go after the stolen scroll.,Okatsu
+445,0x15c6,The Best and the Worst,Traverse the encroaching darkness.,William
+446,0x257c,The Three Souls,Search for the missing children.,Okatsu
+447,0x12d0,The Iga Escape,Pass through the hidden village and Iga.,Hattori Hanzo
+448,0x1a15,Of Withered Grass and Yokai,Eliminate the yokai.,Hattori Hanzo
+449,0x195,A Fiercer Flame,Find Kagatsuchi's Magatama.,Senji Tome
+450,0x161d,The Way of the Warrior: Veteran,Fight with %ls.,Marume Nagayoshi
+451,0x2400,The Way of the Ninja: Veteran,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+452,0xd12,The Way of Onmyo: Veteran,Defeat Fuku's hired hands.,Fuku
+453,0x18ca,Memories of Death-Lilies,Investigate the mysteries of Futamata.,Hattori Hanzo
+454,0xc34,The Trail of the Master,Find Senji Tome's missing grandfather.,Senji Tome
+455,0x6a2,The Seven Good Tidings,Search for the people you have been asked to find.,Fuku
+456,0x21ba,The Giant Frog Brawl,Duel with the giant frog.,Hattori Hanzo
+457,0x6be,The Okehazama Incident,Eliminate the yokai.,Okatsu
+458,0x1403,The Defiled Castle,"Infiltrate Edo Castle, and put a stop to Kelley's plan.",Hattori Hanzo
+459,0xecc,The Rising Shadows,Defeat the outlaws.,Hattori Hanzo
+460,0x255,The Champion of the East,Duel with Honda Tadakatsu.,Honda Tadakatsu
+461,0xe2f,The Bleeding Spider Lily,Traverse the encroaching darkness.,William
+462,0x2148,Where Dark Forces Gather,Traverse the encroaching darkness.,William
+463,0x2233,The Unrepentant Thief,Capture the criminals with Sengoku Hidehisa.,Hattori Hanzo
+464,0xaa0,Immortal Flame,"Head to the burning tower, and rescue Torii Mototada.",Hattori Hanzo
+465,0x21f4,The Silent Crow,Investigate the mysteries of the bathhouse.,Hattori Hanzo
+466,0x611,Zen and Sword are One,Fight with %ls.,Yagyu Sekishusai
+467,0x1d56,The Grimmest Blades,Fight with %ls.,Ashikaga Yoshiteru
+468,0x1511,Steel Across Steel,Fight with %ls.,Hozoin Inei
+469,0x18d7,The Invincible,Fight with %ls.,Sakata Kintoki
+470,0x1af7,A Clash of Sickles,Fight with %ls.,Shisenin Kosen
+471,0x18dd,Sekigahara,Follow Kelley's movements through the battlefield.,Hattori Hanzo
+472,0xaf6,Desperate Retreat,Defeat the remaining members of Shimazu's army.,Tokugawa Ieyasu
+473,0x1250,Kuroda's Determination,Pursue the fervent arbitrator Kuroda Nagamasa.,Hattori Hanzo
+474,0x2648,The Source of Evil,"Defeat Gasha-dokuro, and quell the encroaching darkness.",Tenkai
+475,0x2366,The Demon's Daughter,Rescue the imprisoned girl.,Hattori Hanzo
+476,0x1ac7,The Watcher in Darkness,Defeat the Onmyo Mages' leader.,Tenkai
+477,0x21aa,Bearer of Ill Tidings,Traverse the encroaching darkness.,William
+478,0x8ea,Master of the Twin Blades,Deal with the yokai causing trouble.,Ashikaga Yoshiteru
+479,0x51d,A Defiled Holy Mountain,Pursue Kelley as he flees to Mount Ibuki.,Tenkai
+480,0xdda,A True Ninja,Fight with %ls.,Okatsu
+481,0x2f2,A Greater Harmony,Defeat Tenkai's underlings.,Tenkai
+482,0x6d1,The Mountain of Remorse,Bring back the man's mother.,Hattori Hanzo
+483,0x1e7c,The Samurai from Sawayama,"Explore beneath Sawayama Castle, and defeat the yokai.",Ii Naomasa
+484,0x76f,The Inheritance,Find the item that Tenkai lost.,Tenkai
+485,0x1229,The Ghosts of Sawayama,Destroy the crystals that have appeared in Sawayama.,Ii Naomasa
+486,0x1619,The Demon King Revealed,Settle the score with Kelley.,William
+487,0x6ef,The Two Kings: Nioh,Duel with the warriors of the east and west.,Hattori Hanzo
+488,0x14ff,A Meeting on the Other Shore,Duel with Nobunaga and Princess Noh.,Tenkai
+489,0x24a,Evil in the Ether,Traverse the encroaching darkness.,William
+490,0x511,The Queen's Eyes,Settle the score with all ringleaders.,William
+491,0x1b5b,The Two Masters,Duel with Inei and Sekishusai.,Hozoin Inei
+492,0x166a,Marobashi,Duel with all of the masters.,Yagyu Sekishusai
+493,0xf0e,Two in the Shadows,Duel with Okatsu and Hanzo.,Okatsu
+494,0x397,Iga-Style,Defeat the Iga ninjas.,Hattori Hanzo
+495,0x937,Tea-Time Entertainment,Eliminate the yokai to entertain Hisahide.,Matsunaga Hisahide
+496,0x2523,Night Falls Again,Eliminate the remaining Onmyo Mages.,Tenkai
+497,0x15a0,Hyakki Yagyo,Eliminate the group of large yokai.,Fuku
+498,0x24b9,Restless Spirits,Defeat the wandering souls.,Tenkai
+499,0x227f,Secrets of the Dead,Fight with Muramasa.,Senji Tome
+500,0x1ab8,The Return of the Gourd,Defeat the resurrected vassals of the Oda clan.,Hattori Hanzo
+501,0x169b,Yokai Country,"Track down Hanzo, who was last seen in Tono.",Nekomata
+502,0x1133,The Murky Demon Realm,Traverse the encroaching darkness.,William
+503,0x2365,The One-Eyed Dragon's Castle,Storm Aoba Castle and put a stop to Date Masamune's rebellion.,Nekomata
+504,0xb7e,Spirit Stone Huntress,Go in pursuit of Maria.,Nekomata
+505,0x258e,The Siege of Osaka (Winter),Search the battlefield for a way into the Sanada Maru.,Hattori Hanzo
+506,0xf62,The Crimson Fortress,Search the battlefield for a way into the Sanada Maru.,William
+507,0x2344,Scion of Virtue,Advance to the Sanada Maru and find Maria.,Nekomata
+508,0x2498,The Sanada's Resolve,"Defeat the Sanada army, and clear a path to Osaka Castle.",Date Shigezane
+509,0x1806,Unyielding Hellfire,"Defeat the Sanada army, and clear a path to Osaka Castle.",William
+510,0x7b5,Resentment Unleashed,"Defeat the yokai, and proceed to Osaka Castle.",Nekomata
+511,0x1edf,The Last Samurai,"Put a stop to Maria's evil plans, and bring an end to the war.",Hattori Hanzo
+512,0x1b3c,Disturbances in the North,Eliminate the yokai.,Fuku
+513,0x10c0,A Gilded Deception,Eliminate the yokai.,Tenkai
+514,0xd7f,Bovine Demon,Eliminate the yokai.,Hattori Hanzo
+515,0x1184,Wandering Child,Rescue the captured Kodama from the outlaws.,Nekomata
+516,0xb8,A Cursed Doppelganger,Defeat Shigezane's evil spirit.,Date Shigezane
+517,0xe0f,Become Thy Enemy,Eliminate the yokai.,Date Masamune
+518,0x49b,Hands of the Dragon,Duel with Shigezane and Shigenaga.,Katakura Shigenaga
+519,0x6e3,The Dragon Returns,Duel with Date Masamune.,Date Masamune
+520,0x233e,Ganryu,Fight with the mysterious samurai.,Hattori Hanzo
+521,0x73f,Crimson Will,Eliminate the yokai.,Hattori Hanzo
+522,0x1200,Dance of the Yokai,Eliminate the yokai.,Nekomata
+523,0x1173,Art Imitates Life,Search for the artist on the battlefield.,Katakura Shigenaga
+524,0x132a,The Sparrow Flies Again,Defeat the remnants of the Date clan.,Katakura Shigenaga
+525,0xf8b,Courage and Wisdom,Find the lost child.,Katakura Shigenaga
+526,0xae1,Guardian in the Shadows,Duel with the evil Onmyo mages.,Fuku
+527,0x358,A Warrior of Keen Judgment,Help Muneshige find what Tokugawa Hidetada is looking for.,Tachibana Muneshige
+528,0x1567,The Loyalty of Demons,Eliminate the yokai.,Hattori Hanzo
+529,0x7bc,The Master Ninja,Fight with the mysterious ninja.,Hattori Hanzo
+530,0x2e5,The Grand Tournament,Overcome one hundred opponents.,Nekomata
+531,0x606,Everlasting Duty,Eliminate the yokai.,Tenkai
+532,0x8d4,The Fare for the Afterlife,Defeat the remnants of the Sanada clan.,Nekomata
+533,0x1fc4,Raid on the Hirano River,Defeat the mysterious general.,Kuroda Nagamasa
+534,0x20cd,Fearless in the Face of Many,Fight with a determined Marume Nagayoshi.,Marume Nagayoshi
+535,0x1cd8,Dancing Tonfa,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+536,0x54a,The Man with the Guardian Spirit,Escape the Tower of London.,William
+537,0x165b,Isle of Demons,Investigate the mysteries of the deserted fishing village.,William
+538,0x12b3,Death to Bandits,Defeat the outlaw leader.,Hattori Hanzo
+539,0x154e,Deep in the Shadows,Search for the missing Kuroda Nagamasa in the caves.,Kuroda Kanbei
+540,0x1a62,Wreathed in Flame,Defeat the fire ring yokai.,Okatsu
+541,0x1a2c,"Finders, Keepers","Explore the caves, and search for Heshikiri Hasebe.",Kuroda Nagamasa
+542,0x2360,Kanbei and the Overlord,"Explore the caves, and search for Heshikiri Hasebe.",Kuroda Kanbei
+543,0xb4c,The Spirit Stone Slumbers,Search for the missing Tachibana Muneshige in Dazaifu.,Hattori Hanzo
+544,0x1836,A Request from Ginchiyo,Find a gift for Tachibana Muneshige with Ginchiyo.,Okatsu
+545,0x4bf,Invitation from the Warrior of the West,Duel with Tachibana Muneshige.,Hattori Hanzo
+546,0xca7,The Blessed Village,Traverse the encroaching darkness.,William
+547,0x17a9,An Ominous Cavern,Traverse the encroaching darkness.,William
+548,0x196a,The Squirming Sprite,Traverse the encroaching darkness.,William
+549,0x13b9,The Guardian of the Underworld,Eliminate the yokai.,Fuku
+550,0x26e9,The Silver Mine Writhes,"Investigate the mysteries of the Iwami Silver Mine, and obtain Yoshikawa Hiroie's assistance.",Kikkawa Hiroie
+551,0x1f28,The Three Angry Gods,Defeat the yokai wreaking havoc at the ruins.,Okatsu
+552,0x9fa,The Magatama of Fire,Find Kagatsuchi's Magatama.,Senji Tome
+553,0x918,The Ocean Roars Again,"Defeat the yokai inhabiting Itsukushima, and obtain Kobayakawa Hideaki's assistance.",Kobayakawa Hideaki
+554,0x1104,Heir to the Nioh,"Defeat the yokai, and retrieve Yoshikawa Hiroie's sword.",Kikkawa Hiroie
+555,0x218f,The Bridge of Bone,Eliminate the yokai.,Kobayakawa Hideaki
+556,0x70d,The Conspirators,"Defeat the outlaws, and retrieve Kobayakawa Hideaki's sword.",Kobayakawa Hideaki
+557,0xec9,Foreboding Seas,Traverse the encroaching darkness.,William
+558,0x12f3,The Ogress,Investigate the mysteries of the temple ruins.,Okatsu
+559,0x1390,The Battle of Ohashi Bridge,Defeat the yokai.,Hattori Hanzo
+560,0x540,Spider Nest Castle,"Investigate the mysteries of Yamashiro, and earn Ii Naomasa's trust.",Ii Naomasa
+561,0x50f,The Disappearing Ranjatai,Search for the Ranjatai.,Matsunaga Hisahide
+562,0x871,Demon Hunting,Eliminate the yokai.,Ii Naomasa
+563,0x1645,Falling Snow,"Investigate Honnoji Temple, which is encased in ice.",Hattori Hanzo
+564,0x1cea,The Malefactors,Defeat the yokai.,Matsunaga Hisahide
+565,0x2443,The Red Oni of the Ii,Duel with Ii Naomasa.,Ii Naomasa
+566,0x1957,The Demon of Mount Hiei,"Make haste to Mount Hiei, and put a stop to Kelley's plan.",Tenkai
+567,0x2ca,Greater Demon Hunting,Defeat the large oni and the mysterious samurai.,Fuku
+568,0x1ce5,The Fallen Onmyo Mages,Defeat the Onmyo Mages.,Tenkai
+569,0x21b5,The Missing Catalog,Go after the stolen scroll.,Okatsu
+570,0xb95,The Best and the Worst,Traverse the encroaching darkness.,William
+571,0x1900,The Three Souls,Search for the missing children.,Okatsu
+572,0x1167,The Iga Escape,Pass through the hidden village and Iga.,Hattori Hanzo
+573,0xc00,Of Withered Grass and Yokai,Eliminate the yokai.,Hattori Hanzo
+574,0x14a1,A Fiercer Flame,Find Kagatsuchi's Magatama.,Senji Tome
+575,0x228e,The Way of the Warrior: Veteran,Fight with %ls.,Marume Nagayoshi
+576,0x1161,The Way of the Ninja: Veteran,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+577,0x1fba,The Way of Onmyo: Veteran,Defeat Fuku's hired hands.,Fuku
+578,0x1d70,Memories of Death-Lilies,Investigate the mysteries of Futamata.,Hattori Hanzo
+579,0x940,The Trail of the Master,Find Senji Tome's missing grandfather.,Senji Tome
+580,0x1596,The Seven Good Tidings,Search for the people you have been asked to find.,Fuku
+581,0x99d,The Giant Frog Brawl,Duel with the giant frog.,Hattori Hanzo
+582,0x10d3,The Okehazama Incident,Eliminate the yokai.,Okatsu
+583,0x1449,The Defiled Castle,"Infiltrate Edo Castle, and put a stop to Kelley's plan.",Hattori Hanzo
+584,0x25fb,The Rising Shadows,Defeat the outlaws.,Hattori Hanzo
+585,0x73b,The Champion of the East,Duel with Honda Tadakatsu.,Honda Tadakatsu
+586,0x22e4,The Bleeding Spider Lily,Traverse the encroaching darkness.,William
+587,0x1537,Where Dark Forces Gather,Traverse the encroaching darkness.,William
+588,0x2572,The Unrepentant Thief,Capture the criminals with Sengoku Hidehisa.,Hattori Hanzo
+589,0x15a5,Immortal Flame,"Head to the burning tower, and rescue Torii Mototada.",Hattori Hanzo
+590,0x10c3,The Silent Crow,Investigate the mysteries of the bathhouse.,Hattori Hanzo
+591,0xa0a,Zen and Sword are One,Fight with %ls.,Yagyu Sekishusai
+592,0x3fd,The Grimmest Blades,Fight with %ls.,Ashikaga Yoshiteru
+593,0x1434,Steel Across Steel,Fight with %ls.,Hozoin Inei
+594,0x17c4,The Invincible,Fight with %ls.,Sakata Kintoki
+595,0x1dd0,A Clash of Sickles,Fight with %ls.,Shisenin Kosen
+596,0x1b62,Sekigahara,Follow Kelley's movements through the battlefield.,Hattori Hanzo
+597,0x1828,Desperate Retreat,Defeat the remaining members of Shimazu's army.,Tokugawa Ieyasu
+598,0x21a9,Kuroda's Determination,Pursue the fervent arbitrator Kuroda Nagamasa.,Hattori Hanzo
+599,0x16c3,The Source of Evil,"Defeat Gasha-dokuro, and quell the encroaching darkness.",Tenkai
+600,0x1d78,The Demon's Daughter,Rescue the imprisoned girl.,Hattori Hanzo
+601,0x6ba,The Watcher in Darkness,Defeat the Onmyo Mages' leader.,Tenkai
+602,0xc06,Bearer of Ill Tidings,Traverse the encroaching darkness.,William
+603,0x6b0,Master of the Twin Blades,Deal with the yokai causing trouble.,Ashikaga Yoshiteru
+604,0x11e4,A Defiled Holy Mountain,Pursue Kelley as he flees to Mount Ibuki.,Tenkai
+605,0x2353,A True Ninja,Fight with %ls.,Okatsu
+606,0x2085,A Greater Harmony,Defeat Tenkai's underlings.,Tenkai
+607,0x1abc,The Mountain of Remorse,Bring back the man's mother.,Hattori Hanzo
+608,0x236d,The Samurai from Sawayama,"Explore beneath Sawayama Castle, and defeat the yokai.",Ii Naomasa
+609,0x20e5,The Inheritance,Find the item that Tenkai lost.,Tenkai
+610,0x103f,The Ghosts of Sawayama,Destroy the crystals that have appeared in Sawayama.,Ii Naomasa
+611,0x26d4,The Demon King Revealed,Settle the score with Kelley.,William
+612,0x1e6,The Two Kings: Nioh,Duel with the warriors of the east and west.,Hattori Hanzo
+613,0x11c9,A Meeting on the Other Shore,Duel with Nobunaga and Princess Noh.,Tenkai
+614,0x1bc8,Evil in the Ether,Traverse the encroaching darkness.,William
+615,0x253b,The Queen's Eyes,Settle the score with all ringleaders.,William
+616,0x22a0,The Two Masters,Duel with Inei and Sekishusai.,Hozoin Inei
+617,0x1d4,Marobashi,Duel with all of the masters.,Yagyu Sekishusai
+618,0x2215,Two in the Shadows,Duel with Okatsu and Hanzo.,Okatsu
+619,0x239f,Iga-Style,Defeat the Iga ninjas.,Hattori Hanzo
+620,0x246a,Tea-Time Entertainment,Eliminate the yokai to entertain Hisahide.,Matsunaga Hisahide
+621,0xf5a,Night Falls Again,Eliminate the remaining Onmyo Mages.,Tenkai
+622,0x18ba,Hyakki Yagyo,Eliminate the group of large yokai.,Fuku
+623,0x12e0,Restless Spirits,Defeat the wandering souls.,Tenkai
+624,0x238c,Secrets of the Dead,Fight with Muramasa.,Senji Tome
+625,0x14f4,The Return of the Gourd,Defeat the resurrected vassals of the Oda clan.,Hattori Hanzo
+626,0x18bb,Yokai Country,"Track down Hanzo, who was last seen in Tono.",Nekomata
+627,0x15cd,The Murky Demon Realm,Traverse the encroaching darkness.,William
+628,0x1bb0,The One-Eyed Dragon's Castle,Storm Aoba Castle and put a stop to Date Masamune's rebellion.,Nekomata
+629,0x104b,Spirit Stone Huntress,Go in pursuit of Maria.,Nekomata
+630,0x2703,The Siege of Osaka (Winter),Search the battlefield for a way into the Sanada Maru.,Hattori Hanzo
+631,0x1657,The Crimson Fortress,Search the battlefield for a way into the Sanada Maru.,William
+632,0x16e2,Scion of Virtue,Advance to the Sanada Maru and find Maria.,Nekomata
+633,0xb00,The Sanada's Resolve,"Defeat the Sanada army, and clear a path to Osaka Castle.",Date Shigezane
+634,0xc1d,Unyielding Hellfire,"Defeat the Sanada army, and clear a path to Osaka Castle.",William
+635,0x69b,Resentment Unleashed,"Defeat the yokai, and proceed to Osaka Castle.",Nekomata
+636,0x1764,The Last Samurai,"Put a stop to Maria's evil plans, and bring an end to the war.",Hattori Hanzo
+637,0x1831,Disturbances in the North,Eliminate the yokai.,Fuku
+638,0xbee,A Gilded Deception,Eliminate the yokai.,Tenkai
+639,0x2616,Bovine Demon,Eliminate the yokai.,Hattori Hanzo
+640,0x896,Wandering Child,Rescue the captured Kodama from the outlaws.,Nekomata
+641,0x101a,A Cursed Doppelganger,Defeat Shigezane's evil spirit.,Date Shigezane
+642,0x26c3,Become Thy Enemy,Eliminate the yokai.,Date Masamune
+643,0x25c7,Hands of the Dragon,Duel with Shigezane and Shigenaga.,Katakura Shigenaga
+644,0xd11,The Dragon Returns,Duel with Date Masamune.,Date Masamune
+645,0x20a2,Ganryu,Fight with the mysterious samurai.,Hattori Hanzo
+646,0x102a,Crimson Will,Eliminate the yokai.,Hattori Hanzo
+647,0x26d3,Dance of the Yokai,Eliminate the yokai.,Nekomata
+648,0x18a0,Art Imitates Life,Search for the artist on the battlefield.,Katakura Shigenaga
+649,0xae0,The Sparrow Flies Again,Defeat the remnants of the Date clan.,Katakura Shigenaga
+650,0x1768,Courage and Wisdom,Find the lost child.,Katakura Shigenaga
+651,0x129,Guardian in the Shadows,Duel with the evil Onmyo mages.,Fuku
+652,0x26f0,A Warrior of Keen Judgment,Help Muneshige find what Tokugawa Hidetada is looking for.,Tachibana Muneshige
+653,0x4c,The Loyalty of Demons,Eliminate the yokai.,Hattori Hanzo
+654,0x6e5,The Master Ninja,Fight with the mysterious ninja.,Hattori Hanzo
+655,0x9e3,The Grand Tournament,Overcome one hundred opponents.,Nekomata
+656,0x1bc2,Everlasting Duty,Eliminate the yokai.,Tenkai
+657,0x25aa,The Fare for the Afterlife,Defeat the remnants of the Sanada clan.,Nekomata
+658,0x1e54,Raid on the Hirano River,Defeat the mysterious general.,Kuroda Nagamasa
+659,0xea5,Fearless in the Face of Many,Fight with a determined Marume Nagayoshi.,Marume Nagayoshi
+660,0x11a7,Dancing Tonfa,Fight with a determined Hattori Hanzo.,Hattori Hanzo
+661,0x1f2a,The Abyss,,William
+662,0x25ff,The Endless Tower,,
+663,0xec6,The Endless Tower,,
+664,0x1136,The Endless Tower,,
+665,0x824,The Endless Tower,,
+666,0x262e,The Endless Tower,,
+667,0x1906,The Endless Tower,,
+668,0x6f5,The Endless Tower,,
+669,0x1a3f,The Endless Tower,,
+670,0x1f99,The Endless Tower,,
+671,0x139e,The Endless Tower,,
+672,0x3c8,The Endless Tower,,
+673,0x1c87,The Endless Tower,,
+674,0x1d75,The Endless Tower,,
+675,0x1427,The Endless Tower,,
+676,0xfe0,The Endless Tower,,
+677,0xe92,The Endless Tower,,
+678,0xc2d,The Endless Tower,,
+679,0x1d1c,The Endless Tower,,
+680,0x5ff,The Endless Tower,,
+681,0x39e,The Endless Tower,,
+682,0x1611,The Endless Tower,,
+683,0x163c,The Endless Tower,,
+684,0x7a0,The Endless Tower,,
+685,0xd2c,The Endless Tower,,
+686,0x1d2a,The Endless Tower,,
+687,0x2303,The Endless Tower,,
+688,0x1485,The Endless Tower,,
+689,0x1748,The Endless Tower,,
+690,0x951,The Endless Tower,,
+691,0x1ee5,The Endless Tower,,
+692,0x1474,The Endless Tower,,
+693,0x1c0d,The Endless Tower,,
+694,0x125d,The Endless Tower,,
+695,0x240c,The Endless Tower,,
+696,0x522,The Endless Tower,,
+697,0x786,The Endless Tower,,
+698,0x128d,The Endless Tower,,
+699,0x8bc,The Endless Tower,,
+700,0x71c,The Endless Tower,,
+701,0x168f,The Endless Tower,,
+702,0x234e,The Endless Tower,,
+703,0x1a39,The Endless Tower,,
+704,0x15e2,The Endless Tower,,
+705,0x72b,The Endless Tower,,
+706,0x2035,The Endless Tower,,
+707,0x163,,,William
+708,0x199,,,William
+709,0x1c,,,William
+710,0xf7,,,William
+711,0xc2,,,William
+712,0x14f,,,William
+713,0x13d,,,William
+714,0x17b,,,William
+715,0x156,,,William
+716,0x6f,,,William
+717,0x136,,,William
+718,0x13e,,,William
+719,0x81,,,William
+720,0x197,,,William
+721,0x63,,,William
+722,0x11c,The Lurker in the Cemetery,,
+723,0x108,,,William
+724,0x179,,,William
+725,0x1d6,,,William
+726,0xc3,,,William
+727,0xfd,,,
+728,0x1e8,,,
+729,0xf5,,,
+730,0x1a1,,,
+731,0x1ca,,,William
+732,0x2,,,William
+733,0xc,,,William
+734,0x139,,,William
+735,0x6e,,,William
+736,0xe,,,William
+737,0x127,The Master Ninja,,William
+738,0x16f,,,William
+739,0x15a,,,William
+740,0x13f,,,William
+741,0x24,The Second Coming,,William
+742,0x1d2,The Spirit Stone Slumbers,Traverse the encroaching darkness.,William
+743,0xe9,The Silver Mine Writhes,Traverse the encroaching darkness.,William
+744,0x69,Spider Nest Castle,Traverse the encroaching darkness.,William
+745,0x162,Falling Snow,Traverse the encroaching darkness.,William
+746,0x1d,The Iga Escape,Traverse the encroaching darkness.,William
+747,0x137,The Defiled Castle,Traverse the encroaching darkness.,William
+748,0x148,Immortal Flame,Traverse the encroaching darkness.,William
+749,0x8b,Sekigahara,Traverse the encroaching darkness.,William
+750,0x92,The Samurai from Sawayama,Traverse the encroaching darkness.,William
+751,0x1e7,The Demon King Revealed,Traverse the encroaching darkness.,William
+752,0x1a5,,,
+753,0x1be,,,
+754,0x152,,,
+755,0x95,,,
+756,0x8a,,,
+757,0x7d,,,
+758,0x9f,,,
+759,0x8d,,,
+760,0x82,,,
+761,0x67,,,
+762,0x165,,,
+763,0xc9,,,
+764,0x13b,,,
+765,0xaa,,,
+766,0x18d,,,
+767,0xeb,,,
+768,0x19,,,
+769,0x1a0,,,
+770,0xfa,,,
+771,0x64,,,
+772,0x174,,,
+773,0x1b4,,,
+774,0x144,,,
+775,0x10c,,,
+776,0xd0,,,
+777,0x130,,,
+778,0x16d,,,
+779,0x3a,,,
+780,0x1b0,,,
+781,0x2e,,,
+782,0x19a,,,
+783,0x37,,,
+784,0x14e,,,
+785,0xed,,,
+786,0x1c4,,,
+787,0xe8,,,
+788,0x13,,,
+789,0x175,,,
+790,0x182,,,
+791,0x150,,,
+792,0x169,,,
+793,0x59,,,
+794,0x18b,,,
+795,0x8,,,
+796,0xe5,,,
+797,0x71,,,
+798,0x1cb,,,
+799,0xb1,,,
+800,0x1b,,,
+801,0xf0,,,
+802,0x133,,,
+803,0x1c0,,,
+804,0x16e,,,
+805,0x3f,,,
+806,0x1d3,,,
+807,0x154,,,
+808,0xf,,,
+809,0x166,,,
+810,0x1da,,,
+811,0x1db,,,
+812,0x4e,,,
+813,0x6c,,,
+814,0x21,,,
+815,0xb9,,,
+816,0x29,,,
+817,0x94,,,
+818,0xf31,,,
+819,0xda,,,
+820,0xe7,,,
+821,0x99,,,
+822,0x1ea2,,,
+823,0x14c9,,,
+824,0x2267,,,
+825,0x135c,,,
+826,0xde7,,,
+827,0x1755,,,
+828,0x172d,,,
+829,0xa53,,,
+830,0x11a0,,,
+831,0x10d1,,,
+832,0x93c,,,
+833,0x9ed,,,
+834,0x167a,,,
+835,0xf49,,,
+836,0x1a4,,,
+837,0x12d8,,,
+838,0x23fc,,,
+839,0xc7a,,,
+840,0x11b8,,,
+841,0x6c8,,,
+842,0x113,,,
+843,0x78,,,
+844,0x17e,,,
+845,0x1aa,,,
+846,0x93,,,
+847,0x18a,,,

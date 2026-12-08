@@ -1,0 +1,4 @@
+item_id,item,revenant_id,revenant,drop_table,table_weight_pct,chance_pct,missions,script
+0xb3df,Tatsuke-style Matchlock,0xe29,Crack Shot Kagesumi,0xc37e,100.0,4.0,The Siege of Osaka (Winter) / The Crimson Fortress,00030
+0x66d9,Tatsuke-style Cannon,0xe29,Crack Shot Kagesumi,0x7adbb,100.0,4.0,The Siege of Osaka (Winter) / The Crimson Fortress,00030
+0x841b,Dokisai's Kabuto,0xf238,Yamamoto Kansuke,0x557f9,100.0,4.0,Crimson Will,00105

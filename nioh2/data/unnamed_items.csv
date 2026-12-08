@@ -1,0 +1,493 @@
+row,id,id_decimal,type,category,name,alt_name,icon,flags_24,description
+50,0x2f41,12097,0xa0109,Sword,Unnamed Item,,IW_SK_9000_icon,0x20,Unnamed Item
+51,0xc786,51078,0xa0109,Sword,Unnamed Item,,IW_SK_9000_icon,0x20,Unnamed Item
+52,0xb810,47120,0xa0109,Sword,Unnamed Item,,IW_SK_9000_icon,0x20,Unnamed Item
+53,0x69df,27103,0xa0109,Sword,Unnamed Item,,IW_SK_9000_icon,0x20,Unnamed Item
+54,0x2c39,11321,0xa0109,Sword,Unnamed Item,,IW_SK_9000_icon,0x20,Unnamed Item
+55,0xdcd2,56530,0xa0109,Sword,Unnamed Item,,IW_SK_9000_icon,0x20,Unnamed Item
+58,0xe0b5,57525,0xa0109,Sword,,,IW_SK_6015_icon,0x800,
+60,0x4f33,20275,0xa0109,Sword,Unnamed Item,,IW_SK_6017_icon,0x20,Unnamed Item
+62,0xaf26,44838,0xa0109,Sword,,,IW_SK_5007,0x20,
+63,0xe960,59744,0xa0109,Sword,Unnamed Item,,,0x20,Unnamed Item
+64,0xf1c7,61895,0xa0109,Sword,Unnamed Item,,,0x20,Unnamed Item
+65,0x4045,16453,0xa0109,Sword,Unnamed Item,,,0x20,Unnamed Item
+107,0x8181,33153,0xa080a,Dual Swords,,,,0x20,
+109,0x8e37,36407,0xa080a,Dual Swords,Unnamed Item,,IW_DK_0001_icon,0x20,Unnamed Item
+110,0xa8b7,43191,0xa080a,Dual Swords,Unnamed Item,,IW_DK_0001_icon,0x20,Unnamed Item
+111,0x3bc7,15303,0xa080a,Dual Swords,Unnamed Item,,IW_DK_0001_icon,0x20,Unnamed Item
+154,0x0770,1904,0xa030b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+156,0x3d9f,15775,0xa030b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+157,0xe85f,59487,0xa030b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+158,0x97e8,38888,0xa030b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+162,0xc4fd,50429,0xa030b,Spear,Unnamed Item,,IW_SP_6011_icon,0x20,Unnamed Item
+163,0x0b28,2856,0xa030b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+164,0x73f9,29689,0xa040b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+165,0x6497,25751,0xa030b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+166,0xdd9c,56732,0xa030b,Spear,Unnamed Item,,IW_SP_6005_icon,0x20,Unnamed Item
+201,0xb8a2,47266,0xa060c,Axe,Unnamed Item,,,0x20,Unnamed Item
+202,0x1daf,7599,0xa060c,Axe,Unnamed Item,,IW_AX_9001_icon,0x20,Unnamed Item
+203,0xc4cb,50379,0xa070c,Axe,Unnamed Item,,,0x20,Unnamed Item
+207,0xa0a4,41124,0xa060c,Axe,,,,0x20,
+208,0x011e,286,0xa060c,Axe,Unnamed Item,,IW_AX_9001_icon,0x20,Unnamed Item
+209,0x10cc,4300,0xa070c,Axe,Unnamed Item,,IW_AX_9001_icon,0x20,Unnamed Item
+210,0xa252,41554,0xa060c,Axe,Unnamed Item,,IW_AX_9001_icon,0x20,Unnamed Item
+211,0x5b8a,23434,0xa070c,Axe,Unnamed Item,,IW_AX_9001_icon,0x20,Unnamed Item
+212,0x44ce,17614,0xa060c,Axe,Unnamed Item,,,0x20,Unnamed Item
+245,0xdde8,56808,0xa0a0d,Kusarigama,Unnamed Item,,IW_KG_9000_icon,0x20,Unnamed Item
+249,0xd5f9,54777,0xa0a0d,Kusarigama,Unnamed Item,,IW_KG_9000_icon,0x20,Unnamed Item
+250,0xa45b,42075,0xa0a0d,Kusarigama,Unnamed Item,,IW_KG_9000_icon,0x20,Unnamed Item
+251,0xefab,61355,0xa0a0d,Kusarigama,Unnamed Item,,IW_KG_9000_icon,0x20,Unnamed Item
+282,0xf7a9,63401,0xa100e,Odachi,Unnamed Item,,IW_BK_9000_icon,0x20,Unnamed Item
+286,0x9a64,39524,0xa100e,Odachi,Unnamed Item,,IW_BK_9000_icon,0x20,Unnamed Item
+287,0xe420,58400,0xa100e,Odachi,Unnamed Item,,IW_BK_9000_icon,0x20,Unnamed Item
+288,0x597c,22908,0xa100e,Odachi,Unnamed Item,,IW_BK_9000_icon,0x20,Unnamed Item
+314,0x71cb,29131,0xa110f,Tonfa,Unnamed Item,,IW_TN_6003_icon,0x20,Unnamed Item
+315,0x7050,28752,0xa110f,Tonfa,Unnamed Item,,IW_TN_6003_icon,0x20,Unnamed Item
+341,0x8e48,36424,0xa1210,Hatchets,Unnamed Item,,IW_HA_6018_icon,0x20,Unnamed Item
+342,0x17c2,6082,0xa1210,Hatchets,Unnamed Item,,IW_HA_6018_icon,0x20,Unnamed Item
+365,0x139b,5019,0xa1311,Switchglaive,Unnamed Item,,IW_NG_6019_icon,0x20,Unnamed Item
+366,0x83ce,33742,0xa1311,Switchglaive,Unnamed Item,,IW_NG_9000_icon,0x20,Unnamed Item
+367,0x8970,35184,0xa1311,Switchglaive,Unnamed Item,,IW_NG_9001_icon,0x20,Unnamed Item
+372,0x101e,4126,0xa1311,Switchglaive,,,,0x20,
+373,0x6e05,28165,0xa1311,Switchglaive,Unnamed Item,,,0x20,Unnamed Item
+374,0xa4b7,42167,0xa1311,Switchglaive,Unnamed Item,,,0x20,Unnamed Item
+375,0xe59e,58782,0xa1311,Switchglaive,Unnamed Item,,,0x20,Unnamed Item
+376,0x416d,16749,0xa1311,Switchglaive,Unnamed Item,,IW_NG_6025_icon,0x20,Unnamed Item
+377,0x229a,8858,0xa1311,Switchglaive,Unnamed Item,,IW_NG_6019_icon,0x20,Unnamed Item
+378,0x0d35,3381,0xa1311,Switchglaive,Unnamed Item,,,0x20,Unnamed Item
+379,0xdea8,57000,0xa1311,Switchglaive,Unnamed Item,,,0x20,Unnamed Item
+403,0x23ab,9131,0xa1412,Splitstaff,Unnamed Item,,IW_TK_6000_icon,0x20,Unnamed Item
+404,0xbf41,48961,0xa1412,Splitstaff,Unnamed Item,,IW_TK_6012_icon,0x20,Unnamed Item
+427,0x7eb1,32433,0xa1b13,Fists,Unnamed Item,,,0x20,Unnamed Item
+428,0xba09,47625,0xa1b13,Fists,Unnamed Item,,,0x20,Unnamed Item
+429,0x4f95,20373,0xa1c13,Fists,Unnamed Item,,,0x20,Unnamed Item
+430,0x2850,10320,0xa1c13,Fists,Unnamed Item,,,0x20,Unnamed Item
+431,0x7c21,31777,0xa0009,Sword,,,,0x20,
+432,0x78e4,30948,0xa0009,Sword,,,,0x20,
+433,0x6dba,28090,0xa0009,Sword,,,,0x20,
+434,0x3df0,15856,0xa0009,Sword,,,,0x20,
+435,0x3bf3,15347,0xa030b,Spear,,,,0x20,
+436,0x0cff,3327,0xa030b,Spear,,,,0x20,
+437,0x7e58,32344,0xa0109,Sword,,,,0x20,
+438,0x2a95,10901,0xa0109,Sword,,,,0x20,
+439,0x4ac1,19137,0xa0a0d,Kusarigama,,,,0x20,
+440,0x3262,12898,0xa0a0d,Kusarigama,,,,0x20,
+441,0x49db,18907,0xa0109,Sword,,,,0x20,
+442,0x0277,631,0xa0109,Sword,,,,0x20,
+443,0x43c8,17352,0xa0109,Sword,,,,0x20,
+444,0xd157,53591,0xa030b,Spear,,,,0x20,
+445,0xc5f4,50676,0xa080a,Dual Swords,,,,0x20,
+446,0x1fd4,8148,0xa0016,Bow,,,,0x20,
+447,0x870d,34573,0xa080a,Dual Swords,,,,0x20,
+448,0xca19,51737,0xa100e,Odachi,,,,0x20,
+449,0x0896,2198,0xa1311,Switchglaive,,,,0x20,
+450,0xee20,60960,0xa080a,Dual Swords,,,,0x20,
+451,0xdd4c,56652,0xa1412,Splitstaff,,,,0x20,
+452,0xa645,42565,0xa1412,Splitstaff,,,,0x20,
+453,0xb53b,46395,0xa080a,Dual Swords,,,,0x20,
+454,0xcc06,52230,0xa1311,Switchglaive,,,,0x20,
+455,0x94a4,38052,0xa080a,Dual Swords,,,,0x20,
+456,0xd121,53537,0xa0a0d,Kusarigama,,,,0x20,
+457,0x28a8,10408,0xa0109,Sword,,,,0x20,
+458,0xe189,57737,0xa080a,Dual Swords,,,,0x20,
+459,0x7931,31025,0xa0016,Bow,,,,0x20,
+460,0x221d,8733,0xa1c13,Fists,,,,0x20,
+476,0x5463,21603,0xa0016,Bow,Unnamed Item,,IW_BW_0000_icon,0x20,Unnamed Item
+485,0x8488,33928,0xa0017,Rifle?,Unnamed Item,,IW_MG_6001_icon,0x20,Unnamed Item
+486,0x6f0c,28428,0xa0017,Rifle?,Unnamed Item,,IW_MG_0000_icon,0x20,Unnamed Item
+495,0x2301,8961,0xa0018,Hand Cannon,Unnamed Item,,IW_HC_6001_icon,0x20,Unnamed Item
+496,0x7eb0,32432,0xa0018,Hand Cannon,Unnamed Item,,IW_HC_0000_icon,0x20,Unnamed Item
+690,0x9dbb,40379,0xa0b1b,Head,Unnamed Item,,,0x20,Unnamed Item
+691,0x9c92,40082,0xa0b1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+692,0xa8e8,43240,0xa0b1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+693,0xd948,55624,0xa0b1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+694,0xf7ca,63434,0xa0b1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+695,0x7d15,32021,0xa0b1b,Head,Unnamed Item,,,0x20,Unnamed Item
+696,0x7b05,31493,0xa0b1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+697,0x4867,18535,0xa0b1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+698,0x3ad4,15060,0xa0b1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+699,0x441d,17437,0xa0b1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+700,0xb68a,46730,0xa0b1b,Head,Unnamed Item,,,0x20,Unnamed Item
+701,0x2414,9236,0xa0b1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+702,0x3cec,15596,0xa0b1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+703,0xbe94,48788,0xa0b1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+704,0x049b,1179,0xa0b1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+705,0x4179,16761,0xa0b1b,Head,Unnamed Item,,,0x20,Unnamed Item
+706,0x0ec7,3783,0xa0b1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+707,0x0b01,2817,0xa0b1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+708,0x1a2e,6702,0xa0b1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+709,0x5106,20742,0xa0b1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+710,0x2f27,12071,0xa0b1b,Head,Unnamed Item,,,0x20,Unnamed Item
+711,0xfc82,64642,0xa0b1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+712,0x8cc5,36037,0xa0b1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+713,0x625b,25179,0xa0b1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+714,0xff12,65298,0xa0b1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+715,0xc040,49216,0xa0b1b,Head,Unnamed Item,,,0x20,Unnamed Item
+716,0xe627,58919,0xa0b1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+717,0xa856,43094,0xa0b1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+718,0x7626,30246,0xa0b1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+719,0xc00d,49165,0xa0b1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+720,0xf84d,63565,0xa0b1b,Head,Unnamed Item,,,0x20,Unnamed Item
+721,0x7d33,32051,0xa0b1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+722,0x15c1,5569,0xa0b1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+723,0xc735,50997,0xa0b1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+724,0x7177,29047,0xa0b1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+913,0x9725,38693,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+914,0xb6d7,46807,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+915,0x568f,22159,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+916,0xab1f,43807,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+917,0x827d,33405,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+918,0x2cfc,11516,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+919,0x8c22,35874,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+920,0x82e4,33508,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+921,0xd184,53636,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+922,0xfcb9,64697,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+923,0x5936,22838,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+924,0x28ea,10474,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+925,0x384d,14413,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+926,0x3eda,16090,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+927,0x7cf2,31986,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+928,0x2573,9587,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+929,0xdca1,56481,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+930,0x9380,37760,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+931,0x88ff,35071,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+932,0x4a9b,19099,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+933,0x4fbd,20413,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+934,0xd2b0,53936,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+935,0x426f,17007,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+936,0xf91f,63775,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+937,0xf360,62304,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+938,0x18ec,6380,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+939,0x1c20,7200,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+940,0xa7fb,43003,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+941,0x7392,29586,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+942,0x32d7,13015,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+943,0x3f5e,16222,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+944,0x2b13,11027,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+945,0x640f,25615,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+946,0x34b7,13495,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+947,0xffb2,65458,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+948,0xd77d,55165,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+949,0xd508,54536,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+950,0xbdd9,48601,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+951,0x0f43,3907,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+952,0xe7fd,59389,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+953,0x272b,10027,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+954,0x7d11,32017,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+955,0xf1a7,61863,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+956,0x205e,8286,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+957,0x1eee,7918,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+958,0xf40c,62476,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+959,0xb19c,45468,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+960,0xb155,45397,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+961,0x3956,14678,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+962,0x7c2a,31786,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+963,0xd37f,54143,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+964,0x5d79,23929,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+965,0x3f9e,16286,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+966,0x899b,35227,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+967,0x8a42,35394,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+968,0xb35d,45917,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+969,0xa7f2,42994,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+970,0xe1cb,57803,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+971,0x5d67,23911,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+972,0x1f50,8016,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+973,0x2c3b,11323,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+974,0x3dcd,15821,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+975,0xcfe5,53221,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+976,0x74aa,29866,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+977,0x64d1,25809,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+978,0x2986,10630,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+979,0x8c1e,35870,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+980,0x023c,572,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+981,0xb60f,46607,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+982,0x882c,34860,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+983,0xb84c,47180,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+984,0x9f71,40817,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+985,0x199d,6557,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+986,0x7d54,32084,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+987,0xba2a,47658,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+988,0x7b14,31508,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+989,0xc1f2,49650,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+990,0x80a0,32928,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+991,0xfa8c,64140,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+992,0x1af0,6896,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+993,0xff4c,65356,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+994,0xb200,45568,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+995,0xe9aa,59818,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+996,0x03af,943,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+997,0x6301,25345,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+998,0x6dbe,28094,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+999,0x42f3,17139,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1000,0x9316,37654,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1001,0x2367,9063,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1002,0x2040,8256,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1003,0x90d3,37075,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1004,0xb961,47457,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1005,0xc032,49202,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1006,0x5a25,23077,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1007,0xf14d,61773,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1008,0xacda,44250,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1009,0xe695,59029,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1010,0x2484,9348,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1011,0x19b5,6581,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1012,0xde08,56840,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1013,0x94d4,38100,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1014,0x946a,37994,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1015,0x9a12,39442,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1016,0x2be5,11237,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1017,0x7e59,32345,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1018,0x95ba,38330,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1019,0xa4e8,42216,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1020,0xfee8,65256,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1021,0xc9f5,51701,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1022,0x8d69,36201,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1023,0xc5aa,50602,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1024,0xc52b,50475,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1025,0x3da7,15783,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1026,0x1fae,8110,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1027,0x87e1,34785,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1028,0x5441,21569,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1029,0x4fe3,20451,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1030,0xeae4,60132,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1031,0x5fc0,24512,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1032,0x5f43,24387,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1033,0xb719,46873,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1034,0x5c3b,23611,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1035,0x56ca,22218,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1036,0xd9a8,55720,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1037,0x6912,26898,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1038,0x2289,8841,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1039,0xafb9,44985,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1040,0x0b61,2913,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1041,0x5e8f,24207,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1042,0xe30d,58125,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1043,0xcaa9,51881,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1044,0xe3f9,58361,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1045,0x97b3,38835,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1046,0x2db2,11698,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1047,0x48e9,18665,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1048,0x900a,36874,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1049,0x5ffc,24572,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1050,0xafeb,45035,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1051,0x70d1,28881,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1052,0x4bdb,19419,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1053,0xd1e7,53735,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1054,0xaa0c,43532,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1055,0xd234,53812,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1056,0x7812,30738,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1057,0x9b87,39815,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1058,0xa255,41557,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1059,0x2a44,10820,0xa0c1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1060,0xeda9,60841,0xa0c1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1061,0x01f5,501,0xa0c1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1062,0x5963,22883,0xa0c1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1238,0x86fb,34555,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1239,0x91fc,37372,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1240,0x256f,9583,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1241,0xfde0,64992,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1242,0xac08,44040,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1243,0x2a62,10850,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1244,0x85a9,34217,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1245,0xa126,41254,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1246,0xb62c,46636,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1247,0x7077,28791,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1248,0xc595,50581,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1249,0xea4d,59981,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1250,0xff5f,65375,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1251,0x6651,26193,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1252,0xaf5f,44895,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1253,0x0b29,2857,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1254,0x4312,17170,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1255,0xea05,59909,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1256,0x7862,30818,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1257,0xf326,62246,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1258,0x0193,403,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1259,0x8a3c,35388,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1260,0x453e,17726,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1261,0xc4bf,50367,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1262,0x24a9,9385,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1263,0x9979,39289,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1264,0xedb8,60856,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1265,0x8821,34849,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1266,0xe350,58192,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1267,0x82c6,33478,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1268,0x014d,333,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1269,0x1fe6,8166,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1270,0xe5fd,58877,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1271,0x5d53,23891,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1272,0x0a04,2564,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1273,0x7cbf,31935,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1274,0xaa22,43554,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1275,0xc07f,49279,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1276,0x11a5,4517,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1277,0x11f9,4601,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1278,0x2685,9861,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1279,0xd81c,55324,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1280,0x6508,25864,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1281,0x88ab,34987,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1282,0xaef9,44793,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1283,0xb81b,47131,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1284,0x9861,39009,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1285,0xb494,46228,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1286,0x1910,6416,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1287,0xf09c,61596,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1288,0xcb0f,51983,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1289,0xc781,51073,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1290,0x1f11,7953,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1291,0x623b,25147,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1292,0x2bd4,11220,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1293,0xc585,50565,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1294,0x04da,1242,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1295,0x517f,20863,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1296,0xbc4c,48204,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1297,0x3905,14597,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1298,0x7b55,31573,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1299,0xbb5b,47963,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1300,0x55e8,21992,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1301,0x2670,9840,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1302,0xc4e2,50402,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1303,0xe91f,59679,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1304,0xecc5,60613,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1305,0x40a4,16548,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1306,0x1921,6433,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1307,0x4452,17490,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1308,0x14df,5343,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1309,0x5cbd,23741,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1310,0x4894,18580,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1311,0x6a6f,27247,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1312,0xc4b0,50352,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1313,0x261a,9754,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1314,0xa159,41305,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1315,0x8188,33160,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1316,0x5ab9,23225,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1317,0x123e,4670,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1318,0x12d9,4825,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1319,0xcbc9,52169,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1320,0xe015,57365,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1321,0x94ed,38125,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1322,0x9153,37203,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1323,0x7bc1,31681,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1324,0x8daa,36266,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1325,0x9463,37987,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1326,0xbabc,47804,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1327,0xc7fa,51194,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1328,0x5504,21764,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1329,0x1cf1,7409,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1330,0xba12,47634,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1331,0x3f9a,16282,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1332,0x07ea,2026,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1333,0xcc79,52345,0xa0d1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1334,0x2eac,11948,0xa0d1c,Chest,Unnamed Item,,,0x20,Unnamed Item
+1335,0xf7b7,63415,0xa0d1d,Hands,Unnamed Item,,,0x20,Unnamed Item
+1336,0xbdd5,48597,0xa0d1e,Legs,Unnamed Item,,,0x20,Unnamed Item
+1337,0x3703,14083,0xa0d1f,Feet,Unnamed Item,,,0x20,Unnamed Item
+1392,0x930a,37642,0xa0c1b,Head,Unnamed Item,,,0x20,Unnamed Item
+1525,0x6fbc,28604,0x40001,Consumable / key item,Unnamed Item,,IT_REISEKI_00_icon,0x800,Unnamed Item
+1528,0x3909,14601,0x10001,Consumable / key item,Unnamed Item,,IT_FIRE_OILCUP_icon,0x800,Unnamed Item
+1562,0x9293,37523,0xf02,Talisman / ninjutsu tool,,,IT_GRENADE_1_icon,0x800,
+1639,0x0eb1,3761,0xf02,Talisman / ninjutsu tool,,,IT_GRENADE_1_icon,0x0,
+1666,0x112e,4398,0xf02,Talisman / ninjutsu tool,Unnamed Item,,IT_FU_KI_SHORT_icon,0x20,"%ls  This talisman purges an enemy of any boons or afflictions that may have been cast upon them."
+1667,0xf6b9,63161,0xf02,Talisman / ninjutsu tool,Unnamed Item,,IT_FU_HAKKI_icon,0x20,"%ls  This Onmyo charm is used to invoke magic which allows the user to absorb Ki from the surroundings and release it as a burst of energy."
+1668,0xbd5a,48474,0xf02,Talisman / ninjutsu tool,Unnamed Item,,IT_FIRE_BALL_icon,0x20,"%ls  This Onmyo charm is imbued with an immense amount of fire energy. Onmyo mages who use this charm must exercise superhuman self-discipline so as not to be corrupted by its awesome power."
+1669,0x72c6,29382,0xf02,Talisman / ninjutsu tool,Unnamed Item,,IT_WATER_BALL_icon,0x20,"%ls  This Onmyo charm is imbued with an immense amount of water energy. Onmyo mages who use this charm must exercise superhuman self-discipline so as not to be corrupted by its awesome power."
+1670,0xe70d,59149,0xf02,Talisman / ninjutsu tool,Unnamed Item,,IT_LIGHTNING_BALL_icon,0x20,"%ls  This Onmyo charm is imbued with an immense amount of lightning energy. Onmyo mages who use this charm must exercise superhuman self-discipline so as not to be corrupted by its awesome power."
+1790,0x1b16,6934,0x3,Key item,Unnamed Item,,IT_KEYITEM_00_icon,0x810,
+1903,0x218d,8589,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1904,0x89a6,35238,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1905,0xb8c4,47300,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1906,0x648d,25741,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1907,0x65d1,26065,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1908,0x4496,17558,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1909,0x30b2,12466,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1910,0x4350,17232,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1911,0x36ad,13997,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1912,0xcad1,51921,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1913,0xf33d,62269,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1914,0x3ab0,15024,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1915,0xd289,53897,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1916,0xb0cf,45263,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1917,0x53f7,21495,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1918,0x2118,8472,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1919,0x4680,18048,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1920,0x200c,8204,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1921,0xe5f8,58872,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,Unnamed Item
+1922,0x0c29,3113,0xa0001,Consumable / key item,Unnamed Item,,IT_KEYITEM_00_icon,0x20,"Allows you to learn the ""%ls"" technique.  A tome that contains the secrets of combat."
+2324,0xbc62,48226,0xa0021,Soul Core,,,tama_14,0x2,
+2325,0xe8ba,59578,0xa0021,Soul Core,,,tama_30,0x2,
+2326,0x1dbf,7615,0xa0021,Soul Core,,,tama_02,0x2,
+2327,0x6261,25185,0xa0021,Soul Core,,,tama_32,0x2,
+2328,0x97c9,38857,0xa0021,Soul Core,,,tama_31,0x2,
+2329,0xd272,53874,0xa0021,Soul Core,,,tama_06,0x2,
+2330,0x776f,30575,0xa0021,Soul Core,,,tama_22,0x2,
+2331,0xab1a,43802,0xa0021,Soul Core,,,tama_09,0x2,
+2332,0xf46b,62571,0xa0021,Soul Core,,,tama_23,0x2,
+2333,0x77e3,30691,0xa0021,Soul Core,,,tama_05,0x2,
+2334,0x4c20,19488,0xa0021,Soul Core,,,tama_08,0x2,
+2335,0x217b,8571,0xa0021,Soul Core,,,tama_61,0x2,
+2336,0x5898,22680,0xa0021,Soul Core,,,tama_13,0x2,
+2337,0xfa36,64054,0xa0021,Soul Core,,,tama_07,0x2,
+2338,0x24f3,9459,0xa0021,Soul Core,,,tama_15,0x2,
+2339,0xb269,45673,0xa0021,Soul Core,,,tama_24,0x2,
+2340,0xbdfb,48635,0xa0021,Soul Core,,,tama_28,0x2,
+2341,0x71c2,29122,0xa0021,Soul Core,,,tama_17,0x2,
+2342,0x4945,18757,0xa0021,Soul Core,,,tama_25,0x2,
+2343,0xa17f,41343,0xa0021,Soul Core,,,tama_42,0x2,
+2344,0xa4a9,42153,0xa0021,Soul Core,,,tama_03,0x2,
+2345,0xa1aa,41386,0xa0021,Soul Core,,,tama_21,0x2,
+2346,0xa30a,41738,0xa0021,Soul Core,,,tama_16,0x2,
+2347,0x32dc,13020,0xa0021,Soul Core,,,tama_01,0x2,
+2348,0xc2c7,49863,0xa0021,Soul Core,,,tama_26,0x2,
+2349,0xa8de,43230,0xa0021,Soul Core,,,tama_04,0x2,
+2350,0x914c,37196,0xa0021,Soul Core,,,tama_54,0x2,
+2351,0xcf7d,53117,0xa0021,Soul Core,,,tama_45,0x20,
+2352,0x6f03,28419,0xa0021,Soul Core,,,tama_46,0x2,
+2353,0xebc7,60359,0xa0021,Soul Core,,,tama_33,0x2,
+2354,0x6d24,27940,0xa0021,Soul Core,,,tama_39,0x820,
+2355,0x7765,30565,0xa0021,Soul Core,,,tama_50,0x2,
+2356,0x7362,29538,0xa0021,Soul Core,,,tama_27,0x2,
+2357,0x98a7,39079,0xa0021,Soul Core,,,tama_43,0x2,
+2358,0x307d,12413,0xa0021,Soul Core,,,tama_44,0x2,
+2359,0x8c23,35875,0xa0021,Soul Core,,,tama_57,0x2,
+2360,0x43ee,17390,0xa0021,Soul Core,,,tama_34,0x2,
+2361,0xfac6,64198,0xa0021,Soul Core,,,tama_48,0x2,
+2362,0x2795,10133,0xa0021,Soul Core,,,tama_36,0x2,
+2363,0x22b1,8881,0xa0021,Soul Core,,,tama_37,0x2,
+2364,0x4e4a,20042,0xa0021,Soul Core,,,tama_35,0x2,
+2365,0x4c93,19603,0xa0021,Soul Core,,,tama_38,0x2,
+2366,0x4bc3,19395,0xa0021,Soul Core,,,tama_29,0x2,
+2367,0xf703,63235,0xa0021,Soul Core,,,tama_41,0x2,
+2368,0x6082,24706,0xa0021,Soul Core,,,tama_40,0x2,
+2369,0xa46e,42094,0xa0021,Soul Core,,,tama_52,0x0,
+2370,0x138c,5004,0xa0021,Soul Core,,,tama_19,0x2,
+2371,0x3fe3,16355,0xa0021,Soul Core,,,tama_20,0x820,
+2372,0xda1b,55835,0xa0021,Soul Core,,,tama_18,0x2,
+2373,0x8095,32917,0xa0021,Soul Core,,,tama_10_fire,0x2,
+2374,0x4e30,20016,0xa0021,Soul Core,,,tama_11_water,0x2,
+2375,0x2bb5,11189,0xa0021,Soul Core,,,tama_12_thunder,0x2,
+2376,0x0a74,2676,0xa0021,Soul Core,,,tama_60,0x0,
+2378,0x8ca5,36005,0xa0021,Soul Core,,,tama_62,0x0,
+2379,0xe820,59424,0xa0021,Soul Core,,,tama_65,0x0,
+2380,0xbd2b,48427,0xa0021,Soul Core,,,tama_63,0x0,
+2381,0xf740,63296,0xa0021,Soul Core,,,tama_64,0x0,
+2382,0xd0c0,53440,0xa0021,Soul Core,,,tama_53,0x0,
+2383,0x094c,2380,0xa0021,Soul Core,,,tama_68,0x0,
+2384,0xfac5,64197,0xa0021,Soul Core,,,tama_70,0x0,
+2385,0x7c13,31763,0xa0021,Soul Core,,,tama_67,0x0,
+2386,0x2646,9798,0xa0021,Soul Core,,,tama_71,0x0,
+2387,0x0e40,3648,0xa0021,Soul Core,,,tama_66,0x0,
+2388,0x530f,21263,0xa0021,Soul Core,,,tama_69,0x0,
+2389,0x9229,37417,0xa0021,Soul Core,,,tama_72,0x0,
+2390,0x3519,13593,0xa0021,Soul Core,,,tama_51_fire,0x0,
+2391,0xa4c9,42185,0xa0021,Soul Core,,,tama_51_water,0x0,
+2392,0x2b4b,11083,0xa0021,Soul Core,,,tama_51_thunder,0x0,
+2393,0x51ac,20908,0xa0021,Soul Core,,,tama_49,0x0,
+2394,0x86e9,34537,0xa0021,Soul Core,,,tama_75,0x0,
+2395,0x0cc8,3272,0xa0021,Soul Core,,,tama_74,0x0,
+2396,0x0c8f,3215,0xa0021,Soul Core,,,tama_73,0x0,
+2397,0xbbc4,48068,0xa0021,Soul Core,,,tama_76,0x0,
+2398,0xcb86,52102,0xa0021,Soul Core,,,tama_77,0x0,
+2399,0x3205,12805,0xa0021,Soul Core,,,tama_78,0x0,
+2400,0x0447,1095,0xa0021,Soul Core,,,tama_79,0x0,
+2401,0x4527,17703,0xa0021,Soul Core,,,tama_80,0x0,
+2402,0xc66c,50796,0xa0021,Soul Core,,,tama_81,0x0,

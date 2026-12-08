@@ -1,0 +1,385 @@
+item_id,item,script,mission_or_script,function,how,target,drop_table,weight_pct,qty,chance_pct
+0xd402,Dungeon Key,08/00000,The Man with the Guardian Spirit,setup_event_key_drop,enemy drop (script),placement 19918,0x457bc,100.0,1,100.0
+0xd402,Dungeon Key,08/00000,The Man with the Guardian Spirit,setup_event_key_drop_hard,enemy drop (script),placement 14769,0x457bc,100.0,1,100.0
+0xe6af,KEY TO RESIDENCE,08/00001,Isle of Demons / The Blessed Village,script_main,enemy drop (script),placement 19887,0x6a7c9,100.0,1,100.0
+0x7157,Longbow,08/00003,unnamed mission 0x78 / 0x113 / 0x17e,setup_event_bow_drop,enemy drop (script),placement 12168,0xe9a91,100.0,1,100.0
+0xa406,BOSS'S ROOM KEY,08/00005,Deep in the Shadows / An Ominous Cavern,setup_event_key_drop,enemy drop (script),placement 19748,0x87c75,100.0,1,100.0
+0xa406,BOSS'S ROOM KEY,08/00005,Deep in the Shadows / An Ominous Cavern,setup_event_key_drop,enemy drop (script),placement 19139,0x87c75,100.0,1,100.0
+0xa918,Flint,08/00008,The Ocean Roars Again / Foreboding Seas,sub_event_interact_fuku,given (script),,,,1,100.0
+0x8cfe,Fire Amulet,08/00008,The Ocean Roars Again / Foreboding Seas,sub_event_interact_fuku,given (script),,,,3,100.0
+0x2491,Hiragumo Fragment I,08/00011,Spider Nest Castle,largespider_nest_yarare,enemy drop (script),placement 12736,0xc433e,100.0,1,100.0
+0xd48c,Hiragumo Fragment II,08/00011,Spider Nest Castle,largespider_nest_yarare,enemy drop (script),placement 15757,0xe60ac,100.0,1,100.0
+0xdbec,Hiragumo Fragment III,08/00011,Spider Nest Castle,largespider_nest_yarare,enemy drop (script),placement 14638,0x3b7ca,100.0,1,100.0
+0xeef3,Hiragumo Fragment IV,08/00011,Spider Nest Castle,largespider_nest_yarare,enemy drop (script),placement 18538,0x98a77,100.0,1,100.0
+0xea53,Hiragumo Fragment V,08/00011,Spider Nest Castle,largespider_nest_yarare,enemy drop (script),placement 12080,0x4bcaf,100.0,1,100.0
+0x4ad6,Hiragumo Fragment VI,08/00011,Spider Nest Castle,largespider_nest_yarare,enemy drop (script),placement 15099,0xab79f,100.0,1,100.0
+0xeef3,Hiragumo Fragment IV,08/00011,Spider Nest Castle,largespider_nest_4,given (script),,,,1,100.0
+0x3513,Soulstone,08/00019,The Weight of the World / The Defiled Castle,sub_event_interact_KUSO_LOVER,given (script),,,,2,100.0
+0x680c,Soul-Soothing Comb,08/00022,The Source of Evil,sub_event_tenkai_talk1,given (script),,,,1,100.0
+0x17e1,Gaoler's Keychain,08/00024,The Samurai from Sawayama,setup_event_key_drop,enemy drop (script),placement 18669,0x2cf4c,100.0,1,100.0
+0x2381,Alchemist's Laboratory Key,08/00026,The Queen's Eyes,setup_event_key_drop,enemy drop (script),placement 10467,0xd3b6f,100.0,1,100.0
+0xe6cf,Divine Fragment,08/00026,The Queen's Eyes,setup_event_key_drop,enemy drop (script),placement 10467,0xd4cb9,100.0,1,100.0
+0x2381,Alchemist's Laboratory Key,08/00026,The Queen's Eyes,setup_event_key_drop,enemy drop (script),placement 12380,0xd3b6f,100.0,1,100.0
+0xe6cf,Divine Fragment,08/00026,The Queen's Eyes,setup_event_key_drop,enemy drop (script),placement 12380,0xd4cb9,100.0,1,100.0
+0x2381,Alchemist's Laboratory Key,08/00026,The Queen's Eyes,setup_event_key_drop,enemy drop (script),placement 18964,0xd3b6f,100.0,1,100.0
+0xe6cf,Divine Fragment,08/00026,The Queen's Eyes,setup_event_key_drop,enemy drop (script),placement 18964,0xd4cb9,100.0,1,100.0
+0xa953,Dragon Insignia Key,08/00028,The One-Eyed Dragon's Castle,sub_event_warp_mediumboss_area,enemy drop (script),placement 19075,0x96e36,100.0,1,100.0
+0x9464,Giant Cannonball,08/00030,The Siege of Osaka (Winter) / The Crimson Fortress,sub_event_interact_shigenaga,given (script),,,,1,100.0
+0x9464,Giant Cannonball,08/00030,The Siege of Osaka (Winter) / The Crimson Fortress,sub_event_interact_shigenaga,given (script),,,,2,100.0
+0xb3df,Tatsuke-style Matchlock,08/00030,The Siege of Osaka (Winter) / The Crimson Fortress,sub_event_add_shigurui_seihousyo,revenant drop (script),Crack Shot Kagesumi,0xc37e,100.0,1,4.0
+0x66d9,Tatsuke-style Cannon,08/00030,The Siege of Osaka (Winter) / The Crimson Fortress,sub_event_add_shigurui_seihousyo,revenant drop (script),Crack Shot Kagesumi,0x7adbb,100.0,1,4.0
+0xfc2b,Isurugi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0xc36ff,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0xeada1,100.0,1,52.0
+0x3ef0,Isurugi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0xc4abc,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36377,0xe909d/0x28,100.0,,5.0
+0x833e,Sekishu Kazusada,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0xc3b62,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0x14,100.0,,80.0
+0x41b8,General of Kigetsu's Armor: Kabuto,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0x2d28c,100.0,1,45.0
+0x31ed,General of Kigetsu's Armor: Do,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0x32ad9,100.0,1,45.0
+0xd5aa,General of Kigetsu's Armor: Kote,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0x542cc,100.0,1,52.0
+0x3d00,General of Kigetsu's Armor: Hizayoroi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0x3e685,100.0,1,35.0
+0xfef0,General of Kigetsu's Armor: Suneate,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0xb5752,100.0,1,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0xeada1,100.0,1,52.0
+0x121c,Sekishu Kazusada,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0xe039,100.0,1,2.8
+0x8d57,General of Kigetsu's Armor,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0x73127,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 5234,0xb1c5b/0x28,100.0,,5.0
+0x715a,Ame-no-mahitotsu's Axe,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x5c5c,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0xeada1,100.0,1,52.0
+0x1896,Ame-no-mahitotsu's Axe,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x8aa97,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 43721,0x60453/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0x14,100.0,,80.0
+0x89dc,Hiraishi Armor: Kabuto,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0xb95f1,100.0,1,45.0
+0xd6b1,Hiraishi Armor: Do,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0x51b9c,100.0,1,45.0
+0xfee6,Hiraishi Armor: Kote,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0xdee4d,100.0,1,52.0
+0xc9aa,Hiraishi Armor: Hizayoroi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0x314be,100.0,1,35.0
+0x4f41,Hiraishi Armor: Suneate,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0x6e48a,100.0,1,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0xeada1,100.0,1,52.0
+0x6742,Hiraishi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0x17e56,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 56525,0xeeff6/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 3002,0xa9762/0x28,100.0,,5.0
+0x582d,Yukishiro,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x75828,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0xeada1,100.0,1,52.0
+0x90bf,Yukishiro,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0xceb8c,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9843,0xeb30/0x28,100.0,,5.0
+0x4357,Anji's Tonfa,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0xb55d,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0xeada1,100.0,1,52.0
+0x39c9,Anji's Tonfa,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x59557,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 7694,0x30fc8/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 52461,0xa9762/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 42887,0xa9762/0x28,100.0,,5.0
+0xfc2b,Isurugi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0xc36ff,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0xeada1,100.0,1,52.0
+0x3ef0,Isurugi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0xc4abc,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 40087,0xe909d/0x28,100.0,,5.0
+0x833e,Sekishu Kazusada,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0xc3b62,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0x14,100.0,,80.0
+0x41b8,General of Kigetsu's Armor: Kabuto,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0x2d28c,100.0,1,45.0
+0x31ed,General of Kigetsu's Armor: Do,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0x32ad9,100.0,1,45.0
+0xd5aa,General of Kigetsu's Armor: Kote,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0x542cc,100.0,1,52.0
+0x3d00,General of Kigetsu's Armor: Hizayoroi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0x3e685,100.0,1,35.0
+0xfef0,General of Kigetsu's Armor: Suneate,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0xb5752,100.0,1,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0xeada1,100.0,1,52.0
+0x121c,Sekishu Kazusada,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0xe039,100.0,1,2.8
+0x8d57,General of Kigetsu's Armor,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0x73127,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 22543,0xb1c5b/0x28,100.0,,5.0
+0x715a,Ame-no-mahitotsu's Axe,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x5c5c,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0xeada1,100.0,1,52.0
+0x1896,Ame-no-mahitotsu's Axe,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x8aa97,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36481,0x60453/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0x14,100.0,,80.0
+0x89dc,Hiraishi Armor: Kabuto,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0xb95f1,100.0,1,45.0
+0xd6b1,Hiraishi Armor: Do,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0x51b9c,100.0,1,45.0
+0xfee6,Hiraishi Armor: Kote,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0xdee4d,100.0,1,52.0
+0xc9aa,Hiraishi Armor: Hizayoroi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0x314be,100.0,1,35.0
+0x4f41,Hiraishi Armor: Suneate,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0x6e48a,100.0,1,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0xeada1,100.0,1,52.0
+0x6742,Hiraishi,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0x17e56,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 9184,0xeeff6/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 27215,0xa9762/0x28,100.0,,5.0
+0x582d,Yukishiro,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x75828,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0xeada1,100.0,1,52.0
+0x90bf,Yukishiro,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0xceb8c,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 30643,0xeb30/0x28,100.0,,5.0
+0x4357,Anji's Tonfa,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0xb55d,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0xeada1,100.0,1,52.0
+0x39c9,Anji's Tonfa,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x59557,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 54980,0x30fc8/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 36540,0xa9762/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00032,The Sanada's Resolve / Unyielding Hellfire,setup_npc_placement,revenant drop list (script),placement 37837,0xa9762/0x28,100.0,,5.0
+0xf9ff,Mountain Fort Key,08/00032,The Sanada's Resolve / Unyielding Hellfire,sub_event_set_natsunojin_key,enemy drop (script),placement 15626,0x7e0f3,100.0,1,100.0
+0xf9ff,Mountain Fort Key,08/00032,The Sanada's Resolve / Unyielding Hellfire,sub_event_set_natsunojin_key,enemy drop (script),placement 16715,0x7e0f3,100.0,1,100.0
+0x83f3,Audience Hall Key,08/00034,The Last Samurai,script_main,enemy drop (script),placement 19152,0x55b4b,100.0,1,100.0
+0xa406,BOSS'S ROOM KEY,08/00040,Kanbei and the Overlord,setup_event_key_drop,revenant drop (script),placement 24624,0x87c75,100.0,1,100.0
+0x755,Kagatsuchi's Magatama,08/00046,The Magatama of Fire,sub_event_magatama_add_check,enemy drop (script),placement 18164,0x9ebeb,100.0,1,100.0
+0x4cf9,Sandalwood Splinter,08/00052,The Disappearing Ranjatai,script_main,Sudama drop (script),every Sudama in the mission,0x43712,100.0,1,100.0
+0x755,Kagatsuchi's Magatama,08/00062,A Fiercer Flame,sub_event_magatama_add_check,enemy drop (script),placement 12818,0x9ebeb,100.0,1,100.0
+0x60c,"Wood Tile: ""I""",08/00063,The Trail of the Master,key_preparation,enemy drop (script),placement 17271,0x6e916,100.0,1,100.0
+0xc96d,"Wood Tile: ""Ro""",08/00063,The Trail of the Master,key_preparation,enemy drop (script),placement 19452,0x3c722,100.0,1,100.0
+0x25b3,Back Room Key,08/00063,The Trail of the Master,sub_event_keytable_add_check,enemy drop (script),placement 13654,0x46999,100.0,1,100.0
+0x25b3,Back Room Key,08/00063,The Trail of the Master,sub_event_keytable_add_check,enemy drop (script),placement 16306,0x46999,100.0,1,100.0
+0x60c,"Wood Tile: ""I""",08/00069,The Silent Crow,key_preparation,enemy drop (script),placement 17271,0x6e916,100.0,1,100.0
+0xc96d,"Wood Tile: ""Ro""",08/00069,The Silent Crow,key_preparation,enemy drop (script),placement 19452,0x3c722,100.0,1,100.0
+0x848b,Famed Ninja's Locks,08/00069,The Silent Crow,standup_voice,given (script),,,,1,100.0
+0x7420,Tortoiseshell Hairpin,08/00069,The Silent Crow,sub_event_keytable_add_check,enemy drop (script),placement 19040,0xbaa6a,100.0,1,100.0
+0x87f3,Onmyo Grotto Key,08/00070,The Watcher in Darkness / Bearer of Ill Tidings,bunrei_rtm,given (script),,,,1,100.0
+0x87f3,Onmyo Grotto Key,08/00070,The Watcher in Darkness / Bearer of Ill Tidings,sub_event_magoichi_clear_check,given (script),,,,1,100.0
+0xda6c,Ruins Key,08/00073,The Demon's Daughter,script_main,enemy drop (script),placement 10615,0x9ffa6,100.0,1,100.0
+0xa372,Raven Tengu Tokko,08/00079,The Mountain of Remorse,sub_event_onryoki_clear_check_a,enemy drop (script),placement 16679,0x6501b,100.0,1,100.0
+0x841b,Dokisai's Kabuto,08/00105,Crimson Will,sub_event_add_kansuke_seihousyo,revenant drop (script),Yamamoto Kansuke,0x557f9,100.0,1,4.0
+0x5e7,Elixir,08/00108,The Sparrow Flies Again,sub_event_shigenaga_hp8_check,enemy drop (script),placement 11596,0xeada1,100.0,1,100.0
+0x5e7,Elixir,08/00108,The Sparrow Flies Again,sub_event_shigenaga_hp5_check,enemy drop (script),placement 15776,0xeada1,100.0,1,100.0
+0x5e7,Elixir,08/00108,The Sparrow Flies Again,sub_event_shigenaga_hp2_check,enemy drop (script),placement 10777,0xeada1,100.0,1,100.0
+0x5e7,Elixir,08/00114,The Grand Tournament,sub_event_area_01,enemy drop (script),placement 11467,0xeada1,100.0,1,100.0
+0x5e7,Elixir,08/00114,The Grand Tournament,sub_event_area_01,enemy drop (script),placement 10023,0xeada1,100.0,1,100.0
+0x5e7,Elixir,08/00114,The Grand Tournament,sub_event_area_01,enemy drop (script),placement 10777,0xeada1,100.0,1,100.0
+0x5e7,Elixir,08/00114,The Grand Tournament,sub_event_area_01,enemy drop (script),placement 12113,0xeada1,100.0,1,100.0
+0x5e7,Elixir,08/00114,The Grand Tournament,sub_event_area_01,enemy drop (script),placement 11707,0x1fd4f,100.0,2,100.0
+0x5e7,Elixir,08/00114,The Grand Tournament,sub_event_area_01,enemy drop (script),placement 12048,0x1fd4f,100.0,2,100.0
+0xfc2b,Isurugi,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0xc36ff,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0x14,100.0,,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0xeada1,100.0,1,52.0
+0x3ef0,Isurugi,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0xc4abc,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 28596,0xe909d/0x28,100.0,,5.0
+0x833e,Sekishu Kazusada,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0xc3b62,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0x14,100.0,,80.0
+0x41b8,General of Kigetsu's Armor: Kabuto,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0x2d28c,100.0,1,45.0
+0x31ed,General of Kigetsu's Armor: Do,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0x32ad9,100.0,1,45.0
+0xd5aa,General of Kigetsu's Armor: Kote,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0x542cc,100.0,1,52.0
+0x3d00,General of Kigetsu's Armor: Hizayoroi,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0x3e685,100.0,1,35.0
+0xfef0,General of Kigetsu's Armor: Suneate,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0xb5752,100.0,1,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0xeada1,100.0,1,52.0
+0x121c,Sekishu Kazusada,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0xe039,100.0,1,2.8
+0x8d57,General of Kigetsu's Armor,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0x73127,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 22486,0xb1c5b/0x28,100.0,,5.0
+0x715a,Ame-no-mahitotsu's Axe,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x5c5c,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x14,100.0,,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0xeada1,100.0,1,52.0
+0x1896,Ame-no-mahitotsu's Axe,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x8aa97,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 10247,0x60453/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0x14,100.0,,80.0
+0x89dc,Hiraishi Armor: Kabuto,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0xb95f1,100.0,1,45.0
+0xd6b1,Hiraishi Armor: Do,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0x51b9c,100.0,1,45.0
+0xfee6,Hiraishi Armor: Kote,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0xdee4d,100.0,1,52.0
+0xc9aa,Hiraishi Armor: Hizayoroi,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0x314be,100.0,1,35.0
+0x4f41,Hiraishi Armor: Suneate,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0x6e48a,100.0,1,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0xeada1,100.0,1,52.0
+0x6742,Hiraishi,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0x17e56,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 37103,0xeeff6/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 30799,0xa9762/0x28,100.0,,5.0
+0x582d,Yukishiro,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x75828,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x14,100.0,,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0xeada1,100.0,1,52.0
+0x90bf,Yukishiro,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0xceb8c,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 17859,0xeb30/0x28,100.0,,5.0
+0x4357,Anji's Tonfa,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0xb55d,100.0,1,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x14,100.0,,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0xeada1,100.0,1,52.0
+0x39c9,Anji's Tonfa,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x59557,100.0,1,2.8
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 34427,0x30fc8/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 14916,0xa9762/0x28,100.0,,5.0
+0xa,random gear (generator 0xa),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0xa,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0x14,100.0,,80.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0x14,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0x1e,100.0,,45.0
+0x1e,random gear (generator 0x1e),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0x1e,100.0,,52.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0x14,100.0,,35.0
+0x14,random gear (generator 0x14),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0x14,100.0,,36.0
+0x5e7,Elixir,08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0xeada1,100.0,1,52.0
+0x28,random gear (generator 0x28),08/00116,The Fare for the Afterlife,setup_npc_placement,revenant drop list (script),placement 27552,0xa9762/0x28,100.0,,5.0
+0x74cc,White Ochoko Cup,08/00127,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00127,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00128,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00128,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00129,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00129,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00130,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00130,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00131,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00131,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00132,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00132,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00133,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00133,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00134,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00134,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00135,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00135,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00136,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00136,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00137,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00137,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0x74cc,White Ochoko Cup,08/00138,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x85b7f,100.0,1,100.0
+0x2b,random gear (generator 0x2b),08/00138,The Abyss (The Endless Tower),Function::AddDropTableMugenNPC,Abyss special NPC drop,special NPC,0x2b,100.0,,6.0
+0xa,random gear (generator 0xa),08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0xa,100.0,,100.0
+0x14,random gear (generator 0x14),08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0x14,100.0,,100.0
+0x1e,random gear (generator 0x1e),08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0x1e,100.0,,100.0
+0xa,random gear (generator 0xa),08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0xa,100.0,,64.0
+0x1e,random gear (generator 0x1e),08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0x1e,100.0,,64.0
+0xe25,Nue Mask,08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0xe7f1d,100.0,1,8.0
+0xe586,Nue's Claw,08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0x10c9c,100.0,1,20.0
+0x1934,Shishi-o & Hone-kui,08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0x3849d,100.0,1,2.4
+0x28,random gear (generator 0x28),08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0x28,100.0,,10.0
+0x1e,random gear (generator 0x1e),08/00264,unnamed mission 0x33 / 0x1c2 / 0x1431 / 0x16d1,setup_npc_placement,revenant drop list (script),placement 33636,0x1c9e9/0x1e,100.0,,0.0
+0x5e7,Elixir,17/01718,object script 01718,script_main,object drop (script),,0xeada1,100.0,1,20.0
+0x11f8,Stone,17/01779,object script crow_fly_chain,script_main,object drop (script),,0x16a44,60.0,1,60.0
+0xd58d,Medicine,17/01779,object script crow_fly_chain,script_main,object drop (script),,0x16a44,40.0,1,40.0
+0x11f8,Stone,17/01779,object script crow_fly_chain,script_main,object drop (script),,0x8e017,40.0,1,40.0
+0xa4ba,Small Spirit Stone,17/01779,object script crow_fly_chain,script_main,object drop (script),,0x8e017,15.0,1,15.0
+0x5a62,Roaring-Gun Ammunition,17/01779,object script crow_fly_chain,script_main,object drop (script),,0x8e017,15.0,1,15.0
+0x758d,Spirit Iron Fragment,17/01779,object script crow_fly_chain,script_main,object drop (script),,0x8e017,27.5,1,27.5
+0x5e7,Elixir,17/01820,object script 01820,script_main,object drop (script),,0xeada1,100.0,1,5.0
+0x5e7,Elixir,17/01821,object script 01821,script_main,object drop (script),,0xeada1,100.0,1,100.0
+0x9c9c,Arrow,17/01822,object script 01822,script_main,object drop (script),,0x80fcc,80.0,1,12.0
+0x4784,Hamaya Arrow,17/01822,object script 01822,script_main,object drop (script),,0x80fcc,20.0,1,3.0
+0xbd77,Rifle Ammunition,17/01822,object script 01822,script_main,object drop (script),,0x159fe,80.0,1,12.0
+0x5a62,Roaring-Gun Ammunition,17/01822,object script 01822,script_main,object drop (script),,0x159fe,20.0,1,3.0
+0xd84e,Bear's Head Kabuto,17/01833,object script mujina_ranjatai,mujina_success_drop,Sudama drop (script),,0xc589a,100.0,1,5.0
+0x1e,random gear (generator 0x1e),17/01833,object script mujina_ranjatai,mujina_success_drop,Sudama drop (script),,0x1e,100.0,,100.0
+0x1a,random gear (generator 0x1a),17/01833,object script mujina_ranjatai,mujina_success_drop,Sudama drop (script),,0x1a,100.0,,100.0
+0x28,random gear (generator 0x28),17/01833,object script mujina_ranjatai,mujina_success_drop,Sudama drop (script),,0x28,100.0,,100.0
+0x956f,Nikawa Glue,17/01833,object script mujina_ranjatai,mujina_success_drop,Sudama drop (script),,0x41e69,100.0,1,15.0
+0xc0e3,Inhabited Kodama Bowl,17/01833,object script mujina_ranjatai,mujina_success_drop,Sudama drop (script),,0xa827b,100.0,1,5.0
+0x5e7,Elixir,17/01841,object script 01841,script_main,object drop (script),,0xeada1,100.0,1,20.0
+0x5e7,Elixir,17/01922,object script 01922,script_main,object drop (script),,0xeada1,100.0,1,1.0
+0x5e7,Elixir,17/01949,object script 01949,script_main,object drop (script),,0xeada1,100.0,1,5.0
+0x5e7,Elixir,17/01950,object script 01950,script_main,object drop (script),,0xeada1,100.0,1,5.0
+0x5e7,Elixir,17/01978,object script 01978,script_main,object drop (script),,0xeada1,100.0,1,5.0
+0x6bd5,Hand Cannon Ammunition,17/02008,"object script sub_script_fire, create_shot_throwing_position, sub_script_f",script_main,object drop (script),,0x6121e,60.0,2-3,60.0
+0x3e8,Explosive Rounds,17/02008,"object script sub_script_fire, create_shot_throwing_position, sub_script_f",script_main,object drop (script),,0x6121e,20.0,2,20.0
+0xf71a,Horoku-dama,17/02008,"object script sub_script_fire, create_shot_throwing_position, sub_script_f",script_main,object drop (script),,0x6121e,20.0,1-3,20.0
+0x5e7,Elixir,17/02070,object script 02070,script_main,object drop (script),,0xeada1,100.0,1,5.0

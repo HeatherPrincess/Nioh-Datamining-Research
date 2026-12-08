@@ -1,0 +1,1210 @@
+offer_set,equipment_type,price_glory,drop_list,drop_table,list_chance_pct,table_weight_pct,item_id,item
+1,Sword,116,0xe6b00,0xba3bd,12.5,20.0,0xae9c,Bizen-den Uchigatana
+1,Sword,116,0xe6b00,0xba3bd,12.5,20.0,0x45d9,Yamato-den Uchigatana
+1,Sword,116,0xe6b00,0xba3bd,12.5,20.0,0xa98c,Bizen Ichimonji
+1,Sword,116,0xe6b00,0xba3bd,12.5,20.0,0x3276,Senjuin Uchigatana
+1,Sword,116,0xe6b00,0xba3bd,12.5,20.0,0xeb7c,Hosho Sadayoshi
+1,Sword,116,0xe6b00,0x3d95b,12.5,20.0,0x752a,Kiku-Ichimonji
+1,Sword,116,0xe6b00,0x3d95b,12.5,20.0,0xa956,Kobizen Tomonari
+1,Sword,116,0xe6b00,0x3d95b,12.5,20.0,0xc992,Doji-kiri Yasutsuna
+1,Sword,116,0xe6b00,0x3d95b,12.5,20.0,0xa244,O-Denta Mitsuyo
+1,Sword,116,0xe6b00,0x3d95b,12.5,20.0,0x1c0e,Ishida Masamune
+1,Sword,116,0xe6b00,0xb763c,12.5,20.0,0x93a3,Bizen-den Tachi
+1,Sword,116,0xe6b00,0xb763c,12.5,20.0,0xae49,Yamato-den Tachi
+1,Sword,116,0xe6b00,0xb763c,12.5,20.0,0x4987,Bizen Osafune
+1,Sword,116,0xe6b00,0xb763c,12.5,20.0,0x666f,Senjuin Tachi
+1,Sword,116,0xe6b00,0xb763c,12.5,20.0,0x343d,Taima Kuniyuki
+1,Sword,116,0xe6b00,0xc0ee9,12.5,20.0,0x8d37,Osafune Kanemitsu
+1,Sword,116,0xe6b00,0xc0ee9,12.5,20.0,0xab0d,Kusanagi Tsurugi
+1,Sword,116,0xe6b00,0xc0ee9,12.5,20.0,0x86be,Juzumaru Tsunetsugu
+1,Sword,116,0xe6b00,0xc0ee9,12.5,20.0,0x440f,Mikazuki Munechika
+1,Sword,116,0xe6b00,0xc0ee9,12.5,20.0,0x4b54,Onimaru Kunitsuna
+1,Sword,116,0xe6b00,0xb7d75,12.5,50.0,0xa9dc,Bastard Sword
+1,Sword,116,0xe6b00,0xb7d75,12.5,50.0,0x6973,Wooden Sword
+1,Sword,116,0xe6b00,0x893fa,12.5,20.0,0xb5cc,Oninamida Muramasa
+1,Sword,116,0xe6b00,0x893fa,12.5,20.0,0xe993,Raikiri
+1,Sword,116,0xe6b00,0x893fa,12.5,20.0,0x2851,Sohaya Tsurugi
+1,Sword,116,0xe6b00,0x893fa,12.5,20.0,0x3a28,Hikoemon Ichimonji
+1,Sword,116,0xe6b00,0x893fa,12.5,20.0,0x790f,Atagi Sadamune
+1,Sword,116,0xe6b00,0x381dd,12.5,20.0,0x4ed2,Heshikiri Hasebe
+1,Sword,116,0xe6b00,0x381dd,12.5,20.0,0x45f8,Furiwakegami Hiromitsu
+1,Sword,116,0xe6b00,0x381dd,12.5,20.0,0x6770,Nami-oyogi Kanemitsu
+1,Sword,116,0xe6b00,0x381dd,12.5,20.0,0x9e30,Haccho Nenbutsu
+1,Sword,116,0xe6b00,0x381dd,12.5,20.0,0x1838,Hoshi-kiri Tachi
+1,Sword,116,0xe6b00,0x5c7da,12.5,25.0,0x7f66,Sozasa Monji
+1,Sword,116,0xe6b00,0x5c7da,12.5,25.0,0xeadf,Taisharyu Wooden Sword
+1,Sword,116,0xe6b00,0x5c7da,12.5,25.0,0x3a65,Tengu-kiri
+1,Sword,116,0xe6b00,0x5c7da,12.5,25.0,0x8d29,Suijingiri Kanemitsu
+1,Dual Swords,117,0xd190b,0xae9b7,16.67,20.0,0x267e,Soshu-Den Dual Uchigatana
+1,Dual Swords,117,0xd190b,0xae9b7,16.67,20.0,0x365e,Mino-Den Dual Uchigatana
+1,Dual Swords,117,0xd190b,0xae9b7,16.67,20.0,0x9039,Seki-mono Dual Uchigatana
+1,Dual Swords,117,0xd190b,0xae9b7,16.67,20.0,0x15ef,Seki Kanenori Dual Uchigatana
+1,Dual Swords,117,0xd190b,0xae9b7,16.67,20.0,0x3ae7,Izumi-no-kami Kanesada Dual Katana
+1,Dual Swords,117,0xd190b,0x52380,16.67,20.0,0x5a28,Hasebe Kunishige Dual Katana
+1,Dual Swords,117,0xd190b,0x52380,16.67,20.0,0x41a7,Soshu Masamune Dual Katana
+1,Dual Swords,117,0xd190b,0x52380,16.67,20.0,0xeb37,Kogarasu-maru and Nuke-maru
+1,Dual Swords,117,0xd190b,0x52380,16.67,20.0,0x3e02,Kago-tsurube Muramasa & Inoshishi-giri
+1,Dual Swords,117,0xd190b,0x52380,16.67,20.0,0x6ee,Shichisei-ken & Heishishorin-ken
+1,Dual Swords,117,0xd190b,0xe1424,16.67,20.0,0x5942,Minoden Dual Tachi
+1,Dual Swords,117,0xd190b,0xe1424,16.67,20.0,0x8afa,Soshu-Den Dual Tachi
+1,Dual Swords,117,0xd190b,0xe1424,16.67,20.0,0xeb1c,Seki-Forged Dual Tachi
+1,Dual Swords,117,0xd190b,0xe1424,16.67,20.0,0x9a55,Seki Kaneyoshi Dual Tachi
+1,Dual Swords,117,0xd190b,0xe1424,16.67,20.0,0xdaa,Rai Kokutsugu Dual Tachi
+1,Dual Swords,117,0xd190b,0x3d2f8,16.67,20.0,0x6177,Soshu Sadamune Dual Katana
+1,Dual Swords,117,0xd190b,0x3d2f8,16.67,20.0,0xcd0b,Magoroku Kanemoto Dual Katana
+1,Dual Swords,117,0xd190b,0x3d2f8,16.67,20.0,0x4ba,O-Kanehira & Uguisu-maru
+1,Dual Swords,117,0xd190b,0x3d2f8,16.67,20.0,0xde6e,Shishi-o & Hone-kui
+1,Dual Swords,117,0xd190b,0x3d2f8,16.67,20.0,0xff4e,Hige-kiri and Hiza-maru
+1,Dual Swords,117,0xd190b,0xaa409,16.66,40.0,0xbe65,Dual Wooden Swords
+1,Dual Swords,117,0xd190b,0xaa409,16.66,30.0,0x23f7,Fudo Kuniyuki & Yagen Toshiro
+1,Dual Swords,117,0xd190b,0xaa409,16.66,30.0,0x937e,Ichigo Hitofuri & Namazu-o Toshiro
+1,Dual Swords,117,0xd190b,0xb10,16.66,20.0,0xd6c7,Tsuruga Masamune & Hocho Toshiro
+1,Dual Swords,117,0xd190b,0xb10,16.66,20.0,0x8403,Futatsu-mei Norimune & Hone-bami Toshiro
+1,Dual Swords,117,0xd190b,0xb10,16.66,20.0,0x7504,Daihannya Nagamitsu & Kannagiri
+1,Dual Swords,117,0xd190b,0xb10,16.66,20.0,0xbb6f,Shokudaikiri Mitsutada & Shinogito Shiro
+1,Dual Swords,117,0xd190b,0xb10,16.66,20.0,0x5b8e,Dual Bloodstained Hatchets
+1,Spear,118,0x63e26,0x27dbc,15.0,20.0,0xe81a,Spear
+1,Spear,118,0x63e26,0x27dbc,15.0,20.0,0xa98a,Footsoldier's Spear
+1,Spear,118,0x63e26,0x27dbc,15.0,20.0,0x8d64,Officer's Spear
+1,Spear,118,0x63e26,0x27dbc,15.0,20.0,0x99ba,Captain's Spear
+1,Spear,118,0x63e26,0x27dbc,15.0,20.0,0xbd1a,Greatspear
+1,Spear,118,0x63e26,0xd069,15.0,20.0,0x29bc,Sasaho Spear
+1,Spear,118,0x63e26,0xd069,15.0,20.0,0x4fdc,Kamedoshi Spear
+1,Spear,118,0x63e26,0xd069,15.0,20.0,0xc9f8,Lacquered Spear
+1,Spear,118,0x63e26,0xd069,15.0,20.0,0x5b8,Tombo-Kiri
+1,Spear,118,0x63e26,0xd069,15.0,20.0,0x446,Hinomotogo
+1,Spear,118,0x63e26,0xcd356,15.0,20.0,0xe409,Jumonji Spear
+1,Spear,118,0x63e26,0xcd356,15.0,20.0,0xe1bf,Squire's Jumonji Spear
+1,Spear,118,0x63e26,0xcd356,15.0,20.0,0x8098,Warrior's Jumonji Spear
+1,Spear,118,0x63e26,0xcd356,15.0,20.0,0x8c70,Vassal's Jumonji Spear
+1,Spear,118,0x63e26,0xcd356,15.0,20.0,0xa02b,Gyukaku-Jumonji Spear
+1,Spear,118,0x63e26,0x84d72,15.0,20.0,0xef01,Iwatsuki Jumonji Spear
+1,Spear,118,0x63e26,0x84d72,15.0,20.0,0xd40e,Crescent Jumonji Spear
+1,Spear,118,0x63e26,0x84d72,15.0,20.0,0x5fff,Ningen Mukotsu
+1,Spear,118,0x63e26,0x84d72,15.0,20.0,0xfb53,Chidori-Jumonji Spear
+1,Spear,118,0x63e26,0x84d72,15.0,20.0,0x9c00,Otegine
+1,Spear,118,0x63e26,0xe1f3c,15.0,50.0,0xa954,Runkah
+1,Spear,118,0x63e26,0xe1f3c,15.0,50.0,0xed91,Wooden Spear
+1,Spear,118,0x63e26,0x3b31d,15.0,20.0,0x4bbc,Akaoni-no-Sankaku Spear
+1,Spear,118,0x63e26,0x3b31d,15.0,20.0,0xbf4b,Ikkoku Nagayoshi Spear
+1,Spear,118,0x63e26,0x3b31d,15.0,20.0,0x2aee,Oni Sakon's Spear
+1,Spear,118,0x63e26,0x3b31d,15.0,20.0,0xe5a5,Giant Frog Spear
+1,Spear,118,0x63e26,0x3b31d,15.0,20.0,0x44fb,Hozoin Jumonji Spear
+1,Spear,118,0x63e26,0xaa361,10.0,20.0,0x6d76,Great Halberd of Hihiragi
+1,Spear,118,0x63e26,0xaa361,10.0,20.0,0xc760,Vermillion Spear
+1,Spear,118,0x63e26,0xaa361,10.0,20.0,0x804a,Great Chidori-Jumonji Spear
+1,Spear,118,0x63e26,0xaa361,10.0,20.0,0xbcdb,Yamauba Spear
+1,Spear,118,0x63e26,0xaa361,10.0,20.0,0x97a,Kotaimatsu
+1,Axe,119,0x29c9b,0x175e8,16.67,20.0,0xd186,Black Steel Axe
+1,Axe,119,0x29c9b,0x175e8,16.67,20.0,0x9aa1,Bandit Axe
+1,Axe,119,0x29c9b,0x175e8,16.67,20.0,0xf228,Kabuto-wari Axe
+1,Axe,119,0x29c9b,0x175e8,16.67,20.0,0x32a,Masakari Axe
+1,Axe,119,0x29c9b,0x175e8,16.67,20.0,0xf991,Brute's Axe
+1,Axe,119,0x29c9b,0x88f84,16.67,20.0,0x4a89,Armorcrusher Axe
+1,Axe,119,0x29c9b,0x88f84,16.67,20.0,0xaa69,Shura's War Axe
+1,Axe,119,0x29c9b,0x88f84,16.67,20.0,0xc2fb,Holy Axe
+1,Axe,119,0x29c9b,0x88f84,16.67,20.0,0x4039,Slayer's Axe
+1,Axe,119,0x29c9b,0x88f84,16.67,20.0,0x23f5,Wooden Hammer
+1,Axe,119,0x29c9b,0xbdc81,16.67,20.0,0x5713,Oak Hammer
+1,Axe,119,0x29c9b,0xbdc81,16.67,20.0,0x52c0,Yari-ori Hammer
+1,Axe,119,0x29c9b,0xbdc81,16.67,20.0,0x106f,Warrior Monk's Hammer
+1,Axe,119,0x29c9b,0xbdc81,16.67,20.0,0x756c,Bronze Hammer
+1,Axe,119,0x29c9b,0xbdc81,16.67,20.0,0x5c5b,Iwa-kudaki Hammer
+1,Axe,119,0x29c9b,0x37f2d,16.67,20.0,0x956b,Haja the Evil-Crusher
+1,Axe,119,0x29c9b,0x37f2d,16.67,20.0,0x9092,Pickaxe
+1,Axe,119,0x29c9b,0x37f2d,16.67,20.0,0x5be2,Mononobe Axe
+1,Axe,119,0x29c9b,0x37f2d,16.67,20.0,0xb3c8,Kaido Axe
+1,Axe,119,0x29c9b,0x37f2d,16.67,20.0,0xae8d,Kishin Hammer
+1,Axe,119,0x29c9b,0xb9472,16.66,20.0,0x39de,Battle Axe
+1,Axe,119,0x29c9b,0xb9472,16.66,20.0,0xd082,Wooden Axe
+1,Axe,119,0x29c9b,0xb9472,16.66,20.0,0xefc9,Genno's Hammer
+1,Axe,119,0x29c9b,0xb9472,16.66,20.0,0xd1fc,Swordsmith's Hammer
+1,Axe,119,0x29c9b,0xb9472,16.66,20.0,0xc17d,Ryomen Sukuna's Axe
+1,Axe,119,0x29c9b,0xe8543,16.66,25.0,0xd04e,Axe of Judgment
+1,Axe,119,0x29c9b,0xe8543,16.66,25.0,0x5925,Gozutenno's Axe
+1,Axe,119,0x29c9b,0xe8543,16.66,25.0,0x39d9,Tatewari Axe
+1,Axe,119,0x29c9b,0xe8543,16.66,25.0,0x715a,Ame-no-mahitotsu's Axe
+1,Kusarigama,120,0x89c17,0x523b7,16.67,20.0,0x1af,Spy's Kusarigama
+1,Kusarigama,120,0x89c17,0x523b7,16.67,20.0,0x26f6,Genin's Kusarigama
+1,Kusarigama,120,0x89c17,0x523b7,16.67,20.0,0xb741,Haguro Kusarigama
+1,Kusarigama,120,0x89c17,0x523b7,16.67,20.0,0xf635,Custom Kusarigama
+1,Kusarigama,120,0x89c17,0x523b7,16.67,20.0,0xd8f0,Hachiyashu Kusarigama
+1,Kusarigama,120,0x89c17,0x524b,16.67,20.0,0x1e6,Chunin's Kusarigama
+1,Kusarigama,120,0x89c17,0x524b,16.67,20.0,0x469,Swordsman's Kusarigama
+1,Kusarigama,120,0x89c17,0x524b,16.67,20.0,0xb5a3,Yogarasu Kusarigama
+1,Kusarigama,120,0x89c17,0x524b,16.67,20.0,0xe70f,Jonin's Kusarigama
+1,Kusarigama,120,0x89c17,0x524b,16.67,20.0,0x328b,Yasha's Kusarigama
+1,Kusarigama,120,0x89c17,0x91cbe,16.67,20.0,0xa120,Sayoarashi
+1,Kusarigama,120,0x89c17,0x91cbe,16.67,20.0,0x92cf,Nagi-kusarigama
+1,Kusarigama,120,0x89c17,0x91cbe,16.67,20.0,0x74fa,Hakujin Kusarigama
+1,Kusarigama,120,0x89c17,0x91cbe,16.67,20.0,0x5905,Mikazuki Kusarigama
+1,Kusarigama,120,0x89c17,0x91cbe,16.67,20.0,0xfd64,Hooked Kusarigama
+1,Kusarigama,120,0x89c17,0xe08f7,16.67,20.0,0x4e76,Nokizaru Kusarigama
+1,Kusarigama,120,0x89c17,0xe08f7,16.67,20.0,0x1080,Togakushi Kusarigama
+1,Kusarigama,120,0x89c17,0xe08f7,16.67,20.0,0x5bad,Fuma Kusarigama
+1,Kusarigama,120,0x89c17,0xe08f7,16.67,20.0,0xb646,Rasatsu Kusarigama
+1,Kusarigama,120,0x89c17,0xe08f7,16.67,20.0,0x2184,Shiranui
+1,Kusarigama,120,0x89c17,0xf0dbb,16.66,60.0,0xde9c,Wooden Kusarigama
+1,Kusarigama,120,0x89c17,0xf0dbb,16.66,40.0,0xb254,Hayabusa Style Kusarigama
+1,Kusarigama,120,0x89c17,0x1d49f,16.66,20.0,0x5b11,Onikiba Kusarigama
+1,Kusarigama,120,0x89c17,0x1d49f,16.66,20.0,0xb9e9,Shishido Kusarigama
+1,Kusarigama,120,0x89c17,0x1d49f,16.66,20.0,0x1e1f,Narukami
+1,Kusarigama,120,0x89c17,0x1d49f,16.66,20.0,0xfc2b,Isurugi
+1,Kusarigama,120,0x89c17,0x1d49f,16.66,20.0,0x582d,Yukishiro
+1,Odachi,120,0x2e939,0x7d8b9,40.0,20.0,0x8388,Bizenden Odachi
+1,Odachi,120,0x2e939,0x7d8b9,40.0,20.0,0x1133,Sukesada Odachi
+1,Odachi,120,0x2e939,0x7d8b9,40.0,20.0,0x6ffc,Takahira Odachi
+1,Odachi,120,0x2e939,0x7d8b9,40.0,20.0,0xe604,Jakirimaru
+1,Odachi,120,0x2e939,0x7d8b9,40.0,20.0,0x3bfe,Kimibanzai Tomonari
+1,Odachi,120,0x2e939,0xab2be,40.0,20.0,0xc1c1,Yamashiroden Odachi
+1,Odachi,120,0x2e939,0xab2be,40.0,20.0,0x89d5,Rai Odachi
+1,Odachi,120,0x2e939,0xab2be,40.0,20.0,0x5515,Rai Kuniyuki Odachi
+1,Odachi,120,0x2e939,0xab2be,40.0,20.0,0xf93f,Omokage
+1,Odachi,120,0x2e939,0xab2be,40.0,20.0,0xaac3,Kamui
+1,Odachi,120,0x2e939,0x48113,20.0,20.0,0x9922,Hotarumaru
+1,Odachi,120,0x2e939,0x48113,20.0,20.0,0x5886,Wooden Odachi
+1,Odachi,120,0x2e939,0x48113,20.0,20.0,0x56bd,Usami Nagamitsu
+1,Odachi,120,0x2e939,0x48113,20.0,20.0,0xace5,Monohoshizao
+1,Odachi,120,0x2e939,0x48113,20.0,20.0,0x833e,Sekishu Kazusada
+1,Tonfa,120,0xe899f,0x9a266,40.0,20.0,0xfd6a,Rosewood Tonfa
+1,Tonfa,120,0xe899f,0x9a266,40.0,20.0,0x3e94,Ebony Tonfa
+1,Tonfa,120,0xe899f,0x9a266,40.0,20.0,0xcc73,Niya's Tonfa
+1,Tonfa,120,0xe899f,0x9a266,40.0,20.0,0x272,Pechin's Tonfa
+1,Tonfa,120,0xe899f,0x9a266,40.0,20.0,0xb17e,Ninja's Tonfa
+1,Tonfa,120,0xe899f,0x3f36b,40.0,20.0,0xe1a4,Martial Artist's Tonfa
+1,Tonfa,120,0xe899f,0x3f36b,40.0,20.0,0x869,Quaking Tonfa
+1,Tonfa,120,0xe899f,0x3f36b,40.0,20.0,0x1eed,Obliterating Tonfa
+1,Tonfa,120,0xe899f,0x3f36b,40.0,20.0,0x2be2,Ueekata's Tonfa
+1,Tonfa,120,0xe899f,0x3f36b,40.0,20.0,0x4357,Anji's Tonfa
+1,Tonfa,120,0xe899f,0x49b3,20.0,25.0,0xb1c9,Twin Dragon Tonfa
+1,Tonfa,120,0xe899f,0x49b3,20.0,25.0,0xf777,Yin-Yang Tonfa
+1,Tonfa,120,0xe899f,0x49b3,20.0,25.0,0x28b0,Wooden Tonfa
+1,Tonfa,120,0xe899f,0x49b3,20.0,25.0,0xedfa,Sarutobi's Gunsticks
+1,Bow,121,0x8d2f1,0xbd69d,83.34,20.0,0x7157,Longbow
+1,Bow,121,0x8d2f1,0xbd69d,83.34,20.0,0xdb0a,Shigedo Longbow
+1,Bow,121,0x8d2f1,0xbd69d,83.34,20.0,0xc1a4,Tate-ugachi Bow
+1,Bow,121,0x8d2f1,0xbd69d,83.34,20.0,0x1265,Warrior of the West Bow
+1,Bow,121,0x8d2f1,0xbd69d,83.34,20.0,0xc310,Yoichi's Bow
+1,Bow,121,0x8d2f1,0xf32a9,16.66,50.0,0x2a04,Tsunonotsuki Bow
+1,Bow,121,0x8d2f1,0xf32a9,16.66,50.0,0x9907,Raishodo
+1,Rifle,122,0x9324b,0x50132,50.0,20.0,0xb891,Tanegashima Matchlock
+1,Rifle,122,0x9324b,0x50132,50.0,20.0,0xf0a5,Kunitomo Rifle
+1,Rifle,122,0x9324b,0x50132,50.0,20.0,0x6e8f,Sakai Rifle
+1,Rifle,122,0x9324b,0x50132,50.0,20.0,0x328d,Negoro Rifle
+1,Rifle,122,0x9324b,0x50132,50.0,20.0,0x1e3d,Ravenwing Rifle
+1,Rifle,122,0x9324b,0xb5295,40.0,100.0,0xd1e0,Touchpaper Musket
+1,Rifle,122,0x9324b,0xd6a9e,10.0,50.0,0x4047,Inadome-style Matchlock
+1,Rifle,122,0x9324b,0xd6a9e,10.0,50.0,0x1d6c,Tatsuke-style Matchlock
+1,Hand Cannon,123,0x4b7ca,0x742f8,100.0,20.0,0xe475,Hand Cannon
+1,Hand Cannon,123,0x4b7ca,0x742f8,100.0,20.0,0x6576,Tokiwa Hand Cannon
+1,Hand Cannon,123,0x4b7ca,0x742f8,100.0,20.0,0x16f2,Ginshu Hand Cannon
+1,Hand Cannon,123,0x4b7ca,0x742f8,100.0,20.0,0x55e2,Yoryu Cannon
+1,Hand Cannon,123,0x4b7ca,0x742f8,100.0,20.0,0xcf01,Bellowing Tenryu
+1,Head,124,0x46525,0x7e500,5.88,20.0,0x3133,Scout Armor (L): Mengu
+1,Head,124,0x46525,0x7e500,5.88,20.0,0x831d,Thief Armor (L): Mengu
+1,Head,124,0x46525,0x7e500,5.88,20.0,0x1866,Pirate Armor (L): Mengu
+1,Head,124,0x46525,0x7e500,5.88,20.0,0x444d,Bandit Armor (L): Mengu
+1,Head,124,0x46525,0x7e500,5.88,20.0,0xd4ea,Archer Garb: Hat
+1,Head,124,0x46525,0x64346,5.88,25.0,0xf244,Bowman's Armor: Kasa
+1,Head,124,0x46525,0x64346,5.88,25.0,0xe206,Onmyo Mage's Hunting Gear: Eboshi
+1,Head,124,0x46525,0x64346,5.88,25.0,0xa4a4,Onmyo Mage's Joe: Eboshi
+1,Head,124,0x46525,0x64346,5.88,25.0,0xad6e,Yamabushi Apparel: Tokin
+1,Head,124,0x46525,0x2ae1,5.88,20.0,0x820,Gyousha's Apparel: Tokin
+1,Head,124,0x46525,0x2ae1,5.88,20.0,0x1fe9,Iga Jonin Apparel: Hachigane
+1,Head,124,0x46525,0x2ae1,5.88,20.0,0x41d5,Shinobi Apparel: Zukin
+1,Head,124,0x46525,0x2ae1,5.88,20.0,0x359c,Chunin Apparel: Zukin
+1,Head,124,0x46525,0x2ae1,5.88,20.0,0x68c4,Red Demon Armor (L): Kabuto
+1,Head,124,0x46525,0xc530a,5.88,20.0,0xd3c0,Frontline Armor (L): Kabuto
+1,Head,124,0x46525,0xc530a,5.88,20.0,0x8e99,Justice Ministry Armor (L): White Zukin
+1,Head,124,0x46525,0xc530a,5.88,20.0,0x77ef,Strategist's Armor (L): Zukin
+1,Head,124,0x46525,0xc530a,5.88,20.0,0x84b7,Yatagarasu Armor (L): Hitaiate
+1,Head,124,0x46525,0xc530a,5.88,20.0,0x4cdd,Saika Clan Armor (L): Kasa
+1,Head,124,0x46525,0x4bb32,5.88,40.0,0x850a,Rifle Captain's Armor (L): Kabuto
+1,Head,124,0x46525,0x4bb32,5.88,30.0,0x6561,Legendary Strategist's Garb: Zukin
+1,Head,124,0x46525,0x4bb32,5.88,30.0,0xe19e,Kojuro's Armor (L): Hachimaki
+1,Head,124,0x46525,0x4bb32,5.88,0.0,0xb6d8,L 0023 CAP
+1,Head,124,0x46525,0xf5a8,5.88,25.0,0x9526,Onmyo Mage's Suikan: Eboshi
+1,Head,124,0x46525,0xf5a8,5.88,25.0,0xc227,Kuro-Garasu Armor (L): Mengu
+1,Head,124,0x46525,0xf5a8,5.88,25.0,0x5a8c,Tower of London Guard: Hat
+1,Head,124,0x46525,0xf5a8,5.88,25.0,0x59ed,Attendant's Armor (L): Kabuto
+1,Head,124,0x46525,0x33c6d,5.88,25.0,0xca5c,Brawler's Armor (M): Kabuto
+1,Head,124,0x46525,0x33c6d,5.88,25.0,0x2db4,Rogue Armor (H): Kabuto
+1,Head,124,0x46525,0x33c6d,5.88,25.0,0xa4e5,Footsoldier Armor (M): Jingasa
+1,Head,124,0x46525,0x33c6d,5.88,25.0,0x5e9f,Ronin Armor (M): Mengu 
+1,Head,124,0x46525,0xef066,5.88,20.0,0xfdda,Veteran's Armor (M): Kabuto
+1,Head,124,0x46525,0xef066,5.88,20.0,0x6fba,Warrior of the West: Kabuto
+1,Head,124,0x46525,0xef066,5.88,20.0,0x55a4,Platemail Armor (M): Kabuto
+1,Head,124,0x46525,0xef066,5.88,20.0,0x5d1d,Western Warlord's Armor (M): Kabuto
+1,Head,124,0x46525,0xef066,5.88,20.0,0xa608,Fanatic's Armor (M): Kabuto
+1,Head,124,0x46525,0xb0466,5.88,20.0,0xb691,Battlewise Armor (M): Kabuto
+1,Head,124,0x46525,0xb0466,5.88,20.0,0x3993,Vassal's Armor (M): Kabuto
+1,Head,124,0x46525,0xb0466,5.88,20.0,0x9adb,Kingo's Armor (M): Kabuto
+1,Head,124,0x46525,0xb0466,5.88,20.0,0xeec,Frontline Warrior's Armor (M): Kabuto
+1,Head,124,0x46525,0xb0466,5.88,20.0,0xac2,Ambush Unit Armor (M): Kabuto
+1,Head,124,0x46525,0x48fbf,5.88,25.0,0xaa32,Gallantry Armor: Kabuto
+1,Head,124,0x46525,0x48fbf,5.88,25.0,0xb0fb,Unit Leader's Armor (M): Kabuto
+1,Head,124,0x46525,0x48fbf,5.88,25.0,0x8a4d,Samurai General's Armor (M): Kabuto
+1,Head,124,0x46525,0x48fbf,5.88,25.0,0xa449,Nanban-Gusoku: Kabuto
+1,Head,124,0x46525,0x528db,5.88,20.0,0xc700,Foreigner's Armor (M): Kabuto
+1,Head,124,0x46525,0x528db,5.88,20.0,0x7d9d,Genius Strategist's Hachimaki
+1,Head,124,0x46525,0x528db,5.88,20.0,0x7828,One-Eyed Dragon's Armor (M): Kabuto
+1,Head,124,0x46525,0x528db,5.88,20.0,0xfadf,Nagake Armor (M): Kabuto
+1,Head,124,0x46525,0x528db,5.88,20.0,0x2b92,Swallowtail Armor (M): Kabuto
+1,Head,124,0x46525,0x55010,5.88,20.0,0xfdb0,Warlord Armor (H): Kabuto
+1,Head,124,0x46525,0x55010,5.88,20.0,0x818,Unusual Armor (H): Mengu
+1,Head,124,0x46525,0x55010,5.88,20.0,0x4d7,Tatenashi: Kabuto
+1,Head,124,0x46525,0x55010,5.88,20.0,0x2104,Genji Armor (H): Kabuto
+1,Head,124,0x46525,0x55010,5.88,20.0,0xfeb0,Karakawa Armor: Kabuto
+1,Head,124,0x46525,0x98062,5.88,20.0,0x995,Heike Armor (H): Kabuto
+1,Head,124,0x46525,0x98062,5.88,20.0,0x4acb,Kaido Armor (H): Hachimaki
+1,Head,124,0x46525,0x98062,5.88,20.0,0xf24d,Four Great Commanders (H): Kabuto
+1,Head,124,0x46525,0x98062,5.88,20.0,0xe442,Guard Armor (H): Kabuto
+1,Head,124,0x46525,0x98062,5.88,20.0,0xc547,Obsidian Armor (H): Kabuto
+1,Head,124,0x46525,0xc8def,5.89,20.0,0x3373,Hero's Armor (H): Kabuto
+1,Head,124,0x46525,0xc8def,5.89,20.0,0xe0d6,Warrior Armor (H): Kabuto
+1,Head,124,0x46525,0xc8def,5.89,20.0,0x6dd3,Greater Good: Kabuto
+1,Head,124,0x46525,0xc8def,5.89,20.0,0x7681,Warrior of the East: Kabuto
+1,Head,124,0x46525,0xc8def,5.89,20.0,0xf352,Armor of the Exceptional: Kabuto
+1,Head,124,0x46525,0x52ce6,5.89,25.0,0x2dc5,The Raging Bull: Kabuto
+1,Head,124,0x46525,0x52ce6,5.89,25.0,0x4440,Master Swordsman's Armor (H): Kan
+1,Head,124,0x46525,0x52ce6,5.89,25.0,0xe7c7,Brave General (H): Kabuto
+1,Head,124,0x46525,0x52ce6,5.89,25.0,0xacf7,Great Helm
+1,Head,124,0x46525,0x50098,5.89,50.0,0x18c,Unrivaled Warrior's Armor: Kabuto
+1,Head,124,0x46525,0x50098,5.89,50.0,0x5e78,Rikishi Unit's Armor (H): Kabuto
+1,Head,124,0x46525,0xaee00,5.89,20.0,0xb6d7,Sarutobi Shinobi Apparel: Hachigane
+1,Head,124,0x46525,0xaee00,5.89,20.0,0xe567,Togakushi Shinobi Apparel: Hachigane
+1,Head,124,0x46525,0xaee00,5.89,20.0,0x2aea,Scion of Virtue's Armor: Kabuto
+1,Head,124,0x46525,0xaee00,5.89,20.0,0x41b8,General of Kigetsu's Armor: Kabuto
+1,Head,124,0x46525,0xaee00,5.89,20.0,0x89dc,Hiraishi Armor: Kabuto
+1,Chest,125,0xb5a59,0xd63e5,5.88,20.0,0x51d7,Scout Armor (L): Do
+1,Chest,125,0xb5a59,0xd63e5,5.88,20.0,0xadc6,Thief Armor (L): Do
+1,Chest,125,0xb5a59,0xd63e5,5.88,20.0,0x6a4e,Pirate Armor (L): Do
+1,Chest,125,0xb5a59,0xd63e5,5.88,20.0,0x78bf,Bandit Armor (L): Do
+1,Chest,125,0xb5a59,0xd63e5,5.88,20.0,0xb52,Archer Garb: Robe
+1,Chest,125,0xb5a59,0xa7c4d,5.88,25.0,0xd281,Bowman's Armor: Joi
+1,Chest,125,0xb5a59,0xa7c4d,5.88,25.0,0xdbdb,Onmyo Mage's Hunting Gear: Joi
+1,Chest,125,0xb5a59,0xa7c4d,5.88,25.0,0x3c60,Onmyo Mage's Joe: Joi
+1,Chest,125,0xb5a59,0xa7c4d,5.88,25.0,0x51f9,Yamabushi Apparel: Joi
+1,Chest,125,0xb5a59,0xe0fbc,5.88,20.0,0x8460,Gyousha's Apparel: Joi
+1,Chest,125,0xb5a59,0xe0fbc,5.88,20.0,0x8a06,Iga Jonin Apparel: Do
+1,Chest,125,0xb5a59,0xe0fbc,5.88,20.0,0x91cd,Shinobi Apparel: Joi
+1,Chest,125,0xb5a59,0xe0fbc,5.88,20.0,0x9b6a,Chunin Apparel: Joi
+1,Chest,125,0xb5a59,0xe0fbc,5.88,20.0,0xa5d6,Red Demon Armor (L): Do
+1,Chest,125,0xb5a59,0x659ab,5.88,20.0,0x488e,Frontline Armor (L): Do
+1,Chest,125,0xb5a59,0x659ab,5.88,20.0,0xb24c,Justice Ministry Armor (L): Do
+1,Chest,125,0xb5a59,0x659ab,5.88,20.0,0x1696,Strategist's Armor (L): Do
+1,Chest,125,0xb5a59,0x659ab,5.88,20.0,0xf255,Yatagarasu Armor (L): Do
+1,Chest,125,0xb5a59,0x659ab,5.88,20.0,0xaf10,Saika Clan Armor (L): Do
+1,Chest,125,0xb5a59,0xbd9e5,5.88,40.0,0x4b0d,Rifle Captain's Armor (L): Do
+1,Chest,125,0xb5a59,0xbd9e5,5.88,20.0,0xb605,Legendary Strategist's Garb: Kinu
+1,Chest,125,0xb5a59,0xbd9e5,5.88,20.0,0x7ce1,Kojuro's Armor (L): Do
+1,Chest,125,0xb5a59,0xbd9e5,5.88,20.0,0x498f,Yagyu Garb: Kinu
+1,Chest,125,0xb5a59,0xcf5f0,5.88,25.0,0x56af,Onmyo Mage's Suikan: Joi
+1,Chest,125,0xb5a59,0xcf5f0,5.88,25.0,0xbfb8,Kuro-Garasu Armor (L): Do
+1,Chest,125,0xb5a59,0xcf5f0,5.88,25.0,0x6cfb,Tower of London Guard: Coat
+1,Chest,125,0xb5a59,0xcf5f0,5.88,25.0,0xd88d,Attendant's Armor (L): Do
+1,Chest,125,0xb5a59,0x19e38,5.88,20.0,0xc75c,Brawler's Armor (M): Do
+1,Chest,125,0xb5a59,0x19e38,5.88,20.0,0xd5e7,Youngblood Armor (M): Do
+1,Chest,125,0xb5a59,0x19e38,5.88,20.0,0x94b0,Rogue Armor (H): Do
+1,Chest,125,0xb5a59,0x19e38,5.88,20.0,0x426a,Footsoldier Armor (M): Do
+1,Chest,125,0xb5a59,0x19e38,5.88,20.0,0xfd3b,Ronin Armor (M): Do
+1,Chest,125,0xb5a59,0x18394,5.88,20.0,0x9b22,Veteran's Armor (M): Do
+1,Chest,125,0xb5a59,0x18394,5.88,20.0,0x7eff,Warrior of the West: Do
+1,Chest,125,0xb5a59,0x18394,5.88,20.0,0x3d81,Platemail Armor (M): Do
+1,Chest,125,0xb5a59,0x18394,5.88,20.0,0xe937,Western Warlord's Armor (M): Do
+1,Chest,125,0xb5a59,0x18394,5.88,20.0,0x3f7b,Fanatic's Armor (M): Do
+1,Chest,125,0xb5a59,0x41624,5.88,20.0,0xc67c,Battlewise Armor (M): Do
+1,Chest,125,0xb5a59,0x41624,5.88,20.0,0xde8c,Vassal's Armor (M): Do
+1,Chest,125,0xb5a59,0x41624,5.88,20.0,0x2391,Kingo's Armor (M): Do
+1,Chest,125,0xb5a59,0x41624,5.88,20.0,0xe3eb,Frontline Warrior's Armor (M): Do
+1,Chest,125,0xb5a59,0x41624,5.88,20.0,0x1620,Ambush Unit Armor (M): Do
+1,Chest,125,0xb5a59,0x1413,5.88,20.0,0x27b6,Gallantry Armor: Do
+1,Chest,125,0xb5a59,0x1413,5.88,20.0,0x1597,Unit Leader's Armor (M): Do
+1,Chest,125,0xb5a59,0x1413,5.88,20.0,0xd6a2,Samurai General's Armor (M): Do
+1,Chest,125,0xb5a59,0x1413,5.88,20.0,0xb39b,Demon King's Kisenaga: Do
+1,Chest,125,0xb5a59,0x1413,5.88,20.0,0x88ad,Nanban-Gusoku: Do
+1,Chest,125,0xb5a59,0x548,5.88,20.0,0x8505,Foreigner's Armor (M): Do
+1,Chest,125,0xb5a59,0x548,5.88,20.0,0x817a,Genius Strategist's Garb
+1,Chest,125,0xb5a59,0x548,5.88,20.0,0xaba5,One-Eyed Dragon's Armor (M): Do
+1,Chest,125,0xb5a59,0x548,5.88,20.0,0xaf45,Nagake Armor (M): Do
+1,Chest,125,0xb5a59,0x548,5.88,20.0,0xed46,Swallowtail Armor (M): Do
+1,Chest,125,0xb5a59,0x8c897,5.88,20.0,0x910,Warlord Armor (H): Do
+1,Chest,125,0xb5a59,0x8c897,5.88,20.0,0x4be4,Unusual Armor (H): Do
+1,Chest,125,0xb5a59,0x8c897,5.88,20.0,0x6ce8,Tatenashi: Do
+1,Chest,125,0xb5a59,0x8c897,5.88,20.0,0xf12c,Genji Armor (H): Do
+1,Chest,125,0xb5a59,0x8c897,5.88,20.0,0x27e5,Karakawa Armor: Do
+1,Chest,125,0xb5a59,0x92d97,5.88,20.0,0xcb51,Heike Armor (H): Do
+1,Chest,125,0xb5a59,0x92d97,5.88,20.0,0x5900,Kaido Armor (H): Do
+1,Chest,125,0xb5a59,0x92d97,5.88,20.0,0x57de,Four Great Commanders (H): Do
+1,Chest,125,0xb5a59,0x92d97,5.88,20.0,0xbfb3,Guard Armor (H): Do
+1,Chest,125,0xb5a59,0x92d97,5.88,20.0,0x3351,Obsidian Armor (H): Do
+1,Chest,125,0xb5a59,0xeba96,5.89,20.0,0xbde0,Hero's Armor (H): Do
+1,Chest,125,0xb5a59,0xeba96,5.89,20.0,0xada2,Warrior Armor (H): Do
+1,Chest,125,0xb5a59,0xeba96,5.89,20.0,0x4159,Greater Good: Do
+1,Chest,125,0xb5a59,0xeba96,5.89,20.0,0x22cc,Warrior of the East: Do
+1,Chest,125,0xb5a59,0xeba96,5.89,20.0,0xa55e,Armor of the Exceptional: Do
+1,Chest,125,0xb5a59,0x76ff3,5.89,25.0,0x4340,The Raging Bull: Do
+1,Chest,125,0xb5a59,0x76ff3,5.89,25.0,0x3af5,Master Swordsman's Armor (H): Do
+1,Chest,125,0xb5a59,0x76ff3,5.89,25.0,0x9548,Brave General (H): Do
+1,Chest,125,0xb5a59,0x76ff3,5.89,25.0,0xea93,Breastplate
+1,Chest,125,0xb5a59,0x5b771,5.89,50.0,0x903c,Unrivaled Warrior's Armor: Do
+1,Chest,125,0xb5a59,0x5b771,5.89,50.0,0x6fe2,Rikishi Unit's Armor (H): Do
+1,Chest,125,0xb5a59,0xbe2a0,5.89,20.0,0x3e32,Sarutobi Shinobi Apparel: Joi
+1,Chest,125,0xb5a59,0xbe2a0,5.89,20.0,0x2147,Togakushi Shinobi Apparel: Joi
+1,Chest,125,0xb5a59,0xbe2a0,5.89,20.0,0xa0a8,Scion of Virtue's Armor: Do
+1,Chest,125,0xb5a59,0xbe2a0,5.89,20.0,0x31ed,General of Kigetsu's Armor: Do
+1,Chest,125,0xb5a59,0xbe2a0,5.89,20.0,0xd6b1,Hiraishi Armor: Do
+1,Hands,126,0x21348,0x4173f,5.88,20.0,0xaf5,Scout Armor (L): Kote
+1,Hands,126,0x21348,0x4173f,5.88,20.0,0x715e,Thief Armor (L): Kote
+1,Hands,126,0x21348,0x4173f,5.88,20.0,0x775c,Pirate Armor (L): Kote
+1,Hands,126,0x21348,0x4173f,5.88,20.0,0x854f,Bandit Armor (L): Kote
+1,Hands,126,0x21348,0x4173f,5.88,20.0,0xd032,Archer Garb: Kote
+1,Hands,126,0x21348,0x4eaae,5.88,25.0,0xf29a,Bowman's Armor: Kote
+1,Hands,126,0x21348,0x4eaae,5.88,25.0,0x61a,Onmyo Mage's Hunting Gear: Tekko
+1,Hands,126,0x21348,0x4eaae,5.88,25.0,0x9c36,Onmyo Mage's Joe: Tekko
+1,Hands,126,0x21348,0x4eaae,5.88,25.0,0xcb5c,Yamabushi Apparel: Tekko
+1,Hands,126,0x21348,0xa0d74,5.88,20.0,0x5d6c,Gyousha's Apparel: Tekko
+1,Hands,126,0x21348,0xa0d74,5.88,20.0,0x954b,Iga Jonin Apparel: Kote
+1,Hands,126,0x21348,0xa0d74,5.88,20.0,0xa51c,Shinobi Apparel: Tekko
+1,Hands,126,0x21348,0xa0d74,5.88,20.0,0x8983,Chunin Apparel: Tekko
+1,Hands,126,0x21348,0xa0d74,5.88,20.0,0x6e48,Red Demon Armor (L): Kote
+1,Hands,126,0x21348,0x15e46,5.88,20.0,0xaf1,Frontline Armor (L): Kote
+1,Hands,126,0x21348,0x15e46,5.88,20.0,0xeeb8,Justice Ministry Armor (L): Kote
+1,Hands,126,0x21348,0x15e46,5.88,20.0,0x11b7,Strategist's Armor (L): Kote
+1,Hands,126,0x21348,0x15e46,5.88,20.0,0x675c,Yatagarasu Armor (L): Kote
+1,Hands,126,0x21348,0x15e46,5.88,20.0,0x222e,Saika Clan Armor (L): Kote
+1,Hands,126,0x21348,0xa1cce,5.88,50.0,0xb0a8,Rifle Captain's Armor (L): Kote
+1,Hands,126,0x21348,0xa1cce,5.88,0.0,0x4ba1,L 0021 ARM
+1,Hands,126,0x21348,0xa1cce,5.88,50.0,0x4726,Kojuro's Armor (L): Kote
+1,Hands,126,0x21348,0xa1cce,5.88,0.0,0xf91b,L 0023 ARM
+1,Hands,126,0x21348,0xbf6b8,5.88,25.0,0xd9b9,Onmyo Mage's Suikan: Tekko
+1,Hands,126,0x21348,0xbf6b8,5.88,25.0,0x7dfa,Kuro-Garasu Armor (L): Kote
+1,Hands,126,0x21348,0xbf6b8,5.88,25.0,0x3b1,Tower of London Guard: Gloves
+1,Hands,126,0x21348,0xbf6b8,5.88,25.0,0x936f,Attendant's Armor (L): Kote
+1,Hands,126,0x21348,0x8f13e,5.88,20.0,0x2640,Brawler's Armor (M): Kote
+1,Hands,126,0x21348,0x8f13e,5.88,20.0,0x75b9,Youngblood Armor (M): Kote
+1,Hands,126,0x21348,0x8f13e,5.88,20.0,0x291b,Rogue Armor (H): Kote
+1,Hands,126,0x21348,0x8f13e,5.88,20.0,0xb5a0,Footsoldier Armor (M): Kote
+1,Hands,126,0x21348,0x8f13e,5.88,20.0,0xbcea,Ronin Armor (M): Kote
+1,Hands,126,0x21348,0x974c1,5.88,20.0,0x9fff,Veteran's Armor (M): Kote
+1,Hands,126,0x21348,0x974c1,5.88,20.0,0x38ce,Warrior of the West: Kote
+1,Hands,126,0x21348,0x974c1,5.88,20.0,0x5cdc,Platemail Armor (M): Kote
+1,Hands,126,0x21348,0x974c1,5.88,20.0,0x2ca,Western Warlord's Armor (M): Kote
+1,Hands,126,0x21348,0x974c1,5.88,20.0,0x9d0c,Fanatic's Armor (M): Kote
+1,Hands,126,0x21348,0x5e8e7,5.88,20.0,0xbda2,Battlewise Armor (M): Kote
+1,Hands,126,0x21348,0x5e8e7,5.88,20.0,0x22d3,Vassal's Armor (M): Kote
+1,Hands,126,0x21348,0x5e8e7,5.88,20.0,0xc938,Kingo's Armor (M): Kote
+1,Hands,126,0x21348,0x5e8e7,5.88,20.0,0xe28e,Frontline Warrior's Armor (M): Kote
+1,Hands,126,0x21348,0x5e8e7,5.88,20.0,0x3b97,Ambush Unit Armor (M): Kote
+1,Hands,126,0x21348,0xdfb22,5.88,20.0,0xe633,Gallantry Armor: Kote
+1,Hands,126,0x21348,0xdfb22,5.88,20.0,0x603,Unit Leader's Armor (M): Kote
+1,Hands,126,0x21348,0xdfb22,5.88,20.0,0xb69,Samurai General's Armor (M): Kote
+1,Hands,126,0x21348,0xdfb22,5.88,20.0,0x7bc,Demon King's Kisenaga: Kote
+1,Hands,126,0x21348,0xdfb22,5.88,20.0,0xf549,Nanban-Gusoku: Kote
+1,Hands,126,0x21348,0x7f5f2,5.88,20.0,0x2c0,Foreigner's Armor (M): Kote
+1,Hands,126,0x21348,0x7f5f2,5.88,20.0,0x5cd3,Genius Strategist's Tekko
+1,Hands,126,0x21348,0x7f5f2,5.88,20.0,0xd0bf,One-Eyed Dragon's Armor (M): Kote
+1,Hands,126,0x21348,0x7f5f2,5.88,20.0,0x1205,Nagake Armor (M): Kote
+1,Hands,126,0x21348,0x7f5f2,5.88,20.0,0x1883,Swallowtail Armor (M): Kote
+1,Hands,126,0x21348,0x1015a,5.88,20.0,0x7e63,Warlord Armor (H): Kote
+1,Hands,126,0x21348,0x1015a,5.88,20.0,0x40d0,Unusual Armor (H): Kote
+1,Hands,126,0x21348,0x1015a,5.88,20.0,0xa7dc,Tatenashi: Kote
+1,Hands,126,0x21348,0x1015a,5.88,20.0,0x4023,Genji Armor (H): Kote
+1,Hands,126,0x21348,0x1015a,5.88,20.0,0x1c5d,Karakawa Armor: Kote
+1,Hands,126,0x21348,0x83a8a,5.88,20.0,0x1671,Heike Armor (H): Kote
+1,Hands,126,0x21348,0x83a8a,5.88,20.0,0xe964,Kaido Armor (H): Kote
+1,Hands,126,0x21348,0x83a8a,5.88,20.0,0xbbcc,Four Great Commanders (H): Kote
+1,Hands,126,0x21348,0x83a8a,5.88,20.0,0xbaed,Guard Armor (H): Kote
+1,Hands,126,0x21348,0x83a8a,5.88,20.0,0x4cba,Obsidian Armor (H): Kote
+1,Hands,126,0x21348,0x3a53e,5.89,20.0,0xce08,Hero's Armor (H): Kote
+1,Hands,126,0x21348,0x3a53e,5.89,20.0,0xe629,Warrior Armor (H): Kote
+1,Hands,126,0x21348,0x3a53e,5.89,20.0,0x2c08,Greater Good: Kote
+1,Hands,126,0x21348,0x3a53e,5.89,20.0,0x853c,Warrior of the East: Kote
+1,Hands,126,0x21348,0x3a53e,5.89,20.0,0x4173,Armor of the Exceptional: Kote
+1,Hands,126,0x21348,0x72463,5.89,25.0,0xf14b,The Raging Bull: Kote
+1,Hands,126,0x21348,0x72463,5.89,25.0,0x8cc,Master Swordsman's Armor (H): Kote
+1,Hands,126,0x21348,0x72463,5.89,25.0,0x19f5,Brave General (H): Kote
+1,Hands,126,0x21348,0x72463,5.89,25.0,0x5b85,Gauntlets
+1,Hands,126,0x21348,0xf2b71,5.89,50.0,0xd163,Unrivaled Warrior's Armor: Kote
+1,Hands,126,0x21348,0xf2b71,5.89,50.0,0x7ee5,Rikishi Unit's Armor (H): Kote
+1,Hands,126,0x21348,0x5df9d,5.89,20.0,0x2c9,Sarutobi Shinobi Apparel: Kote
+1,Hands,126,0x21348,0x5df9d,5.89,20.0,0x17c7,Togakushi Shinobi Apparel: Kote
+1,Hands,126,0x21348,0x5df9d,5.89,20.0,0xdc21,Scion of Virtue's Armor: Kote
+1,Hands,126,0x21348,0x5df9d,5.89,20.0,0xd5aa,General of Kigetsu's Armor: Kote
+1,Hands,126,0x21348,0x5df9d,5.89,20.0,0xfee6,Hiraishi Armor: Kote
+1,Legs,127,0xd3d84,0xb32ce,5.88,20.0,0xbe7a,Scout Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xb32ce,5.88,20.0,0xcbce,Thief Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xb32ce,5.88,20.0,0xf758,Pirate Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xb32ce,5.88,20.0,0x51ad,Bandit Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xb32ce,5.88,20.0,0xeaed,Archer Garb: Hakama
+1,Legs,127,0xd3d84,0x40725,5.88,25.0,0x568e,Bowman's Armor: Hakama
+1,Legs,127,0xd3d84,0x40725,5.88,25.0,0xb0cb,Onmyo Mage's Hunting Gear: Hakama
+1,Legs,127,0xd3d84,0x40725,5.88,25.0,0xb7c2,Onmyo Mage's Joe: Hakama
+1,Legs,127,0xd3d84,0x40725,5.88,25.0,0xda39,Yamabushi Apparel: Hakama
+1,Legs,127,0xd3d84,0x1f618,5.88,20.0,0xd853,Gyousha's Apparel: Hakama
+1,Legs,127,0xd3d84,0x1f618,5.88,20.0,0xc60d,Iga Jonin Apparel: Hizayoroi
+1,Legs,127,0xd3d84,0x1f618,5.88,20.0,0xd10e,Shinobi Apparel: Hakama
+1,Legs,127,0xd3d84,0x1f618,5.88,20.0,0x104c,Chunin Apparel: Hakama
+1,Legs,127,0xd3d84,0x1f618,5.88,20.0,0x85d2,Red Demon Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xd17ab,5.88,20.0,0x922b,Frontline Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xd17ab,5.88,20.0,0xb28e,Justice Ministry Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xd17ab,5.88,20.0,0x4b8a,Strategist's Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xd17ab,5.88,20.0,0xbe84,Yatagarasu Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0xd17ab,5.88,20.0,0x2baa,Saika Clan Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0x9ba43,5.88,40.0,0xc8d6,Rifle Captain's Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0x9ba43,5.88,20.0,0x6423,Legendary Strategist's Garb: Hakama
+1,Legs,127,0xd3d84,0x9ba43,5.88,20.0,0x8193,Kojuro's Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0x9ba43,5.88,20.0,0x2376,Yagyu Garb: Hakama
+1,Legs,127,0xd3d84,0x8e42b,5.88,25.0,0x699e,Onmyo Mage's Suikan: Hakama
+1,Legs,127,0xd3d84,0x8e42b,5.88,25.0,0xce82,Kuro-Garasu Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0x8e42b,5.88,25.0,0xc5ae,Tower of London Guard: Trousers
+1,Legs,127,0xd3d84,0x8e42b,5.88,25.0,0x6e27,Attendant's Armor (L): Hizayoroi
+1,Legs,127,0xd3d84,0x517a4,5.88,20.0,0x3871,Brawler's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x517a4,5.88,20.0,0x8856,Youngblood Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x517a4,5.88,20.0,0xff75,Rogue Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0x517a4,5.88,20.0,0x28df,Footsoldier Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x517a4,5.88,20.0,0x9acb,Ronin Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x2073,5.88,20.0,0x2bd3,Veteran's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x2073,5.88,20.0,0xc498,Warrior of the West: Hizayoroi
+1,Legs,127,0xd3d84,0x2073,5.88,20.0,0x29ff,Platemail Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x2073,5.88,20.0,0x6c6f,Western Warlord's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x2073,5.88,20.0,0x36db,Fanatic's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x21f36,5.88,20.0,0x1389,Battlewise Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x21f36,5.88,20.0,0x2c37,Vassal's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x21f36,5.88,20.0,0xc8f8,Kingo's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x21f36,5.88,20.0,0x5cc5,Frontline Warrior's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x21f36,5.88,20.0,0x6447,Ambush Unit Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x72f49,5.88,20.0,0xb5ad,Gallantry Armor: Hizayoroi
+1,Legs,127,0xd3d84,0x72f49,5.88,20.0,0xcab4,Unit Leader's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x72f49,5.88,20.0,0x4ffc,Samurai General's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0x72f49,5.88,20.0,0x5182,Demon King's Kisenaga: Hizayoroi
+1,Legs,127,0xd3d84,0x72f49,5.88,20.0,0x91f3,Nanban-Gusoku: Hizayoroi
+1,Legs,127,0xd3d84,0xb4db7,5.88,20.0,0xd2d5,Foreigner's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0xb4db7,5.88,20.0,0xc604,Genius Strategist's Hakama
+1,Legs,127,0xd3d84,0xb4db7,5.88,20.0,0xd25f,One-Eyed Dragon's Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0xb4db7,5.88,20.0,0x5ac8,Nagake Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0xb4db7,5.88,20.0,0x7576,Swallowtail Armor (M): Hizayoroi
+1,Legs,127,0xd3d84,0xc8d02,5.88,20.0,0xc8db,Warlord Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0xc8d02,5.88,20.0,0xd0b7,Unusual Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0xc8d02,5.88,20.0,0xce7,Tatenashi: Hizayoroi
+1,Legs,127,0xd3d84,0xc8d02,5.88,20.0,0xc471,Genji Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0xc8d02,5.88,20.0,0xdfab,Karakawa Armor: Hizayoroi
+1,Legs,127,0xd3d84,0xcd1fe,5.88,20.0,0xb3a4,Heike Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0xcd1fe,5.88,20.0,0x76b7,Kaido Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0xcd1fe,5.88,20.0,0x829c,Four Great Commanders (H): Hizayoroi
+1,Legs,127,0xd3d84,0xcd1fe,5.88,20.0,0x10e6,Guard Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0xcd1fe,5.88,20.0,0x698,Obsidian Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0x2d6dc,5.89,20.0,0x3e99,Hero's Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0x2d6dc,5.89,20.0,0xcfec,Warrior Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0x2d6dc,5.89,20.0,0xec64,Greater Good: Hizayoroi
+1,Legs,127,0xd3d84,0x2d6dc,5.89,20.0,0x181c,Warrior of the East: Hizayoroi
+1,Legs,127,0xd3d84,0x2d6dc,5.89,20.0,0x8730,Armor of the Exceptional: Hizayoroi
+1,Legs,127,0xd3d84,0x5f0cc,5.89,25.0,0x8b1b,The Raging Bull: Hizayoroi
+1,Legs,127,0xd3d84,0x5f0cc,5.89,25.0,0x3991,Master Swordsman's Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0x5f0cc,5.89,25.0,0xd515,Brave General (H): Hizayoroi
+1,Legs,127,0xd3d84,0x5f0cc,5.89,25.0,0xbb78,Cuisses
+1,Legs,127,0xd3d84,0xa8f6,5.89,50.0,0x3573,Unrivaled Warrior's Armor: Hizayoroi
+1,Legs,127,0xd3d84,0xa8f6,5.89,50.0,0xb7e9,Rikishi Unit's Armor (H): Hizayoroi
+1,Legs,127,0xd3d84,0x1df6f,5.89,20.0,0x287c,Sarutobi Shinobi Apparel: Hakama
+1,Legs,127,0xd3d84,0x1df6f,5.89,20.0,0x66dc,Togakushi Shinobi Apparel: Hakama
+1,Legs,127,0xd3d84,0x1df6f,5.89,20.0,0x4bff,Scion of Virtue's Armor: Hizayoroi
+1,Legs,127,0xd3d84,0x1df6f,5.89,20.0,0x3d00,General of Kigetsu's Armor: Hizayoroi
+1,Legs,127,0xd3d84,0x1df6f,5.89,20.0,0xc9aa,Hiraishi Armor: Hizayoroi
+1,Feet,128,0x5e838,0xb5bab,5.88,20.0,0x7715,Scout Armor (L): Suneate
+1,Feet,128,0x5e838,0xb5bab,5.88,20.0,0x7ce0,Thief Armor (L): Suneate
+1,Feet,128,0x5e838,0xb5bab,5.88,20.0,0x718b,Pirate Armor (L): Suneate
+1,Feet,128,0x5e838,0xb5bab,5.88,20.0,0x4685,Bandit Armor (L): Suneate
+1,Feet,128,0x5e838,0xb5bab,5.88,20.0,0x5e79,Archer Garb: Waraji
+1,Feet,128,0x5e838,0xb05de,5.88,25.0,0x1638,Bowman's Armor: Waraji
+1,Feet,128,0x5e838,0xb05de,5.88,25.0,0xe4e4,Onmyo Mage's Hunting Gear: Kutsu
+1,Feet,128,0x5e838,0xb05de,5.88,25.0,0xa362,Onmyo Mage's Joe: Kutsu
+1,Feet,128,0x5e838,0xb05de,5.88,25.0,0x2bff,Yamabushi Apparel: Waraji
+1,Feet,128,0x5e838,0xcea00,5.88,20.0,0x8552,Gyousha's Apparel: Waraji
+1,Feet,128,0x5e838,0xcea00,5.88,20.0,0xabe3,Iga Jonin Apparel: Suneate
+1,Feet,128,0x5e838,0xcea00,5.88,20.0,0xcb61,Shinobi Apparel: Kyahan
+1,Feet,128,0x5e838,0xcea00,5.88,20.0,0x7920,Chunin Apparel: Kyahan
+1,Feet,128,0x5e838,0xcea00,5.88,20.0,0x1cd5,Red Demon Armor (L): Suneate
+1,Feet,128,0x5e838,0xb4260,5.88,20.0,0x145,Frontline Armor (L): Suneate
+1,Feet,128,0x5e838,0xb4260,5.88,20.0,0xaba3,Justice Ministry Armor (L): Suneate
+1,Feet,128,0x5e838,0xb4260,5.88,20.0,0xc4c,Strategist's Armor (L): Suneate
+1,Feet,128,0x5e838,0xb4260,5.88,20.0,0xc6c2,Yatagarasu Armor (L): Suneate
+1,Feet,128,0x5e838,0xb4260,5.88,20.0,0x575a,Saika Clan Armor (L): Suneate
+1,Feet,128,0x5e838,0xea878,5.88,40.0,0x54ce,Rifle Captain's Armor (L): Suneate
+1,Feet,128,0x5e838,0xea878,5.88,20.0,0x3f14,Legendary Strategist's Garb: Kutsu
+1,Feet,128,0x5e838,0xea878,5.88,20.0,0xb6a7,Kojuro's Armor (L): Suneate
+1,Feet,128,0x5e838,0xea878,5.88,20.0,0xa927,Yagyu Garb: Zori
+1,Feet,128,0x5e838,0x83464,5.88,25.0,0x1ea5,Onmyo Mage's Suikan: Kutsu
+1,Feet,128,0x5e838,0x83464,5.88,25.0,0x2b2a,Kuro-Garasu Armor (L): Suneate
+1,Feet,128,0x5e838,0x83464,5.88,25.0,0x1d58,Tower of London Guard: Boots
+1,Feet,128,0x5e838,0x83464,5.88,25.0,0xac50,Attendant's Armor (L): Suneate
+1,Feet,128,0x5e838,0x3f030,5.88,20.0,0xe5ea,Brawler's Armor (M): Suneate
+1,Feet,128,0x5e838,0x3f030,5.88,20.0,0x2abf,Youngblood Armor (M): Suneate
+1,Feet,128,0x5e838,0x3f030,5.88,20.0,0xf16b,Rogue Armor (H): Suneate
+1,Feet,128,0x5e838,0x3f030,5.88,20.0,0x5862,Footsoldier Armor (M): Suneate
+1,Feet,128,0x5e838,0x3f030,5.88,20.0,0xdac9,Ronin Armor (M): Suneate
+1,Feet,128,0x5e838,0x2bd9c,5.88,20.0,0x2974,Veteran's Armor (M): Suneate
+1,Feet,128,0x5e838,0x2bd9c,5.88,20.0,0xa580,Warrior of the West: Suneate
+1,Feet,128,0x5e838,0x2bd9c,5.88,20.0,0x30f7,Platemail Armor (M): Suneate
+1,Feet,128,0x5e838,0x2bd9c,5.88,20.0,0x3d35,Western Warlord's Armor (M): Suneate
+1,Feet,128,0x5e838,0x2bd9c,5.88,20.0,0xc1b2,Fanatic's Armor (M): Suneate
+1,Feet,128,0x5e838,0xd09b9,5.88,20.0,0x505e,Battlewise Armor (M): Suneate
+1,Feet,128,0x5e838,0xd09b9,5.88,20.0,0x3e41,Vassal's Armor (M): Suneate
+1,Feet,128,0x5e838,0xd09b9,5.88,20.0,0xe6bf,Kingo's Armor (M): Suneate
+1,Feet,128,0x5e838,0xd09b9,5.88,20.0,0xbc27,Frontline Warrior's Armor (M): Suneate
+1,Feet,128,0x5e838,0xd09b9,5.88,20.0,0xce94,Ambush Unit Armor (M): Suneate
+1,Feet,128,0x5e838,0x6dadb,5.88,20.0,0x15b5,Gallantry Armor: Suneate
+1,Feet,128,0x5e838,0x6dadb,5.88,20.0,0xea27,Unit Leader's Armor (M): Suneate
+1,Feet,128,0x5e838,0x6dadb,5.88,20.0,0x4a53,Samurai General's Armor (M): Suneate
+1,Feet,128,0x5e838,0x6dadb,5.88,20.0,0x524c,Demon King's Kisenaga: Suneate
+1,Feet,128,0x5e838,0x6dadb,5.88,20.0,0x844b,Nanban-Gusoku: Suneate
+1,Feet,128,0x5e838,0xf2c6d,5.88,20.0,0x36d2,Foreigner's Armor (M): Suneate
+1,Feet,128,0x5e838,0xf2c6d,5.88,20.0,0x889a,Genius Strategist's Geta
+1,Feet,128,0x5e838,0xf2c6d,5.88,20.0,0x6a98,One-Eyed Dragon's Armor (M): Suneate
+1,Feet,128,0x5e838,0xf2c6d,5.88,20.0,0x5dfc,Nagake Armor (M): Suneate
+1,Feet,128,0x5e838,0xf2c6d,5.88,20.0,0x3369,Swallowtail Armor (M): Suneate
+1,Feet,128,0x5e838,0xc5388,5.88,20.0,0x9956,Warlord Armor (H): Suneate
+1,Feet,128,0x5e838,0xc5388,5.88,20.0,0xc494,Unusual Armor (H): Suneate
+1,Feet,128,0x5e838,0xc5388,5.88,20.0,0x4c3c,Tatenashi: Suneate
+1,Feet,128,0x5e838,0xc5388,5.88,20.0,0xd45a,Genji Armor (H): Suneate
+1,Feet,128,0x5e838,0xc5388,5.88,20.0,0xe30b,Karakawa Armor: Suneate
+1,Feet,128,0x5e838,0xacf11,5.88,20.0,0xd0b1,Heike Armor (H): Suneate
+1,Feet,128,0x5e838,0xacf11,5.88,20.0,0xc2de,Kaido Armor (H): Suneate
+1,Feet,128,0x5e838,0xacf11,5.88,20.0,0x4618,Four Great Commanders (H): Suneate
+1,Feet,128,0x5e838,0xacf11,5.88,20.0,0x6892,Guard Armor (H): Suneate
+1,Feet,128,0x5e838,0xacf11,5.88,20.0,0x36c2,Obsidian Armor (H): Suneate
+1,Feet,128,0x5e838,0xe114c,5.89,20.0,0xfa15,Hero's Armor (H): Suneate
+1,Feet,128,0x5e838,0xe114c,5.89,20.0,0x882,Warrior Armor (H): Suneate
+1,Feet,128,0x5e838,0xe114c,5.89,20.0,0x19aa,Greater Good: Suneate
+1,Feet,128,0x5e838,0xe114c,5.89,20.0,0x60bd,Warrior of the East: Suneate
+1,Feet,128,0x5e838,0xe114c,5.89,20.0,0xd83e,Armor of the Exceptional: Suneate
+1,Feet,128,0x5e838,0xb0883,5.89,25.0,0x8154,The Raging Bull: Suneate
+1,Feet,128,0x5e838,0xb0883,5.89,25.0,0xc864,Master Swordsman's Armor (H): Suneate
+1,Feet,128,0x5e838,0xb0883,5.89,25.0,0xf83e,Brave General (H): Suneate
+1,Feet,128,0x5e838,0xb0883,5.89,25.0,0xf39b,Greaves
+1,Feet,128,0x5e838,0x950d4,5.89,50.0,0xc2cf,Unrivaled Warrior's Armor: Suneate
+1,Feet,128,0x5e838,0x950d4,5.89,50.0,0x4a81,Rikishi Unit's Armor (H): Suneate
+1,Feet,128,0x5e838,0x68cd0,5.89,20.0,0xd517,Sarutobi Shinobi Apparel: Suneate
+1,Feet,128,0x5e838,0x68cd0,5.89,20.0,0x51a9,Togakushi Shinobi Apparel: Suneate
+1,Feet,128,0x5e838,0x68cd0,5.89,20.0,0xcb17,Scion of Virtue's Armor: Suneate
+1,Feet,128,0x5e838,0x68cd0,5.89,20.0,0xfef0,General of Kigetsu's Armor: Suneate
+1,Feet,128,0x5e838,0x68cd0,5.89,20.0,0x4f41,Hiraishi Armor: Suneate
+2,Sword,129,0x6012b,0xba3bd,12.5,20.0,0xae9c,Bizen-den Uchigatana
+2,Sword,129,0x6012b,0xba3bd,12.5,20.0,0x45d9,Yamato-den Uchigatana
+2,Sword,129,0x6012b,0xba3bd,12.5,20.0,0xa98c,Bizen Ichimonji
+2,Sword,129,0x6012b,0xba3bd,12.5,20.0,0x3276,Senjuin Uchigatana
+2,Sword,129,0x6012b,0xba3bd,12.5,20.0,0xeb7c,Hosho Sadayoshi
+2,Sword,129,0x6012b,0x3d95b,12.5,20.0,0x752a,Kiku-Ichimonji
+2,Sword,129,0x6012b,0x3d95b,12.5,20.0,0xa956,Kobizen Tomonari
+2,Sword,129,0x6012b,0x3d95b,12.5,20.0,0xc992,Doji-kiri Yasutsuna
+2,Sword,129,0x6012b,0x3d95b,12.5,20.0,0xa244,O-Denta Mitsuyo
+2,Sword,129,0x6012b,0x3d95b,12.5,20.0,0x1c0e,Ishida Masamune
+2,Sword,129,0x6012b,0xb763c,12.5,20.0,0x93a3,Bizen-den Tachi
+2,Sword,129,0x6012b,0xb763c,12.5,20.0,0xae49,Yamato-den Tachi
+2,Sword,129,0x6012b,0xb763c,12.5,20.0,0x4987,Bizen Osafune
+2,Sword,129,0x6012b,0xb763c,12.5,20.0,0x666f,Senjuin Tachi
+2,Sword,129,0x6012b,0xb763c,12.5,20.0,0x343d,Taima Kuniyuki
+2,Sword,129,0x6012b,0xc0ee9,12.5,20.0,0x8d37,Osafune Kanemitsu
+2,Sword,129,0x6012b,0xc0ee9,12.5,20.0,0xab0d,Kusanagi Tsurugi
+2,Sword,129,0x6012b,0xc0ee9,12.5,20.0,0x86be,Juzumaru Tsunetsugu
+2,Sword,129,0x6012b,0xc0ee9,12.5,20.0,0x440f,Mikazuki Munechika
+2,Sword,129,0x6012b,0xc0ee9,12.5,20.0,0x4b54,Onimaru Kunitsuna
+2,Sword,129,0x6012b,0xb7d75,12.5,50.0,0xa9dc,Bastard Sword
+2,Sword,129,0x6012b,0xb7d75,12.5,50.0,0x6973,Wooden Sword
+2,Sword,129,0x6012b,0x893fa,12.5,20.0,0xb5cc,Oninamida Muramasa
+2,Sword,129,0x6012b,0x893fa,12.5,20.0,0xe993,Raikiri
+2,Sword,129,0x6012b,0x893fa,12.5,20.0,0x2851,Sohaya Tsurugi
+2,Sword,129,0x6012b,0x893fa,12.5,20.0,0x3a28,Hikoemon Ichimonji
+2,Sword,129,0x6012b,0x893fa,12.5,20.0,0x790f,Atagi Sadamune
+2,Sword,129,0x6012b,0x381dd,12.5,20.0,0x4ed2,Heshikiri Hasebe
+2,Sword,129,0x6012b,0x381dd,12.5,20.0,0x45f8,Furiwakegami Hiromitsu
+2,Sword,129,0x6012b,0x381dd,12.5,20.0,0x6770,Nami-oyogi Kanemitsu
+2,Sword,129,0x6012b,0x381dd,12.5,20.0,0x9e30,Haccho Nenbutsu
+2,Sword,129,0x6012b,0x381dd,12.5,20.0,0x1838,Hoshi-kiri Tachi
+2,Sword,129,0x6012b,0x5c7da,12.5,25.0,0x7f66,Sozasa Monji
+2,Sword,129,0x6012b,0x5c7da,12.5,25.0,0xeadf,Taisharyu Wooden Sword
+2,Sword,129,0x6012b,0x5c7da,12.5,25.0,0x3a65,Tengu-kiri
+2,Sword,129,0x6012b,0x5c7da,12.5,25.0,0x8d29,Suijingiri Kanemitsu
+2,Dual Swords,130,0xe0d8f,0xae9b7,16.67,20.0,0x267e,Soshu-Den Dual Uchigatana
+2,Dual Swords,130,0xe0d8f,0xae9b7,16.67,20.0,0x365e,Mino-Den Dual Uchigatana
+2,Dual Swords,130,0xe0d8f,0xae9b7,16.67,20.0,0x9039,Seki-mono Dual Uchigatana
+2,Dual Swords,130,0xe0d8f,0xae9b7,16.67,20.0,0x15ef,Seki Kanenori Dual Uchigatana
+2,Dual Swords,130,0xe0d8f,0xae9b7,16.67,20.0,0x3ae7,Izumi-no-kami Kanesada Dual Katana
+2,Dual Swords,130,0xe0d8f,0x52380,16.67,20.0,0x5a28,Hasebe Kunishige Dual Katana
+2,Dual Swords,130,0xe0d8f,0x52380,16.67,20.0,0x41a7,Soshu Masamune Dual Katana
+2,Dual Swords,130,0xe0d8f,0x52380,16.67,20.0,0xeb37,Kogarasu-maru and Nuke-maru
+2,Dual Swords,130,0xe0d8f,0x52380,16.67,20.0,0x3e02,Kago-tsurube Muramasa & Inoshishi-giri
+2,Dual Swords,130,0xe0d8f,0x52380,16.67,20.0,0x6ee,Shichisei-ken & Heishishorin-ken
+2,Dual Swords,130,0xe0d8f,0xe1424,16.67,20.0,0x5942,Minoden Dual Tachi
+2,Dual Swords,130,0xe0d8f,0xe1424,16.67,20.0,0x8afa,Soshu-Den Dual Tachi
+2,Dual Swords,130,0xe0d8f,0xe1424,16.67,20.0,0xeb1c,Seki-Forged Dual Tachi
+2,Dual Swords,130,0xe0d8f,0xe1424,16.67,20.0,0x9a55,Seki Kaneyoshi Dual Tachi
+2,Dual Swords,130,0xe0d8f,0xe1424,16.67,20.0,0xdaa,Rai Kokutsugu Dual Tachi
+2,Dual Swords,130,0xe0d8f,0x3d2f8,16.67,20.0,0x6177,Soshu Sadamune Dual Katana
+2,Dual Swords,130,0xe0d8f,0x3d2f8,16.67,20.0,0xcd0b,Magoroku Kanemoto Dual Katana
+2,Dual Swords,130,0xe0d8f,0x3d2f8,16.67,20.0,0x4ba,O-Kanehira & Uguisu-maru
+2,Dual Swords,130,0xe0d8f,0x3d2f8,16.67,20.0,0xde6e,Shishi-o & Hone-kui
+2,Dual Swords,130,0xe0d8f,0x3d2f8,16.67,20.0,0xff4e,Hige-kiri and Hiza-maru
+2,Dual Swords,130,0xe0d8f,0xaa409,16.66,40.0,0xbe65,Dual Wooden Swords
+2,Dual Swords,130,0xe0d8f,0xaa409,16.66,30.0,0x23f7,Fudo Kuniyuki & Yagen Toshiro
+2,Dual Swords,130,0xe0d8f,0xaa409,16.66,30.0,0x937e,Ichigo Hitofuri & Namazu-o Toshiro
+2,Dual Swords,130,0xe0d8f,0xb10,16.66,20.0,0xd6c7,Tsuruga Masamune & Hocho Toshiro
+2,Dual Swords,130,0xe0d8f,0xb10,16.66,20.0,0x8403,Futatsu-mei Norimune & Hone-bami Toshiro
+2,Dual Swords,130,0xe0d8f,0xb10,16.66,20.0,0x7504,Daihannya Nagamitsu & Kannagiri
+2,Dual Swords,130,0xe0d8f,0xb10,16.66,20.0,0xbb6f,Shokudaikiri Mitsutada & Shinogito Shiro
+2,Dual Swords,130,0xe0d8f,0xb10,16.66,20.0,0x5b8e,Dual Bloodstained Hatchets
+2,Spear,131,0x9d2fd,0x27dbc,15.0,20.0,0xe81a,Spear
+2,Spear,131,0x9d2fd,0x27dbc,15.0,20.0,0xa98a,Footsoldier's Spear
+2,Spear,131,0x9d2fd,0x27dbc,15.0,20.0,0x8d64,Officer's Spear
+2,Spear,131,0x9d2fd,0x27dbc,15.0,20.0,0x99ba,Captain's Spear
+2,Spear,131,0x9d2fd,0x27dbc,15.0,20.0,0xbd1a,Greatspear
+2,Spear,131,0x9d2fd,0xd069,15.0,20.0,0x29bc,Sasaho Spear
+2,Spear,131,0x9d2fd,0xd069,15.0,20.0,0x4fdc,Kamedoshi Spear
+2,Spear,131,0x9d2fd,0xd069,15.0,20.0,0xc9f8,Lacquered Spear
+2,Spear,131,0x9d2fd,0xd069,15.0,20.0,0x5b8,Tombo-Kiri
+2,Spear,131,0x9d2fd,0xd069,15.0,20.0,0x446,Hinomotogo
+2,Spear,131,0x9d2fd,0xcd356,15.0,20.0,0xe409,Jumonji Spear
+2,Spear,131,0x9d2fd,0xcd356,15.0,20.0,0xe1bf,Squire's Jumonji Spear
+2,Spear,131,0x9d2fd,0xcd356,15.0,20.0,0x8098,Warrior's Jumonji Spear
+2,Spear,131,0x9d2fd,0xcd356,15.0,20.0,0x8c70,Vassal's Jumonji Spear
+2,Spear,131,0x9d2fd,0xcd356,15.0,20.0,0xa02b,Gyukaku-Jumonji Spear
+2,Spear,131,0x9d2fd,0x84d72,15.0,20.0,0xef01,Iwatsuki Jumonji Spear
+2,Spear,131,0x9d2fd,0x84d72,15.0,20.0,0xd40e,Crescent Jumonji Spear
+2,Spear,131,0x9d2fd,0x84d72,15.0,20.0,0x5fff,Ningen Mukotsu
+2,Spear,131,0x9d2fd,0x84d72,15.0,20.0,0xfb53,Chidori-Jumonji Spear
+2,Spear,131,0x9d2fd,0x84d72,15.0,20.0,0x9c00,Otegine
+2,Spear,131,0x9d2fd,0xe1f3c,15.0,50.0,0xa954,Runkah
+2,Spear,131,0x9d2fd,0xe1f3c,15.0,50.0,0xed91,Wooden Spear
+2,Spear,131,0x9d2fd,0x3b31d,15.0,20.0,0x4bbc,Akaoni-no-Sankaku Spear
+2,Spear,131,0x9d2fd,0x3b31d,15.0,20.0,0xbf4b,Ikkoku Nagayoshi Spear
+2,Spear,131,0x9d2fd,0x3b31d,15.0,20.0,0x2aee,Oni Sakon's Spear
+2,Spear,131,0x9d2fd,0x3b31d,15.0,20.0,0xe5a5,Giant Frog Spear
+2,Spear,131,0x9d2fd,0x3b31d,15.0,20.0,0x44fb,Hozoin Jumonji Spear
+2,Spear,131,0x9d2fd,0xaa361,10.0,20.0,0x6d76,Great Halberd of Hihiragi
+2,Spear,131,0x9d2fd,0xaa361,10.0,20.0,0xc760,Vermillion Spear
+2,Spear,131,0x9d2fd,0xaa361,10.0,20.0,0x804a,Great Chidori-Jumonji Spear
+2,Spear,131,0x9d2fd,0xaa361,10.0,20.0,0xbcdb,Yamauba Spear
+2,Spear,131,0x9d2fd,0xaa361,10.0,20.0,0x97a,Kotaimatsu
+2,Axe,132,0x37032,0x175e8,16.67,20.0,0xd186,Black Steel Axe
+2,Axe,132,0x37032,0x175e8,16.67,20.0,0x9aa1,Bandit Axe
+2,Axe,132,0x37032,0x175e8,16.67,20.0,0xf228,Kabuto-wari Axe
+2,Axe,132,0x37032,0x175e8,16.67,20.0,0x32a,Masakari Axe
+2,Axe,132,0x37032,0x175e8,16.67,20.0,0xf991,Brute's Axe
+2,Axe,132,0x37032,0x88f84,16.67,20.0,0x4a89,Armorcrusher Axe
+2,Axe,132,0x37032,0x88f84,16.67,20.0,0xaa69,Shura's War Axe
+2,Axe,132,0x37032,0x88f84,16.67,20.0,0xc2fb,Holy Axe
+2,Axe,132,0x37032,0x88f84,16.67,20.0,0x4039,Slayer's Axe
+2,Axe,132,0x37032,0x88f84,16.67,20.0,0x23f5,Wooden Hammer
+2,Axe,132,0x37032,0xbdc81,16.67,20.0,0x5713,Oak Hammer
+2,Axe,132,0x37032,0xbdc81,16.67,20.0,0x52c0,Yari-ori Hammer
+2,Axe,132,0x37032,0xbdc81,16.67,20.0,0x106f,Warrior Monk's Hammer
+2,Axe,132,0x37032,0xbdc81,16.67,20.0,0x756c,Bronze Hammer
+2,Axe,132,0x37032,0xbdc81,16.67,20.0,0x5c5b,Iwa-kudaki Hammer
+2,Axe,132,0x37032,0x37f2d,16.67,20.0,0x956b,Haja the Evil-Crusher
+2,Axe,132,0x37032,0x37f2d,16.67,20.0,0x9092,Pickaxe
+2,Axe,132,0x37032,0x37f2d,16.67,20.0,0x5be2,Mononobe Axe
+2,Axe,132,0x37032,0x37f2d,16.67,20.0,0xb3c8,Kaido Axe
+2,Axe,132,0x37032,0x37f2d,16.67,20.0,0xae8d,Kishin Hammer
+2,Axe,132,0x37032,0xb9472,16.66,20.0,0x39de,Battle Axe
+2,Axe,132,0x37032,0xb9472,16.66,20.0,0xd082,Wooden Axe
+2,Axe,132,0x37032,0xb9472,16.66,20.0,0xefc9,Genno's Hammer
+2,Axe,132,0x37032,0xb9472,16.66,20.0,0xd1fc,Swordsmith's Hammer
+2,Axe,132,0x37032,0xb9472,16.66,20.0,0xc17d,Ryomen Sukuna's Axe
+2,Axe,132,0x37032,0xe8543,16.66,25.0,0xd04e,Axe of Judgment
+2,Axe,132,0x37032,0xe8543,16.66,25.0,0x5925,Gozutenno's Axe
+2,Axe,132,0x37032,0xe8543,16.66,25.0,0x39d9,Tatewari Axe
+2,Axe,132,0x37032,0xe8543,16.66,25.0,0x715a,Ame-no-mahitotsu's Axe
+2,Kusarigama,133,0x311ce,0x523b7,16.67,20.0,0x1af,Spy's Kusarigama
+2,Kusarigama,133,0x311ce,0x523b7,16.67,20.0,0x26f6,Genin's Kusarigama
+2,Kusarigama,133,0x311ce,0x523b7,16.67,20.0,0xb741,Haguro Kusarigama
+2,Kusarigama,133,0x311ce,0x523b7,16.67,20.0,0xf635,Custom Kusarigama
+2,Kusarigama,133,0x311ce,0x523b7,16.67,20.0,0xd8f0,Hachiyashu Kusarigama
+2,Kusarigama,133,0x311ce,0x524b,16.67,20.0,0x1e6,Chunin's Kusarigama
+2,Kusarigama,133,0x311ce,0x524b,16.67,20.0,0x469,Swordsman's Kusarigama
+2,Kusarigama,133,0x311ce,0x524b,16.67,20.0,0xb5a3,Yogarasu Kusarigama
+2,Kusarigama,133,0x311ce,0x524b,16.67,20.0,0xe70f,Jonin's Kusarigama
+2,Kusarigama,133,0x311ce,0x524b,16.67,20.0,0x328b,Yasha's Kusarigama
+2,Kusarigama,133,0x311ce,0x91cbe,16.67,20.0,0xa120,Sayoarashi
+2,Kusarigama,133,0x311ce,0x91cbe,16.67,20.0,0x92cf,Nagi-kusarigama
+2,Kusarigama,133,0x311ce,0x91cbe,16.67,20.0,0x74fa,Hakujin Kusarigama
+2,Kusarigama,133,0x311ce,0x91cbe,16.67,20.0,0x5905,Mikazuki Kusarigama
+2,Kusarigama,133,0x311ce,0x91cbe,16.67,20.0,0xfd64,Hooked Kusarigama
+2,Kusarigama,133,0x311ce,0xe08f7,16.67,20.0,0x4e76,Nokizaru Kusarigama
+2,Kusarigama,133,0x311ce,0xe08f7,16.67,20.0,0x1080,Togakushi Kusarigama
+2,Kusarigama,133,0x311ce,0xe08f7,16.67,20.0,0x5bad,Fuma Kusarigama
+2,Kusarigama,133,0x311ce,0xe08f7,16.67,20.0,0xb646,Rasatsu Kusarigama
+2,Kusarigama,133,0x311ce,0xe08f7,16.67,20.0,0x2184,Shiranui
+2,Kusarigama,133,0x311ce,0xf0dbb,16.66,60.0,0xde9c,Wooden Kusarigama
+2,Kusarigama,133,0x311ce,0xf0dbb,16.66,40.0,0xb254,Hayabusa Style Kusarigama
+2,Kusarigama,133,0x311ce,0x1d49f,16.66,20.0,0x5b11,Onikiba Kusarigama
+2,Kusarigama,133,0x311ce,0x1d49f,16.66,20.0,0xb9e9,Shishido Kusarigama
+2,Kusarigama,133,0x311ce,0x1d49f,16.66,20.0,0x1e1f,Narukami
+2,Kusarigama,133,0x311ce,0x1d49f,16.66,20.0,0xfc2b,Isurugi
+2,Kusarigama,133,0x311ce,0x1d49f,16.66,20.0,0x582d,Yukishiro
+2,Odachi,133,0xaa108,0x7d8b9,30.0,20.0,0x8388,Bizenden Odachi
+2,Odachi,133,0xaa108,0x7d8b9,30.0,20.0,0x1133,Sukesada Odachi
+2,Odachi,133,0xaa108,0x7d8b9,30.0,20.0,0x6ffc,Takahira Odachi
+2,Odachi,133,0xaa108,0x7d8b9,30.0,20.0,0xe604,Jakirimaru
+2,Odachi,133,0xaa108,0x7d8b9,30.0,20.0,0x3bfe,Kimibanzai Tomonari
+2,Odachi,133,0xaa108,0xab2be,30.0,20.0,0xc1c1,Yamashiroden Odachi
+2,Odachi,133,0xaa108,0xab2be,30.0,20.0,0x89d5,Rai Odachi
+2,Odachi,133,0xaa108,0xab2be,30.0,20.0,0x5515,Rai Kuniyuki Odachi
+2,Odachi,133,0xaa108,0xab2be,30.0,20.0,0xf93f,Omokage
+2,Odachi,133,0xaa108,0xab2be,30.0,20.0,0xaac3,Kamui
+2,Odachi,133,0xaa108,0x48113,20.0,20.0,0x9922,Hotarumaru
+2,Odachi,133,0xaa108,0x48113,20.0,20.0,0x5886,Wooden Odachi
+2,Odachi,133,0xaa108,0x48113,20.0,20.0,0x56bd,Usami Nagamitsu
+2,Odachi,133,0xaa108,0x48113,20.0,20.0,0xace5,Monohoshizao
+2,Odachi,133,0xaa108,0x48113,20.0,20.0,0x833e,Sekishu Kazusada
+2,Odachi,133,0xaa108,0x63f89,20.0,25.0,0xbbac,Futsunomitama
+2,Odachi,133,0xaa108,0x63f89,20.0,25.0,0x2077,Taro Tachi
+2,Odachi,133,0xaa108,0x63f89,20.0,25.0,0xc07a,Jiro Tachi
+2,Odachi,133,0xaa108,0x63f89,20.0,25.0,0x705e,Mijinmaru
+2,Tonfa,133,0xc6936,0x9a266,30.0,20.0,0xfd6a,Rosewood Tonfa
+2,Tonfa,133,0xc6936,0x9a266,30.0,20.0,0x3e94,Ebony Tonfa
+2,Tonfa,133,0xc6936,0x9a266,30.0,20.0,0xcc73,Niya's Tonfa
+2,Tonfa,133,0xc6936,0x9a266,30.0,20.0,0x272,Pechin's Tonfa
+2,Tonfa,133,0xc6936,0x9a266,30.0,20.0,0xb17e,Ninja's Tonfa
+2,Tonfa,133,0xc6936,0x3f36b,30.0,20.0,0xe1a4,Martial Artist's Tonfa
+2,Tonfa,133,0xc6936,0x3f36b,30.0,20.0,0x869,Quaking Tonfa
+2,Tonfa,133,0xc6936,0x3f36b,30.0,20.0,0x1eed,Obliterating Tonfa
+2,Tonfa,133,0xc6936,0x3f36b,30.0,20.0,0x2be2,Ueekata's Tonfa
+2,Tonfa,133,0xc6936,0x3f36b,30.0,20.0,0x4357,Anji's Tonfa
+2,Tonfa,133,0xc6936,0x49b3,20.0,25.0,0xb1c9,Twin Dragon Tonfa
+2,Tonfa,133,0xc6936,0x49b3,20.0,25.0,0xf777,Yin-Yang Tonfa
+2,Tonfa,133,0xc6936,0x49b3,20.0,25.0,0x28b0,Wooden Tonfa
+2,Tonfa,133,0xc6936,0x49b3,20.0,25.0,0xedfa,Sarutobi's Gunsticks
+2,Tonfa,133,0xc6936,0x7a024,20.0,50.0,0x62b2,Vajra Tonfa
+2,Tonfa,133,0xc6936,0x7a024,20.0,50.0,0x9c52,Kyakuja Tonfa
+2,Bow,134,0x3006b,0xbd69d,83.34,20.0,0x7157,Longbow
+2,Bow,134,0x3006b,0xbd69d,83.34,20.0,0xdb0a,Shigedo Longbow
+2,Bow,134,0x3006b,0xbd69d,83.34,20.0,0xc1a4,Tate-ugachi Bow
+2,Bow,134,0x3006b,0xbd69d,83.34,20.0,0x1265,Warrior of the West Bow
+2,Bow,134,0x3006b,0xbd69d,83.34,20.0,0xc310,Yoichi's Bow
+2,Bow,134,0x3006b,0xf32a9,16.66,50.0,0x2a04,Tsunonotsuki Bow
+2,Bow,134,0x3006b,0xf32a9,16.66,50.0,0x9907,Raishodo
+2,Rifle,135,0xd9177,0x50132,50.0,20.0,0xb891,Tanegashima Matchlock
+2,Rifle,135,0xd9177,0x50132,50.0,20.0,0xf0a5,Kunitomo Rifle
+2,Rifle,135,0xd9177,0x50132,50.0,20.0,0x6e8f,Sakai Rifle
+2,Rifle,135,0xd9177,0x50132,50.0,20.0,0x328d,Negoro Rifle
+2,Rifle,135,0xd9177,0x50132,50.0,20.0,0x1e3d,Ravenwing Rifle
+2,Rifle,135,0xd9177,0xb5295,40.0,100.0,0xd1e0,Touchpaper Musket
+2,Rifle,135,0xd9177,0xd6a9e,10.0,50.0,0x4047,Inadome-style Matchlock
+2,Rifle,135,0xd9177,0xd6a9e,10.0,50.0,0x1d6c,Tatsuke-style Matchlock
+2,Hand Cannon,136,0x33b68,0x742f8,100.0,20.0,0xe475,Hand Cannon
+2,Hand Cannon,136,0x33b68,0x742f8,100.0,20.0,0x6576,Tokiwa Hand Cannon
+2,Hand Cannon,136,0x33b68,0x742f8,100.0,20.0,0x16f2,Ginshu Hand Cannon
+2,Hand Cannon,136,0x33b68,0x742f8,100.0,20.0,0x55e2,Yoryu Cannon
+2,Hand Cannon,136,0x33b68,0x742f8,100.0,20.0,0xcf01,Bellowing Tenryu
+2,Head,137,0xb2861,0x7e500,5.56,20.0,0x3133,Scout Armor (L): Mengu
+2,Head,137,0xb2861,0x7e500,5.56,20.0,0x831d,Thief Armor (L): Mengu
+2,Head,137,0xb2861,0x7e500,5.56,20.0,0x1866,Pirate Armor (L): Mengu
+2,Head,137,0xb2861,0x7e500,5.56,20.0,0x444d,Bandit Armor (L): Mengu
+2,Head,137,0xb2861,0x7e500,5.56,20.0,0xd4ea,Archer Garb: Hat
+2,Head,137,0xb2861,0x64346,5.56,25.0,0xf244,Bowman's Armor: Kasa
+2,Head,137,0xb2861,0x64346,5.56,25.0,0xe206,Onmyo Mage's Hunting Gear: Eboshi
+2,Head,137,0xb2861,0x64346,5.56,25.0,0xa4a4,Onmyo Mage's Joe: Eboshi
+2,Head,137,0xb2861,0x64346,5.56,25.0,0xad6e,Yamabushi Apparel: Tokin
+2,Head,137,0xb2861,0x2ae1,5.56,20.0,0x820,Gyousha's Apparel: Tokin
+2,Head,137,0xb2861,0x2ae1,5.56,20.0,0x1fe9,Iga Jonin Apparel: Hachigane
+2,Head,137,0xb2861,0x2ae1,5.56,20.0,0x41d5,Shinobi Apparel: Zukin
+2,Head,137,0xb2861,0x2ae1,5.56,20.0,0x359c,Chunin Apparel: Zukin
+2,Head,137,0xb2861,0x2ae1,5.56,20.0,0x68c4,Red Demon Armor (L): Kabuto
+2,Head,137,0xb2861,0xc530a,5.56,20.0,0xd3c0,Frontline Armor (L): Kabuto
+2,Head,137,0xb2861,0xc530a,5.56,20.0,0x8e99,Justice Ministry Armor (L): White Zukin
+2,Head,137,0xb2861,0xc530a,5.56,20.0,0x77ef,Strategist's Armor (L): Zukin
+2,Head,137,0xb2861,0xc530a,5.56,20.0,0x84b7,Yatagarasu Armor (L): Hitaiate
+2,Head,137,0xb2861,0xc530a,5.56,20.0,0x4cdd,Saika Clan Armor (L): Kasa
+2,Head,137,0xb2861,0x4bb32,5.56,40.0,0x850a,Rifle Captain's Armor (L): Kabuto
+2,Head,137,0xb2861,0x4bb32,5.56,30.0,0x6561,Legendary Strategist's Garb: Zukin
+2,Head,137,0xb2861,0x4bb32,5.56,30.0,0xe19e,Kojuro's Armor (L): Hachimaki
+2,Head,137,0xb2861,0x4bb32,5.56,0.0,0xb6d8,L 0023 CAP
+2,Head,137,0xb2861,0xf5a8,5.56,25.0,0x9526,Onmyo Mage's Suikan: Eboshi
+2,Head,137,0xb2861,0xf5a8,5.56,25.0,0xc227,Kuro-Garasu Armor (L): Mengu
+2,Head,137,0xb2861,0xf5a8,5.56,25.0,0x5a8c,Tower of London Guard: Hat
+2,Head,137,0xb2861,0xf5a8,5.56,25.0,0x59ed,Attendant's Armor (L): Kabuto
+2,Head,137,0xb2861,0x33c6d,5.56,25.0,0xca5c,Brawler's Armor (M): Kabuto
+2,Head,137,0xb2861,0x33c6d,5.56,25.0,0x2db4,Rogue Armor (H): Kabuto
+2,Head,137,0xb2861,0x33c6d,5.56,25.0,0xa4e5,Footsoldier Armor (M): Jingasa
+2,Head,137,0xb2861,0x33c6d,5.56,25.0,0x5e9f,Ronin Armor (M): Mengu 
+2,Head,137,0xb2861,0xef066,5.56,20.0,0xfdda,Veteran's Armor (M): Kabuto
+2,Head,137,0xb2861,0xef066,5.56,20.0,0x6fba,Warrior of the West: Kabuto
+2,Head,137,0xb2861,0xef066,5.56,20.0,0x55a4,Platemail Armor (M): Kabuto
+2,Head,137,0xb2861,0xef066,5.56,20.0,0x5d1d,Western Warlord's Armor (M): Kabuto
+2,Head,137,0xb2861,0xef066,5.56,20.0,0xa608,Fanatic's Armor (M): Kabuto
+2,Head,137,0xb2861,0xb0466,5.56,20.0,0xb691,Battlewise Armor (M): Kabuto
+2,Head,137,0xb2861,0xb0466,5.56,20.0,0x3993,Vassal's Armor (M): Kabuto
+2,Head,137,0xb2861,0xb0466,5.56,20.0,0x9adb,Kingo's Armor (M): Kabuto
+2,Head,137,0xb2861,0xb0466,5.56,20.0,0xeec,Frontline Warrior's Armor (M): Kabuto
+2,Head,137,0xb2861,0xb0466,5.56,20.0,0xac2,Ambush Unit Armor (M): Kabuto
+2,Head,137,0xb2861,0x48fbf,5.56,25.0,0xaa32,Gallantry Armor: Kabuto
+2,Head,137,0xb2861,0x48fbf,5.56,25.0,0xb0fb,Unit Leader's Armor (M): Kabuto
+2,Head,137,0xb2861,0x48fbf,5.56,25.0,0x8a4d,Samurai General's Armor (M): Kabuto
+2,Head,137,0xb2861,0x48fbf,5.56,25.0,0xa449,Nanban-Gusoku: Kabuto
+2,Head,137,0xb2861,0x528db,5.55,20.0,0xc700,Foreigner's Armor (M): Kabuto
+2,Head,137,0xb2861,0x528db,5.55,20.0,0x7d9d,Genius Strategist's Hachimaki
+2,Head,137,0xb2861,0x528db,5.55,20.0,0x7828,One-Eyed Dragon's Armor (M): Kabuto
+2,Head,137,0xb2861,0x528db,5.55,20.0,0xfadf,Nagake Armor (M): Kabuto
+2,Head,137,0xb2861,0x528db,5.55,20.0,0x2b92,Swallowtail Armor (M): Kabuto
+2,Head,137,0xb2861,0x55010,5.55,20.0,0xfdb0,Warlord Armor (H): Kabuto
+2,Head,137,0xb2861,0x55010,5.55,20.0,0x818,Unusual Armor (H): Mengu
+2,Head,137,0xb2861,0x55010,5.55,20.0,0x4d7,Tatenashi: Kabuto
+2,Head,137,0xb2861,0x55010,5.55,20.0,0x2104,Genji Armor (H): Kabuto
+2,Head,137,0xb2861,0x55010,5.55,20.0,0xfeb0,Karakawa Armor: Kabuto
+2,Head,137,0xb2861,0x98062,5.55,20.0,0x995,Heike Armor (H): Kabuto
+2,Head,137,0xb2861,0x98062,5.55,20.0,0x4acb,Kaido Armor (H): Hachimaki
+2,Head,137,0xb2861,0x98062,5.55,20.0,0xf24d,Four Great Commanders (H): Kabuto
+2,Head,137,0xb2861,0x98062,5.55,20.0,0xe442,Guard Armor (H): Kabuto
+2,Head,137,0xb2861,0x98062,5.55,20.0,0xc547,Obsidian Armor (H): Kabuto
+2,Head,137,0xb2861,0xc8def,5.55,20.0,0x3373,Hero's Armor (H): Kabuto
+2,Head,137,0xb2861,0xc8def,5.55,20.0,0xe0d6,Warrior Armor (H): Kabuto
+2,Head,137,0xb2861,0xc8def,5.55,20.0,0x6dd3,Greater Good: Kabuto
+2,Head,137,0xb2861,0xc8def,5.55,20.0,0x7681,Warrior of the East: Kabuto
+2,Head,137,0xb2861,0xc8def,5.55,20.0,0xf352,Armor of the Exceptional: Kabuto
+2,Head,137,0xb2861,0x52ce6,5.55,25.0,0x2dc5,The Raging Bull: Kabuto
+2,Head,137,0xb2861,0x52ce6,5.55,25.0,0x4440,Master Swordsman's Armor (H): Kan
+2,Head,137,0xb2861,0x52ce6,5.55,25.0,0xe7c7,Brave General (H): Kabuto
+2,Head,137,0xb2861,0x52ce6,5.55,25.0,0xacf7,Great Helm
+2,Head,137,0xb2861,0x50098,5.55,50.0,0x18c,Unrivaled Warrior's Armor: Kabuto
+2,Head,137,0xb2861,0x50098,5.55,50.0,0x5e78,Rikishi Unit's Armor (H): Kabuto
+2,Head,137,0xb2861,0xaee00,5.55,20.0,0xb6d7,Sarutobi Shinobi Apparel: Hachigane
+2,Head,137,0xb2861,0xaee00,5.55,20.0,0xe567,Togakushi Shinobi Apparel: Hachigane
+2,Head,137,0xb2861,0xaee00,5.55,20.0,0x2aea,Scion of Virtue's Armor: Kabuto
+2,Head,137,0xb2861,0xaee00,5.55,20.0,0x41b8,General of Kigetsu's Armor: Kabuto
+2,Head,137,0xb2861,0xaee00,5.55,20.0,0x89dc,Hiraishi Armor: Kabuto
+2,Head,137,0xb2861,0x6cedc,5.55,20.0,0xb8b8,Governor of Tosa's Armor (L): Kabuto
+2,Head,137,0xb2861,0x6cedc,5.55,20.0,0x445f,Hayabusa Shinobi Apparel: Hachigane
+2,Head,137,0xb2861,0x6cedc,5.55,20.0,0x55e4,Last Great General's Armor: Kabuto
+2,Head,137,0xb2861,0x6cedc,5.55,20.0,0xd7a0,Armor of the Rising Sun: Kabuto
+2,Head,137,0xb2861,0x6cedc,5.55,20.0,0x80e0,Child of the Sun's Armor: Kabuto
+2,Chest,138,0x9e62f,0xd63e5,5.56,20.0,0x51d7,Scout Armor (L): Do
+2,Chest,138,0x9e62f,0xd63e5,5.56,20.0,0xadc6,Thief Armor (L): Do
+2,Chest,138,0x9e62f,0xd63e5,5.56,20.0,0x6a4e,Pirate Armor (L): Do
+2,Chest,138,0x9e62f,0xd63e5,5.56,20.0,0x78bf,Bandit Armor (L): Do
+2,Chest,138,0x9e62f,0xd63e5,5.56,20.0,0xb52,Archer Garb: Robe
+2,Chest,138,0x9e62f,0xa7c4d,5.56,25.0,0xd281,Bowman's Armor: Joi
+2,Chest,138,0x9e62f,0xa7c4d,5.56,25.0,0xdbdb,Onmyo Mage's Hunting Gear: Joi
+2,Chest,138,0x9e62f,0xa7c4d,5.56,25.0,0x3c60,Onmyo Mage's Joe: Joi
+2,Chest,138,0x9e62f,0xa7c4d,5.56,25.0,0x51f9,Yamabushi Apparel: Joi
+2,Chest,138,0x9e62f,0xe0fbc,5.56,20.0,0x8460,Gyousha's Apparel: Joi
+2,Chest,138,0x9e62f,0xe0fbc,5.56,20.0,0x8a06,Iga Jonin Apparel: Do
+2,Chest,138,0x9e62f,0xe0fbc,5.56,20.0,0x91cd,Shinobi Apparel: Joi
+2,Chest,138,0x9e62f,0xe0fbc,5.56,20.0,0x9b6a,Chunin Apparel: Joi
+2,Chest,138,0x9e62f,0xe0fbc,5.56,20.0,0xa5d6,Red Demon Armor (L): Do
+2,Chest,138,0x9e62f,0x659ab,5.56,20.0,0x488e,Frontline Armor (L): Do
+2,Chest,138,0x9e62f,0x659ab,5.56,20.0,0xb24c,Justice Ministry Armor (L): Do
+2,Chest,138,0x9e62f,0x659ab,5.56,20.0,0x1696,Strategist's Armor (L): Do
+2,Chest,138,0x9e62f,0x659ab,5.56,20.0,0xf255,Yatagarasu Armor (L): Do
+2,Chest,138,0x9e62f,0x659ab,5.56,20.0,0xaf10,Saika Clan Armor (L): Do
+2,Chest,138,0x9e62f,0xbd9e5,5.56,40.0,0x4b0d,Rifle Captain's Armor (L): Do
+2,Chest,138,0x9e62f,0xbd9e5,5.56,20.0,0xb605,Legendary Strategist's Garb: Kinu
+2,Chest,138,0x9e62f,0xbd9e5,5.56,20.0,0x7ce1,Kojuro's Armor (L): Do
+2,Chest,138,0x9e62f,0xbd9e5,5.56,20.0,0x498f,Yagyu Garb: Kinu
+2,Chest,138,0x9e62f,0xcf5f0,5.56,25.0,0x56af,Onmyo Mage's Suikan: Joi
+2,Chest,138,0x9e62f,0xcf5f0,5.56,25.0,0xbfb8,Kuro-Garasu Armor (L): Do
+2,Chest,138,0x9e62f,0xcf5f0,5.56,25.0,0x6cfb,Tower of London Guard: Coat
+2,Chest,138,0x9e62f,0xcf5f0,5.56,25.0,0xd88d,Attendant's Armor (L): Do
+2,Chest,138,0x9e62f,0x19e38,5.56,20.0,0xc75c,Brawler's Armor (M): Do
+2,Chest,138,0x9e62f,0x19e38,5.56,20.0,0xd5e7,Youngblood Armor (M): Do
+2,Chest,138,0x9e62f,0x19e38,5.56,20.0,0x94b0,Rogue Armor (H): Do
+2,Chest,138,0x9e62f,0x19e38,5.56,20.0,0x426a,Footsoldier Armor (M): Do
+2,Chest,138,0x9e62f,0x19e38,5.56,20.0,0xfd3b,Ronin Armor (M): Do
+2,Chest,138,0x9e62f,0x18394,5.56,20.0,0x9b22,Veteran's Armor (M): Do
+2,Chest,138,0x9e62f,0x18394,5.56,20.0,0x7eff,Warrior of the West: Do
+2,Chest,138,0x9e62f,0x18394,5.56,20.0,0x3d81,Platemail Armor (M): Do
+2,Chest,138,0x9e62f,0x18394,5.56,20.0,0xe937,Western Warlord's Armor (M): Do
+2,Chest,138,0x9e62f,0x18394,5.56,20.0,0x3f7b,Fanatic's Armor (M): Do
+2,Chest,138,0x9e62f,0x41624,5.56,20.0,0xc67c,Battlewise Armor (M): Do
+2,Chest,138,0x9e62f,0x41624,5.56,20.0,0xde8c,Vassal's Armor (M): Do
+2,Chest,138,0x9e62f,0x41624,5.56,20.0,0x2391,Kingo's Armor (M): Do
+2,Chest,138,0x9e62f,0x41624,5.56,20.0,0xe3eb,Frontline Warrior's Armor (M): Do
+2,Chest,138,0x9e62f,0x41624,5.56,20.0,0x1620,Ambush Unit Armor (M): Do
+2,Chest,138,0x9e62f,0x1413,5.56,20.0,0x27b6,Gallantry Armor: Do
+2,Chest,138,0x9e62f,0x1413,5.56,20.0,0x1597,Unit Leader's Armor (M): Do
+2,Chest,138,0x9e62f,0x1413,5.56,20.0,0xd6a2,Samurai General's Armor (M): Do
+2,Chest,138,0x9e62f,0x1413,5.56,20.0,0xb39b,Demon King's Kisenaga: Do
+2,Chest,138,0x9e62f,0x1413,5.56,20.0,0x88ad,Nanban-Gusoku: Do
+2,Chest,138,0x9e62f,0x548,5.55,20.0,0x8505,Foreigner's Armor (M): Do
+2,Chest,138,0x9e62f,0x548,5.55,20.0,0x817a,Genius Strategist's Garb
+2,Chest,138,0x9e62f,0x548,5.55,20.0,0xaba5,One-Eyed Dragon's Armor (M): Do
+2,Chest,138,0x9e62f,0x548,5.55,20.0,0xaf45,Nagake Armor (M): Do
+2,Chest,138,0x9e62f,0x548,5.55,20.0,0xed46,Swallowtail Armor (M): Do
+2,Chest,138,0x9e62f,0x8c897,5.55,20.0,0x910,Warlord Armor (H): Do
+2,Chest,138,0x9e62f,0x8c897,5.55,20.0,0x4be4,Unusual Armor (H): Do
+2,Chest,138,0x9e62f,0x8c897,5.55,20.0,0x6ce8,Tatenashi: Do
+2,Chest,138,0x9e62f,0x8c897,5.55,20.0,0xf12c,Genji Armor (H): Do
+2,Chest,138,0x9e62f,0x8c897,5.55,20.0,0x27e5,Karakawa Armor: Do
+2,Chest,138,0x9e62f,0x92d97,5.55,20.0,0xcb51,Heike Armor (H): Do
+2,Chest,138,0x9e62f,0x92d97,5.55,20.0,0x5900,Kaido Armor (H): Do
+2,Chest,138,0x9e62f,0x92d97,5.55,20.0,0x57de,Four Great Commanders (H): Do
+2,Chest,138,0x9e62f,0x92d97,5.55,20.0,0xbfb3,Guard Armor (H): Do
+2,Chest,138,0x9e62f,0x92d97,5.55,20.0,0x3351,Obsidian Armor (H): Do
+2,Chest,138,0x9e62f,0xeba96,5.55,20.0,0xbde0,Hero's Armor (H): Do
+2,Chest,138,0x9e62f,0xeba96,5.55,20.0,0xada2,Warrior Armor (H): Do
+2,Chest,138,0x9e62f,0xeba96,5.55,20.0,0x4159,Greater Good: Do
+2,Chest,138,0x9e62f,0xeba96,5.55,20.0,0x22cc,Warrior of the East: Do
+2,Chest,138,0x9e62f,0xeba96,5.55,20.0,0xa55e,Armor of the Exceptional: Do
+2,Chest,138,0x9e62f,0x76ff3,5.55,25.0,0x4340,The Raging Bull: Do
+2,Chest,138,0x9e62f,0x76ff3,5.55,25.0,0x3af5,Master Swordsman's Armor (H): Do
+2,Chest,138,0x9e62f,0x76ff3,5.55,25.0,0x9548,Brave General (H): Do
+2,Chest,138,0x9e62f,0x76ff3,5.55,25.0,0xea93,Breastplate
+2,Chest,138,0x9e62f,0x5b771,5.55,50.0,0x903c,Unrivaled Warrior's Armor: Do
+2,Chest,138,0x9e62f,0x5b771,5.55,50.0,0x6fe2,Rikishi Unit's Armor (H): Do
+2,Chest,138,0x9e62f,0xbe2a0,5.55,20.0,0x3e32,Sarutobi Shinobi Apparel: Joi
+2,Chest,138,0x9e62f,0xbe2a0,5.55,20.0,0x2147,Togakushi Shinobi Apparel: Joi
+2,Chest,138,0x9e62f,0xbe2a0,5.55,20.0,0xa0a8,Scion of Virtue's Armor: Do
+2,Chest,138,0x9e62f,0xbe2a0,5.55,20.0,0x31ed,General of Kigetsu's Armor: Do
+2,Chest,138,0x9e62f,0xbe2a0,5.55,20.0,0xd6b1,Hiraishi Armor: Do
+2,Chest,138,0x9e62f,0x5fe17,5.55,20.0,0xfce2,Governor of Tosa's Armor (L): Do
+2,Chest,138,0x9e62f,0x5fe17,5.55,20.0,0x50f6,Hayabusa Shinobi Apparel: Joi
+2,Chest,138,0x9e62f,0x5fe17,5.55,20.0,0xda3a,Last Great General's Armor: Do
+2,Chest,138,0x9e62f,0x5fe17,5.55,20.0,0x6665,Armor of the Rising Sun: Do
+2,Chest,138,0x9e62f,0x5fe17,5.55,20.0,0xc791,Child of the Sun's Armor: Do
+2,Hands,139,0xa0405,0x4173f,5.56,20.0,0xaf5,Scout Armor (L): Kote
+2,Hands,139,0xa0405,0x4173f,5.56,20.0,0x715e,Thief Armor (L): Kote
+2,Hands,139,0xa0405,0x4173f,5.56,20.0,0x775c,Pirate Armor (L): Kote
+2,Hands,139,0xa0405,0x4173f,5.56,20.0,0x854f,Bandit Armor (L): Kote
+2,Hands,139,0xa0405,0x4173f,5.56,20.0,0xd032,Archer Garb: Kote
+2,Hands,139,0xa0405,0x4eaae,5.56,25.0,0xf29a,Bowman's Armor: Kote
+2,Hands,139,0xa0405,0x4eaae,5.56,25.0,0x61a,Onmyo Mage's Hunting Gear: Tekko
+2,Hands,139,0xa0405,0x4eaae,5.56,25.0,0x9c36,Onmyo Mage's Joe: Tekko
+2,Hands,139,0xa0405,0x4eaae,5.56,25.0,0xcb5c,Yamabushi Apparel: Tekko
+2,Hands,139,0xa0405,0xa0d74,5.56,20.0,0x5d6c,Gyousha's Apparel: Tekko
+2,Hands,139,0xa0405,0xa0d74,5.56,20.0,0x954b,Iga Jonin Apparel: Kote
+2,Hands,139,0xa0405,0xa0d74,5.56,20.0,0xa51c,Shinobi Apparel: Tekko
+2,Hands,139,0xa0405,0xa0d74,5.56,20.0,0x8983,Chunin Apparel: Tekko
+2,Hands,139,0xa0405,0xa0d74,5.56,20.0,0x6e48,Red Demon Armor (L): Kote
+2,Hands,139,0xa0405,0x15e46,5.56,20.0,0xaf1,Frontline Armor (L): Kote
+2,Hands,139,0xa0405,0x15e46,5.56,20.0,0xeeb8,Justice Ministry Armor (L): Kote
+2,Hands,139,0xa0405,0x15e46,5.56,20.0,0x11b7,Strategist's Armor (L): Kote
+2,Hands,139,0xa0405,0x15e46,5.56,20.0,0x675c,Yatagarasu Armor (L): Kote
+2,Hands,139,0xa0405,0x15e46,5.56,20.0,0x222e,Saika Clan Armor (L): Kote
+2,Hands,139,0xa0405,0xa1cce,5.56,50.0,0xb0a8,Rifle Captain's Armor (L): Kote
+2,Hands,139,0xa0405,0xa1cce,5.56,0.0,0x4ba1,L 0021 ARM
+2,Hands,139,0xa0405,0xa1cce,5.56,50.0,0x4726,Kojuro's Armor (L): Kote
+2,Hands,139,0xa0405,0xa1cce,5.56,0.0,0xf91b,L 0023 ARM
+2,Hands,139,0xa0405,0xbf6b8,5.56,25.0,0xd9b9,Onmyo Mage's Suikan: Tekko
+2,Hands,139,0xa0405,0xbf6b8,5.56,25.0,0x7dfa,Kuro-Garasu Armor (L): Kote
+2,Hands,139,0xa0405,0xbf6b8,5.56,25.0,0x3b1,Tower of London Guard: Gloves
+2,Hands,139,0xa0405,0xbf6b8,5.56,25.0,0x936f,Attendant's Armor (L): Kote
+2,Hands,139,0xa0405,0x8f13e,5.56,20.0,0x2640,Brawler's Armor (M): Kote
+2,Hands,139,0xa0405,0x8f13e,5.56,20.0,0x75b9,Youngblood Armor (M): Kote
+2,Hands,139,0xa0405,0x8f13e,5.56,20.0,0x291b,Rogue Armor (H): Kote
+2,Hands,139,0xa0405,0x8f13e,5.56,20.0,0xb5a0,Footsoldier Armor (M): Kote
+2,Hands,139,0xa0405,0x8f13e,5.56,20.0,0xbcea,Ronin Armor (M): Kote
+2,Hands,139,0xa0405,0x974c1,5.56,20.0,0x9fff,Veteran's Armor (M): Kote
+2,Hands,139,0xa0405,0x974c1,5.56,20.0,0x38ce,Warrior of the West: Kote
+2,Hands,139,0xa0405,0x974c1,5.56,20.0,0x5cdc,Platemail Armor (M): Kote
+2,Hands,139,0xa0405,0x974c1,5.56,20.0,0x2ca,Western Warlord's Armor (M): Kote
+2,Hands,139,0xa0405,0x974c1,5.56,20.0,0x9d0c,Fanatic's Armor (M): Kote
+2,Hands,139,0xa0405,0x5e8e7,5.56,20.0,0xbda2,Battlewise Armor (M): Kote
+2,Hands,139,0xa0405,0x5e8e7,5.56,20.0,0x22d3,Vassal's Armor (M): Kote
+2,Hands,139,0xa0405,0x5e8e7,5.56,20.0,0xc938,Kingo's Armor (M): Kote
+2,Hands,139,0xa0405,0x5e8e7,5.56,20.0,0xe28e,Frontline Warrior's Armor (M): Kote
+2,Hands,139,0xa0405,0x5e8e7,5.56,20.0,0x3b97,Ambush Unit Armor (M): Kote
+2,Hands,139,0xa0405,0xdfb22,5.56,20.0,0xe633,Gallantry Armor: Kote
+2,Hands,139,0xa0405,0xdfb22,5.56,20.0,0x603,Unit Leader's Armor (M): Kote
+2,Hands,139,0xa0405,0xdfb22,5.56,20.0,0xb69,Samurai General's Armor (M): Kote
+2,Hands,139,0xa0405,0xdfb22,5.56,20.0,0x7bc,Demon King's Kisenaga: Kote
+2,Hands,139,0xa0405,0xdfb22,5.56,20.0,0xf549,Nanban-Gusoku: Kote
+2,Hands,139,0xa0405,0x7f5f2,5.55,20.0,0x2c0,Foreigner's Armor (M): Kote
+2,Hands,139,0xa0405,0x7f5f2,5.55,20.0,0x5cd3,Genius Strategist's Tekko
+2,Hands,139,0xa0405,0x7f5f2,5.55,20.0,0xd0bf,One-Eyed Dragon's Armor (M): Kote
+2,Hands,139,0xa0405,0x7f5f2,5.55,20.0,0x1205,Nagake Armor (M): Kote
+2,Hands,139,0xa0405,0x7f5f2,5.55,20.0,0x1883,Swallowtail Armor (M): Kote
+2,Hands,139,0xa0405,0x1015a,5.55,20.0,0x7e63,Warlord Armor (H): Kote
+2,Hands,139,0xa0405,0x1015a,5.55,20.0,0x40d0,Unusual Armor (H): Kote
+2,Hands,139,0xa0405,0x1015a,5.55,20.0,0xa7dc,Tatenashi: Kote
+2,Hands,139,0xa0405,0x1015a,5.55,20.0,0x4023,Genji Armor (H): Kote
+2,Hands,139,0xa0405,0x1015a,5.55,20.0,0x1c5d,Karakawa Armor: Kote
+2,Hands,139,0xa0405,0x83a8a,5.55,20.0,0x1671,Heike Armor (H): Kote
+2,Hands,139,0xa0405,0x83a8a,5.55,20.0,0xe964,Kaido Armor (H): Kote
+2,Hands,139,0xa0405,0x83a8a,5.55,20.0,0xbbcc,Four Great Commanders (H): Kote
+2,Hands,139,0xa0405,0x83a8a,5.55,20.0,0xbaed,Guard Armor (H): Kote
+2,Hands,139,0xa0405,0x83a8a,5.55,20.0,0x4cba,Obsidian Armor (H): Kote
+2,Hands,139,0xa0405,0x3a53e,5.55,20.0,0xce08,Hero's Armor (H): Kote
+2,Hands,139,0xa0405,0x3a53e,5.55,20.0,0xe629,Warrior Armor (H): Kote
+2,Hands,139,0xa0405,0x3a53e,5.55,20.0,0x2c08,Greater Good: Kote
+2,Hands,139,0xa0405,0x3a53e,5.55,20.0,0x853c,Warrior of the East: Kote
+2,Hands,139,0xa0405,0x3a53e,5.55,20.0,0x4173,Armor of the Exceptional: Kote
+2,Hands,139,0xa0405,0x72463,5.55,25.0,0xf14b,The Raging Bull: Kote
+2,Hands,139,0xa0405,0x72463,5.55,25.0,0x8cc,Master Swordsman's Armor (H): Kote
+2,Hands,139,0xa0405,0x72463,5.55,25.0,0x19f5,Brave General (H): Kote
+2,Hands,139,0xa0405,0x72463,5.55,25.0,0x5b85,Gauntlets
+2,Hands,139,0xa0405,0xf2b71,5.55,50.0,0xd163,Unrivaled Warrior's Armor: Kote
+2,Hands,139,0xa0405,0xf2b71,5.55,50.0,0x7ee5,Rikishi Unit's Armor (H): Kote
+2,Hands,139,0xa0405,0x5df9d,5.55,20.0,0x2c9,Sarutobi Shinobi Apparel: Kote
+2,Hands,139,0xa0405,0x5df9d,5.55,20.0,0x17c7,Togakushi Shinobi Apparel: Kote
+2,Hands,139,0xa0405,0x5df9d,5.55,20.0,0xdc21,Scion of Virtue's Armor: Kote
+2,Hands,139,0xa0405,0x5df9d,5.55,20.0,0xd5aa,General of Kigetsu's Armor: Kote
+2,Hands,139,0xa0405,0x5df9d,5.55,20.0,0xfee6,Hiraishi Armor: Kote
+2,Hands,139,0xa0405,0xd7987,5.55,20.0,0xf3a5,Governor of Tosa's Armor (L): Kote
+2,Hands,139,0xa0405,0xd7987,5.55,20.0,0x1390,Hayabusa Shinobi Apparel: Kote
+2,Hands,139,0xa0405,0xd7987,5.55,20.0,0xeda9,Last Great General's Armor: Kote
+2,Hands,139,0xa0405,0xd7987,5.55,20.0,0x40d2,Armor of the Rising Sun: Kote
+2,Hands,139,0xa0405,0xd7987,5.55,20.0,0x4aae,Child of the Sun's Armor: Kote
+2,Legs,140,0xc0f7b,0xb32ce,5.56,20.0,0xbe7a,Scout Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xb32ce,5.56,20.0,0xcbce,Thief Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xb32ce,5.56,20.0,0xf758,Pirate Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xb32ce,5.56,20.0,0x51ad,Bandit Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xb32ce,5.56,20.0,0xeaed,Archer Garb: Hakama
+2,Legs,140,0xc0f7b,0x40725,5.56,25.0,0x568e,Bowman's Armor: Hakama
+2,Legs,140,0xc0f7b,0x40725,5.56,25.0,0xb0cb,Onmyo Mage's Hunting Gear: Hakama
+2,Legs,140,0xc0f7b,0x40725,5.56,25.0,0xb7c2,Onmyo Mage's Joe: Hakama
+2,Legs,140,0xc0f7b,0x40725,5.56,25.0,0xda39,Yamabushi Apparel: Hakama
+2,Legs,140,0xc0f7b,0x1f618,5.56,20.0,0xd853,Gyousha's Apparel: Hakama
+2,Legs,140,0xc0f7b,0x1f618,5.56,20.0,0xc60d,Iga Jonin Apparel: Hizayoroi
+2,Legs,140,0xc0f7b,0x1f618,5.56,20.0,0xd10e,Shinobi Apparel: Hakama
+2,Legs,140,0xc0f7b,0x1f618,5.56,20.0,0x104c,Chunin Apparel: Hakama
+2,Legs,140,0xc0f7b,0x1f618,5.56,20.0,0x85d2,Red Demon Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xd17ab,5.56,20.0,0x922b,Frontline Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xd17ab,5.56,20.0,0xb28e,Justice Ministry Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xd17ab,5.56,20.0,0x4b8a,Strategist's Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xd17ab,5.56,20.0,0xbe84,Yatagarasu Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0xd17ab,5.56,20.0,0x2baa,Saika Clan Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0x9ba43,5.56,40.0,0xc8d6,Rifle Captain's Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0x9ba43,5.56,20.0,0x6423,Legendary Strategist's Garb: Hakama
+2,Legs,140,0xc0f7b,0x9ba43,5.56,20.0,0x8193,Kojuro's Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0x9ba43,5.56,20.0,0x2376,Yagyu Garb: Hakama
+2,Legs,140,0xc0f7b,0x8e42b,5.56,25.0,0x699e,Onmyo Mage's Suikan: Hakama
+2,Legs,140,0xc0f7b,0x8e42b,5.56,25.0,0xce82,Kuro-Garasu Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0x8e42b,5.56,25.0,0xc5ae,Tower of London Guard: Trousers
+2,Legs,140,0xc0f7b,0x8e42b,5.56,25.0,0x6e27,Attendant's Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0x517a4,5.56,20.0,0x3871,Brawler's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x517a4,5.56,20.0,0x8856,Youngblood Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x517a4,5.56,20.0,0xff75,Rogue Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0x517a4,5.56,20.0,0x28df,Footsoldier Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x517a4,5.56,20.0,0x9acb,Ronin Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x2073,5.56,20.0,0x2bd3,Veteran's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x2073,5.56,20.0,0xc498,Warrior of the West: Hizayoroi
+2,Legs,140,0xc0f7b,0x2073,5.56,20.0,0x29ff,Platemail Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x2073,5.56,20.0,0x6c6f,Western Warlord's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x2073,5.56,20.0,0x36db,Fanatic's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x21f36,5.56,20.0,0x1389,Battlewise Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x21f36,5.56,20.0,0x2c37,Vassal's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x21f36,5.56,20.0,0xc8f8,Kingo's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x21f36,5.56,20.0,0x5cc5,Frontline Warrior's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x21f36,5.56,20.0,0x6447,Ambush Unit Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x72f49,5.56,20.0,0xb5ad,Gallantry Armor: Hizayoroi
+2,Legs,140,0xc0f7b,0x72f49,5.56,20.0,0xcab4,Unit Leader's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x72f49,5.56,20.0,0x4ffc,Samurai General's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0x72f49,5.56,20.0,0x5182,Demon King's Kisenaga: Hizayoroi
+2,Legs,140,0xc0f7b,0x72f49,5.56,20.0,0x91f3,Nanban-Gusoku: Hizayoroi
+2,Legs,140,0xc0f7b,0xb4db7,5.55,20.0,0xd2d5,Foreigner's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0xb4db7,5.55,20.0,0xc604,Genius Strategist's Hakama
+2,Legs,140,0xc0f7b,0xb4db7,5.55,20.0,0xd25f,One-Eyed Dragon's Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0xb4db7,5.55,20.0,0x5ac8,Nagake Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0xb4db7,5.55,20.0,0x7576,Swallowtail Armor (M): Hizayoroi
+2,Legs,140,0xc0f7b,0xc8d02,5.55,20.0,0xc8db,Warlord Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0xc8d02,5.55,20.0,0xd0b7,Unusual Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0xc8d02,5.55,20.0,0xce7,Tatenashi: Hizayoroi
+2,Legs,140,0xc0f7b,0xc8d02,5.55,20.0,0xc471,Genji Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0xc8d02,5.55,20.0,0xdfab,Karakawa Armor: Hizayoroi
+2,Legs,140,0xc0f7b,0xcd1fe,5.55,20.0,0xb3a4,Heike Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0xcd1fe,5.55,20.0,0x76b7,Kaido Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0xcd1fe,5.55,20.0,0x829c,Four Great Commanders (H): Hizayoroi
+2,Legs,140,0xc0f7b,0xcd1fe,5.55,20.0,0x10e6,Guard Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0xcd1fe,5.55,20.0,0x698,Obsidian Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0x2d6dc,5.55,20.0,0x3e99,Hero's Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0x2d6dc,5.55,20.0,0xcfec,Warrior Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0x2d6dc,5.55,20.0,0xec64,Greater Good: Hizayoroi
+2,Legs,140,0xc0f7b,0x2d6dc,5.55,20.0,0x181c,Warrior of the East: Hizayoroi
+2,Legs,140,0xc0f7b,0x2d6dc,5.55,20.0,0x8730,Armor of the Exceptional: Hizayoroi
+2,Legs,140,0xc0f7b,0x5f0cc,5.55,25.0,0x8b1b,The Raging Bull: Hizayoroi
+2,Legs,140,0xc0f7b,0x5f0cc,5.55,25.0,0x3991,Master Swordsman's Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0x5f0cc,5.55,25.0,0xd515,Brave General (H): Hizayoroi
+2,Legs,140,0xc0f7b,0x5f0cc,5.55,25.0,0xbb78,Cuisses
+2,Legs,140,0xc0f7b,0xa8f6,5.55,50.0,0x3573,Unrivaled Warrior's Armor: Hizayoroi
+2,Legs,140,0xc0f7b,0xa8f6,5.55,50.0,0xb7e9,Rikishi Unit's Armor (H): Hizayoroi
+2,Legs,140,0xc0f7b,0x1df6f,5.55,20.0,0x287c,Sarutobi Shinobi Apparel: Hakama
+2,Legs,140,0xc0f7b,0x1df6f,5.55,20.0,0x66dc,Togakushi Shinobi Apparel: Hakama
+2,Legs,140,0xc0f7b,0x1df6f,5.55,20.0,0x4bff,Scion of Virtue's Armor: Hizayoroi
+2,Legs,140,0xc0f7b,0x1df6f,5.55,20.0,0x3d00,General of Kigetsu's Armor: Hizayoroi
+2,Legs,140,0xc0f7b,0x1df6f,5.55,20.0,0xc9aa,Hiraishi Armor: Hizayoroi
+2,Legs,140,0xc0f7b,0x57c30,5.55,20.0,0x3568,Governor of Tosa's Armor (L): Hizayoroi
+2,Legs,140,0xc0f7b,0x57c30,5.55,20.0,0x82b9,Hayabusa Shinobi Apparel: Hakama
+2,Legs,140,0xc0f7b,0x57c30,5.55,20.0,0x815f,Last Great General's Armor: Hizayoroi
+2,Legs,140,0xc0f7b,0x57c30,5.55,20.0,0x2219,Armor of the Rising Sun: Hizayoroi
+2,Legs,140,0xc0f7b,0x57c30,5.55,20.0,0xabcc,Child of the Sun's Armor: Hizayoroi
+2,Feet,141,0x93bba,0xb5bab,5.56,20.0,0x7715,Scout Armor (L): Suneate
+2,Feet,141,0x93bba,0xb5bab,5.56,20.0,0x7ce0,Thief Armor (L): Suneate
+2,Feet,141,0x93bba,0xb5bab,5.56,20.0,0x718b,Pirate Armor (L): Suneate
+2,Feet,141,0x93bba,0xb5bab,5.56,20.0,0x4685,Bandit Armor (L): Suneate
+2,Feet,141,0x93bba,0xb5bab,5.56,20.0,0x5e79,Archer Garb: Waraji
+2,Feet,141,0x93bba,0xb05de,5.56,25.0,0x1638,Bowman's Armor: Waraji
+2,Feet,141,0x93bba,0xb05de,5.56,25.0,0xe4e4,Onmyo Mage's Hunting Gear: Kutsu
+2,Feet,141,0x93bba,0xb05de,5.56,25.0,0xa362,Onmyo Mage's Joe: Kutsu
+2,Feet,141,0x93bba,0xb05de,5.56,25.0,0x2bff,Yamabushi Apparel: Waraji
+2,Feet,141,0x93bba,0xcea00,5.56,20.0,0x8552,Gyousha's Apparel: Waraji
+2,Feet,141,0x93bba,0xcea00,5.56,20.0,0xabe3,Iga Jonin Apparel: Suneate
+2,Feet,141,0x93bba,0xcea00,5.56,20.0,0xcb61,Shinobi Apparel: Kyahan
+2,Feet,141,0x93bba,0xcea00,5.56,20.0,0x7920,Chunin Apparel: Kyahan
+2,Feet,141,0x93bba,0xcea00,5.56,20.0,0x1cd5,Red Demon Armor (L): Suneate
+2,Feet,141,0x93bba,0xb4260,5.56,20.0,0x145,Frontline Armor (L): Suneate
+2,Feet,141,0x93bba,0xb4260,5.56,20.0,0xaba3,Justice Ministry Armor (L): Suneate
+2,Feet,141,0x93bba,0xb4260,5.56,20.0,0xc4c,Strategist's Armor (L): Suneate
+2,Feet,141,0x93bba,0xb4260,5.56,20.0,0xc6c2,Yatagarasu Armor (L): Suneate
+2,Feet,141,0x93bba,0xb4260,5.56,20.0,0x575a,Saika Clan Armor (L): Suneate
+2,Feet,141,0x93bba,0xea878,5.56,40.0,0x54ce,Rifle Captain's Armor (L): Suneate
+2,Feet,141,0x93bba,0xea878,5.56,20.0,0x3f14,Legendary Strategist's Garb: Kutsu
+2,Feet,141,0x93bba,0xea878,5.56,20.0,0xb6a7,Kojuro's Armor (L): Suneate
+2,Feet,141,0x93bba,0xea878,5.56,20.0,0xa927,Yagyu Garb: Zori
+2,Feet,141,0x93bba,0x83464,5.56,25.0,0x1ea5,Onmyo Mage's Suikan: Kutsu
+2,Feet,141,0x93bba,0x83464,5.56,25.0,0x2b2a,Kuro-Garasu Armor (L): Suneate
+2,Feet,141,0x93bba,0x83464,5.56,25.0,0x1d58,Tower of London Guard: Boots
+2,Feet,141,0x93bba,0x83464,5.56,25.0,0xac50,Attendant's Armor (L): Suneate
+2,Feet,141,0x93bba,0x3f030,5.56,20.0,0xe5ea,Brawler's Armor (M): Suneate
+2,Feet,141,0x93bba,0x3f030,5.56,20.0,0x2abf,Youngblood Armor (M): Suneate
+2,Feet,141,0x93bba,0x3f030,5.56,20.0,0xf16b,Rogue Armor (H): Suneate
+2,Feet,141,0x93bba,0x3f030,5.56,20.0,0x5862,Footsoldier Armor (M): Suneate
+2,Feet,141,0x93bba,0x3f030,5.56,20.0,0xdac9,Ronin Armor (M): Suneate
+2,Feet,141,0x93bba,0x2bd9c,5.56,20.0,0x2974,Veteran's Armor (M): Suneate
+2,Feet,141,0x93bba,0x2bd9c,5.56,20.0,0xa580,Warrior of the West: Suneate
+2,Feet,141,0x93bba,0x2bd9c,5.56,20.0,0x30f7,Platemail Armor (M): Suneate
+2,Feet,141,0x93bba,0x2bd9c,5.56,20.0,0x3d35,Western Warlord's Armor (M): Suneate
+2,Feet,141,0x93bba,0x2bd9c,5.56,20.0,0xc1b2,Fanatic's Armor (M): Suneate
+2,Feet,141,0x93bba,0xd09b9,5.56,20.0,0x505e,Battlewise Armor (M): Suneate
+2,Feet,141,0x93bba,0xd09b9,5.56,20.0,0x3e41,Vassal's Armor (M): Suneate
+2,Feet,141,0x93bba,0xd09b9,5.56,20.0,0xe6bf,Kingo's Armor (M): Suneate
+2,Feet,141,0x93bba,0xd09b9,5.56,20.0,0xbc27,Frontline Warrior's Armor (M): Suneate
+2,Feet,141,0x93bba,0xd09b9,5.56,20.0,0xce94,Ambush Unit Armor (M): Suneate
+2,Feet,141,0x93bba,0x6dadb,5.56,20.0,0x15b5,Gallantry Armor: Suneate
+2,Feet,141,0x93bba,0x6dadb,5.56,20.0,0xea27,Unit Leader's Armor (M): Suneate
+2,Feet,141,0x93bba,0x6dadb,5.56,20.0,0x4a53,Samurai General's Armor (M): Suneate
+2,Feet,141,0x93bba,0x6dadb,5.56,20.0,0x524c,Demon King's Kisenaga: Suneate
+2,Feet,141,0x93bba,0x6dadb,5.56,20.0,0x844b,Nanban-Gusoku: Suneate
+2,Feet,141,0x93bba,0xf2c6d,5.55,20.0,0x36d2,Foreigner's Armor (M): Suneate
+2,Feet,141,0x93bba,0xf2c6d,5.55,20.0,0x889a,Genius Strategist's Geta
+2,Feet,141,0x93bba,0xf2c6d,5.55,20.0,0x6a98,One-Eyed Dragon's Armor (M): Suneate
+2,Feet,141,0x93bba,0xf2c6d,5.55,20.0,0x5dfc,Nagake Armor (M): Suneate
+2,Feet,141,0x93bba,0xf2c6d,5.55,20.0,0x3369,Swallowtail Armor (M): Suneate
+2,Feet,141,0x93bba,0xc5388,5.55,20.0,0x9956,Warlord Armor (H): Suneate
+2,Feet,141,0x93bba,0xc5388,5.55,20.0,0xc494,Unusual Armor (H): Suneate
+2,Feet,141,0x93bba,0xc5388,5.55,20.0,0x4c3c,Tatenashi: Suneate
+2,Feet,141,0x93bba,0xc5388,5.55,20.0,0xd45a,Genji Armor (H): Suneate
+2,Feet,141,0x93bba,0xc5388,5.55,20.0,0xe30b,Karakawa Armor: Suneate
+2,Feet,141,0x93bba,0xacf11,5.55,20.0,0xd0b1,Heike Armor (H): Suneate
+2,Feet,141,0x93bba,0xacf11,5.55,20.0,0xc2de,Kaido Armor (H): Suneate
+2,Feet,141,0x93bba,0xacf11,5.55,20.0,0x4618,Four Great Commanders (H): Suneate
+2,Feet,141,0x93bba,0xacf11,5.55,20.0,0x6892,Guard Armor (H): Suneate
+2,Feet,141,0x93bba,0xacf11,5.55,20.0,0x36c2,Obsidian Armor (H): Suneate
+2,Feet,141,0x93bba,0xe114c,5.55,20.0,0xfa15,Hero's Armor (H): Suneate
+2,Feet,141,0x93bba,0xe114c,5.55,20.0,0x882,Warrior Armor (H): Suneate
+2,Feet,141,0x93bba,0xe114c,5.55,20.0,0x19aa,Greater Good: Suneate
+2,Feet,141,0x93bba,0xe114c,5.55,20.0,0x60bd,Warrior of the East: Suneate
+2,Feet,141,0x93bba,0xe114c,5.55,20.0,0xd83e,Armor of the Exceptional: Suneate
+2,Feet,141,0x93bba,0xb0883,5.55,25.0,0x8154,The Raging Bull: Suneate
+2,Feet,141,0x93bba,0xb0883,5.55,25.0,0xc864,Master Swordsman's Armor (H): Suneate
+2,Feet,141,0x93bba,0xb0883,5.55,25.0,0xf83e,Brave General (H): Suneate
+2,Feet,141,0x93bba,0xb0883,5.55,25.0,0xf39b,Greaves
+2,Feet,141,0x93bba,0x950d4,5.55,50.0,0xc2cf,Unrivaled Warrior's Armor: Suneate
+2,Feet,141,0x93bba,0x950d4,5.55,50.0,0x4a81,Rikishi Unit's Armor (H): Suneate
+2,Feet,141,0x93bba,0x68cd0,5.55,20.0,0xd517,Sarutobi Shinobi Apparel: Suneate
+2,Feet,141,0x93bba,0x68cd0,5.55,20.0,0x51a9,Togakushi Shinobi Apparel: Suneate
+2,Feet,141,0x93bba,0x68cd0,5.55,20.0,0xcb17,Scion of Virtue's Armor: Suneate
+2,Feet,141,0x93bba,0x68cd0,5.55,20.0,0xfef0,General of Kigetsu's Armor: Suneate
+2,Feet,141,0x93bba,0x68cd0,5.55,20.0,0x4f41,Hiraishi Armor: Suneate
+2,Feet,141,0x93bba,0x433f7,5.55,20.0,0xae99,Governor of Tosa's Armor (L): Suneate
+2,Feet,141,0x93bba,0x433f7,5.55,20.0,0xc044,Hayabusa Shinobi Apparel: Suneate
+2,Feet,141,0x93bba,0x433f7,5.55,20.0,0x4c7f,Last Great General's Armor: Suneate
+2,Feet,141,0x93bba,0x433f7,5.55,20.0,0x1cde,Armor of the Rising Sun: Suneate
+2,Feet,141,0x93bba,0x433f7,5.55,20.0,0xf959,Child of the Sun's Armor: Suneate

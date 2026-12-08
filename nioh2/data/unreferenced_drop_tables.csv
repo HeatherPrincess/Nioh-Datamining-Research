@@ -1,0 +1,520 @@
+drop_table,item_id,item,category,item_weight_pct,qty_a,qty_b
+0x8ee,0xb22d,Mino Uchigatana,Sword,100.0,1,1
+0x16cd,0xd8f0,Hachiya Kusarigama,Kusarigama,100.0,1,1
+0x19db,0xcb47,Village Gate Key,Key item,100.0,1,1
+0x21dc,0xd5bd,Sarutobi's Gunsticks,Forge manual,100.0,1,1
+0x2632,0x5a62,Roaring Gun Ammunition,Rifle ammo?,100.0,1,1
+0x3109,0xae43,Devotional Helmet,Forge manual,100.0,1,1
+0x3194,0x1b9a,Slayer's Axe,Forge manual,100.0,1,1
+0x37ee,0x3fd7,The Drying Pole,Forge manual,100.0,1,1
+0x4a78,0x4bbc,Red Demon Spear,Spear,100.0,1,1
+0x4b85,0x2679,Genmei Onmyo Mage's Hat,Head,100.0,1,1
+0x51c0,0x86f2,Yoichi's Bow,Forge manual,100.0,1,1
+0x5c5c,0x715a,Ame-no-Mahitotsu's Axe,Axe,100.0,1,1
+0x6477,0x6838,Umebachi Abacus,Key item,100.0,1,1
+0x7770,0xb891,Tanegashima Matchlock,Rifle?,100.0,1,1
+0x77c1,0x43f3,Tosa Governor's Armor,Forge manual,100.0,1,1
+0x80a7,0x7464,Coiled Snake Helmet,Head,100.0,1,1
+0x87d4,0xe217,Fan-Crested Helmet,Head,100.0,1,1
+0xb55d,0x4357,Royal Tonfa,Tonfa,100.0,1,1
+0xb5d3,0x6576,Bedrock Blaster,Hand Cannon,100.0,1,1
+0xc37e,0xb3df,Tatsuke Matchlock,Forge manual,100.0,1,1
+0xd2d3,0x3bfe,Kimibanzai Tomonari,Odachi,100.0,1,1
+0xe039,0x121c,Sekishu Kazusada,Forge manual,100.0,1,1
+0xe9be,0xb4da,Summoner's Candle,Forge manual,100.0,1,1
+0xea73,0x28bc,Sanada's Crimson Armor,Forge manual,100.0,1,1
+0xee68,0xa7ce,Inspiriting Gem,Consumable / key item,100.0,1,1
+0xf2bd,0xe9d4,Saisetsu-Shin's Sake,Forge manual,100.0,1,1
+0xfc4b,0x5647,Cracked Ochoko Cup,Key item,100.0,1,1
+0xff49,0xeeb8,Justice Ministry Gauntlets,Hands,100.0,1,1
+0x10670,0x7bf9,Imakomei's Armor,Forge manual,100.0,1,1
+0x10b5f,0xaa32,Gallant Helmet,Head,100.0,1,1
+0x10dbe,0x1265,Warrior of the West Bow,Bow,100.0,1,1
+0x12876,0x4d2d,Clay Bell of Beckoning,Consumable / key item,20.0,1,2
+0x12876,0x8f27,Whetstone,Consumable / key item,20.0,1,3
+0x12876,0x5a62,Roaring Gun Ammunition,Rifle ammo?,20.0,1,5
+0x12876,0x03e8,Explosive Rounds,Hand cannon ammo?,20.0,1,5
+0x12876,0x4784,Sacred Arrow,Ammo / misc,20.0,1,5
+0x12ec7,0xed28,Thunder God Kusarigama,Forge manual,100.0,1,1
+0x13fc0,0xb578,Sanada's Crimson Greaves,Feet,100.0,1,1
+0x140f1,0x74cc,White Ochoko Cup,Key item,100.0,1,1
+0x145f1,0xa7a6,Kamui,Forge manual,100.0,1,1
+0x149f5,0x76af,Kusanagi Tsurugi,Forge manual,100.0,1,1
+0x14d65,0x01af,Spy's Kusarigama,Kusarigama,100.0,1,1
+0x15674,0x2baa,Saika Clan Waistguard,Legs,100.0,1,1
+0x15966,0x03e8,Explosive Rounds,Hand cannon ammo?,80.0,1,1
+0x15966,0x03e8,Explosive Rounds,Hand cannon ammo?,20.0,2,2
+0x168d2,0x5032,Tower Helmet,Head,100.0,1,1
+0x16a44,0x11f8,Stone,Consumable / key item,60.0,1,1
+0x16a44,0xd58d,Medicine,Consumable / key item,40.0,1,1
+0x179ce,0x3457,Genmei Onmyo Mage's Shoes,Feet,100.0,1,1
+0x179d2,0x7c2b,Great Forge Key,Key item,100.0,1,1
+0x17e56,0x6742,Arrowsbane,Forge manual,100.0,1,1
+0x198e0,0xed17,Hiragumo Fragment VII,Key item,100.0,1,1
+0x19d49,0x05c0,Beaded Hairpin,Key item,100.0,1,1
+0x1a509,0x1e1f,Thunder God Kusarigama,Kusarigama,100.0,1,1
+0x1bae9,0x0b5d,Agyo Key Piece,Key item,100.0,1,1
+0x1c383,0x4319,Bowl Helmet,Head,100.0,1,1
+0x1c59b,0x3924,Umi-bozu's Eyestone,Material,100.0,1,1
+0x1de1b,0xac24,Blessed Sleeve Armor,Forge manual,100.0,1,1
+0x1e953,0xcdaa,Demon Horde Katana,Forge manual,100.0,1,1
+0x1f0e9,0x5a62,Roaring Gun Ammunition,Rifle ammo?,25.0,1,1
+0x1f0e9,0x4784,Sacred Arrow,Ammo / misc,25.0,1,1
+0x1f0e9,0x03e8,Explosive Rounds,Hand cannon ammo?,25.0,1,1
+0x1f0e9,0xc0e3,Possessed Kodama Bowl,Consumable / key item,20.0,1,1
+0x1f0e9,0x1976,Noble Dung Ball,Consumable / key item,5.0,1,1
+0x1fd4f,0x05e7,Elixir,Consumable / key item,100.0,2,2
+0x20d2a,0x98d3,Shuten Doji's Gourd,Accessory / charm,100.0,1,1
+0x218ab,0xc3c2,Ochoko Cup,Key item,100.0,5,5
+0x23158,0x11f8,Stone,Consumable / key item,93.0,1,1
+0x23158,0x8f27,Whetstone,Consumable / key item,4.0,1,1
+0x23158,0xa4ba,Small Spirit Stone,Consumable / key item,2.0,1,1
+0x23158,0x1423,Spirit Stone,Consumable / key item,1.0,1,1
+0x232c6,0xf5df,Blossomed Blade,Key item,100.0,1,1
+0x252aa,0x303e,Irregular Troop's Waistguard,Legs,25.0,1,1
+0x252aa,0xe2e8,Fuma Ninja Hakama,Legs,25.0,1,1
+0x252aa,0x646a,Lone Wolf's Waistguard,Legs,25.0,1,1
+0x252aa,0x21f2,Night Raider Waistguard,Legs,25.0,1,1
+0x260fe,0x3126,Braided Straw Helmet,Head,100.0,1,1
+0x26c84,0xddbe,Sacred Brush,Consumable / key item,100.0,2,3
+0x27945,0xafd0,Sacred Water,Consumable / key item,100.0,1,1
+0x27945,0xa4ba,Small Spirit Stone,Consumable / key item,0.0,1,1
+0x27945,0x11f8,Stone,Consumable / key item,0.0,1,1
+0x27945,0x05e7,Elixir,Consumable / key item,0.0,1,1
+0x28c99,0x4784,Sacred Arrow,Ammo / misc,80.0,1,1
+0x28c99,0x4784,Sacred Arrow,Ammo / misc,20.0,2,2
+0x28ece,0x1265,Warrior of the West Bow,Bow,50.0,1,1
+0x28ece,0x6770,Wave Swimmer,Sword,50.0,1,1
+0x28fcc,0xb8b8,Tosa Governor's Helmet,Head,100.0,1,1
+0x29093,0x6fba,Warrior of the West Helmet,Head,100.0,1,1
+0x295fe,0x956f,Glue,Consumable / key item,50.0,1,1
+0x295fe,0x8f27,Whetstone,Consumable / key item,50.0,1,1
+0x299e8,0x367d,Spider's Leg Husk,Material,100.0,1,1
+0x29c0a,0xe206,Onmyo Hunting Hat,Head,100.0,1,1
+0x2a2ed,0xbd77,Rifle Ammunition,Rifle ammo?,100.0,1,1
+0x2c820,0x1896,Ame-no-Mahitotsu's Axe,Forge manual,100.0,1,1
+0x2cf4c,0x17e1,Gaoler's Keychain,Key item,100.0,1,1
+0x2f257,0xee61,Woman's Face Mask,Head,100.0,1,1
+0x30df1,0x5f1e,Inner Shrine Key,Key item,100.0,1,1
+0x314be,0xc9aa,Arrowsbane Waistguard,Legs,100.0,1,1
+0x3289e,0x6770,Wave Swimmer,Sword,100.0,1,1
+0x32b25,0xda39,Yamabushi Hakama,Legs,100.0,1,1
+0x3310e,0x758d,Spirit Iron Fragment,Material,85.0,1,1
+0x3310e,0x758d,Spirit Iron Fragment,Material,15.0,1,1
+0x34087,0xe779,Tattered Note,Key item,100.0,1,1
+0x34f01,0x5eab,White Bone Spirit Tonfa,Forge manual,100.0,1,1
+0x36e74,0x99a0,Thunderous Fists,Forge manual,100.0,1,1
+0x3700d,0x758d,Spirit Iron Fragment,Material,100.0,10,20
+0x373bf,0x9db2,Shinobi Box,Consumable / key item,100.0,2,3
+0x37aa7,0x3fad,Amulet of Camaraderie,Consumable / key item,100.0,1,1
+0x3849d,0x1934,Lion Lord & Bone Eater,Forge manual,100.0,1,1
+0x39496,0xbd77,Rifle Ammunition,Rifle ammo?,30.0,1,1
+0x39496,0x9c9c,Arrow,Ammo / misc,30.0,1,1
+0x39496,0x11f8,Stone,Consumable / key item,30.0,1,1
+0x39496,0x05e7,Elixir,Consumable / key item,10.0,1,1
+0x3b7ca,0xdbec,Hiragumo Fragment III,Key item,100.0,1,1
+0x3bcd9,0x1c0e,Ishida Masamune,Sword,100.0,1,1
+0x3bd55,0xfb6f,Arrowproof Amulet,Consumable / key item,100.0,1,1
+0x3c722,0xc96d,"Wood Tile: ""Ro""",Key item,100.0,1,1
+0x3ccd6,0xd552,Flashfire Helmet,Head,100.0,1,1
+0x3d1b7,0xe230,Irregular Troop's Gauntlets,Hands,25.0,1,1
+0x3d1b7,0x8ffb,Fuma Ninja Gauntlets,Hands,25.0,1,1
+0x3d1b7,0xfa1c,Lone Wolf's Gauntlets,Hands,25.0,1,1
+0x3d1b7,0x3462,Night Raider Gauntlets,Hands,25.0,1,1
+0x3daaa,0x8ca6,Mantra Sword,Sword,100.0,1,1
+0x3e2b0,0x6e62,Genin's Splitstaff,Splitstaff,100.0,1,1
+0x3e372,0x4fce,Dragon God Jewel,Key item,100.0,1,1
+0x3e828,0x51f9,Yamabushi Robes,Chest,100.0,1,1
+0x3eaa2,0x03e8,Explosive Rounds,Hand cannon ammo?,100.0,1,1
+0x3f07d,0x4173,The Exceptional One's Gauntlets,Hands,100.0,1,1
+0x3f194,0x30ab,Takezo's Headband,Forge manual,100.0,1,1
+0x3f2a9,0xa4ab,Shinobi Box,Forge manual,100.0,1,1
+0x3f82b,0x222e,Saika Clan Gauntlets,Hands,100.0,1,1
+0x41983,0x0272,Retainer's Tonfa,Tonfa,100.0,1,1
+0x41c6d,0xe7ff,Ishida Masamune,Forge manual,100.0,1,1
+0x41cd0,0x6aca,Dancing Blade,Sword,100.0,1,1
+0x4216d,0xb730,Sticky Pot,Forge manual,100.0,1,1
+0x42fa3,0x8207,Summoner's Candle,Consumable / key item,100.0,1,1
+0x431fb,0xd7a5,Odenta Mitsuyo,Forge manual,100.0,1,1
+0x43712,0x4cf9,Sandalwood Splinter,Key item,100.0,1,1
+0x439c6,0x38fb,Centipede Carapace,Material,100.0,1,1
+0x44387,0xb8f1,Hazy Moon Flute,Accessory / charm,100.0,1,1
+0x4441a,0x24be,Chinese Crown Helmet,Head,100.0,1,1
+0x44579,0x8e99,Justice Ministry White Hood,Head,100.0,1,1
+0x4502a,0xaf10,Saika Clan Cuirass,Chest,100.0,1,1
+0x45034,0x01af,Spy's Kusarigama,Kusarigama,100.0,1,1
+0x457bc,0xd402,Dungeon Key,Key item,100.0,1,1
+0x45b04,0x6554,Imakomei's Helmet,Head,100.0,1,1
+0x46999,0x25b3,Back Room Key,Key item,100.0,1,1
+0x48074,0x8018,Hat Helmet,Head,100.0,1,1
+0x4833f,0xcd80,Genmei Onmyo Mage's Hunting Robe,Chest,100.0,1,1
+0x495ae,0xbb64,Japanese Crown Helmet,Head,100.0,1,1
+0x499d0,0xb39d,Orochi Scale,Material,100.0,1,1
+0x4b17b,0x7157,Longbow,Bow,100.0,1,1
+0x4bcaf,0xea53,Hiragumo Fragment V,Key item,100.0,1,1
+0x4bf41,0x061a,Onmyo Hunting Bracers,Hands,100.0,1,1
+0x4c025,0xfbc3,Droplet of Decay,Material,100.0,1,1
+0x4e584,0xb53c,Weathered Bone & Bleached Twig,Dual Swords,20.0,1,1
+0x4e584,0x7d7b,Demon's Axe,Axe,20.0,1,1
+0x4e584,0x66d4,Bloodspider Blade,Odachi,20.0,1,1
+0x4e584,0xd9bf,White Bone Spirit Tonfa,Tonfa,20.0,1,1
+0x4e584,0x9562,Seething Dragon,Switchglaive,20.0,1,1
+0x4f56c,0xd01f,Sacred Ash,Forge manual,100.0,1,1
+0x4f74b,0xde6e,Regal Lion & Bone Eater,Dual Swords,100.0,1,1
+0x506c7,0xbc25,White Lotus Fists,Forge manual,100.0,1,1
+0x51a58,0x9e34,Daion-Jin's Sake,Forge manual,100.0,1,1
+0x51b9c,0xd6b1,Arrowsbane Cuirass,Chest,100.0,1,1
+0x52e88,0x5717,Yokai Water Pot,Consumable / key item,100.0,2,3
+0x540b6,0x57fb,Spy's Fists,Fists,100.0,1,1
+0x54e2f,0x758d,Spirit Iron Fragment,Material,100.0,1,1
+0x55015,0x3d7c,Yamato Odachi,Odachi,100.0,1,1
+0x551c9,0xdb77,Golden Sun Helmet,Head,100.0,1,1
+0x557f9,0x841b,Dokisai's Helmet,Forge manual,100.0,1,1
+0x55a51,0xabbc,Hero's Hatchets,Hatchets,100.0,1,1
+0x55b4b,0x83f3,Audience Hall Key,Key item,100.0,1,1
+0x56ed6,0xf006,Onmyo Mage's Locks,Consumable / key item,100.0,1,1
+0x5744b,0xb28e,Justice Ministry Waistguard,Legs,100.0,1,1
+0x58078,0x2f1b,Imakomei's Cuirass,Chest,100.0,1,1
+0x5817a,0x0714,Brigand's Hatchets,Hatchets,100.0,1,1
+0x58e21,0x3fe3,,Soul Core,100.0,1,1
+0x5a00a,0x8730,The Exceptional One's Waistguard,Legs,100.0,1,1
+0x5a05c,0xa4ba,Small Spirit Stone,Consumable / key item,100.0,3,3
+0x5a5a3,0x15b5,Gallant Greaves,Feet,100.0,1,1
+0x5a65b,0x6671,Demon Horde Tonfa,Forge manual,100.0,1,1
+0x5bd99,0x05e7,Elixir,Consumable / key item,100.0,1,1
+0x5cc5d,0xbcdb,Yamauba Spear,Spear,100.0,1,1
+0x5d525,0xcbef,Travel Amulet,Consumable / key item,100.0,1,1
+0x5ea90,0xfe85,Yamauba Spear,Forge manual,100.0,1,1
+0x5fd9d,0xdefc,Swordsman's Locks,Consumable / key item,100.0,1,1
+0x60483,0x0bad,Ninja's Locks,Consumable / key item,100.0,1,1
+0x60b1e,0x963c,Hanzo the Demon's Spear,Forge manual,100.0,1,1
+0x6121e,0x6bd5,Hand Cannon Ammunition,Hand cannon ammo?,60.0,2,3
+0x6121e,0x03e8,Explosive Rounds,Hand cannon ammo?,20.0,2,2
+0x6121e,0xf71a,Shrapnel Bomb,Consumable / key item,20.0,1,3
+0x614cd,0xe38d,Great Centipede's Fang,Material,100.0,1,1
+0x621c5,0x2707,Tanuki Helmet,Forge manual,100.0,1,1
+0x63d40,0xa580,Warrior of the West Greaves,Feet,100.0,1,1
+0x644a9,0xe633,Gallant Gauntlets,Hands,100.0,1,1
+0x6501b,0xa372,Raven Tengu Tokko,Consumable / key item,100.0,1,1
+0x66605,0x31e0,Udoto,Sword,100.0,1,1
+0x66915,0x85d2,Red Demon Waistguard,Legs,100.0,1,1
+0x66a9b,0x1e3b,Salt,Consumable / key item,100.0,2,4
+0x66d2b,0x7df7,Candlestick Slicer & Ridged Sword,Forge manual,100.0,1,1
+0x67cb1,0x720c,Chapel Key,Key item,100.0,1,1
+0x68ada,0x4d36,Yokai Incense,Forge manual,100.0,1,1
+0x6953c,0x87cc,Herbal Remedy,Consumable / key item,100.0,1,1
+0x69560,0xcf43,Coin Threader,Spear,100.0,1,1
+0x6968d,0x8662,Golden Sun Helmet,Forge manual,100.0,1,1
+0x69cba,0x80f9,Pit Viper's Garments,Forge manual,100.0,1,1
+0x6a75e,0x4039,Slayer's Axe,Axe,100.0,1,1
+0x6a7c9,0xe6af,Key to Residence,Key item,100.0,1,1
+0x6be64,0x54d3,Kodama Bowl,Head,100.0,1,1
+0x6d228,0xb28c,Spirit Iron Chunk,Material,100.0,1,2
+0x6e48a,0x4f41,Arrowsbane Greaves,Feet,100.0,1,1
+0x6e916,0x060c,"Wood Tile: ""I""",Key item,100.0,1,1
+0x6ee69,0x3f9d,Pit Viper's Robes,Chest,100.0,1,1
+0x6f7d1,0xff4e,Beardcutter & Hobbler,Dual Swords,100.0,1,1
+0x71074,0x5d8a,Ogress's Claw,Material,100.0,1,1
+0x715e9,0xfb53,Birdflight Cross Spear,Spear,100.0,1,1
+0x7175d,0xa7ce,Inspiriting Gem,Consumable / key item,30.0,1,1
+0x7175d,0xa4ba,Small Spirit Stone,Consumable / key item,70.0,1,1
+0x7175d,0x11f8,Stone,Consumable / key item,0.0,1,1
+0x7175d,0x05e7,Elixir,Consumable / key item,0.0,1,1
+0x71975,0x8d5f,Elephant's Trunk Helmet,Head,100.0,1,1
+0x71f0a,0x65b2,Gargantuan Tail Bone,Material,100.0,1,1
+0x721d6,0xb269,,Soul Core,100.0,1,1
+0x723b4,0x87f3,Onmyo Grotto Key,Key item,100.0,1,1
+0x72dba,0x4ed8,Horned Turban Helmet,Head,100.0,1,1
+0x73127,0x8d57,Moonprayer Armor,Forge manual,100.0,1,1
+0x749d3,0x4cdd,Saika Clan Hat,Head,100.0,1,1
+0x75828,0x582d,Snowmelt Kusarigama,Kusarigama,100.0,1,1
+0x75cb9,0xaac3,Kamui,Odachi,100.0,1,1
+0x76b5b,0xf352,The Exceptional One's Helmet,Head,100.0,1,1
+0x78269,0x6e48,Red Demon Gauntlets,Hands,100.0,1,1
+0x784b9,0x21f2,Night Raider Waistguard,Legs,100.0,1,1
+0x785cb,0xafd0,Sacred Water,Consumable / key item,35.0,1,1
+0x785cb,0x758d,Spirit Iron Fragment,Material,20.0,1,1
+0x785cb,0x4784,Sacred Arrow,Ammo / misc,20.0,1,1
+0x785cb,0x8f27,Whetstone,Consumable / key item,20.0,1,1
+0x785cb,0xb28c,Spirit Iron Chunk,Material,5.0,1,1
+0x78645,0xd5bd,Sarutobi's Gunsticks,Forge manual,100.0,1,1
+0x78a7a,0xace5,The Drying Pole,Odachi,100.0,1,1
+0x791c6,0x61c8,Tempest Splitstaff,Forge manual,100.0,1,1
+0x796ff,0x3568,Tosa Governor's Waistguard,Legs,100.0,1,1
+0x7982f,0xa572,Seventh Sword Tonfa,Forge manual,100.0,1,1
+0x79db7,0xa43d,Sanada's Crimson Helmet,Head,100.0,1,1
+0x79df4,0xc3c2,Ochoko Cup,Key item,100.0,1,3
+0x79e5e,0x960a,Shuten Doji Mask,Forge manual,100.0,1,1
+0x7a7a0,0x3e02,Basket Blade & Boar Cutter,Dual Swords,100.0,1,1
+0x7adbb,0x66d9,Tatsuke Cannon,Forge manual,100.0,1,1
+0x7b28d,0xd186,Black Steel Axe,Axe,100.0,1,1
+0x7c418,0x6bd5,Hand Cannon Ammunition,Hand cannon ammo?,80.0,1,1
+0x7c418,0x6bd5,Hand Cannon Ammunition,Hand cannon ammo?,20.0,2,2
+0x7c9fe,0xb5ad,Gallant Waistguard,Legs,100.0,1,1
+0x7d2e0,0x575a,Saika Clan Greaves,Feet,100.0,1,1
+0x7db2a,0xea9f,Poison Pearl,Material,100.0,1,1
+0x7de81,0xc498,Warrior of the West Waistguard,Legs,100.0,1,1
+0x7e0f3,0xf9ff,Mountain Fort Key,Key item,100.0,1,1
+0x7e54b,0xe4e4,Onmyo Hunting Shoes,Feet,100.0,1,1
+0x7ee00,0xc310,Yoichi's Bow,Bow,100.0,1,1
+0x7f77f,0xaba3,Justice Ministry Greaves,Feet,100.0,1,1
+0x7fda4,0x736e,Genmei Onmyo Mage Attire,Forge manual,100.0,1,1
+0x7fe51,0xfce2,Tosa Governor's Cuirass,Chest,100.0,1,1
+0x8038f,0xe81a,Spear,Spear,100.0,1,1
+0x8178c,0x0dcb,Fox Spirit's Tail,Material,100.0,1,1
+0x81e3f,0xd83e,The Exceptional One's Greaves,Feet,100.0,1,1
+0x83203,0x8e7d,Flashfire Splitstaff,Forge manual,100.0,1,1
+0x849b7,0xe5a5,Hanzo the Demon's Spear,Spear,100.0,1,1
+0x84c0f,0xadbb,Big Dipper Blade & Heishishorin-Ken,Forge manual,100.0,1,1
+0x84f74,0xc3c2,Ochoko Cup,Key item,25.0,3,3
+0x84f74,0xc3c2,Ochoko Cup,Key item,50.0,4,4
+0x84f74,0xc3c2,Ochoko Cup,Key item,25.0,5,5
+0x85b7f,0x74cc,White Ochoko Cup,Key item,100.0,1,1
+0x861bd,0x7ad8,Raging Fire Clawed Fists,Forge manual,100.0,1,1
+0x86c78,0xe49d,Rabbit Crest Helmet,Head,100.0,1,1
+0x87670,0x2905,Divine Rice,Key item,80.0,1,1
+0x87670,0x2905,Divine Rice,Key item,20.0,2,2
+0x87834,0x1cd5,Red Demon Greaves,Feet,100.0,1,1
+0x87bb7,0xe0b3,Youngblood Helmet,Head,100.0,1,1
+0x87c75,0xa406,Boss's Room Key,Key item,100.0,1,1
+0x8844e,0x4d9e,Wisdom Sutra Sword & Plane Cutter,Forge manual,100.0,1,1
+0x888da,0xe993,Raikiri,Sword,15.0,1,1
+0x888da,0x86be,Juzumaru Tsunetsugu,Sword,15.0,1,1
+0x888da,0xeb37,Little Crow & Quickdraw,Dual Swords,25.0,1,1
+0x888da,0x1e3d,Ravenwing Rifle,Rifle?,22.5,1,1
+0x888da,0x55e2,Yoryu Cannon,Hand Cannon,22.5,1,1
+0x8950d,0x5586,Iron Switchglaive,Switchglaive,100.0,1,1
+0x89af9,0xd516,Purple Dagger,Key item,100.0,1,1
+0x8aa97,0x1896,Ame-no-Mahitotsu's Axe,Forge manual,100.0,1,1
+0x8b0e7,0xad6e,Yamabushi Headgear,Head,100.0,1,1
+0x8b19b,0xa847,Vajra Splitstaff,Forge manual,100.0,1,1
+0x8bcce,0x3547,Dancing Blade,Forge manual,100.0,1,1
+0x8c425,0x1a83,Coin Threader,Forge manual,100.0,1,1
+0x8de17,0x555f,Visitor Amulet,Consumable / key item,100.0,1,1
+0x8e017,0x11f8,Stone,Consumable / key item,40.0,1,1
+0x8e017,0xa4ba,Small Spirit Stone,Consumable / key item,15.0,1,1
+0x8e017,0x5a62,Roaring Gun Ammunition,Rifle ammo?,15.0,1,1
+0x8e017,0x758d,Spirit Iron Fragment,Material,27.5,1,1
+0x8e594,0xbd77,Rifle Ammunition,Rifle ammo?,100.0,10,10
+0x8f267,0xeb90,Demon Horde Armor,Forge manual,100.0,1,1
+0x8fc87,0x11f8,Stone,Consumable / key item,75.0,1,1
+0x8fc87,0x8f27,Whetstone,Consumable / key item,25.0,1,1
+0x90010,0xa08a,Lantern Plant Fruit,Consumable / key item,60.0,1,1
+0x90010,0x05e7,Elixir,Consumable / key item,20.0,1,1
+0x90010,0x11f8,Stone,Consumable / key item,20.0,1,1
+0x90010,0x088b,Red Spider Lily,Consumable / key item,0.0,1,1
+0x90ff4,0x267e,Soshu Dual Uchigatana,Dual Swords,100.0,1,1
+0x911d3,0x4221,Fragrant Wood,Consumable / key item,100.0,1,1
+0x92171,0x1aa5,Twin Fox Orb,Consumable / key item,100.0,1,1
+0x92b19,0x0a1d,Samurai's Locks,Consumable / key item,100.0,1,1
+0x92b22,0xb6aa,Demon Horde Spear,Forge manual,100.0,1,1
+0x941c9,0x5166,Rabbit Eared Helmet,Head,100.0,1,1
+0x95805,0x1857,Seething Dragon,Forge manual,100.0,1,1
+0x96d0c,0x1120,Vengeful Spirit Mask,Head,100.0,1,1
+0x96e36,0xa953,Dragon Insignia Key,Key item,100.0,1,1
+0x97272,0x11f8,Stone,Consumable / key item,67.0,1,1
+0x97272,0x0756,Tamahagane,Material,24.0,1,1
+0x97272,0xc407,Quality Tamahagane,Material,6.0,1,1
+0x97272,0x3666,High-Quality Tamahagane,Material,2.0,1,1
+0x97272,0x9572,Highest Quality Tamahagane,Material,1.0,1,1
+0x97c34,0xb4ec,Demon Bird's Beak,Material,100.0,1,1
+0x98a77,0xeef3,Hiragumo Fragment IV,Key item,100.0,1,1
+0x98de8,0xeb79,Legion Spear,Spear,100.0,1,1
+0x9c5de,0x074a,Female Demon Mask,Head,100.0,1,1
+0x9c760,0x678c,Weathered Bone & Bleached Twig,Forge manual,100.0,1,1
+0x9c917,0x6bd5,Hand Cannon Ammunition,Hand cannon ammo?,100.0,1,1
+0x9cfc9,0x6690,Torch Spear,Forge manual,100.0,1,1
+0x9d1a2,0x4c93,,Soul Core,100.0,1,1
+0x9d348,0x9cd9,Usami Nagamitsu,Forge manual,100.0,1,1
+0x9da9e,0xbd8b,Azai Ichimonji,Sword,100.0,1,1
+0x9e2e9,0x57b9,Great Holly Spear,Forge manual,100.0,1,1
+0x9ebeb,0x0755,Kagatsuchi's Magatama,Key item,100.0,1,1
+0x9f0e7,0x8a97,Demon Horde Switchglaive,Forge manual,100.0,1,1
+0x9f6ca,0xfeb5,Takezo's Headband,Head,100.0,1,1
+0x9ffa6,0xda6c,Ruins Key,Key item,100.0,1,1
+0xa0b54,0x3462,Night Raider Gauntlets,Hands,100.0,1,1
+0xa0da7,0x05e7,Elixir,Consumable / key item,100.0,1,1
+0xa1b0c,0x41ce,Will-o'-Wisp Blade,Forge manual,100.0,1,1
+0xa2079,0xc2da,Demon Horde Kusarigama,Forge manual,100.0,1,1
+0xa293d,0x9804,Sasayuki,Forge manual,100.0,1,1
+0xa3054,0x8d22,Fan-Piercing Bow,Forge manual,100.0,1,1
+0xa3381,0x3ef0,Earthfall Kusarigama,Forge manual,100.0,1,1
+0xa34bc,0x58d6,Dragon's Roar ,Forge manual,100.0,1,1
+0xa3519,0x5a62,Roaring Gun Ammunition,Rifle ammo?,100.0,7,7
+0xa39d8,0x77d4,Old Sage Mask,Head,100.0,1,1
+0xa3b7b,0xbc0f,Monk's Staff Helmet,Head,100.0,1,1
+0xa625a,0xde13,Imakomei's Greaves,Feet,100.0,1,1
+0xa65b1,0xb891,Tanegashima Matchlock,Rifle?,60.0,1,1
+0xa65b1,0xb891,Tanegashima Matchlock,Rifle?,40.0,0,0
+0xa6916,0x11f8,Stone,Consumable / key item,60.0,1,3
+0xa6916,0x9fc0,Gunpowder Bomb,Consumable / key item,30.0,1,3
+0xa6916,0xf71a,Shrapnel Bomb,Consumable / key item,10.0,1,3
+0xa6c2e,0x5d59,Raikiri,Forge manual,100.0,1,1
+0xa6c2f,0x31d0,Sohaya Tsurugi,Forge manual,100.0,1,1
+0xa6c30,0x1dac,Hikoemon Ichimonji,Forge manual,100.0,1,1
+0xa6c31,0xce83,Atagi Sadamune,Forge manual,100.0,1,1
+0xa6c32,0x4e52,Heshikiri Hasebe,Forge manual,100.0,1,1
+0xa6c33,0x4778,Blossomed Blade,Forge manual,100.0,1,1
+0xa6c34,0x62f0,Wave Swimmer,Forge manual,100.0,1,1
+0xa6c35,0xd154,Warrior of the West Bow,Forge manual,100.0,1,1
+0xa6c3a,0x2d02,Tsuruga Masamune & Hocho Toshiro,Forge manual,100.0,1,1
+0xa6c3c,0xe94b,Red Demon Spear,Forge manual,100.0,1,1
+0xa6c3d,0x44d8,Realmtaker Spear,Forge manual,100.0,1,1
+0xa6c3e,0x33a4,Sakon's Spear,Forge manual,100.0,1,1
+0xa6c43,0xf089,Tengu Slayer,Forge manual,100.0,1,1
+0xa6c45,0x054b,Hozoin Cross Spear,Forge manual,100.0,1,1
+0xa6c46,0x1082,Greater Good Armor,Forge manual,100.0,1,1
+0xa6c47,0x7e75,Diehard's Armor,Forge manual,100.0,1,1
+0xa6c48,0x3574,Kingo's Armor,Forge manual,100.0,1,1
+0xa6c49,0xfd87,Legendary Strategist's Garb,Forge manual,100.0,1,1
+0xa6c4a,0x0df7,Warrior of the West's Armor,Forge manual,100.0,1,1
+0xa6c4e,0x8e1c,Justice Ministry Armor,Forge manual,100.0,1,1
+0xa6c50,0x76b6,Red Demon Armor,Forge manual,100.0,1,1
+0xa6c51,0xb84f,Raging Bull Armor,Forge manual,100.0,1,1
+0xa6c52,0xe1be,The Exceptional One's Armor,Forge manual,100.0,1,1
+0xa7496,0x9c52,Seventh Sword Tonfa,Tonfa,100.0,1,1
+0xa8168,0xd9bf,White Bone Spirit Tonfa,Tonfa,100.0,1,1
+0xa8acb,0x758e,Great Chidori Cross Spear,Forge manual,100.0,1,1
+0xa92cb,0xb28c,Spirit Iron Chunk,Material,100.0,8,14
+0xa9500,0x4199,"Wood Tile: ""Ha""",Key item,100.0,1,1
+0xa9c36,0x68c4,Red Demon Helmet,Head,100.0,1,1
+0xaad46,0x5647,Cracked Ochoko Cup,Key item,100.0,1,1
+0xab79f,0x4ad6,Hiragumo Fragment VI,Key item,100.0,1,1
+0xabde8,0x6fba,Warrior of the West Helmet,Head,20.0,1,1
+0xabde8,0x7eff,Warrior of the West Cuirass,Chest,20.0,1,1
+0xabde8,0x38ce,Warrior of the West Gauntlets,Hands,20.0,1,1
+0xabde8,0xc498,Warrior of the West Waistguard,Legs,20.0,1,1
+0xabde8,0xa580,Warrior of the West Greaves,Feet,20.0,1,1
+0xac974,0x2cbb,Sasayuki,Switchglaive,100.0,1,1
+0xadc18,0xd470,Sacred Brush,Forge manual,100.0,1,1
+0xaef05,0x6a1d,Anima Stone,Material,50.0,1,1
+0xaef05,0x6a1d,Anima Stone,Material,50.0,2,2
+0xaf30c,0xcb5c,Yamabushi Bracers,Hands,100.0,1,1
+0xaf9d7,0x3a67,Evil-Crusher Splitstaff,Forge manual,100.0,1,1
+0xaffe3,0x0b81,Antiparalytic Needle,Consumable / key item,100.0,2,3
+0xb00e2,0xe3a4,Sunderer,Forge manual,100.0,1,1
+0xb1db1,0x5115,Kitanosho Keep Key,Key item,100.0,1,1
+0xb2d33,0x193b,Devotional Helmet,Head,100.0,1,1
+0xb3602,0x4b54,Onimaru Kunitsuna,Sword,20.0,1,1
+0xb3602,0x097a,Torch Spear,Spear,20.0,1,1
+0xb3602,0xfc2b,Earthfall Kusarigama,Kusarigama,20.0,1,1
+0xb3602,0x5c19,Gyosha Hand Axe,Hatchets,20.0,1,1
+0xb3602,0x947e,Evil-Crusher Switchglaive,Switchglaive,20.0,1,1
+0xb4286,0x1e06,Sanada's Crimson Waistguard,Legs,100.0,1,1
+0xb5735,0x8405,Chinese Tea Vessel,Key item,100.0,1,1
+0xb5a67,0xa516,Genmei Onmyo Mage's Bracers,Hands,100.0,1,1
+0xb5c51,0x6bae,Night Raider Helmet,Head,100.0,1,1
+0xb60d9,0x3bfe,Kimibanzai Tomonari,Odachi,100.0,1,1
+0xb6545,0x0714,Brigand's Hatchets,Hatchets,100.0,1,1
+0xb6a16,0x3442,Gallant Armor,Forge manual,100.0,1,1
+0xb6bd1,0xeacc,Pit Viper's Hakama,Legs,100.0,1,1
+0xb7188,0xe874,Transient Blade,Forge manual,100.0,1,1
+0xb71f2,0x8d94,Rotten Rope Cutter,Forge manual,100.0,1,1
+0xb7a41,0x7259,Prison Key,Key item,100.0,1,1
+0xb8196,0x67ab,Genmei Onmyo Mage's Hakama,Legs,100.0,1,1
+0xb851a,0x6bae,Night Raider Helmet,Head,20.0,1,1
+0xb851a,0x3462,Night Raider Gauntlets,Hands,20.0,1,1
+0xb851a,0x5b28,Night Raider Cuirass,Chest,20.0,1,1
+0xb851a,0x21f2,Night Raider Waistguard,Legs,20.0,1,1
+0xb851a,0x9db5,Night Raider Greaves,Feet,20.0,1,1
+0xb87ec,0xb28c,Spirit Iron Chunk,Material,100.0,1,1
+0xb8f2b,0xb24c,Justice Ministry Cuirass,Chest,100.0,1,1
+0xb95f1,0x89dc,Arrowsbane Helmet,Head,100.0,1,1
+0xb99d9,0xa4ba,Small Spirit Stone,Consumable / key item,30.0,1,1
+0xb99d9,0x1423,Spirit Stone,Consumable / key item,15.0,1,1
+0xb99d9,0x11f8,Stone,Consumable / key item,50.0,1,1
+0xb99d9,0x8f27,Whetstone,Consumable / key item,5.0,1,1
+0xba52c,0xb22d,Mino Uchigatana,Sword,100.0,1,1
+0xba8d1,0xa69e,Usurper's Helmet,Head,100.0,1,1
+0xbaa6a,0x7420,Tortoiseshell Hairpin,Consumable / key item,100.0,1,1
+0xbb92e,0xf71a,Shrapnel Bomb,Consumable / key item,100.0,1,2
+0xbc4c5,0xe54c,Lightning Cannon,Forge manual,100.0,1,1
+0xbc589,0x9c9c,Arrow,Ammo / misc,100.0,1,1
+0xbcd61,0x9c9c,Arrow,Ammo / misc,100.0,15,15
+0xbd99b,0xb709,Burning Oil Jar,Consumable / key item,100.0,2,3
+0xbddd6,0xcd53,Sanada's Crimson Cuirass,Chest,100.0,1,1
+0xbdefb,0x38ce,Warrior of the West Gauntlets,Hands,100.0,1,1
+0xbe2a4,0xc1d4,One-Eyed Dragon's Armor,Forge manual,100.0,1,1
+0xc1db1,0x252f,Lightning Cannon,Hand Cannon,100.0,1,1
+0xc36ff,0xfc2b,Earthfall Kusarigama,Kusarigama,100.0,1,1
+0xc3853,0x2bff,Yamabushi Sandals,Feet,100.0,1,1
+0xc433e,0x2491,Hiragumo Fragment I,Key item,100.0,1,1
+0xc43b8,0x705e,Sunderer,Odachi,100.0,1,1
+0xc4abc,0x3ef0,Earthfall Kusarigama,Forge manual,100.0,1,1
+0xc589a,0xd84e,Bear's Head Helmet,Head,100.0,1,1
+0xc65e3,0xb0cb,Onmyo Hunting Hakama,Legs,100.0,1,1
+0xc688f,0x8045,Water Buffalo Horn Helmet,Head,100.0,1,1
+0xc7364,0x4598,Golden Shachi Helmet,Head,100.0,1,1
+0xc83c7,0x2cbb,Sasayuki,Switchglaive,100.0,1,1
+0xc9dcf,0x3d7c,Yamato Odachi,Odachi,100.0,1,1
+0xcb894,0x19bf,Yoshiie's Birthright Armor,Forge manual,100.0,1,1
+0xcbd50,0xdcf8,Demon Horde Dual Katana,Forge manual,100.0,1,1
+0xcbe0d,0xe5ef,Imakomei's Gauntlets,Hands,100.0,1,1
+0xcc056,0x4784,Sacred Arrow,Ammo / misc,100.0,1,1
+0xcc8bd,0x055d,Demon Horde Odachi,Forge manual,100.0,1,1
+0xcd3c4,0x03a5,Flowing Mist,Secret technique scroll,100.0,1,1
+0xcdc0d,0x2aee,Sakon's Spear,Spear,100.0,1,1
+0xceb8c,0x90bf,Snowmelt Kusarigama,Forge manual,100.0,1,1
+0xcf153,0x7eff,Warrior of the West Cuirass,Chest,100.0,1,1
+0xcf5e1,0x2ca9,Handmade Doll,Key item,100.0,1,1
+0xd0e5e,0xddb2,Transient Blade,Sword,100.0,1,1
+0xd1700,0x9c95,Herbal Remedy,Forge manual,100.0,1,1
+0xd1a66,0x502f,Mud Jar,Consumable / key item,100.0,2,3
+0xd220b,0xf6b8,Water Omamori,Accessory / charm,100.0,1,1
+0xd2e0e,0x758d,Spirit Iron Fragment,Material,100.0,2,3
+0xd3ad5,0xd186,Black Steel Axe,Axe,100.0,1,1
+0xd3b6f,0x2381,Alchemist's Laboratory Key,Key item,100.0,1,1
+0xd4cb9,0xe6cf,Divine Fragment,Material,100.0,1,1
+0xd6092,0xb709,Burning Oil Jar,Consumable / key item,20.0,1,3
+0xd6092,0x956f,Glue,Consumable / key item,20.0,1,2
+0xd6092,0x2f34,Fleeting Guardian Amulet,Consumable / key item,20.0,1,1
+0xd6092,0x57e6,Daion-Jin's Sake,Consumable / key item,20.0,1,1
+0xd6092,0xbea8,Saisetsu-Shin's Sake,Consumable / key item,20.0,1,1
+0xd743d,0xa02b,Bullhead Cross Spear,Spear,100.0,1,1
+0xd8767,0xa153,Pit Viper's Shoes,Feet,100.0,1,1
+0xd9627,0x2905,Divine Rice,Key item,100.0,1,2
+0xdd091,0x267e,Soshu Dual Uchigatana,Dual Swords,100.0,1,1
+0xdd9d8,0x82d7,Demon Horde Axe,Forge manual,100.0,1,1
+0xdee4d,0xfee6,Arrowsbane Gauntlets,Hands,100.0,1,1
+0xdf189,0x7c14,Chinzei Hachiro's Bow,Forge manual,100.0,1,1
+0xdf3cb,0x7157,Longbow,Bow,60.0,1,1
+0xdf3cb,0xb891,Tanegashima Matchlock,Rifle?,40.0,0,0
+0xe10f0,0xd7d2,Fortress Keychain,Key item,100.0,1,1
+0xe3224,0xa120,Nightstorm Kusarigama,Kusarigama,100.0,1,1
+0xe3344,0x39ff,Demon Horde Hatchets,Forge manual,100.0,1,1
+0xe411a,0x5586,Iron Switchglaive,Switchglaive,100.0,1,1
+0xe41bb,0x8df0,Tengu's Khakkhara,Forge manual,100.0,1,1
+0xe4401,0x8757,Ungyo Key Piece,Key item,100.0,1,1
+0xe512b,0xa5d6,Red Demon Cuirass,Chest,100.0,1,1
+0xe5d3c,0x44fa,Rusty Key,Key item,100.0,1,1
+0xe5f61,0x05e7,Elixir,Consumable / key item,100.0,2,4
+0xe5fd7,0xc9d6,Spirit Stone Hairpin,Key item,100.0,1,1
+0xe60ac,0xd48c,Hiragumo Fragment II,Key item,100.0,1,1
+0xe6b5c,0x43a3,Incendiary Longbow Arrow,Key item,100.0,1,1
+0xe6f97,0x502f,Mud Jar,Consumable / key item,100.0,1,1
+0xe712f,0x5870,Swift Hawk,Sword,100.0,1,1
+0xe792b,0x8bc2,Yokai Water Pot,Forge manual,100.0,1,1
+0xe8a27,0xdbdb,Onmyo Hunting Garb,Chest,100.0,1,1
+0xe9a91,0x7157,Longbow,Bow,100.0,1,1
+0xeadda,0x14e8,Castle Gate Key,Key item,100.0,1,1
+0xeaf1e,0x9b0c,Demon God Mask,Head,100.0,1,1
+0xeb436,0xb9e9,Shishido Kusarigama,Kusarigama,100.0,1,1
+0xebe45,0xbf8f,Purifying Arrow,Key item,100.0,1,1
+0xec00f,0x937e,Lone Sword & Catfish Tail,Dual Swords,100.0,1,1
+0xec561,0xa55e,The Exceptional One's Cuirass,Chest,100.0,1,1
+0xec95d,0xd6c7,Tsuruga Masamune & Hocho Toshiro,Dual Swords,100.0,1,1
+0xecf2a,0x3dc1,Eboshi Helmet,Head,100.0,1,1
+0xed0be,0x4784,Sacred Arrow,Ammo / misc,100.0,10,10
+0xed3d2,0x89a5,Sanada's Crimson Gauntlets,Hands,100.0,1,1
+0xed797,0x17b6,Tsuchigumo Greaves,Feet,100.0,1,1
+0xed7b1,0xf36f,Frost Blossom Clawed Fists,Forge manual,100.0,1,1
+0xee416,0xf3a5,Tosa Governor's Gauntlets,Hands,100.0,1,1
+0xef4fd,0x3ef0,Earthfall Kusarigama,Forge manual,100.0,1,1
+0xf1169,0xae99,Tosa Governor's Greaves,Feet,100.0,1,1
+0xf11e5,0xfa4f,Hot Spring Chamber Key,Key item,100.0,1,1
+0xf19ef,0xfd6a,Rosewood Tonfa,Tonfa,100.0,1,1
+0xf340b,0x27b6,Gallant Cuirass,Chest,100.0,1,1
+0xf34fc,0xa9bf,Butterfly Helmet,Head,100.0,1,1
+0xf3fc4,0x34bc,Imakomei's Waistguard,Legs,100.0,1,1
+0xf3ff8,0x758e,Great Chidori Cross Spear,Forge manual,50.0,1,1
+0xf3ff8,0x99a0,Thunderous Fists,Forge manual,50.0,1,1

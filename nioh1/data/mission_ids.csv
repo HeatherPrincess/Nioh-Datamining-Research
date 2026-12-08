@@ -1,0 +1,849 @@
+mission_id,row,name,difficulty,level
+0x33,0,,0,1
+0xdb,1,,0,10
+0x16a,2,,0,1
+0x1cf,3,,0,10
+0x1c2,4,,1,10
+0x1431,5,,2,200
+0x16d1,6,,3,400
+0x9e,7,,0,10
+0x12c,8,,0,20
+0x22,9,,0,1
+0xd1,10,,0,1
+0x117,11,,0,1
+0x109,12,Basic Action Controls,0,1
+0x74,13,Applied Action Controls,0,1
+0x15d,14,Basic Action Controls,0,1
+0x1410,15,Dojo: Spring,0,240
+0x1d4d,16,"Usuki, the Fishing Village",0,240
+0x228a,17,Dazaifu Shrine,0,240
+0x1e19,18,Sangaku Ruins,0,240
+0x15f8,19,Ship Graveyard,0,240
+0xeb7,20,The Underworld,0,240
+0x1ba5,21,Itsukushima,0,240
+0x134f,22,Ohashi Bridge,0,240
+0x919,23,The Meadow,0,240
+0x1000,24,Iwami Silver Mine,0,240
+0x18fb,25,Mount Shigisan,0,240
+0x1b49,26,Chusonji Temple,0,240
+0x13d8,27,Lakeside,0,240
+0x41,28,,0,1
+0x65,29,The Man with the Guardian Spirit,1,1
+0xd4,30,Isle of Demons,1,5
+0x198,31,Death to Bandits,1,10
+0x172,32,Deep in the Shadows,1,12
+0xbf,33,Wreathed in Flame,1,13
+0xe4,34,"Finders, Keepers",1,15
+0x1bd,35,Kanbei and the Overlord,1,18
+0xf1,36,The Spirit Stone Slumbers,1,19
+0x9,37,A Request from Ginchiyo,1,21
+0xfb,38,Invitation from the Warrior of the West,1,27
+0x8f,39,The Way of the Warrior: Novice,1,5
+0x80,40,The Way of the Ninja: Novice,1,5
+0xcc,41,The Way of Onmyo: Novice,1,5
+0x131,42,The Blessed Village,1,15
+0x1ab,43,An Ominous Cavern,1,20
+0x247d,44,The Squirming Sprite,1,30
+0x1c5,45,The Guardian of the Underworld,1,25
+0x1c6,46,The Silver Mine Writhes,1,27
+0x3,47,The Three Angry Gods,1,31
+0x112,48,The Magatama of Fire,1,34
+0x173,49,The Ocean Roars Again,1,38
+0x88,50,Heir to the Nioh,1,43
+0xb3,51,The Bridge of Bone,1,38
+0x1ce,52,The Conspirators,1,45
+0x1e9,53,Foreboding Seas,1,49
+0x110,54,The Ogress,1,42
+0xb7,55,The Battle of Ohashi Bridge,1,45
+0xa3,56,The Way of the Warrior: Adept,1,40
+0x7c,57,The Way of the Ninja: Adept,1,40
+0x1e1,58,The Way of Onmyo: Adept,1,40
+0x2c,59,Spider Nest Castle,1,47
+0x158,60,The Disappearing Ranjatai,1,49
+0xee,61,Demon Hunting,1,52
+0x42,62,Falling Snow,1,55
+0x1ae,63,The Malefactors,1,56
+0x196,64,The Red Oni of the Ii,1,58
+0x1b9,65,The Demon of Mount Hiei,1,62
+0x1a3,66,Greater Demon Hunting,1,70
+0x119,67,The Fallen Onmyo Mages,1,65
+0x1c9,68,The Missing Catalog,1,67
+0x177,69,The Best and the Worst,1,75
+0x143,70,The Three Souls,1,65
+0x3d,71,The Iga Escape,1,70
+0xbb,72,Of Withered Grass and Yokai,1,71
+0x56,73,A Fiercer Flame,1,73
+0xa4,74,The Way of the Warrior: Veteran,1,65
+0xb,75,The Way of the Ninja: Veteran,1,65
+0x7e,76,The Way of Onmyo: Veteran,1,65
+0xdf,77,Memories of Death-Lilies,1,78
+0x47,78,The Trail of the Master,1,79
+0x189,79,The Seven Good Tidings,1,80
+0x1b5,80,The Weight of the World,1,1
+0x145,81,The Okehazama Incident,1,84
+0x12e,82,The Defiled Castle,1,87
+0x10b,83,The Giant Frog Brawl,1,91
+0x25,84,The Rising Shadows,1,88
+0x84,85,The Champion of the East,1,93
+0x14d,86,The Bleeding Spider Lily,1,90
+0x11b,87,Where Dark Forces Gather,1,100
+0x10f,88,The Unrepentant Thief,1,91
+0x2f,89,Immortal Flame,1,96
+0x16c,90,The Silent Crow,1,92
+0x1e4,91,Zen and Sword are One,1,100
+0x49,92,The Grimmest Blades,1,100
+0x180,93,Steel Across Steel,1,100
+0xf4,94,The Invincible,1,100
+0x90,95,A Clash of Sickles,1,100
+0xf2,96,Sekigahara,1,103
+0x1d5,97,Desperate Retreat,1,105
+0x2a,98,Kuroda's Determination,1,107
+0x20,99,The Source of Evil,1,111
+0x1f3,100,The Demon's Daughter,1,113
+0x1c7,101,The Watcher in Darkness,1,115
+0x200,102,Bearer of Ill Tidings,1,125
+0x1c1,103,Master of the Twin Blades,1,117
+0x31,104,A Defiled Holy Mountain,1,120
+0x187,105,A True Ninja,1,100
+0x9b,106,A Greater Harmony,1,100
+0x1bb,107,The Mountain of Remorse,1,124
+0xb2,108,The Samurai from Sawayama,1,127
+0x6d,109,The Inheritance,1,132
+0x1c8,110,The Ghosts of Sawayama,1,130
+0xe1,111,The Demon King Revealed,1,135
+0x167,112,The Two Kings: Nioh,1,139
+0xc0,113,A Meeting on the Other Shore,1,141
+0x46,114,Evil in the Ether,1,145
+0x1ec5,115,The Two Masters,1,145
+0x256e,116,Marobashi,1,155
+0x152b,117,Two in the Shadows,1,145
+0x24d5,118,Iga-Style,1,155
+0x25f2,119,Tea-Time Entertainment,1,145
+0x50b,120,Night Falls Again,1,155
+0x46f,121,Hyakki Yagyo,1,155
+0x8cd,122,Restless Spirits,1,155
+0xeed,123,Secrets of the Dead,1,155
+0xe91,124,The Return of the Gourd,1,155
+0x176,125,The Queen's Eyes,1,145
+0x236a,126,Yokai Country,1,150
+0x229e,127,The Murky Demon Realm,1,167
+0xd7e,128,The One-Eyed Dragon's Castle,1,165
+0x5b6,129,Spirit Stone Huntress,1,170
+0x5a5,130,The Siege of Osaka (Winter),1,180
+0x79c,131,The Crimson Fortress,1,195
+0x73e,132,Scion of Virtue,1,200
+0x1c07,133,The Sanada's Resolve,1,217
+0x1554,134,Unyielding Hellfire,1,235
+0x173a,135,Resentment Unleashed,1,227
+0x1620,136,The Last Samurai,1,242
+0x1f39,137,Disturbances in the North,1,158
+0x390,138,A Gilded Deception,1,160
+0xa5c,139,Bovine Demon,1,174
+0x14c2,140,Wandering Child,1,155
+0x15b3,141,A Cursed Doppelganger,1,172
+0x11af,142,Become Thy Enemy,1,171
+0x151a,143,Hands of the Dragon,1,175
+0x2247,144,The Dragon Returns,1,175
+0x9e9,145,Ganryu,1,205
+0xf90,146,Crimson Will,1,210
+0x2082,147,Dance of the Yokai,1,190
+0x21c2,148,Art Imitates Life,1,185
+0x255a,149,The Sparrow Flies Again,1,215
+0x15a3,150,Courage and Wisdom,1,230
+0x204e,151,Guardian in the Shadows,1,237
+0x1d26,152,A Warrior of Keen Judgment,1,233
+0x2586,153,The Loyalty of Demons,1,220
+0x20c2,154,The Master Ninja,1,265
+0xcd6,155,The Grand Tournament,1,255
+0x1092,156,Everlasting Duty,1,270
+0x188a,157,The Fare for the Afterlife,1,260
+0x2658,158,Raid on the Hirano River,1,225
+0x1bd4,159,Fearless in the Face of Many,1,100
+0x34e,160,Dancing Tonfa,1,100
+0xf4f,161,The Man with the Guardian Spirit,2,160
+0x10bf,162,Isle of Demons,2,180
+0x3aa,163,Death to Bandits,2,160
+0x886,164,Deep in the Shadows,2,165
+0x1601,165,Wreathed in Flame,2,175
+0x3e4,166,"Finders, Keepers",2,160
+0x25a5,167,Kanbei and the Overlord,2,170
+0xf3a,168,The Spirit Stone Slumbers,2,185
+0x1d12,169,A Request from Ginchiyo,2,165
+0x1c23,170,Invitation from the Warrior of the West,2,190
+0x9fe,171,The Blessed Village,2,200
+0x1036,172,An Ominous Cavern,2,200
+0x104a,173,The Squirming Sprite,2,200
+0x1f5e,174,The Guardian of the Underworld,2,160
+0xf4c,175,The Silver Mine Writhes,2,190
+0x1812,176,The Three Angry Gods,2,165
+0x632,177,The Magatama of Fire,2,175
+0xc82,178,The Ocean Roars Again,2,180
+0x61f,179,Heir to the Nioh,2,170
+0x1843,180,The Bridge of Bone,2,160
+0x134b,181,The Conspirators,2,165
+0x8a5,182,Foreboding Seas,2,200
+0x1c92,183,The Ogress,2,170
+0x235e,184,The Battle of Ohashi Bridge,2,175
+0x192c,185,Spider Nest Castle,2,180
+0x5e8,186,The Disappearing Ranjatai,2,160
+0x21ab,187,Demon Hunting,2,165
+0x1c45,188,Falling Snow,2,190
+0x3a7,189,The Malefactors,2,165
+0xbf3,190,The Red Oni of the Ii,2,180
+0x585,191,The Demon of Mount Hiei,2,185
+0x1cdf,192,Greater Demon Hunting,2,175
+0x1d7,193,The Fallen Onmyo Mages,2,170
+0x537,194,The Missing Catalog,2,180
+0x9f3,195,The Best and the Worst,2,200
+0x79,196,The Three Souls,2,200
+0x190a,197,The Iga Escape,2,230
+0x2697,198,Of Withered Grass and Yokai,2,210
+0x10f6,199,A Fiercer Flame,2,215
+0x2d5,200,The Way of the Warrior: Veteran,2,190
+0x23ad,201,The Way of the Ninja: Veteran,2,190
+0x261,202,The Way of Onmyo: Veteran,2,190
+0x1f12,203,Memories of Death-Lilies,2,210
+0x1372,204,The Trail of the Master,2,225
+0xe13,205,The Seven Good Tidings,2,200
+0x16ac,206,The Giant Frog Brawl,2,215
+0xea1,207,The Okehazama Incident,2,205
+0xb22,208,The Defiled Castle,2,220
+0x17ec,209,The Rising Shadows,2,210
+0x190f,210,The Champion of the East,2,230
+0x12e4,211,The Bleeding Spider Lily,2,240
+0xa87,212,Where Dark Forces Gather,2,240
+0x75e,213,The Unrepentant Thief,2,240
+0x1b4b,214,Immortal Flame,2,270
+0xbda,215,The Silent Crow,2,245
+0xa9e,216,Zen and Sword are One,2,270
+0x11d2,217,The Grimmest Blades,2,270
+0xc95,218,Steel Across Steel,2,270
+0xfd4,219,The Invincible,2,270
+0x2a9,220,A Clash of Sickles,2,270
+0xbbf,221,Sekigahara,2,255
+0x1818,222,Desperate Retreat,2,260
+0xd9a,223,Kuroda's Determination,2,245
+0x20e,224,The Source of Evil,2,260
+0x10d8,225,The Demon's Daughter,2,240
+0xa14,226,The Watcher in Darkness,2,250
+0x1fbd,227,Bearer of Ill Tidings,2,280
+0x26a3,228,Master of the Twin Blades,2,280
+0x85f,229,A Defiled Holy Mountain,2,305
+0x2174,230,A True Ninja,2,230
+0x1899,231,A Greater Harmony,2,230
+0xd00,232,The Mountain of Remorse,2,290
+0x20df,233,The Samurai from Sawayama,2,295
+0xf92,234,The Inheritance,2,285
+0x19fc,235,The Ghosts of Sawayama,2,290
+0x131d,236,The Demon King Revealed,2,310
+0x208e,237,The Two Kings: Nioh,2,310
+0xb4f,238,A Meeting on the Other Shore,2,310
+0x1921,239,Evil in the Ether,2,310
+0x1a89,240,The Queen's Eyes,2,320
+0x715,241,The Two Masters,2,320
+0x1369,242,Marobashi,2,330
+0x1435,243,Two in the Shadows,2,320
+0x26c0,244,Iga-Style,2,330
+0x1951,245,Tea-Time Entertainment,2,320
+0xebc,246,Night Falls Again,2,330
+0xb23,247,Hyakki Yagyo,2,330
+0x1bde,248,Restless Spirits,2,330
+0x19c7,249,Secrets of the Dead,2,330
+0x27d,250,The Return of the Gourd,2,330
+0x17d4,251,Yokai Country,2,330
+0x52c,252,The Murky Demon Realm,2,353
+0x2025,253,The One-Eyed Dragon's Castle,2,350
+0x7f9,254,Spirit Stone Huntress,2,355
+0x111c,255,The Siege of Osaka (Winter),2,380
+0x1a71,256,The Crimson Fortress,2,395
+0xb5d,257,Scion of Virtue,2,400
+0x3b,258,The Sanada's Resolve,2,420
+0xc14,259,Unyielding Hellfire,2,435
+0x8e4,260,Resentment Unleashed,2,435
+0x198e,261,The Last Samurai,2,445
+0xc1a,262,Disturbances in the North,2,340
+0x18dc,263,A Gilded Deception,2,345
+0x5cf,264,Bovine Demon,2,367
+0x2db,265,Wandering Child,2,335
+0x411,266,A Cursed Doppelganger,2,364
+0x1380,267,Become Thy Enemy,2,360
+0x2149,268,Hands of the Dragon,2,370
+0x13bb,269,The Dragon Returns,2,375
+0x10d9,270,Ganryu,2,405
+0x10fa,271,Crimson Will,2,410
+0x1df1,272,Dance of the Yokai,2,390
+0x1aae,273,Art Imitates Life,2,385
+0xf01,274,The Sparrow Flies Again,2,415
+0xe50,275,Courage and Wisdom,2,437
+0x2136,276,Guardian in the Shadows,2,447
+0x1bc,277,A Warrior of Keen Judgment,2,440
+0x2635,278,The Loyalty of Demons,2,423
+0xf6b,279,The Master Ninja,2,465
+0xb01,280,The Grand Tournament,2,455
+0xfac,281,Everlasting Duty,2,470
+0xeb4,282,The Fare for the Afterlife,2,460
+0xbc2,283,Raid on the Hirano River,2,430
+0x55c,284,Fearless in the Face of Many,2,270
+0x1ca0,285,Dancing Tonfa,2,270
+0xc39,286,The Man with the Guardian Spirit,3,450
+0x22a,287,Isle of Demons,3,470
+0x2661,288,Death to Bandits,3,450
+0x6d2,289,Deep in the Shadows,3,455
+0xe4a,290,Wreathed in Flame,3,465
+0x10af,291,"Finders, Keepers",3,450
+0x148b,292,Kanbei and the Overlord,3,460
+0x1fff,293,The Spirit Stone Slumbers,3,475
+0x2187,294,A Request from Ginchiyo,3,455
+0x1b8d,295,Invitation from the Warrior of the West,3,480
+0xeba,296,The Blessed Village,3,490
+0x1409,297,An Ominous Cavern,3,490
+0xb21,298,The Squirming Sprite,3,490
+0xe5c,299,The Guardian of the Underworld,3,450
+0x456,300,The Silver Mine Writhes,3,480
+0xd6c,301,The Three Angry Gods,3,455
+0x24f0,302,The Magatama of Fire,3,465
+0x6f2,303,The Ocean Roars Again,3,470
+0x15a1,304,Heir to the Nioh,3,460
+0x1937,305,The Bridge of Bone,3,450
+0xf99,306,The Conspirators,3,455
+0x2696,307,Foreboding Seas,3,490
+0x219b,308,The Ogress,3,460
+0x1ded,309,The Battle of Ohashi Bridge,3,465
+0x684,310,Spider Nest Castle,3,470
+0x1565,311,The Disappearing Ranjatai,3,450
+0x20ef,312,Demon Hunting,3,455
+0x327,313,Falling Snow,3,480
+0x1ab9,314,The Malefactors,3,455
+0x21b0,315,The Red Oni of the Ii,3,470
+0x1579,316,The Demon of Mount Hiei,3,475
+0xa1d,317,Greater Demon Hunting,3,465
+0x1ed3,318,The Fallen Onmyo Mages,3,460
+0x16bf,319,The Missing Catalog,3,470
+0x391,320,The Best and the Worst,3,490
+0x1e77,321,The Three Souls,3,490
+0x1d7f,322,The Iga Escape,3,520
+0x1929,323,Of Withered Grass and Yokai,3,500
+0x1c26,324,A Fiercer Flame,3,505
+0x1b41,325,The Way of the Warrior: Veteran,3,480
+0x2092,326,The Way of the Ninja: Veteran,3,480
+0x64b,327,The Way of Onmyo: Veteran,3,480
+0x642,328,Memories of Death-Lilies,3,500
+0x19b0,329,The Trail of the Master,3,515
+0xe65,330,The Seven Good Tidings,3,490
+0x1607,331,The Giant Frog Brawl,3,505
+0x70b,332,The Okehazama Incident,3,495
+0x64a,333,The Defiled Castle,3,510
+0x104c,334,The Rising Shadows,3,500
+0x26bb,335,The Champion of the East,3,520
+0x10b1,336,The Bleeding Spider Lily,3,530
+0x32f,337,Where Dark Forces Gather,3,530
+0x23ff,338,The Unrepentant Thief,3,530
+0x245e,339,Immortal Flame,3,540
+0x1397,340,The Silent Crow,3,515
+0x10d0,341,Zen and Sword are One,3,540
+0x1004,342,The Grimmest Blades,3,540
+0x444,343,Steel Across Steel,3,540
+0xb27,344,The Invincible,3,540
+0xe8c,345,A Clash of Sickles,3,540
+0x252b,346,Sekigahara,3,525
+0x18b5,347,Desperate Retreat,3,530
+0x1468,348,Kuroda's Determination,3,515
+0x132e,349,The Source of Evil,3,530
+0xdf9,350,The Demon's Daughter,3,510
+0xec4,351,The Watcher in Darkness,3,520
+0x1925,352,Bearer of Ill Tidings,3,550
+0xbe3,353,Master of the Twin Blades,3,550
+0x18e0,354,A Defiled Holy Mountain,3,575
+0x18c2,355,A True Ninja,3,500
+0x2119,356,A Greater Harmony,3,500
+0x828,357,The Mountain of Remorse,3,560
+0x1b32,358,The Samurai from Sawayama,3,565
+0x26aa,359,The Inheritance,3,555
+0x10a4,360,The Ghosts of Sawayama,3,560
+0x179a,361,The Demon King Revealed,3,580
+0xb92,362,The Two Kings: Nioh,3,580
+0x12ae,363,A Meeting on the Other Shore,3,580
+0xd80,364,Evil in the Ether,3,580
+0x24bd,365,The Queen's Eyes,3,570
+0x9db,366,The Two Masters,3,570
+0x25ad,367,Marobashi,3,580
+0x2d6,368,Two in the Shadows,3,570
+0x11ab,369,Iga-Style,3,580
+0x22bc,370,Tea-Time Entertainment,3,570
+0x1ec3,371,Night Falls Again,3,580
+0x197e,372,Hyakki Yagyo,3,580
+0x1fd4,373,Restless Spirits,3,580
+0x1d09,374,Secrets of the Dead,3,580
+0x1968,375,The Return of the Gourd,3,580
+0x180d,376,Yokai Country,3,580
+0xe18,377,The Murky Demon Realm,3,603
+0x14fe,378,The One-Eyed Dragon's Castle,3,600
+0xe3e,379,Spirit Stone Huntress,3,605
+0x153f,380,The Siege of Osaka (Winter),3,630
+0xdf5,381,The Crimson Fortress,3,645
+0x1bc5,382,Scion of Virtue,3,650
+0x1f2d,383,The Sanada's Resolve,3,670
+0xe21,384,Unyielding Hellfire,3,685
+0x1ec9,385,Resentment Unleashed,3,685
+0x438,386,The Last Samurai,3,695
+0x184,387,Disturbances in the North,3,590
+0x265a,388,A Gilded Deception,3,595
+0x1428,389,Bovine Demon,3,617
+0x1dbd,390,Wandering Child,3,585
+0x1a25,391,A Cursed Doppelganger,3,614
+0x119d,392,Become Thy Enemy,3,610
+0xad1,393,Hands of the Dragon,3,620
+0x8bd,394,The Dragon Returns,3,625
+0xb8f,395,Ganryu,3,655
+0x1e70,396,Crimson Will,3,660
+0x23d3,397,Dance of the Yokai,3,640
+0x1a76,398,Art Imitates Life,3,635
+0x26d,399,The Sparrow Flies Again,3,665
+0xda4,400,Courage and Wisdom,3,687
+0x2147,401,Guardian in the Shadows,3,697
+0x760,402,A Warrior of Keen Judgment,3,690
+0x2074,403,The Loyalty of Demons,3,673
+0x1198,404,The Master Ninja,3,715
+0x260d,405,The Grand Tournament,3,705
+0xf4e,406,Everlasting Duty,3,720
+0x1dcf,407,The Fare for the Afterlife,3,710
+0x10fc,408,Raid on the Hirano River,3,680
+0x217d,409,Fearless in the Face of Many,3,540
+0x224f,410,Dancing Tonfa,3,540
+0xf2f,411,The Man with the Guardian Spirit,4,700
+0x1e81,412,Isle of Demons,4,720
+0x24fb,413,Death to Bandits,4,700
+0x219a,414,Deep in the Shadows,4,705
+0x1673,415,Wreathed in Flame,4,715
+0x322,416,"Finders, Keepers",4,700
+0x754,417,Kanbei and the Overlord,4,710
+0x19dd,418,The Spirit Stone Slumbers,4,725
+0x2101,419,A Request from Ginchiyo,4,705
+0x1892,420,Invitation from the Warrior of the West,4,730
+0x14fa,421,The Blessed Village,4,740
+0x457,422,An Ominous Cavern,4,740
+0xa00,423,The Squirming Sprite,4,740
+0x625,424,The Guardian of the Underworld,4,700
+0x7b8,425,The Silver Mine Writhes,4,730
+0x42e,426,The Three Angry Gods,4,705
+0x1a35,427,The Magatama of Fire,4,715
+0x254f,428,The Ocean Roars Again,4,720
+0xe2a,429,Heir to the Nioh,4,710
+0x1f21,430,The Bridge of Bone,4,700
+0x83c,431,The Conspirators,4,705
+0x1d8d,432,Foreboding Seas,4,740
+0x24e8,433,The Ogress,4,710
+0xd4d,434,The Battle of Ohashi Bridge,4,715
+0x2576,435,Spider Nest Castle,4,720
+0x1862,436,The Disappearing Ranjatai,4,700
+0x9ec,437,Demon Hunting,4,705
+0x242b,438,Falling Snow,4,730
+0x23b4,439,The Malefactors,4,705
+0x2235,440,The Red Oni of the Ii,4,720
+0xfa3,441,The Demon of Mount Hiei,4,725
+0x15f,442,Greater Demon Hunting,4,715
+0x783,443,The Fallen Onmyo Mages,4,710
+0x1282,444,The Missing Catalog,4,720
+0x15c6,445,The Best and the Worst,4,740
+0x257c,446,The Three Souls,4,740
+0x12d0,447,The Iga Escape,4,770
+0x1a15,448,Of Withered Grass and Yokai,4,750
+0x195,449,A Fiercer Flame,4,755
+0x161d,450,The Way of the Warrior: Veteran,4,730
+0x2400,451,The Way of the Ninja: Veteran,4,730
+0xd12,452,The Way of Onmyo: Veteran,4,730
+0x18ca,453,Memories of Death-Lilies,4,750
+0xc34,454,The Trail of the Master,4,765
+0x6a2,455,The Seven Good Tidings,4,740
+0x21ba,456,The Giant Frog Brawl,4,755
+0x6be,457,The Okehazama Incident,4,745
+0x1403,458,The Defiled Castle,4,760
+0xecc,459,The Rising Shadows,4,750
+0x255,460,The Champion of the East,4,770
+0xe2f,461,The Bleeding Spider Lily,4,780
+0x2148,462,Where Dark Forces Gather,4,780
+0x2233,463,The Unrepentant Thief,4,780
+0xaa0,464,Immortal Flame,4,790
+0x21f4,465,The Silent Crow,4,765
+0x611,466,Zen and Sword are One,4,790
+0x1d56,467,The Grimmest Blades,4,790
+0x1511,468,Steel Across Steel,4,790
+0x18d7,469,The Invincible,4,790
+0x1af7,470,A Clash of Sickles,4,790
+0x18dd,471,Sekigahara,4,775
+0xaf6,472,Desperate Retreat,4,780
+0x1250,473,Kuroda's Determination,4,765
+0x2648,474,The Source of Evil,4,780
+0x2366,475,The Demon's Daughter,4,760
+0x1ac7,476,The Watcher in Darkness,4,770
+0x21aa,477,Bearer of Ill Tidings,4,800
+0x8ea,478,Master of the Twin Blades,4,800
+0x51d,479,A Defiled Holy Mountain,4,825
+0xdda,480,A True Ninja,4,750
+0x2f2,481,A Greater Harmony,4,750
+0x6d1,482,The Mountain of Remorse,4,810
+0x1e7c,483,The Samurai from Sawayama,4,815
+0x76f,484,The Inheritance,4,805
+0x1229,485,The Ghosts of Sawayama,4,810
+0x1619,486,The Demon King Revealed,4,830
+0x6ef,487,The Two Kings: Nioh,4,830
+0x14ff,488,A Meeting on the Other Shore,4,830
+0x24a,489,Evil in the Ether,4,830
+0x511,490,The Queen's Eyes,4,820
+0x1b5b,491,The Two Masters,4,820
+0x166a,492,Marobashi,4,830
+0xf0e,493,Two in the Shadows,4,820
+0x397,494,Iga-Style,4,830
+0x937,495,Tea-Time Entertainment,4,820
+0x2523,496,Night Falls Again,4,830
+0x15a0,497,Hyakki Yagyo,4,830
+0x24b9,498,Restless Spirits,4,830
+0x227f,499,Secrets of the Dead,4,830
+0x1ab8,500,The Return of the Gourd,4,830
+0x169b,501,Yokai Country,4,830
+0x1133,502,The Murky Demon Realm,4,853
+0x2365,503,The One-Eyed Dragon's Castle,4,850
+0xb7e,504,Spirit Stone Huntress,4,855
+0x258e,505,The Siege of Osaka (Winter),4,880
+0xf62,506,The Crimson Fortress,4,895
+0x2344,507,Scion of Virtue,4,900
+0x2498,508,The Sanada's Resolve,4,920
+0x1806,509,Unyielding Hellfire,4,935
+0x7b5,510,Resentment Unleashed,4,935
+0x1edf,511,The Last Samurai,4,945
+0x1b3c,512,Disturbances in the North,4,840
+0x10c0,513,A Gilded Deception,4,845
+0xd7f,514,Bovine Demon,4,867
+0x1184,515,Wandering Child,4,835
+0xb8,516,A Cursed Doppelganger,4,864
+0xe0f,517,Become Thy Enemy,4,860
+0x49b,518,Hands of the Dragon,4,870
+0x6e3,519,The Dragon Returns,4,875
+0x233e,520,Ganryu,4,905
+0x73f,521,Crimson Will,4,910
+0x1200,522,Dance of the Yokai,4,890
+0x1173,523,Art Imitates Life,4,885
+0x132a,524,The Sparrow Flies Again,4,915
+0xf8b,525,Courage and Wisdom,4,937
+0xae1,526,Guardian in the Shadows,4,947
+0x358,527,A Warrior of Keen Judgment,4,940
+0x1567,528,The Loyalty of Demons,4,923
+0x7bc,529,The Master Ninja,4,965
+0x2e5,530,The Grand Tournament,4,955
+0x606,531,Everlasting Duty,4,970
+0x8d4,532,The Fare for the Afterlife,4,960
+0x1fc4,533,Raid on the Hirano River,4,930
+0x20cd,534,Fearless in the Face of Many,4,790
+0x1cd8,535,Dancing Tonfa,4,790
+0x54a,536,The Man with the Guardian Spirit,5,950
+0x165b,537,Isle of Demons,5,970
+0x12b3,538,Death to Bandits,5,950
+0x154e,539,Deep in the Shadows,5,955
+0x1a62,540,Wreathed in Flame,5,965
+0x1a2c,541,"Finders, Keepers",5,950
+0x2360,542,Kanbei and the Overlord,5,960
+0xb4c,543,The Spirit Stone Slumbers,5,975
+0x1836,544,A Request from Ginchiyo,5,955
+0x4bf,545,Invitation from the Warrior of the West,5,980
+0xca7,546,The Blessed Village,5,990
+0x17a9,547,An Ominous Cavern,5,990
+0x196a,548,The Squirming Sprite,5,990
+0x13b9,549,The Guardian of the Underworld,5,950
+0x26e9,550,The Silver Mine Writhes,5,980
+0x1f28,551,The Three Angry Gods,5,955
+0x9fa,552,The Magatama of Fire,5,965
+0x918,553,The Ocean Roars Again,5,970
+0x1104,554,Heir to the Nioh,5,960
+0x218f,555,The Bridge of Bone,5,950
+0x70d,556,The Conspirators,5,955
+0xec9,557,Foreboding Seas,5,990
+0x12f3,558,The Ogress,5,960
+0x1390,559,The Battle of Ohashi Bridge,5,965
+0x540,560,Spider Nest Castle,5,970
+0x50f,561,The Disappearing Ranjatai,5,950
+0x871,562,Demon Hunting,5,955
+0x1645,563,Falling Snow,5,980
+0x1cea,564,The Malefactors,5,955
+0x2443,565,The Red Oni of the Ii,5,970
+0x1957,566,The Demon of Mount Hiei,5,975
+0x2ca,567,Greater Demon Hunting,5,965
+0x1ce5,568,The Fallen Onmyo Mages,5,960
+0x21b5,569,The Missing Catalog,5,970
+0xb95,570,The Best and the Worst,5,990
+0x1900,571,The Three Souls,5,990
+0x1167,572,The Iga Escape,5,1020
+0xc00,573,Of Withered Grass and Yokai,5,1000
+0x14a1,574,A Fiercer Flame,5,1005
+0x228e,575,The Way of the Warrior: Veteran,5,980
+0x1161,576,The Way of the Ninja: Veteran,5,980
+0x1fba,577,The Way of Onmyo: Veteran,5,980
+0x1d70,578,Memories of Death-Lilies,5,1000
+0x940,579,The Trail of the Master,5,1015
+0x1596,580,The Seven Good Tidings,5,990
+0x99d,581,The Giant Frog Brawl,5,1005
+0x10d3,582,The Okehazama Incident,5,995
+0x1449,583,The Defiled Castle,5,1010
+0x25fb,584,The Rising Shadows,5,1000
+0x73b,585,The Champion of the East,5,1020
+0x22e4,586,The Bleeding Spider Lily,5,1030
+0x1537,587,Where Dark Forces Gather,5,1030
+0x2572,588,The Unrepentant Thief,5,1030
+0x15a5,589,Immortal Flame,5,1040
+0x10c3,590,The Silent Crow,5,1015
+0xa0a,591,Zen and Sword are One,5,1040
+0x3fd,592,The Grimmest Blades,5,1040
+0x1434,593,Steel Across Steel,5,1040
+0x17c4,594,The Invincible,5,1040
+0x1dd0,595,A Clash of Sickles,5,1040
+0x1b62,596,Sekigahara,5,1025
+0x1828,597,Desperate Retreat,5,1030
+0x21a9,598,Kuroda's Determination,5,1015
+0x16c3,599,The Source of Evil,5,1030
+0x1d78,600,The Demon's Daughter,5,1010
+0x6ba,601,The Watcher in Darkness,5,1020
+0xc06,602,Bearer of Ill Tidings,5,1050
+0x6b0,603,Master of the Twin Blades,5,1050
+0x11e4,604,A Defiled Holy Mountain,5,1075
+0x2353,605,A True Ninja,5,1000
+0x2085,606,A Greater Harmony,5,1000
+0x1abc,607,The Mountain of Remorse,5,1060
+0x236d,608,The Samurai from Sawayama,5,1065
+0x20e5,609,The Inheritance,5,1055
+0x103f,610,The Ghosts of Sawayama,5,1060
+0x26d4,611,The Demon King Revealed,5,1080
+0x1e6,612,The Two Kings: Nioh,5,1080
+0x11c9,613,A Meeting on the Other Shore,5,1080
+0x1bc8,614,Evil in the Ether,5,1080
+0x253b,615,The Queen's Eyes,5,1070
+0x22a0,616,The Two Masters,5,1070
+0x1d4,617,Marobashi,5,1080
+0x2215,618,Two in the Shadows,5,1070
+0x239f,619,Iga-Style,5,1080
+0x246a,620,Tea-Time Entertainment,5,1070
+0xf5a,621,Night Falls Again,5,1080
+0x18ba,622,Hyakki Yagyo,5,1080
+0x12e0,623,Restless Spirits,5,1080
+0x238c,624,Secrets of the Dead,5,1080
+0x14f4,625,The Return of the Gourd,5,1080
+0x18bb,626,Yokai Country,5,1080
+0x15cd,627,The Murky Demon Realm,5,1103
+0x1bb0,628,The One-Eyed Dragon's Castle,5,1100
+0x104b,629,Spirit Stone Huntress,5,1105
+0x2703,630,The Siege of Osaka (Winter),5,1130
+0x1657,631,The Crimson Fortress,5,1145
+0x16e2,632,Scion of Virtue,5,1150
+0xb00,633,The Sanada's Resolve,5,1170
+0xc1d,634,Unyielding Hellfire,5,1185
+0x69b,635,Resentment Unleashed,5,1185
+0x1764,636,The Last Samurai,5,1195
+0x1831,637,Disturbances in the North,5,1090
+0xbee,638,A Gilded Deception,5,1095
+0x2616,639,Bovine Demon,5,1117
+0x896,640,Wandering Child,5,1085
+0x101a,641,A Cursed Doppelganger,5,1114
+0x26c3,642,Become Thy Enemy,5,1110
+0x25c7,643,Hands of the Dragon,5,1120
+0xd11,644,The Dragon Returns,5,1125
+0x20a2,645,Ganryu,5,1155
+0x102a,646,Crimson Will,5,1160
+0x26d3,647,Dance of the Yokai,5,1140
+0x18a0,648,Art Imitates Life,5,1135
+0xae0,649,The Sparrow Flies Again,5,1165
+0x1768,650,Courage and Wisdom,5,1187
+0x129,651,Guardian in the Shadows,5,1197
+0x26f0,652,A Warrior of Keen Judgment,5,1190
+0x4c,653,The Loyalty of Demons,5,1173
+0x6e5,654,The Master Ninja,5,1215
+0x9e3,655,The Grand Tournament,5,1205
+0x1bc2,656,Everlasting Duty,5,1220
+0x25aa,657,The Fare for the Afterlife,5,1210
+0x1e54,658,Raid on the Hirano River,5,1180
+0xea5,659,Fearless in the Face of Many,5,1040
+0x11a7,660,Dancing Tonfa,5,1040
+0x1f2a,661,The Abyss,0,1
+0x25ff,662,The Endless Tower,0,1
+0xec6,663,The Endless Tower,0,1
+0x1136,664,The Endless Tower,0,1
+0x824,665,The Endless Tower,0,1
+0x262e,666,The Endless Tower,0,1
+0x1906,667,The Endless Tower,0,1
+0x6f5,668,The Endless Tower,0,1
+0x1a3f,669,The Endless Tower,0,1
+0x1f99,670,The Endless Tower,0,1
+0x139e,671,The Endless Tower,0,1
+0x3c8,672,The Endless Tower,0,1
+0x1c87,673,The Endless Tower,0,1
+0x1d75,674,The Endless Tower,0,1
+0x1427,675,The Endless Tower,0,1
+0xfe0,676,The Endless Tower,0,1
+0xe92,677,The Endless Tower,0,1
+0xc2d,678,The Endless Tower,0,1
+0x1d1c,679,The Endless Tower,0,1
+0x5ff,680,The Endless Tower,0,1
+0x39e,681,The Endless Tower,0,1
+0x1611,682,The Endless Tower,0,1
+0x163c,683,The Endless Tower,0,1
+0x7a0,684,The Endless Tower,0,1
+0xd2c,685,The Endless Tower,0,1
+0x1d2a,686,The Endless Tower,0,1
+0x2303,687,The Endless Tower,0,1
+0x1485,688,The Endless Tower,0,1
+0x1748,689,The Endless Tower,0,1
+0x951,690,The Endless Tower,0,1
+0x1ee5,691,The Endless Tower,0,1
+0x1474,692,The Endless Tower,0,1
+0x1c0d,693,The Endless Tower,0,1
+0x125d,694,The Endless Tower,0,1
+0x240c,695,The Endless Tower,0,1
+0x522,696,The Endless Tower,0,1
+0x786,697,The Endless Tower,0,1
+0x128d,698,The Endless Tower,0,1
+0x8bc,699,The Endless Tower,0,1
+0x71c,700,The Endless Tower,0,1
+0x168f,701,The Endless Tower,0,1
+0x234e,702,The Endless Tower,0,1
+0x1a39,703,The Endless Tower,0,1
+0x15e2,704,The Endless Tower,0,1
+0x72b,705,The Endless Tower,0,1
+0x2035,706,The Endless Tower,0,1
+0x163,707,,0,5
+0x199,708,,0,5
+0x1c,709,,0,5
+0xf7,710,,0,5
+0xc2,711,,0,5
+0x14f,712,,0,5
+0x13d,713,,0,5
+0x17b,714,,0,5
+0x156,715,,0,5
+0x6f,716,,0,5
+0x136,717,,0,5
+0x13e,718,,0,5
+0x81,719,,0,5
+0x197,720,,0,5
+0x63,721,,0,5
+0x11c,722,The Lurker in the Cemetery,0,10
+0x108,723,,0,1
+0x179,724,,0,1
+0x1d6,725,,0,5
+0xc3,726,,0,5
+0xfd,727,,0,5
+0x1e8,728,,0,5
+0xf5,729,,0,5
+0x1a1,730,,0,5
+0x1ca,731,,0,5
+0x2,732,,0,5
+0xc,733,,0,5
+0x139,734,,0,5
+0x6e,735,,0,5
+0xe,736,,0,5
+0x127,737,The Master Ninja,0,150
+0x16f,738,,0,5
+0x15a,739,,0,5
+0x13f,740,,0,5
+0x24,741,The Second Coming,0,145
+0x1d2,742,The Spirit Stone Slumbers,1,30
+0xe9,743,The Silver Mine Writhes,1,49
+0x69,744,Spider Nest Castle,1,73
+0x162,745,Falling Snow,1,73
+0x1d,746,The Iga Escape,1,98
+0x137,747,The Defiled Castle,1,98
+0x148,748,Immortal Flame,1,122
+0x8b,749,Sekigahara,1,122
+0x92,750,The Samurai from Sawayama,1,150
+0x1e7,751,The Demon King Revealed,1,150
+0x1a5,752,,0,1
+0x1be,753,,0,1
+0x152,754,,0,1
+0x95,755,,0,1
+0x8a,756,,0,1
+0x7d,757,,0,1
+0x9f,758,,0,1
+0x8d,759,,0,1
+0x82,760,,0,1
+0x67,761,,0,1
+0x165,762,,0,1
+0xc9,763,,0,1
+0x13b,764,,0,1
+0xaa,765,,0,1
+0x18d,766,,0,1
+0xeb,767,,0,1
+0x19,768,,0,1
+0x1a0,769,,0,1
+0xfa,770,,0,1
+0x64,771,,0,1
+0x174,772,,0,1
+0x1b4,773,,0,1
+0x144,774,,0,1
+0x10c,775,,0,1
+0xd0,776,,0,1
+0x130,777,,0,1
+0x16d,778,,0,1
+0x3a,779,,0,1
+0x1b0,780,,0,1
+0x2e,781,,0,1
+0x19a,782,,0,1
+0x37,783,,0,1
+0x14e,784,,0,1
+0xed,785,,0,1
+0x1c4,786,,0,1
+0xe8,787,,0,1
+0x13,788,,0,1
+0x175,789,,0,1
+0x182,790,,0,1
+0x150,791,,0,1
+0x169,792,,0,1
+0x59,793,,0,1
+0x18b,794,,0,1
+0x8,795,,0,1
+0xe5,796,,0,1
+0x71,797,,0,1
+0x1cb,798,,0,1
+0xb1,799,,0,1
+0x1b,800,,0,1
+0xf0,801,,0,1
+0x133,802,,0,1
+0x1c0,803,,0,1
+0x16e,804,,0,1
+0x3f,805,,0,1
+0x1d3,806,,0,1
+0x154,807,,0,1
+0xf,808,,0,1
+0x166,809,,0,1
+0x1da,810,,0,1
+0x1db,811,,0,1
+0x4e,812,,0,1
+0x6c,813,,0,1
+0x21,814,,0,1
+0xb9,815,,0,1
+0x29,816,,0,1
+0x94,817,,0,1
+0xf31,818,,0,1
+0xda,819,,0,1
+0xe7,820,,0,1
+0x99,821,,0,1
+0x1ea2,822,,0,1
+0x14c9,823,,0,1
+0x2267,824,,0,1
+0x135c,825,,0,1
+0xde7,826,,0,1
+0x1755,827,,0,1
+0x172d,828,,0,1
+0xa53,829,,0,1
+0x11a0,830,,0,1
+0x10d1,831,,0,1
+0x93c,832,,0,1
+0x9ed,833,,0,1
+0x167a,834,,0,1
+0xf49,835,,0,1
+0x1a4,836,,0,1
+0x12d8,837,,0,1
+0x23fc,838,,0,1
+0xc7a,839,,0,1
+0x11b8,840,,0,1
+0x6c8,841,,0,1
+0x113,842,,0,5
+0x78,843,,0,5
+0x17e,844,,0,5
+0x1aa,845,,0,1
+0x93,846,,0,1
+0x18a,847,,0,1

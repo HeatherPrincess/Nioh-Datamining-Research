@@ -1,0 +1,292 @@
+item_id,item,script,mission_or_script,function,how,target,drop_table,weight_pct,qty,chance_pct
+0xb8d1,Village Cemetery Key,08/00001,The Village of Cursed Blossoms / The Violet Cherry Blossoms,sub_event_key_drop_check,enemy drop (script),placement 19928,0x9d70e,100.0,1,100.0
+0xa08a,Lantern Plant Fruit,08/00001,The Village of Cursed Blossoms / The Violet Cherry Blossoms,sub_event_start_talk,given (script),,,,2,100.0
+0xbea8,Saisetsu-Shin's Sake,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,setup_shigurui_drop,revenant drop (script),Kazuya the Boozer,0x9ecdf,100.0,1,5.0
+0xbea8,Saisetsu-Shin's Sake,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,setup_shigurui_drop,revenant drop (script),Kazuya the Boozer,0x9ecdf,100.0,1,20.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),placement 16499,0x93c62,100.0,1,100.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),placement 10692,0x93c62,100.0,1,100.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),placement 14896,0x93c62,100.0,1,100.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),placement 15704,0x93c62,100.0,1,100.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),,0x93c62,100.0,1,100.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),placement 17136,0x93c62,100.0,1,100.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),placement 19224,0x93c62,100.0,1,100.0
+0xf876,Righteous Jasper,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_GINOHEKIGYOKU,enemy drop (script),placement 10671,0x93c62,100.0,1,100.0
+0xa4ba,Small Spirit Stone,08/00002,The Beast Born of Smoke and Flames / Traces of the Raging Blaze,sub_event_start_toukichirou,given (script),,,,1,100.0
+0xa4ba,Small Spirit Stone,08/00006,The Hollow Fortress,sub_event_talk_with_toukichirou,given (script),,,,1,100.0
+0xe097,Large Spirit Stone,08/00006,The Hollow Fortress,sub_event_talk_with_toukichirou,given (script),,,,1,100.0
+0x4784,Sacred Arrow,08/00007,A Way Out,sub_event_start_hanbe,given (script),,,,5,100.0
+0xa7c1,Wise General's Pill Box,08/00007,A Way Out,sub_event_start_hanbe,given (script),,preset 0xd81c5,,1,100.0
+0x4d2d,Clay Bell of Beckoning,08/00007,A Way Out,sub_event_start_mumyo,given (script),,,,1,100.0
+0xa7ce,Inspiriting Gem,08/00007,A Way Out,sub_event_mumyo_gesture,given (script),,,,1,100.0
+0x3513,Lumicite Shard,08/00009,Bird In A Cage / The Cursed Castle Ruins,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0x1bb8,Lumicite Crystal,08/00009,Bird In A Cage / The Cursed Castle Ruins,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0x4ed8,Horned Turban Helmet,08/00009,Bird In A Cage / The Cursed Castle Ruins,sub_event_interact_KUSO_LOVER,given (script),,preset 0x85bac,,1,100.0
+0x7464,Coiled Snake Helmet,08/00009,Bird In A Cage / The Cursed Castle Ruins,sub_event_interact_KUSO_LOVER,given (script),,preset 0x3d42f,,1,100.0
+0xc5bf,Horned Turban Helmet,08/00009,Bird In A Cage / The Cursed Castle Ruins,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0x2e08,Coiled Snake Helmet,08/00009,Bird In A Cage / The Cursed Castle Ruins,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0xbea8,Saisetsu-Shin's Sake,08/00010,Pervading Waters,sub_event_interact_talk_katsuie01,given (script),,,,1,100.0
+0x3513,Lumicite Shard,08/00010,Pervading Waters,sub_event_interact_talk_katsuie01,given (script),,,,2,100.0
+0xa7c1,Wise General's Pill Box,08/00010,Pervading Waters,sub_event_interact_talk_hanbe02,given (script),,preset 0xd81c5,,1,100.0
+0x9796,Founder's Hall Gate Key,08/00010,Pervading Waters,sub_event_interact_talk_magoichi,given (script),,,,1,100.0
+0x9796,Founder's Hall Gate Key,08/00010,Pervading Waters,sub_event_magoichi_hand_over,given (script),,,,1,100.0
+0x87cc,Herbal Remedy,08/00013,Ruin Draws Near,sub_event_toshiie_gesture01,given (script),,,,1,100.0
+0x5115,Kitanosho Keep Key,08/00013,Ruin Draws Near,sub_event_kagi_drop,enemy drop (script),placement 19942,0xb1db1,100.0,1,100.0
+0x5115,Kitanosho Keep Key,08/00013,Ruin Draws Near,sub_event_key_drop_check,given (script),,,,1,100.0
+0xfb6f,Arrowproof Amulet,08/00014,The Two Faces of Hospitality,sub_event_interact_tenkai,given (script),,,,1,100.0
+0x87cc,Herbal Remedy,08/00015,The High-spirited Demon,sub_event_start_mumyou,given (script),,,,1,100.0
+0x44fa,Rusty Key,08/00015,The High-spirited Demon,sub_event_key_drop_check,enemy drop (script),placement 11702,0xe5d3c,100.0,1,100.0
+0x05e7,Elixir,08/00017,The Golden Castle,sub_event_warp_boss_area_03,enemy drop (script),,0x26369,100.0,1-2,100.0
+0x1bb8,Lumicite Crystal,08/00018,Cherry Blossom Viewing in Daigo,sub_event_interact_mumyou,given (script),,,,1,100.0
+0x3513,Lumicite Shard,08/00018,Cherry Blossom Viewing in Daigo,sub_event_interact_mumyou,given (script),,,,1,100.0
+0x3513,Lumicite Shard,08/00018,Cherry Blossom Viewing in Daigo,sub_event_start_okuni,given (script),,,,1,100.0
+0xf256,Tokagemaru,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x5df74,,1,100.0
+0xde4e,Bonepile Spear,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x5e3f7,,1,100.0
+0x7d7b,Demon's Axe,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x55666,,1,100.0
+0x7edd,Rotten Rope Cutter,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0xf2c2e,,1,100.0
+0xb53c,Weathered Bone & Bleached Twig,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x225a5,,1,100.0
+0x66d4,Bloodspider Blade,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x616ec,,1,100.0
+0xd9bf,White Bone Spirit Tonfa,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0xaf907,,1,100.0
+0xd7cf,Barbarian's Hatchets,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0xde6dc,,1,100.0
+0x9562,Seething Dragon,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x8a534,,1,100.0
+0x7157,Longbow,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0xcde7f,,1,100.0
+0xb891,Tanegashima Matchlock,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x72d91,,1,100.0
+0xe475,Hand Cannon,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0x9fc81,,1,100.0
+0xf40b,Tengu's Khakkhara,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0xce2ec,,1,100.0
+0x97fa,Tsuchigumo Clawed Fists,08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,fixed drop (script),,preset 0xf1832,,1,100.0
+0x003e,random gear (generator 0x3e),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x3e,100.0,,100.0
+0x003f,random gear (generator 0x3f),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x3f,100.0,,100.0
+0x0040,random gear (generator 0x40),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x40,100.0,,100.0
+0x0041,random gear (generator 0x41),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x41,100.0,,100.0
+0x0042,random gear (generator 0x42),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x42,100.0,,100.0
+0x0058,random gear (generator 0x58),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x58,100.0,,100.0
+0x0059,random gear (generator 0x59),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x59,100.0,,100.0
+0x005a,random gear (generator 0x5a),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x5a,100.0,,100.0
+0x005b,random gear (generator 0x5b),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x5b,100.0,,100.0
+0x0043,random gear (generator 0x43),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x43,100.0,,100.0
+0x0044,random gear (generator 0x44),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x44,100.0,,100.0
+0x0045,random gear (generator 0x45),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x45,100.0,,100.0
+0x005c,random gear (generator 0x5c),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x5c,100.0,,100.0
+0x005d,random gear (generator 0x5d),08/00020,In the Eye of the Beholder,sub_event_warp_boss_area,enemy drop (script),,0x5d,100.0,,100.0
+0x43a3,Incendiary Longbow Arrow,08/00021,A Song to Calm the Storm,sub_event_interact_talk_genji,given (script),,,,1,100.0
+0x7259,Prison Key,08/00027,A Distant Dream,sub_event_key_drop_check_jail,enemy drop (script),,0xb7a41,100.0,1,100.0
+0x0b5d,Agyo Key Piece,08/00027,A Distant Dream,sub_event_key_drop_check_a,enemy drop (script),,0x1bae9,100.0,1,100.0
+0x8757,Ungyo Key Piece,08/00027,A Distant Dream,sub_event_key_drop_check_un,enemy drop (script),,0xe4401,100.0,1,100.0
+0xee60,Aun Key,08/00027,A Distant Dream,sub_event_key_aun,given (script),,,,1,100.0
+0x000a,random gear (generator 0xa),08/00028,The Forest Veiled in Darkness,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00028,The Forest Veiled in Darkness,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x2f34,Fleeting Guardian Amulet,08/00028,The Forest Veiled in Darkness,sub_event_start_toukichirou,given (script),,,,1,100.0
+0x000a,random gear (generator 0xa),08/00030,Dark Omens / The Blood Tainted Samurai,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00030,Dark Omens / The Blood Tainted Samurai,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x000a,random gear (generator 0xa),08/00032,The Greedy Hunter,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00032,The Greedy Hunter,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x001e,random gear (generator 0x1e),08/00032,The Greedy Hunter,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x1e,100.0,,100.0
+0x0028,random gear (generator 0x28),08/00032,The Greedy Hunter,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x28,100.0,,100.0
+0x000a,random gear (generator 0xa),08/00033,A Favor for the Blacksmith,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00033,A Favor for the Blacksmith,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x0755,Kagatsuchi's Magatama,08/00033,A Favor for the Blacksmith,sub_event_magatama_add_check,enemy drop (script),placement 14074,0x9ebeb,100.0,1,100.0
+0x000a,random gear (generator 0xa),08/00035,Hidetatsu's Dying Wish,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00035,Hidetatsu's Dying Wish,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x000a,random gear (generator 0xa),08/00036,The Sunomata Yokai Hunt,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00036,The Sunomata Yokai Hunt,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0xd6ea,Commendation From Katsuie,08/00041,The Shiftling's Wise Judgement,sub_event_talk_with_katsuie,given (script),,,,1,100.0
+0x000a,random gear (generator 0xa),08/00042,The Viper and the Butterfly,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00042,The Viper and the Butterfly,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x001e,random gear (generator 0x1e),08/00042,The Viper and the Butterfly,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x1e,100.0,,100.0
+0x0028,random gear (generator 0x28),08/00042,The Viper and the Butterfly,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x28,100.0,,100.0
+0x000a,random gear (generator 0xa),08/00043,The Shrine of Oaths,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00043,The Shrine of Oaths,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x000a,random gear (generator 0xa),08/00044,Learning a Lesson,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00044,Learning a Lesson,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x3216,Foreign Necklace,08/00045,A Formal Match,standup_voice,given (script),,,,1,100.0
+0x3513,Lumicite Shard,08/00045,A Formal Match,standup_voice,given (script),,,,1,100.0
+0x000a,random gear (generator 0xa),08/00046,Immovable,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00046,Immovable,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x001e,random gear (generator 0x1e),08/00046,Immovable,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x1e,100.0,,100.0
+0x0028,random gear (generator 0x28),08/00046,Immovable,Function::AddDropForHumanBoss,boss drop (script),the mission boss,0x28,100.0,,100.0
+0x54d9,Broken Comb,08/00046,Immovable,sub_event_mumyou_appearance,given (script),,,,1,100.0
+0x54d9,Broken Comb,08/00046,Immovable,sub_event_boss_gesture,given (script),,,,1,100.0
+0x34b0,Wooden Kannon Sculpture,08/00047,The Tiger Approaches,sub_event_talk_with_tadakatsu,given (script),,,,1,100.0
+0x9db2,Shinobi Box,08/00048,A Shadow's Duty,standup_voice,given (script),,,,1,100.0
+0x9db2,Shinobi Box,08/00048,A Shadow's Duty,sub_event_start_hanzo,given (script),,,,1,100.0
+0x000a,random gear (generator 0xa),08/00049,Lingering Snow and Crimson Tracks,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00049,Lingering Snow and Crimson Tracks,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0xe779,Tattered Note,08/00049,Lingering Snow and Crimson Tracks,sub_event_add_drop_item,enemy drop (script),placement 18131,0x34087,100.0,1,100.0
+0x000a,random gear (generator 0xa),08/00050,The Fallen Star,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00050,The Fallen Star,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x841b,Dokisai's Helmet,08/00050,The Fallen Star,sub_event_add_kansuke_seihousyo,revenant drop (script),Yamamoto Kansuke,0x557f9,100.0,1,5.6
+0x841b,Dokisai's Helmet,08/00050,The Fallen Star,sub_event_add_kansuke_seihousyo,revenant drop (script),Yamamoto Kansuke,0x557f9,100.0,1,3.0
+0x3513,Lumicite Shard,08/00053,The Golden Nation,sub_event_interact_ujisato,given (script),,,,2,100.0
+0x44fa,Rusty Key,08/00053,The Golden Nation,key_preparation,enemy drop (script),placement 11835,0xe5d3c,100.0,1,100.0
+0x000a,random gear (generator 0xa),08/00056,Song of the Yokai,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00056,Song of the Yokai,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x060c,"Wood Tile: ""I""",08/00056,Song of the Yokai,key_preparation_2,enemy drop (script),placement 16587,0x6e916,100.0,1,100.0
+0x060c,"Wood Tile: ""I""",08/00056,Song of the Yokai,key_preparation_2,enemy drop (script),placement 16587,,,1,100.0
+0xc96d,"Wood Tile: ""Ro""",08/00056,Song of the Yokai,key_preparation_2,enemy drop (script),placement 18086,0x3c722,100.0,1,100.0
+0xc96d,"Wood Tile: ""Ro""",08/00056,Song of the Yokai,key_preparation_2,enemy drop (script),placement 18086,,,1,100.0
+0x4199,"Wood Tile: ""Ha""",08/00056,Song of the Yokai,key_preparation_2,enemy drop (script),placement 13174,0xa9500,100.0,1,100.0
+0x4199,"Wood Tile: ""Ha""",08/00056,Song of the Yokai,key_preparation_2,enemy drop (script),placement 13174,,,1,100.0
+0x25b3,Back Room Key,08/00056,Song of the Yokai,sub_event_key_check,given (script),,,,1,100.0
+0x000a,random gear (generator 0xa),08/00057,Abduction,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00057,Abduction,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x000a,random gear (generator 0xa),08/00058,The Missing Gun,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00058,The Missing Gun,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x8405,Chinese Tea Vessel,08/00059,The Refined Man of the Underworld,sub_event_enemy_summon,enemy drop (script),placement 18911,0xb5735,100.0,1,100.0
+0x000a,random gear (generator 0xa),08/00061,The Burning Sky,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00061,The Burning Sky,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x0755,Kagatsuchi's Magatama,08/00061,The Burning Sky,sub_event_add_magatama_drop,enemy drop (script),,0x9ebeb,100.0,1,100.0
+0xae43,Devotional Helmet,08/00063,The Warrior,sub_event_add_ranmaru_seihousyo,revenant drop (script),Mori Ranmaru,0x3109,100.0,1,3.0
+0xae43,Devotional Helmet,08/00063,The Warrior,sub_event_add_ranmaru_seihousyo,revenant drop (script),Mori Ranmaru,0x3109,100.0,1,4.5
+0x05c0,Beaded Hairpin,08/00065,Okuni's Search,add_drop_table,enemy drop (script),,0x19d49,100.0,1,100.0
+0x9db2,Shinobi Box,08/00066,Stray Cats,sub_event_interact_hanzo_1,given (script),,,,1,100.0
+0x05e7,Elixir,08/00067,A Prayer in the Moonlight,setup_npc_placement,enemy drop (script),placement 15565,0x26369,100.0,1-2,100.0
+0x000a,random gear (generator 0xa),08/00072,Calling on the Fire God,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00072,Calling on the Fire God,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x0755,Kagatsuchi's Magatama,08/00072,Calling on the Fire God,sub_event_add_magatama_drop,enemy drop (script),,0x9ebeb,100.0,1,100.0
+0x2491,Hiragumo Fragment I,08/00074,Scattered Fragments,sub_event_hirakumo_drop_01,enemy drop (script),placement 16591,0xc433e,100.0,1,100.0
+0xd48c,Hiragumo Fragment II,08/00074,Scattered Fragments,sub_event_hirakumo_drop_02,enemy drop (script),placement 15821,0xe60ac,100.0,1,100.0
+0xdbec,Hiragumo Fragment III,08/00074,Scattered Fragments,sub_event_hirakumo_drop_03,enemy drop (script),placement 15656,0x3b7ca,100.0,1,100.0
+0xeef3,Hiragumo Fragment IV,08/00074,Scattered Fragments,sub_event_hirakumo_drop_04,enemy drop (script),placement 15979,0x98a77,100.0,1,100.0
+0x2ca9,Handmade Doll,08/00077,Restoring Harmony,add_drop_table,enemy drop (script),,0xcf5e1,100.0,1,100.0
+0x4d2d,Clay Bell of Beckoning,08/00085,The Roaming Artisan,sub_event_interact_muramasa,given (script),,,,1,100.0
+0xc9d6,Spirit Stone Hairpin,08/00086,The Dream's End,add_drop_table,enemy drop (script),,0xe5fd7,100.0,1,100.0
+0x05e7,Elixir,08/00089,Calamity's Pulse,sub_event_boss_notice,enemy drop (script),placement 16589,0x1fd4f,100.0,2,100.0
+0x05e7,Elixir,08/00089,Calamity's Pulse,sub_event_boss_notice,enemy drop (script),placement 18470,0x1fd4f,100.0,2,100.0
+0x05e7,Elixir,08/00090,Winds of Ruin,sub_event_area,enemy drop (script),,0x26369,100.0,1-2,100.0
+0x720c,Chapel Key,08/00095,Dawn of Hope,sub_event_start_wave_battle_2,enemy drop (script),placement 12018,0x67cb1,100.0,1,100.0
+0x43a3,Incendiary Longbow Arrow,08/00098,The Lost Sword,sub_event_start_yoichi,given (script),,,,1,100.0
+0x5f1e,Inner Shrine Key,08/00100,An Encounter Among the Blossoms,sub_event_key_check,enemy drop (script),placement 10545,0x30df1,100.0,1,100.0
+0x43a3,Incendiary Longbow Arrow,08/00101,The Tale of the Taira,sub_event_fire_arrow_check,enemy drop (script),,0xe6b5c,100.0,1,100.0
+0xbf8f,Purifying Arrow,08/00108,Boundless Chaos,sub_event_key_drop_check,enemy drop (script),placement 12283,0xebe45,100.0,1,100.0
+0x05e7,Elixir,08/00110,The Demon Slayers,sub_event_area_01,enemy drop (script),,0x26369,100.0,1-2,100.0
+0x05e7,Elixir,08/00110,The Demon Slayers,sub_event_area_02,enemy drop (script),,0x26369,100.0,1-2,100.0
+0x05e7,Elixir,08/00110,The Demon Slayers,sub_event_area_03,enemy drop (script),,0x26369,100.0,1-2,100.0
+0x05e7,Elixir,08/00110,The Demon Slayers,sub_event_area_04,enemy drop (script),,0x26369,100.0,1-2,100.0
+0x05e7,Elixir,08/00110,The Demon Slayers,sub_event_area_05,enemy drop (script),,0x26369,100.0,1-2,100.0
+0x000a,random gear (generator 0xa),08/00113,In Search of the Elixir / The Bewitching Tower,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00113,In Search of the Elixir / The Bewitching Tower,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x87cc,Herbal Remedy,08/00113,In Search of the Elixir / The Bewitching Tower,sub_event_interact_hirosada,given (script),,,,1,100.0
+0x4505,Sacred Ash,08/00114,Words of Respite,sub_event_talk_start,given (script),,,,1,100.0
+0xb70a,Divine Branch,08/00114,Words of Respite,sub_event_talk_start,given (script),,,,1,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10382,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 17282,0xe5f61,100.0,2-4,100.0
+0x9db2,Shinobi Box,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 14872,0xc259a,100.0,1,100.0
+0xddbe,Sacred Brush,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 14872,0x9d251,100.0,1,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10169,0xe5f61,100.0,2-4,100.0
+0x9db2,Shinobi Box,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10169,0x373bf,100.0,2-3,100.0
+0xddbe,Sacred Brush,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10169,0x26c84,100.0,2-3,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 19344,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 19762,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 14227,0xe5f61,100.0,2-4,100.0
+0x9db2,Shinobi Box,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 14227,0x373bf,100.0,2-3,100.0
+0xddbe,Sacred Brush,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 14227,0x26c84,100.0,2-3,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10771,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10998,0xe5f61,100.0,2-4,100.0
+0x9db2,Shinobi Box,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10998,0x373bf,100.0,2-3,100.0
+0xddbe,Sacred Brush,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 10998,0x26c84,100.0,2-3,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 15514,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 16381,0xe5f61,100.0,2-4,100.0
+0x9db2,Shinobi Box,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 16381,0x373bf,100.0,2-3,100.0
+0xddbe,Sacred Brush,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 16381,0x26c84,100.0,2-3,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 18695,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 13020,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 13048,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 15839,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 18702,0xe5f61,100.0,2-4,100.0
+0x05e7,Elixir,08/00117,Against All Comers / The Village of Cursed Blossoms,sub_event_wave_battle,enemy drop (script),placement 15145,0xe5f61,100.0,2-4,100.0
+0x8b81,Juko Seiji,08/00127,Dawn of Hope / The Interim,sub_event_start_hisahide,given (script),,preset 0xc101a,,1,100.0
+0x3513,Lumicite Shard,08/00127,Dawn of Hope / The Interim,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0x1bb8,Lumicite Crystal,08/00127,Dawn of Hope / The Interim,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0x4ed8,Horned Turban Helmet,08/00127,Dawn of Hope / The Interim,sub_event_interact_KUSO_LOVER,given (script),,preset 0x85bac,,1,100.0
+0x7464,Coiled Snake Helmet,08/00127,Dawn of Hope / The Interim,sub_event_interact_KUSO_LOVER,given (script),,preset 0x3d42f,,1,100.0
+0xc5bf,Horned Turban Helmet,08/00127,Dawn of Hope / The Interim,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0x2e08,Coiled Snake Helmet,08/00127,Dawn of Hope / The Interim,sub_event_interact_KUSO_LOVER,given (script),,,,1,100.0
+0x000a,random gear (generator 0xa),08/00299,The Underworld,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0xa,100.0,,100.0
+0x0014,random gear (generator 0x14),08/00299,The Underworld,Function::AddDropForYokaiBoss,boss drop (script),the mission boss,0x14,100.0,,100.0
+0x11f8,Stone,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x16a44,60.0,1,60.0
+0xd58d,Medicine,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x16a44,40.0,1,40.0
+0x11f8,Stone,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x16a44,60.0,1,
+0xd58d,Medicine,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x16a44,40.0,1,
+0x11f8,Stone,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x8e017,40.0,1,40.0
+0xa4ba,Small Spirit Stone,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x8e017,15.0,1,15.0
+0x5a62,Roaring Gun Ammunition,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x8e017,15.0,1,15.0
+0x758d,Spirit Iron Fragment,17/02019,object script crow_fly_chain,script_main,object drop (script),,0x8e017,27.5,1,27.5
+0x9c9c,Arrow,17/02035,object script 02035,script_main,object drop (script),,0x80fcc,80.0,1,12.0
+0x4784,Sacred Arrow,17/02035,object script 02035,script_main,object drop (script),,0x80fcc,20.0,1,3.0
+0xbd77,Rifle Ammunition,17/02035,object script 02035,script_main,object drop (script),,0x159fe,80.0,1,12.0
+0x5a62,Roaring Gun Ammunition,17/02035,object script 02035,script_main,object drop (script),,0x159fe,20.0,1,3.0
+0x5a62,Roaring Gun Ammunition,17/02035,object script 02035,script_main,object drop (script),,0x1f0e9,25.0,1,7.5
+0x4784,Sacred Arrow,17/02035,object script 02035,script_main,object drop (script),,0x1f0e9,25.0,1,7.5
+0x03e8,Explosive Rounds,17/02035,object script 02035,script_main,object drop (script),,0x1f0e9,25.0,1,7.5
+0xc0e3,Possessed Kodama Bowl,17/02035,object script 02035,script_main,object drop (script),,0x1f0e9,20.0,1,6.0
+0x1976,Noble Dung Ball,17/02035,object script 02035,script_main,object drop (script),,0x1f0e9,5.0,1,1.5
+0x0028,random gear (generator 0x28),17/02035,object script 02035,script_main,object drop (script),,0x28,100.0,,50.0
+0xbd77,Rifle Ammunition,17/02036,object script wood_box_break,script_main,object drop (script),,0x39496,30.0,1,
+0x9c9c,Arrow,17/02036,object script wood_box_break,script_main,object drop (script),,0x39496,30.0,1,
+0x11f8,Stone,17/02036,object script wood_box_break,script_main,object drop (script),,0x39496,30.0,1,
+0x05e7,Elixir,17/02036,object script wood_box_break,script_main,object drop (script),,0x39496,10.0,1,
+0xbd77,Rifle Ammunition,17/02037,object script 02037,script_main,object drop (script),,0x39496,30.0,1,
+0x9c9c,Arrow,17/02037,object script 02037,script_main,object drop (script),,0x39496,30.0,1,
+0x11f8,Stone,17/02037,object script 02037,script_main,object drop (script),,0x39496,30.0,1,
+0x05e7,Elixir,17/02037,object script 02037,script_main,object drop (script),,0x39496,10.0,1,
+0xf46b,(Soul Core 0xf46b),17/02045,"object script mujina_ranjatai, MUUUUUUUUJIIIIIIIIIINAAAAAAAAA, INTTTEERACT",mujina_success_drop,Mujina drop (script),,0x1b8dd,100.0,1,50.0
+0x001a,random gear (generator 0x1a),17/02045,"object script mujina_ranjatai, MUUUUUUUUJIIIIIIIIIINAAAAAAAAA, INTTTEERACT",mujina_success_drop,Mujina drop (script),,0x1a,100.0,,100.0
+0x0028,random gear (generator 0x28),17/02045,"object script mujina_ranjatai, MUUUUUUUUJIIIIIIIIIINAAAAAAAAA, INTTTEERACT",mujina_success_drop,Mujina drop (script),,0x28,100.0,,100.0
+0x956f,Glue,17/02045,"object script mujina_ranjatai, MUUUUUUUUJIIIIIIIIIINAAAAAAAAA, INTTTEERACT",mujina_success_drop,Mujina drop (script),,0x41e69,100.0,1,15.0
+0xc0e3,Possessed Kodama Bowl,17/02045,"object script mujina_ranjatai, MUUUUUUUUJIIIIIIIIIINAAAAAAAAA, INTTTEERACT",mujina_success_drop,Mujina drop (script),,0xa827b,100.0,1,5.0
+0x05e7,Elixir,17/02055,object script 02055,script_main,object drop (script),,0xeada1,100.0,1,1.0
+0x05e7,Elixir,17/02057,object script 02057,script_main,object drop (script),,0xeada1,100.0,1,20.0
+0xbd77,Rifle Ammunition,17/02150,object script egg_break,script_main,object drop (script),,0x39496,30.0,1,
+0x9c9c,Arrow,17/02150,object script egg_break,script_main,object drop (script),,0x39496,30.0,1,
+0x11f8,Stone,17/02150,object script egg_break,script_main,object drop (script),,0x39496,30.0,1,
+0x05e7,Elixir,17/02150,object script egg_break,script_main,object drop (script),,0x39496,10.0,1,
+0x05e7,Elixir,17/02154,object script 02154,script_main,object drop (script),,0xeada1,100.0,1,5.0
+0xbd77,Rifle Ammunition,17/02232,object script boss_pillar_hakai,script_main,object drop (script),,0x39496,30.0,1,
+0x9c9c,Arrow,17/02232,object script boss_pillar_hakai,script_main,object drop (script),,0x39496,30.0,1,
+0x11f8,Stone,17/02232,object script boss_pillar_hakai,script_main,object drop (script),,0x39496,30.0,1,
+0x05e7,Elixir,17/02232,object script boss_pillar_hakai,script_main,object drop (script),,0x39496,10.0,1,
+0x05e7,Elixir,17/02233,object script 02233,script_main,object drop (script),,0xeada1,100.0,1,1.0
+0xa4ba,Small Spirit Stone,17/02234,object script 02234,script_main,object drop (script),,0xb99d9,30.0,1,24.0
+0x1423,Spirit Stone,17/02234,object script 02234,script_main,object drop (script),,0xb99d9,15.0,1,12.0
+0x11f8,Stone,17/02234,object script 02234,script_main,object drop (script),,0xb99d9,50.0,1,40.0
+0x8f27,Whetstone,17/02234,object script 02234,script_main,object drop (script),,0xb99d9,5.0,1,4.0
+0xbd77,Rifle Ammunition,17/02241,object script ç³ç± è½ã¡ã,script_main,object drop (script),,0x39496,30.0,1,12.0
+0x9c9c,Arrow,17/02241,object script ç³ç± è½ã¡ã,script_main,object drop (script),,0x39496,30.0,1,12.0
+0x11f8,Stone,17/02241,object script ç³ç± è½ã¡ã,script_main,object drop (script),,0x39496,30.0,1,12.0
+0x05e7,Elixir,17/02241,object script ç³ç± è½ã¡ã,script_main,object drop (script),,0x39496,10.0,1,4.0
+0xafd0,Sacred Water,17/02253,object script 02253,script_main,object drop (script),,0x27945,100.0,1,
+0xa4ba,Small Spirit Stone,17/02253,object script 02253,script_main,object drop (script),,0x27945,0.0,1,
+0x11f8,Stone,17/02253,object script 02253,script_main,object drop (script),,0x27945,0.0,1,
+0x05e7,Elixir,17/02253,object script 02253,script_main,object drop (script),,0x27945,0.0,1,
+0xa7ce,Inspiriting Gem,17/02254,"object script [SCRIPT][G_HIRAIZUMI_KUSABI_S] åæåå¦çå®äº, [SCRIP",script_main,object drop (script),,0x7175d,30.0,1,
+0xa4ba,Small Spirit Stone,17/02254,"object script [SCRIPT][G_HIRAIZUMI_KUSABI_S] åæåå¦çå®äº, [SCRIP",script_main,object drop (script),,0x7175d,70.0,1,
+0x11f8,Stone,17/02254,"object script [SCRIPT][G_HIRAIZUMI_KUSABI_S] åæåå¦çå®äº, [SCRIP",script_main,object drop (script),,0x7175d,0.0,1,
+0x05e7,Elixir,17/02254,"object script [SCRIPT][G_HIRAIZUMI_KUSABI_S] åæåå¦çå®äº, [SCRIP",script_main,object drop (script),,0x7175d,0.0,1,
+0xa4ba,Small Spirit Stone,17/02256,"object script hayanie_destroy, delete_attack_collision",drop_item,object drop (script),,0x21e64,100.0,1,100.0
+0x1423,Spirit Stone,17/02256,"object script hayanie_destroy, delete_attack_collision",drop_item,object drop (script),,0x5ffdf,100.0,1,50.0
+0xa08a,Lantern Plant Fruit,17/02256,"object script hayanie_destroy, delete_attack_collision",drop_item,object drop (script),,0x1feeb,100.0,1,100.0
+0x088b,Red Spider Lily,17/02256,"object script hayanie_destroy, delete_attack_collision",drop_item,object drop (script),,0xea927,100.0,1,30.0
+0x9c9c,Arrow,17/02256,"object script hayanie_destroy, delete_attack_collision",drop_item,object drop (script),,0x572a6,80.0,2-4,80.0
+0x4784,Sacred Arrow,17/02256,"object script hayanie_destroy, delete_attack_collision",drop_item,object drop (script),,0x572a6,20.0,1-2,20.0
+0x6bd5,Hand Cannon Ammunition,17/02257,"object script sub_script_fire, create_shot_throwing_position, sub_script_f",script_main,object drop (script),,0x6121e,60.0,2-3,60.0
+0x03e8,Explosive Rounds,17/02257,"object script sub_script_fire, create_shot_throwing_position, sub_script_f",script_main,object drop (script),,0x6121e,20.0,2,20.0
+0xf71a,Shrapnel Bomb,17/02257,"object script sub_script_fire, create_shot_throwing_position, sub_script_f",script_main,object drop (script),,0x6121e,20.0,1-3,20.0
+0xa4ba,Small Spirit Stone,17/02272,object script 02272,script_main,object drop (script),,0xb99d9,30.0,1,2.1
+0x1423,Spirit Stone,17/02272,object script 02272,script_main,object drop (script),,0xb99d9,15.0,1,1.05
+0x11f8,Stone,17/02272,object script 02272,script_main,object drop (script),,0xb99d9,50.0,1,3.5
+0x8f27,Whetstone,17/02272,object script 02272,script_main,object drop (script),,0xb99d9,5.0,1,0.35
+0x6bd5,Hand Cannon Ammunition,17/02278,"object script sub_script_fire, create_shot_throwing_position, create_shot_",script_main,object drop (script),,0x6121e,60.0,2-3,60.0
+0x03e8,Explosive Rounds,17/02278,"object script sub_script_fire, create_shot_throwing_position, create_shot_",script_main,object drop (script),,0x6121e,20.0,2,20.0
+0xf71a,Shrapnel Bomb,17/02278,"object script sub_script_fire, create_shot_throwing_position, create_shot_",script_main,object drop (script),,0x6121e,20.0,1-3,20.0
+0x05e7,Elixir,17/02286,object script 02286,script_main,object drop (script),,0xeada1,100.0,1,1.0
+0x4fce,Dragon God Jewel,17/02305,"object script recover_hp_rate, kusabi_destroy, kusabi_fadeout",script_main,object drop (script),,0x3e372,100.0,1,100.0
+0x1423,Spirit Stone,17/02305,"object script recover_hp_rate, kusabi_destroy, kusabi_fadeout",script_main,object drop (script),,0x5ffdf,100.0,1,100.0
+0xa4ba,Small Spirit Stone,17/02305,"object script recover_hp_rate, kusabi_destroy, kusabi_fadeout",script_main,object drop (script),,0x21e64,100.0,1,100.0
+0xe097,Large Spirit Stone,17/02305,"object script recover_hp_rate, kusabi_destroy, kusabi_fadeout",script_main,object drop (script),,0xf3599,100.0,1,80.0
+0xe097,Large Spirit Stone,17/02305,"object script recover_hp_rate, kusabi_destroy, kusabi_fadeout",script_main,object drop (script),,0xf3599,100.0,1,24.0
+0xa4ba,Small Spirit Stone,17/02305,"object script recover_hp_rate, kusabi_destroy, kusabi_fadeout",script_main,object drop (script),,0x21e64,100.0,1,24.0
+0xa08a,Lantern Plant Fruit,17/02338,object script ã¨ãã§ã¯ãåç,script_main,object drop (script),,0x90010,60.0,1,3.0
+0x05e7,Elixir,17/02338,object script ã¨ãã§ã¯ãåç,script_main,object drop (script),,0x90010,20.0,1,1.0
+0x11f8,Stone,17/02338,object script ã¨ãã§ã¯ãåç,script_main,object drop (script),,0x90010,20.0,1,1.0
+0x088b,Red Spider Lily,17/02338,object script ã¨ãã§ã¯ãåç,script_main,object drop (script),,0x90010,0.0,1,0.0
+0x05e7,Elixir,15/00315,"object script rare, super rare",character_hit,object drop (script),,0xeada1,100.0,1,
+0x05e7,Elixir,15/00316,"object script bad rare, rare, drop_rate",character_hit,object drop (script),,0xeada1,100.0,1,

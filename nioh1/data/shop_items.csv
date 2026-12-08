@@ -1,0 +1,852 @@
+item_id,item,source
+0x0,Unnamed Item,Blacksmith shop
+0xae9c,Bizen-den Uchigatana,Blacksmith shop
+0x45d9,Yamato-den Uchigatana,Blacksmith shop
+0x4987,Bizen Osafune,Blacksmith shop
+0x343d,Taima Kuniyuki,Blacksmith shop
+0xa956,Kobizen Tomonari,Blacksmith shop
+0xe81a,Spear,Blacksmith shop
+0xa98a,Footsoldier's Spear,Blacksmith shop
+0x29bc,Sasaho Spear,Blacksmith shop
+0xd40e,Crescent Jumonji Spear,Blacksmith shop
+0x5fff,Ningen Mukotsu,Blacksmith shop
+0xd186,Black Steel Axe,Blacksmith shop
+0x9aa1,Bandit Axe,Blacksmith shop
+0x32a,Masakari Axe,Blacksmith shop
+0x756c,Bronze Hammer,Blacksmith shop
+0x956b,Haja the Evil-Crusher,Blacksmith shop
+0x267e,Soshu-Den Dual Uchigatana,Blacksmith shop
+0x8afa,Soshu-Den Dual Tachi,Blacksmith shop
+0x5942,Minoden Dual Tachi,Blacksmith shop
+0x9039,Seki-mono Dual Uchigatana,Blacksmith shop
+0xcd0b,Magoroku Kanemoto Dual Katana,Blacksmith shop
+0x1af,Spy's Kusarigama,Blacksmith shop
+0x26f6,Genin's Kusarigama,Blacksmith shop
+0x1e6,Chunin's Kusarigama,Blacksmith shop
+0xe70f,Jonin's Kusarigama,Blacksmith shop
+0xb646,Rasatsu Kusarigama,Blacksmith shop
+0x7157,Longbow,Blacksmith shop
+0xdb0a,Shigedo Longbow,Blacksmith shop
+0xb891,Tanegashima Matchlock,Blacksmith shop
+0xf0a5,Kunitomo Rifle,Blacksmith shop
+0xe475,Hand Cannon,Blacksmith shop
+0x6576,Tokiwa Hand Cannon,Blacksmith shop
+0x831d,Thief Armor (L): Mengu,Blacksmith shop
+0xadc6,Thief Armor (L): Do,Blacksmith shop
+0x715e,Thief Armor (L): Kote,Blacksmith shop
+0xcbce,Thief Armor (L): Hizayoroi,Blacksmith shop
+0x7ce0,Thief Armor (L): Suneate,Blacksmith shop
+0xa4e5,Footsoldier Armor (M): Jingasa,Blacksmith shop
+0x426a,Footsoldier Armor (M): Do,Blacksmith shop
+0xb5a0,Footsoldier Armor (M): Kote,Blacksmith shop
+0x28df,Footsoldier Armor (M): Hizayoroi,Blacksmith shop
+0x5862,Footsoldier Armor (M): Suneate,Blacksmith shop
+0x2db4,Rogue Armor (H): Kabuto,Blacksmith shop
+0x94b0,Rogue Armor (H): Do,Blacksmith shop
+0x291b,Rogue Armor (H): Kote,Blacksmith shop
+0xff75,Rogue Armor (H): Hizayoroi,Blacksmith shop
+0xf16b,Rogue Armor (H): Suneate,Blacksmith shop
+0xd4ea,Archer Garb: Hat,Blacksmith shop
+0xb52,Archer Garb: Robe,Blacksmith shop
+0xd032,Archer Garb: Kote,Blacksmith shop
+0xeaed,Archer Garb: Hakama,Blacksmith shop
+0x5e79,Archer Garb: Waraji,Blacksmith shop
+0x5e9f,Ronin Armor (M): Mengu ,Blacksmith shop
+0xfd3b,Ronin Armor (M): Do,Blacksmith shop
+0xbcea,Ronin Armor (M): Kote,Blacksmith shop
+0x9acb,Ronin Armor (M): Hizayoroi,Blacksmith shop
+0xdac9,Ronin Armor (M): Suneate,Blacksmith shop
+0xad6e,Yamabushi Apparel: Tokin,Blacksmith shop
+0x51f9,Yamabushi Apparel: Joi,Blacksmith shop
+0xcb5c,Yamabushi Apparel: Tekko,Blacksmith shop
+0xda39,Yamabushi Apparel: Hakama,Blacksmith shop
+0x2bff,Yamabushi Apparel: Waraji,Blacksmith shop
+0x55a4,Platemail Armor (M): Kabuto,Blacksmith shop
+0x3d81,Platemail Armor (M): Do,Blacksmith shop
+0x5cdc,Platemail Armor (M): Kote,Blacksmith shop
+0x29ff,Platemail Armor (M): Hizayoroi,Blacksmith shop
+0x30f7,Platemail Armor (M): Suneate,Blacksmith shop
+0x820,Gyousha's Apparel: Tokin,Blacksmith shop
+0x8460,Gyousha's Apparel: Joi,Blacksmith shop
+0x5d6c,Gyousha's Apparel: Tekko,Blacksmith shop
+0xd853,Gyousha's Apparel: Hakama,Blacksmith shop
+0x8552,Gyousha's Apparel: Waraji,Blacksmith shop
+0xe206,Onmyo Mage's Hunting Gear: Eboshi,Blacksmith shop
+0xdbdb,Onmyo Mage's Hunting Gear: Joi,Blacksmith shop
+0x61a,Onmyo Mage's Hunting Gear: Tekko,Blacksmith shop
+0xb0cb,Onmyo Mage's Hunting Gear: Hakama,Blacksmith shop
+0xe4e4,Onmyo Mage's Hunting Gear: Kutsu,Blacksmith shop
+0xd3c0,Frontline Armor (L): Kabuto,Blacksmith shop
+0x488e,Frontline Armor (L): Do,Blacksmith shop
+0xaf1,Frontline Armor (L): Kote,Blacksmith shop
+0x922b,Frontline Armor (L): Hizayoroi,Blacksmith shop
+0x145,Frontline Armor (L): Suneate,Blacksmith shop
+0x1fe9,Iga Jonin Apparel: Hachigane,Blacksmith shop
+0x8a06,Iga Jonin Apparel: Do,Blacksmith shop
+0x954b,Iga Jonin Apparel: Kote,Blacksmith shop
+0xc60d,Iga Jonin Apparel: Hizayoroi,Blacksmith shop
+0xabe3,Iga Jonin Apparel: Suneate,Blacksmith shop
+0xf24d,Four Great Commanders (H): Kabuto,Blacksmith shop
+0x57de,Four Great Commanders (H): Do,Blacksmith shop
+0xbbcc,Four Great Commanders (H): Kote,Blacksmith shop
+0x829c,Four Great Commanders (H): Hizayoroi,Blacksmith shop
+0x4618,Four Great Commanders (H): Suneate,Blacksmith shop
+0x2104,Genji Armor (H): Kabuto,Blacksmith shop
+0xf12c,Genji Armor (H): Do,Blacksmith shop
+0x4023,Genji Armor (H): Kote,Blacksmith shop
+0xc471,Genji Armor (H): Hizayoroi,Blacksmith shop
+0xd45a,Genji Armor (H): Suneate,Blacksmith shop
+0x9c9c,Arrow,Blacksmith shop
+0xbd77,Rifle Ammunition,Blacksmith shop
+0x6bd5,Hand Cannon Ammunition,Blacksmith shop
+0x11f8,Stone,Blacksmith shop
+0xd624,Antidote,Blacksmith shop
+0xb81,Antiparalytic Needle,Blacksmith shop
+0xd909,Book of Reincarnation,Blacksmith shop
+0x1e3b,Salt,Blacksmith shop
+0x4132,Uchiko Powder,Blacksmith shop
+0x9fc0,Kayaku-dama,Blacksmith shop
+0xf71a,Horoku-dama,Blacksmith shop
+0xcbef,Travel Amulet,Blacksmith shop
+0x87cd,Signpost Talisman,Blacksmith shop
+0xafd0,Sacred Water,Blacksmith shop
+0x8388,Bizenden Odachi,Blacksmith shop
+0xc1c1,Yamashiroden Odachi,Blacksmith shop
+0x1133,Sukesada Odachi,Blacksmith shop
+0x89d5,Rai Odachi,Blacksmith shop
+0x5515,Rai Kuniyuki Odachi,Blacksmith shop
+0xfd6a,Rosewood Tonfa,Blacksmith shop
+0x3e94,Ebony Tonfa,Blacksmith shop
+0xcc73,Niya's Tonfa,Blacksmith shop
+0x272,Pechin's Tonfa,Blacksmith shop
+0xe1a4,Martial Artist's Tonfa,Blacksmith shop
+0xae9c,Bizen-den Uchigatana,Blacksmith forge
+0x93a3,Bizen-den Tachi,Blacksmith forge
+0x4987,Bizen Osafune,Blacksmith forge
+0x365e,Mino-Den Dual Uchigatana,Blacksmith forge
+0x267e,Soshu-Den Dual Uchigatana,Blacksmith forge
+0x3ae7,Izumi-no-kami Kanesada Dual Katana,Blacksmith forge
+0xe81a,Spear,Blacksmith forge
+0xe409,Jumonji Spear,Blacksmith forge
+0xa02b,Gyukaku-Jumonji Spear,Blacksmith forge
+0x32a,Masakari Axe,Blacksmith forge
+0x756c,Bronze Hammer,Blacksmith forge
+0x7157,Longbow,Blacksmith forge
+0xdb0a,Shigedo Longbow,Blacksmith forge
+0xb891,Tanegashima Matchlock,Blacksmith forge
+0x1af,Spy's Kusarigama,Blacksmith forge
+0xe475,Hand Cannon,Blacksmith forge
+0xd186,Black Steel Axe,Blacksmith forge
+0xd4ea,Archer Garb: Hat,Blacksmith forge
+0xb52,Archer Garb: Robe,Blacksmith forge
+0xd032,Archer Garb: Kote,Blacksmith forge
+0xeaed,Archer Garb: Hakama,Blacksmith forge
+0x5e79,Archer Garb: Waraji,Blacksmith forge
+0xca5c,Brawler's Armor (M): Kabuto,Blacksmith forge
+0xc75c,Brawler's Armor (M): Do,Blacksmith forge
+0x2640,Brawler's Armor (M): Kote,Blacksmith forge
+0x3871,Brawler's Armor (M): Hizayoroi,Blacksmith forge
+0xe5ea,Brawler's Armor (M): Suneate,Blacksmith forge
+0x3133,Scout Armor (L): Mengu,Blacksmith forge
+0x51d7,Scout Armor (L): Do,Blacksmith forge
+0xaf5,Scout Armor (L): Kote,Blacksmith forge
+0xbe7a,Scout Armor (L): Hizayoroi,Blacksmith forge
+0x7715,Scout Armor (L): Suneate,Blacksmith forge
+0x818,Unusual Armor (H): Mengu,Blacksmith forge
+0x4be4,Unusual Armor (H): Do,Blacksmith forge
+0x40d0,Unusual Armor (H): Kote,Blacksmith forge
+0xd0b7,Unusual Armor (H): Hizayoroi,Blacksmith forge
+0xc494,Unusual Armor (H): Suneate,Blacksmith forge
+0xae49,Yamato-den Tachi,Blacksmith forge
+0xa98c,Bizen Ichimonji,Blacksmith forge
+0x3276,Senjuin Uchigatana,Blacksmith forge
+0xeb7c,Hosho Sadayoshi,Blacksmith forge
+0x752a,Kiku-Ichimonji,Blacksmith forge
+0x8d37,Osafune Kanemitsu,Blacksmith forge
+0x8d64,Officer's Spear,Blacksmith forge
+0x8098,Warrior's Jumonji Spear,Blacksmith forge
+0x8c70,Vassal's Jumonji Spear,Blacksmith forge
+0xbd1a,Greatspear,Blacksmith forge
+0xef01,Iwatsuki Jumonji Spear,Blacksmith forge
+0xc9f8,Lacquered Spear,Blacksmith forge
+0xfb53,Chidori-Jumonji Spear,Blacksmith forge
+0x5713,Oak Hammer,Blacksmith forge
+0xf228,Kabuto-wari Axe,Blacksmith forge
+0x52c0,Yari-ori Hammer,Blacksmith forge
+0x106f,Warrior Monk's Hammer,Blacksmith forge
+0xf991,Brute's Axe,Blacksmith forge
+0xaa69,Shura's War Axe,Blacksmith forge
+0x5c5b,Iwa-kudaki Hammer,Blacksmith forge
+0x4a89,Armorcrusher Axe,Blacksmith forge
+0xc2fb,Holy Axe,Blacksmith forge
+0x4039,Slayer's Axe,Blacksmith forge
+0xeb1c,Seki-Forged Dual Tachi,Blacksmith forge
+0x15ef,Seki Kanenori Dual Uchigatana,Blacksmith forge
+0xdaa,Rai Kokutsugu Dual Tachi,Blacksmith forge
+0x5a28,Hasebe Kunishige Dual Katana,Blacksmith forge
+0x74fa,Hakujin Kusarigama,Blacksmith forge
+0xb741,Haguro Kusarigama,Blacksmith forge
+0xf635,Custom Kusarigama,Blacksmith forge
+0xfd64,Hooked Kusarigama,Blacksmith forge
+0x1080,Togakushi Kusarigama,Blacksmith forge
+0x469,Swordsman's Kusarigama,Blacksmith forge
+0x5bad,Fuma Kusarigama,Blacksmith forge
+0xb5a3,Yogarasu Kusarigama,Blacksmith forge
+0x328b,Yasha's Kusarigama,Blacksmith forge
+0xc1a4,Tate-ugachi Bow,Blacksmith forge
+0x6e8f,Sakai Rifle,Blacksmith forge
+0x328d,Negoro Rifle,Blacksmith forge
+0x16f2,Ginshu Hand Cannon,Blacksmith forge
+0x444d,Bandit Armor (L): Mengu,Blacksmith forge
+0x78bf,Bandit Armor (L): Do,Blacksmith forge
+0x854f,Bandit Armor (L): Kote,Blacksmith forge
+0x51ad,Bandit Armor (L): Hizayoroi,Blacksmith forge
+0x4685,Bandit Armor (L): Suneate,Blacksmith forge
+0x41d5,Shinobi Apparel: Zukin,Blacksmith forge
+0x91cd,Shinobi Apparel: Joi,Blacksmith forge
+0xa51c,Shinobi Apparel: Tekko,Blacksmith forge
+0xd10e,Shinobi Apparel: Hakama,Blacksmith forge
+0xcb61,Shinobi Apparel: Kyahan,Blacksmith forge
+0xd5e7,Youngblood Armor (M): Do,Blacksmith forge
+0x75b9,Youngblood Armor (M): Kote,Blacksmith forge
+0x8856,Youngblood Armor (M): Hizayoroi,Blacksmith forge
+0x2abf,Youngblood Armor (M): Suneate,Blacksmith forge
+0x3993,Vassal's Armor (M): Kabuto,Blacksmith forge
+0xde8c,Vassal's Armor (M): Do,Blacksmith forge
+0x22d3,Vassal's Armor (M): Kote,Blacksmith forge
+0x2c37,Vassal's Armor (M): Hizayoroi,Blacksmith forge
+0x3e41,Vassal's Armor (M): Suneate,Blacksmith forge
+0xe442,Guard Armor (H): Kabuto,Blacksmith forge
+0xbfb3,Guard Armor (H): Do,Blacksmith forge
+0xbaed,Guard Armor (H): Kote,Blacksmith forge
+0x10e6,Guard Armor (H): Hizayoroi,Blacksmith forge
+0x6892,Guard Armor (H): Suneate,Blacksmith forge
+0x850a,Rifle Captain's Armor (L): Kabuto,Blacksmith forge
+0x4b0d,Rifle Captain's Armor (L): Do,Blacksmith forge
+0xb0a8,Rifle Captain's Armor (L): Kote,Blacksmith forge
+0xc8d6,Rifle Captain's Armor (L): Hizayoroi,Blacksmith forge
+0x54ce,Rifle Captain's Armor (L): Suneate,Blacksmith forge
+0xac2,Ambush Unit Armor (M): Kabuto,Blacksmith forge
+0x1620,Ambush Unit Armor (M): Do,Blacksmith forge
+0x3b97,Ambush Unit Armor (M): Kote,Blacksmith forge
+0x6447,Ambush Unit Armor (M): Hizayoroi,Blacksmith forge
+0xce94,Ambush Unit Armor (M): Suneate,Blacksmith forge
+0xb0fb,Unit Leader's Armor (M): Kabuto,Blacksmith forge
+0x1597,Unit Leader's Armor (M): Do,Blacksmith forge
+0x603,Unit Leader's Armor (M): Kote,Blacksmith forge
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Blacksmith forge
+0xea27,Unit Leader's Armor (M): Suneate,Blacksmith forge
+0x995,Heike Armor (H): Kabuto,Blacksmith forge
+0xcb51,Heike Armor (H): Do,Blacksmith forge
+0x1671,Heike Armor (H): Kote,Blacksmith forge
+0xb3a4,Heike Armor (H): Hizayoroi,Blacksmith forge
+0xd0b1,Heike Armor (H): Suneate,Blacksmith forge
+0xc227,Kuro-Garasu Armor (L): Mengu,Blacksmith forge
+0xbfb8,Kuro-Garasu Armor (L): Do,Blacksmith forge
+0x7dfa,Kuro-Garasu Armor (L): Kote,Blacksmith forge
+0xce82,Kuro-Garasu Armor (L): Hizayoroi,Blacksmith forge
+0x2b2a,Kuro-Garasu Armor (L): Suneate,Blacksmith forge
+0xc700,Foreigner's Armor (M): Kabuto,Blacksmith forge
+0x8505,Foreigner's Armor (M): Do,Blacksmith forge
+0x2c0,Foreigner's Armor (M): Kote,Blacksmith forge
+0xd2d5,Foreigner's Armor (M): Hizayoroi,Blacksmith forge
+0x36d2,Foreigner's Armor (M): Suneate,Blacksmith forge
+0xeec,Frontline Warrior's Armor (M): Kabuto,Blacksmith forge
+0xe3eb,Frontline Warrior's Armor (M): Do,Blacksmith forge
+0xe28e,Frontline Warrior's Armor (M): Kote,Blacksmith forge
+0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,Blacksmith forge
+0xbc27,Frontline Warrior's Armor (M): Suneate,Blacksmith forge
+0xb691,Battlewise Armor (M): Kabuto,Blacksmith forge
+0xc67c,Battlewise Armor (M): Do,Blacksmith forge
+0xbda2,Battlewise Armor (M): Kote,Blacksmith forge
+0x1389,Battlewise Armor (M): Hizayoroi,Blacksmith forge
+0x505e,Battlewise Armor (M): Suneate,Blacksmith forge
+0xe7c7,Brave General (H): Kabuto,Blacksmith forge
+0x9548,Brave General (H): Do,Blacksmith forge
+0x19f5,Brave General (H): Kote,Blacksmith forge
+0xd515,Brave General (H): Hizayoroi,Blacksmith forge
+0xf83e,Brave General (H): Suneate,Blacksmith forge
+0x1866,Pirate Armor (L): Mengu,Blacksmith forge
+0x6a4e,Pirate Armor (L): Do,Blacksmith forge
+0x775c,Pirate Armor (L): Kote,Blacksmith forge
+0xf758,Pirate Armor (L): Hizayoroi,Blacksmith forge
+0x718b,Pirate Armor (L): Suneate,Blacksmith forge
+0xa4a4,Onmyo Mage's Joe: Eboshi,Blacksmith forge
+0x3c60,Onmyo Mage's Joe: Joi,Blacksmith forge
+0x9c36,Onmyo Mage's Joe: Tekko,Blacksmith forge
+0xb7c2,Onmyo Mage's Joe: Hakama,Blacksmith forge
+0xa362,Onmyo Mage's Joe: Kutsu,Blacksmith forge
+0xb5cc,Oninamida Muramasa,Blacksmith forge
+0xe993,Raikiri,Blacksmith forge
+0x2851,Sohaya Tsurugi,Blacksmith forge
+0x3a28,Hikoemon Ichimonji,Blacksmith forge
+0x790f,Atagi Sadamune,Blacksmith forge
+0x4ed2,Heshikiri Hasebe,Blacksmith forge
+0x45f8,Furiwakegami Hiromitsu,Blacksmith forge
+0x6770,Nami-oyogi Kanemitsu,Blacksmith forge
+0x9e30,Haccho Nenbutsu,Blacksmith forge
+0x1838,Hoshi-kiri Tachi,Blacksmith forge
+0x7f66,Sozasa Monji,Blacksmith forge
+0x23f7,Fudo Kuniyuki & Yagen Toshiro,Blacksmith forge
+0xd6c7,Tsuruga Masamune & Hocho Toshiro,Blacksmith forge
+0x5b8,Tombo-Kiri,Blacksmith forge
+0x4bbc,Akaoni-no-Sankaku Spear,Blacksmith forge
+0xbf4b,Ikkoku Nagayoshi Spear,Blacksmith forge
+0x2aee,Oni Sakon's Spear,Blacksmith forge
+0x5b11,Onikiba Kusarigama,Blacksmith forge
+0xb9e9,Shishido Kusarigama,Blacksmith forge
+0x5925,Gozutenno's Axe,Blacksmith forge
+0x1265,Warrior of the West Bow,Blacksmith forge
+0x1e3d,Ravenwing Rifle,Blacksmith forge
+0xeadf,Taisharyu Wooden Sword,Blacksmith forge
+0x3a65,Tengu-kiri,Blacksmith forge
+0x8403,Futatsu-mei Norimune & Hone-bami Toshiro,Blacksmith forge
+0x44fb,Hozoin Jumonji Spear,Blacksmith forge
+0xd04e,Axe of Judgment,Blacksmith forge
+0xb3c8,Kaido Axe,Blacksmith forge
+0x1c0e,Ishida Masamune,Blacksmith forge
+0xda38,Unnamed Item,Blacksmith forge
+0xb351,Unnamed Item,Blacksmith forge
+0x3fc2,Unnamed Item,Blacksmith forge
+0xc3b9,Unnamed Item,Blacksmith forge
+0x40ae,Unnamed Item,Blacksmith forge
+0x6dd3,Greater Good: Kabuto,Blacksmith forge
+0x4159,Greater Good: Do,Blacksmith forge
+0x2c08,Greater Good: Kote,Blacksmith forge
+0xec64,Greater Good: Hizayoroi,Blacksmith forge
+0x19aa,Greater Good: Suneate,Blacksmith forge
+0xa608,Fanatic's Armor (M): Kabuto,Blacksmith forge
+0x3f7b,Fanatic's Armor (M): Do,Blacksmith forge
+0x9d0c,Fanatic's Armor (M): Kote,Blacksmith forge
+0x36db,Fanatic's Armor (M): Hizayoroi,Blacksmith forge
+0xc1b2,Fanatic's Armor (M): Suneate,Blacksmith forge
+0x9adb,Kingo's Armor (M): Kabuto,Blacksmith forge
+0x2391,Kingo's Armor (M): Do,Blacksmith forge
+0xc938,Kingo's Armor (M): Kote,Blacksmith forge
+0xc8f8,Kingo's Armor (M): Hizayoroi,Blacksmith forge
+0xe6bf,Kingo's Armor (M): Suneate,Blacksmith forge
+0x6561,Legendary Strategist's Garb: Zukin,Blacksmith forge
+0xb605,Legendary Strategist's Garb: Kinu,Blacksmith forge
+0x6423,Legendary Strategist's Garb: Hakama,Blacksmith forge
+0x3f14,Legendary Strategist's Garb: Kutsu,Blacksmith forge
+0x6fba,Warrior of the West: Kabuto,Blacksmith forge
+0x7eff,Warrior of the West: Do,Blacksmith forge
+0x38ce,Warrior of the West: Kote,Blacksmith forge
+0xc498,Warrior of the West: Hizayoroi,Blacksmith forge
+0xa580,Warrior of the West: Suneate,Blacksmith forge
+0x84b7,Yatagarasu Armor (L): Hitaiate,Blacksmith forge
+0xf255,Yatagarasu Armor (L): Do,Blacksmith forge
+0x675c,Yatagarasu Armor (L): Kote,Blacksmith forge
+0xbe84,Yatagarasu Armor (L): Hizayoroi,Blacksmith forge
+0xc6c2,Yatagarasu Armor (L): Suneate,Blacksmith forge
+0xc547,Obsidian Armor (H): Kabuto,Blacksmith forge
+0x3351,Obsidian Armor (H): Do,Blacksmith forge
+0x4cba,Obsidian Armor (H): Kote,Blacksmith forge
+0x698,Obsidian Armor (H): Hizayoroi,Blacksmith forge
+0x36c2,Obsidian Armor (H): Suneate,Blacksmith forge
+0xb39b,Demon King's Kisenaga: Do,Blacksmith forge
+0x7bc,Demon King's Kisenaga: Kote,Blacksmith forge
+0x5182,Demon King's Kisenaga: Hizayoroi,Blacksmith forge
+0x524c,Demon King's Kisenaga: Suneate,Blacksmith forge
+0x8e99,Justice Ministry Armor (L): White Zukin,Blacksmith forge
+0xb24c,Justice Ministry Armor (L): Do,Blacksmith forge
+0xeeb8,Justice Ministry Armor (L): Kote,Blacksmith forge
+0xb28e,Justice Ministry Armor (L): Hizayoroi,Blacksmith forge
+0xaba3,Justice Ministry Armor (L): Suneate,Blacksmith forge
+0x7681,Warrior of the East: Kabuto,Blacksmith forge
+0x22cc,Warrior of the East: Do,Blacksmith forge
+0x853c,Warrior of the East: Kote,Blacksmith forge
+0x181c,Warrior of the East: Hizayoroi,Blacksmith forge
+0x60bd,Warrior of the East: Suneate,Blacksmith forge
+0x68c4,Red Demon Armor (L): Kabuto,Blacksmith forge
+0xa5d6,Red Demon Armor (L): Do,Blacksmith forge
+0x6e48,Red Demon Armor (L): Kote,Blacksmith forge
+0x85d2,Red Demon Armor (L): Hizayoroi,Blacksmith forge
+0x1cd5,Red Demon Armor (L): Suneate,Blacksmith forge
+0x2dc5,The Raging Bull: Kabuto,Blacksmith forge
+0x4340,The Raging Bull: Do,Blacksmith forge
+0xf14b,The Raging Bull: Kote,Blacksmith forge
+0x8b1b,The Raging Bull: Hizayoroi,Blacksmith forge
+0x8154,The Raging Bull: Suneate,Blacksmith forge
+0xf352,Armor of the Exceptional: Kabuto,Blacksmith forge
+0xa55e,Armor of the Exceptional: Do,Blacksmith forge
+0x4173,Armor of the Exceptional: Kote,Blacksmith forge
+0x8730,Armor of the Exceptional: Hizayoroi,Blacksmith forge
+0xd83e,Armor of the Exceptional: Suneate,Blacksmith forge
+0x1fe9,Iga Jonin Apparel: Hachigane,Blacksmith forge
+0x8a06,Iga Jonin Apparel: Do,Blacksmith forge
+0x954b,Iga Jonin Apparel: Kote,Blacksmith forge
+0xc60d,Iga Jonin Apparel: Hizayoroi,Blacksmith forge
+0xabe3,Iga Jonin Apparel: Suneate,Blacksmith forge
+0x3373,Hero's Armor (H): Kabuto,Blacksmith forge
+0xbde0,Hero's Armor (H): Do,Blacksmith forge
+0xce08,Hero's Armor (H): Kote,Blacksmith forge
+0x3e99,Hero's Armor (H): Hizayoroi,Blacksmith forge
+0xfa15,Hero's Armor (H): Suneate,Blacksmith forge
+0x55a4,Platemail Armor (M): Kabuto,Blacksmith forge
+0x3d81,Platemail Armor (M): Do,Blacksmith forge
+0x5cdc,Platemail Armor (M): Kote,Blacksmith forge
+0x29ff,Platemail Armor (M): Hizayoroi,Blacksmith forge
+0x30f7,Platemail Armor (M): Suneate,Blacksmith forge
+0x4cdd,Saika Clan Armor (L): Kasa,Blacksmith forge
+0xaf10,Saika Clan Armor (L): Do,Blacksmith forge
+0x222e,Saika Clan Armor (L): Kote,Blacksmith forge
+0x2baa,Saika Clan Armor (L): Hizayoroi,Blacksmith forge
+0x575a,Saika Clan Armor (L): Suneate,Blacksmith forge
+0x7d9d,Genius Strategist's Hachimaki,Blacksmith forge
+0x817a,Genius Strategist's Garb,Blacksmith forge
+0x5cd3,Genius Strategist's Tekko,Blacksmith forge
+0xc604,Genius Strategist's Hakama,Blacksmith forge
+0x889a,Genius Strategist's Geta,Blacksmith forge
+0x498f,Yagyu Garb: Kinu,Blacksmith forge
+0x2376,Yagyu Garb: Hakama,Blacksmith forge
+0xa927,Yagyu Garb: Zori,Blacksmith forge
+0x4440,Master Swordsman's Armor (H): Kan,Blacksmith forge
+0x3af5,Master Swordsman's Armor (H): Do,Blacksmith forge
+0x8cc,Master Swordsman's Armor (H): Kote,Blacksmith forge
+0x3991,Master Swordsman's Armor (H): Hizayoroi,Blacksmith forge
+0xc864,Master Swordsman's Armor (H): Suneate,Blacksmith forge
+0xaa32,Gallantry Armor: Kabuto,Blacksmith forge
+0x27b6,Gallantry Armor: Do,Blacksmith forge
+0xe633,Gallantry Armor: Kote,Blacksmith forge
+0xb5ad,Gallantry Armor: Hizayoroi,Blacksmith forge
+0x15b5,Gallantry Armor: Suneate,Blacksmith forge
+0x4acb,Kaido Armor (H): Hachimaki,Blacksmith forge
+0x5900,Kaido Armor (H): Do,Blacksmith forge
+0xe964,Kaido Armor (H): Kote,Blacksmith forge
+0x76b7,Kaido Armor (H): Hizayoroi,Blacksmith forge
+0xc2de,Kaido Armor (H): Suneate,Blacksmith forge
+0xc585,Unnamed Item,Blacksmith forge
+0xf194,Unnamed Item,Blacksmith forge
+0x345b,Unnamed Item,Blacksmith forge
+0xc77e,Unnamed Item,Blacksmith forge
+0xec1e,Unnamed Item,Blacksmith forge
+0xa43d,Sanada Crimson: Kabuto,Blacksmith forge
+0xcd53,Sanada Crimson: Do,Blacksmith forge
+0x89a5,Sanada Crimson: Kote,Blacksmith forge
+0x1e06,Sanada Crimson: Hizayoroi,Blacksmith forge
+0xb578,Sanada Crimson: Suneate,Blacksmith forge
+0xf7b6,Gold Nioh Armor: Kabuto,Blacksmith forge
+0x26dc,Gold Nioh Armor: Do,Blacksmith forge
+0x8a2e,Gold Nioh Armor: Kote,Blacksmith forge
+0x2afd,Gold Nioh Armor: Hizayoroi,Blacksmith forge
+0x1fd,Gold Nioh Armor: Suneate,Blacksmith forge
+0x1369,Onryoki Kabuto,Blacksmith forge
+0x4e86,Hino-enma Kabuto,Blacksmith forge
+0x3b14,Unnamed Item,Blacksmith forge
+0x8b75,Unnamed Item,Blacksmith forge
+0x4d4c,Unnamed Item,Blacksmith forge
+0x87cc,Shingiku Medicine,Blacksmith forge
+0x4505,Sacred Ash,Blacksmith forge
+0xa372,Raven Tengu Tokko,Blacksmith forge
+0x5717,Yokai Water Pot,Blacksmith forge
+0x488,Yokai Incense,Blacksmith forge
+0xe22d,Sticky Pot,Blacksmith forge
+0x57e6,Daion-jin's Sake,Blacksmith forge
+0xbea8,Saisetsu-shin's Sake,Blacksmith forge
+0x8207,Summoner's Candle,Blacksmith forge
+0xddbe,Sacred Brush,Blacksmith forge
+0x9db2,Shinobi Box,Blacksmith forge
+0x8cfe,Fire Amulet,Blacksmith forge
+0x7d78,Water Amulet,Blacksmith forge
+0xf8b9,Lightning Amulet,Blacksmith forge
+0x8a5c,Wind Amulet,Blacksmith forge
+0x5e34,Earth Amulet,Blacksmith forge
+0x74cc,White Ochoko Cup,Blacksmith forge
+0xacbc,Tengu's Fan,Blacksmith forge
+0x3fad,Amulet of Camaraderie,Blacksmith forge
+0xfb6f,Arrowproof Amulet,Blacksmith forge
+0x6a1d,Anima Stone,Blacksmith forge
+0x3909,Unnamed Item,Blacksmith forge
+0x502f,Mud Jar,Blacksmith forge
+0xb709,Burning Oil Jar,Blacksmith forge
+0xa7ce,Soul Stone,Blacksmith forge
+0x5f28,Jewel of Life,Blacksmith forge
+0xc407,Quality Tamahagane,Blacksmith forge
+0x3666,High-Quality Tamahagane,Blacksmith forge
+0x9572,Highest Quality Tamahagane,Blacksmith forge
+0xf9bb,Quality Wood,Blacksmith forge
+0xfd67,High-Quality Wood,Blacksmith forge
+0x4737,Highest Quality Wood,Blacksmith forge
+0x5316,Quality Ingot,Blacksmith forge
+0x409a,High-Quality Ingot,Blacksmith forge
+0x2148,Highest Quality Ingot,Blacksmith forge
+0xcebc,Quality Lacquer,Blacksmith forge
+0xb5f5,High-Quality Lacquer,Blacksmith forge
+0x4750,Highest Quality Lacquer,Blacksmith forge
+0x56eb,Quality Leather Cord,Blacksmith forge
+0xb32b,High-Quality Leather Cord,Blacksmith forge
+0xceec,Highest Quality Leather Cord,Blacksmith forge
+0xcfa3,Quality Leather Kozane,Blacksmith forge
+0x9b62,High-Quality Leather Kozane,Blacksmith forge
+0x5eb1,Highest Quality Leather Kozane,Blacksmith forge
+0xb2a0,Quality Iron Kozane,Blacksmith forge
+0x121b,High Quality Iron Kozane,Blacksmith forge
+0xdbfd,Highest Quality Iron Kozane,Blacksmith forge
+0x44ab,Ogress Mask,Blacksmith forge
+0x54d3,Kodama Bowl,Blacksmith forge
+0xc0e3,Inhabited Kodama Bowl,Blacksmith forge
+0xc992,Doji-kiri Yasutsuna,Blacksmith forge
+0xa244,O-Denta Mitsuyo,Blacksmith forge
+0xab0d,Kusanagi Tsurugi,Blacksmith forge
+0x86be,Juzumaru Tsunetsugu,Blacksmith forge
+0x440f,Mikazuki Munechika,Blacksmith forge
+0x4b54,Onimaru Kunitsuna,Blacksmith forge
+0x3e02,Kago-tsurube Muramasa & Inoshishi-giri,Blacksmith forge
+0x6ee,Shichisei-ken & Heishishorin-ken,Blacksmith forge
+0x4ba,O-Kanehira & Uguisu-maru,Blacksmith forge
+0xde6e,Shishi-o & Hone-kui,Blacksmith forge
+0xff4e,Hige-kiri and Hiza-maru,Blacksmith forge
+0x446,Hinomotogo,Blacksmith forge
+0x9c00,Otegine,Blacksmith forge
+0xe5a5,Giant Frog Spear,Blacksmith forge
+0xa120,Sayoarashi,Blacksmith forge
+0x2184,Shiranui,Blacksmith forge
+0x9092,Pickaxe,Blacksmith forge
+0x5be2,Mononobe Axe,Blacksmith forge
+0xae8d,Kishin Hammer,Blacksmith forge
+0xc310,Yoichi's Bow,Blacksmith forge
+0xcf01,Bellowing Tenryu,Blacksmith forge
+0x4d7,Tatenashi: Kabuto,Blacksmith forge
+0x6ce8,Tatenashi: Do,Blacksmith forge
+0xa7dc,Tatenashi: Kote,Blacksmith forge
+0xce7,Tatenashi: Hizayoroi,Blacksmith forge
+0x4c3c,Tatenashi: Suneate,Blacksmith forge
+0xfeb0,Karakawa Armor: Kabuto,Blacksmith forge
+0x27e5,Karakawa Armor: Do,Blacksmith forge
+0x1c5d,Karakawa Armor: Kote,Blacksmith forge
+0xdfab,Karakawa Armor: Hizayoroi,Blacksmith forge
+0xe30b,Karakawa Armor: Suneate,Blacksmith forge
+0x7828,One-Eyed Dragon's Armor (M): Kabuto,Blacksmith forge
+0xaba5,One-Eyed Dragon's Armor (M): Do,Blacksmith forge
+0xd0bf,One-Eyed Dragon's Armor (M): Kote,Blacksmith forge
+0xd25f,One-Eyed Dragon's Armor (M): Hizayoroi,Blacksmith forge
+0x6a98,One-Eyed Dragon's Armor (M): Suneate,Blacksmith forge
+0x2b92,Swallowtail Armor (M): Kabuto,Blacksmith forge
+0xed46,Swallowtail Armor (M): Do,Blacksmith forge
+0x1883,Swallowtail Armor (M): Kote,Blacksmith forge
+0x7576,Swallowtail Armor (M): Hizayoroi,Blacksmith forge
+0x3369,Swallowtail Armor (M): Suneate,Blacksmith forge
+0xe19e,Kojuro's Armor (L): Hachimaki,Blacksmith forge
+0x7ce1,Kojuro's Armor (L): Do,Blacksmith forge
+0x4726,Kojuro's Armor (L): Kote,Blacksmith forge
+0x8193,Kojuro's Armor (L): Hizayoroi,Blacksmith forge
+0xb6a7,Kojuro's Armor (L): Suneate,Blacksmith forge
+0x18c,Unrivaled Warrior's Armor: Kabuto,Blacksmith forge
+0x903c,Unrivaled Warrior's Armor: Do,Blacksmith forge
+0xd163,Unrivaled Warrior's Armor: Kote,Blacksmith forge
+0x3573,Unrivaled Warrior's Armor: Hizayoroi,Blacksmith forge
+0xc2cf,Unrivaled Warrior's Armor: Suneate,Blacksmith forge
+0xccfb,Ai-ji Maedate Kabuto,Blacksmith forge
+0x8d29,Suijingiri Kanemitsu,Blacksmith forge
+0x7504,Daihannya Nagamitsu & Kannagiri,Blacksmith forge
+0xbb6f,Shokudaikiri Mitsutada & Shinogito Shiro,Blacksmith forge
+0x5b8e,Dual Bloodstained Hatchets,Blacksmith forge
+0x6d76,Great Halberd of Hihiragi,Blacksmith forge
+0x39d9,Tatewari Axe,Blacksmith forge
+0x1e1f,Narukami,Blacksmith forge
+0xaac3,Kamui,Blacksmith forge
+0x9922,Hotarumaru,Blacksmith forge
+0x56bd,Usami Nagamitsu,Blacksmith forge
+0xd31a,Bloodstained Cleaver,Blacksmith forge
+0x2a04,Tsunonotsuki Bow,Blacksmith forge
+0xc760,Vermillion Spear,Blacksmith forge
+0x4047,Inadome-style Matchlock,Blacksmith forge
+0x8388,Bizenden Odachi,Blacksmith forge
+0xc1c1,Yamashiroden Odachi,Blacksmith forge
+0x89d5,Rai Odachi,Blacksmith forge
+0x5515,Rai Kuniyuki Odachi,Blacksmith forge
+0xe604,Jakirimaru,Blacksmith forge
+0x3bfe,Kimibanzai Tomonari,Blacksmith forge
+0x6973,Wooden Sword,Blacksmith forge
+0xbe65,Dual Wooden Swords,Blacksmith forge
+0xed91,Wooden Spear,Blacksmith forge
+0xd082,Wooden Axe,Blacksmith forge
+0xde9c,Wooden Kusarigama,Blacksmith forge
+0x5886,Wooden Odachi,Blacksmith forge
+0x28b0,Wooden Tonfa,Blacksmith forge
+0xa9dc,Bastard Sword,Blacksmith forge
+0xa954,Runkah,Blacksmith forge
+0x39de,Battle Axe,Blacksmith forge
+0xd1e0,Touchpaper Musket,Blacksmith forge
+0xeb37,Kogarasu-maru and Nuke-maru,Blacksmith forge
+0x956b,Haja the Evil-Crusher,Blacksmith forge
+0x4ed8,Horned Turban Kabuto,Blacksmith forge
+0xbc0f,Khakkara Ushirodate Kabuto,Blacksmith forge
+0x4319,Gosu Kabuto　,Blacksmith forge
+0x7464,Coiled Snake Kabuto,Blacksmith forge
+0xe217,Fan Maedate Kabuto,Blacksmith forge
+0x2893,Tengu Visor,Blacksmith forge
+0xb634,Shuri-no-suke's Kabuto,Blacksmith forge
+0x613b,Koreto-hyuga's Kabuto,Blacksmith forge
+0x80d1,Kame-wari Shibata's Kabuto,Blacksmith forge
+0xf04e,Bellflower Kabuto,Blacksmith forge
+0xa69e,Usurper's Kabuto,Blacksmith forge
+0x251b,Warrior Monk's Hood,Blacksmith forge
+0xb612,Shugo-daimyo's Eboshi,Blacksmith forge
+0xe25,Nue Mask,Blacksmith forge
+0x193b,Rokuji-myogo Kabuto,Blacksmith forge
+0xdf5e,Ichi-no-Tani Kabuto,Blacksmith forge
+0xfeb5,Takezo's Headband,Blacksmith forge
+0x6316,Red Kappa Kabuto,Blacksmith forge
+0x5e78,Rikishi Unit's Armor (H): Kabuto,Blacksmith forge
+0x6fe2,Rikishi Unit's Armor (H): Do,Blacksmith forge
+0x7ee5,Rikishi Unit's Armor (H): Kote,Blacksmith forge
+0xb7e9,Rikishi Unit's Armor (H): Hizayoroi,Blacksmith forge
+0x4a81,Rikishi Unit's Armor (H): Suneate,Blacksmith forge
+0xfadf,Nagake Armor (M): Kabuto,Blacksmith forge
+0xaf45,Nagake Armor (M): Do,Blacksmith forge
+0x1205,Nagake Armor (M): Kote,Blacksmith forge
+0x5ac8,Nagake Armor (M): Hizayoroi,Blacksmith forge
+0x5dfc,Nagake Armor (M): Suneate,Blacksmith forge
+0x59ed,Attendant's Armor (L): Kabuto,Blacksmith forge
+0xd88d,Attendant's Armor (L): Do,Blacksmith forge
+0x936f,Attendant's Armor (L): Kote,Blacksmith forge
+0x6e27,Attendant's Armor (L): Hizayoroi,Blacksmith forge
+0xac50,Attendant's Armor (L): Suneate,Blacksmith forge
+0x8f27,Whetstone,Blacksmith forge
+0x956f,Nikawa Glue,Blacksmith forge
+0x2f34,Moment Talisman,Blacksmith forge
+0xb70a,Himorogi Branch,Blacksmith forge
+0xfdea,Quality Umbracite,Blacksmith forge
+0xdaf0,Fabled Umbracite,Blacksmith forge
+0xd265,Divine Umbracite,Blacksmith forge
+0x1ef1,Silabar Ingot,Blacksmith forge
+0xfd6a,Rosewood Tonfa,Blacksmith forge
+0x3e94,Ebony Tonfa,Blacksmith forge
+0xcc73,Niya's Tonfa,Blacksmith forge
+0xb17e,Ninja's Tonfa,Blacksmith forge
+0x869,Quaking Tonfa,Blacksmith forge
+0x2be2,Ueekata's Tonfa,Blacksmith forge
+0x4357,Anji's Tonfa,Blacksmith forge
+0xb1c9,Twin Dragon Tonfa,Blacksmith forge
+0xf777,Yin-Yang Tonfa,Blacksmith forge
+0xedfa,Sarutobi's Gunsticks,Blacksmith forge
+0x833e,Sekishu Kazusada,Blacksmith forge
+0xace5,Monohoshizao,Blacksmith forge
+0xfc2b,Isurugi,Blacksmith forge
+0x715a,Ame-no-mahitotsu's Axe,Blacksmith forge
+0x61dc,Magaragiri Kanemoto,Blacksmith forge
+0x9962,Kaikunigo,Blacksmith forge
+0x804a,Great Chidori-Jumonji Spear,Blacksmith forge
+0x1d6c,Tatsuke-style Matchlock,Blacksmith forge
+0xfdb8,Tatsuke-style Cannon,Blacksmith forge
+0xf0dc,Dokisai's Kabuto,Blacksmith forge
+0xb64d,Black Fox Mask,Blacksmith forge
+0x5f2d,White Fox Mask,Blacksmith forge
+0x9887,Suwahossho Kabuto,Blacksmith forge
+0x814c,Royal Horned Helm,Blacksmith forge
+0x89dc,Hiraishi Armor: Kabuto,Blacksmith forge
+0xd6b1,Hiraishi Armor: Do,Blacksmith forge
+0xfee6,Hiraishi Armor: Kote,Blacksmith forge
+0xc9aa,Hiraishi Armor: Hizayoroi,Blacksmith forge
+0x4f41,Hiraishi Armor: Suneate,Blacksmith forge
+0x2aea,Scion of Virtue's Armor: Kabuto,Blacksmith forge
+0xa0a8,Scion of Virtue's Armor: Do,Blacksmith forge
+0xdc21,Scion of Virtue's Armor: Kote,Blacksmith forge
+0x4bff,Scion of Virtue's Armor: Hizayoroi,Blacksmith forge
+0xcb17,Scion of Virtue's Armor: Suneate,Blacksmith forge
+0x41b8,General of Kigetsu's Armor: Kabuto,Blacksmith forge
+0x31ed,General of Kigetsu's Armor: Do,Blacksmith forge
+0xd5aa,General of Kigetsu's Armor: Kote,Blacksmith forge
+0x3d00,General of Kigetsu's Armor: Hizayoroi,Blacksmith forge
+0xfef0,General of Kigetsu's Armor: Suneate,Blacksmith forge
+0xb6d7,Sarutobi Shinobi Apparel: Hachigane,Blacksmith forge
+0x3e32,Sarutobi Shinobi Apparel: Joi,Blacksmith forge
+0x2c9,Sarutobi Shinobi Apparel: Kote,Blacksmith forge
+0x287c,Sarutobi Shinobi Apparel: Hakama,Blacksmith forge
+0xd517,Sarutobi Shinobi Apparel: Suneate,Blacksmith forge
+0xe567,Togakushi Shinobi Apparel: Hachigane,Blacksmith forge
+0x2147,Togakushi Shinobi Apparel: Joi,Blacksmith forge
+0x17c7,Togakushi Shinobi Apparel: Kote,Blacksmith forge
+0x66dc,Togakushi Shinobi Apparel: Hakama,Blacksmith forge
+0x51a9,Togakushi Shinobi Apparel: Suneate,Blacksmith forge
+0x6cfb,Tower of London Guard: Coat,Blacksmith forge
+0x5a8c,Tower of London Guard: Hat,Blacksmith forge
+0x3b1,Tower of London Guard: Gloves,Blacksmith forge
+0xc5ae,Tower of London Guard: Trousers,Blacksmith forge
+0x1d58,Tower of London Guard: Boots,Blacksmith forge
+0xea93,Breastplate,Blacksmith forge
+0xacf7,Great Helm,Blacksmith forge
+0x5b85,Gauntlets,Blacksmith forge
+0xbb78,Cuisses,Blacksmith forge
+0xf39b,Greaves,Blacksmith forge
+0xf692,Nikkari Aoe,Blacksmith forge
+0x3743,Dragon Sword,Blacksmith forge
+0xaee3,Dodanuki Masakuni,Blacksmith forge
+0x937e,Ichigo Hitofuri & Namazu-o Toshiro,Blacksmith forge
+0xbcdb,Yamauba Spear,Blacksmith forge
+0x97a,Kotaimatsu,Blacksmith forge
+0xefc9,Genno's Hammer,Blacksmith forge
+0xd1fc,Swordsmith's Hammer,Blacksmith forge
+0xc17d,Ryomen Sukuna's Axe,Blacksmith forge
+0x582d,Yukishiro,Blacksmith forge
+0xb254,Hayabusa Style Kusarigama,Blacksmith forge
+0x705e,Mijinmaru,Blacksmith forge
+0xbbac,Futsunomitama,Blacksmith forge
+0x2077,Taro Tachi,Blacksmith forge
+0xc07a,Jiro Tachi,Blacksmith forge
+0x62b2,Vajra Tonfa,Blacksmith forge
+0x9c52,Kyakuja Tonfa,Blacksmith forge
+0x9907,Raishodo,Blacksmith forge
+0x252f,Lightning Cannon,Blacksmith forge
+0x980c,Moon Charm Kabuto,Blacksmith forge
+0xdb77,Golden Sun Kabuto,Blacksmith forge
+0x7f69,Ogosho's Hood,Blacksmith forge
+0xac10,Frolicking Cats Kabuto,Blacksmith forge
+0xb8b8,Governor of Tosa's Armor (L): Kabuto,Blacksmith forge
+0xfce2,Governor of Tosa's Armor (L): Do,Blacksmith forge
+0xf3a5,Governor of Tosa's Armor (L): Kote,Blacksmith forge
+0x3568,Governor of Tosa's Armor (L): Hizayoroi,Blacksmith forge
+0xae99,Governor of Tosa's Armor (L): Suneate,Blacksmith forge
+0x445f,Hayabusa Shinobi Apparel: Hachigane,Blacksmith forge
+0x50f6,Hayabusa Shinobi Apparel: Joi,Blacksmith forge
+0x1390,Hayabusa Shinobi Apparel: Kote,Blacksmith forge
+0x82b9,Hayabusa Shinobi Apparel: Hakama,Blacksmith forge
+0xc044,Hayabusa Shinobi Apparel: Suneate,Blacksmith forge
+0x55e4,Last Great General's Armor: Kabuto,Blacksmith forge
+0xda3a,Last Great General's Armor: Do,Blacksmith forge
+0xeda9,Last Great General's Armor: Kote,Blacksmith forge
+0x815f,Last Great General's Armor: Hizayoroi,Blacksmith forge
+0x4c7f,Last Great General's Armor: Suneate,Blacksmith forge
+0xd7a0,Armor of the Rising Sun: Kabuto,Blacksmith forge
+0x6665,Armor of the Rising Sun: Do,Blacksmith forge
+0x40d2,Armor of the Rising Sun: Kote,Blacksmith forge
+0x2219,Armor of the Rising Sun: Hizayoroi,Blacksmith forge
+0x1cde,Armor of the Rising Sun: Suneate,Blacksmith forge
+0x80e0,Child of the Sun's Armor: Kabuto,Blacksmith forge
+0xc791,Child of the Sun's Armor: Do,Blacksmith forge
+0x4aae,Child of the Sun's Armor: Kote,Blacksmith forge
+0xabcc,Child of the Sun's Armor: Hizayoroi,Blacksmith forge
+0xf959,Child of the Sun's Armor: Suneate,Blacksmith forge
+0xeeee,Mariner's Shirt,Blacksmith forge
+0x9929,Mariner's Pants,Blacksmith forge
+0x2247,Mariner's Boots,Blacksmith forge
+0x2a79,Dharmachakra Kabuto,Blacksmith forge
+0xd321,Fujin Helmet,Blacksmith forge
+0x87cc,Shingiku Medicine,Hidden Teahouse
+0x4505,Sacred Ash,Hidden Teahouse
+0xc3d1,Hyottoko Mask,Hidden Teahouse
+0x9db2,Shinobi Box,Hidden Teahouse
+0xddbe,Sacred Brush,Hidden Teahouse
+0xd909,Book of Reincarnation,Hidden Teahouse
+0x8207,Summoner's Candle,Hidden Teahouse
+0x87cd,Signpost Talisman,Hidden Teahouse
+0x488,Yokai Incense,Hidden Teahouse
+0x2f34,Moment Talisman,Hidden Teahouse
+0xe22d,Sticky Pot,Hidden Teahouse
+0x5717,Yokai Water Pot,Hidden Teahouse
+0x4221,Fragrant Wood,Hidden Teahouse
+0xc0e3,Inhabited Kodama Bowl,Hidden Teahouse
+0xc3c2,Ochoko,Hidden Teahouse
+0x74cc,White Ochoko Cup,Hidden Teahouse
+0x555f,Visitor Charm,Hidden Teahouse
+0x7e36,Koan Manual,Hidden Teahouse
+0x9bb4,Demon's Horn,Hidden Teahouse
+0xa8a6,Hank of Yokai Hair,Hidden Teahouse
+0xec3b,Kappa Shell,Hidden Teahouse
+0xbe3b,Bangasa Rib,Hidden Teahouse
+0x4d06,Raven Tengu Feather,Hidden Teahouse
+0x7dac,Red Kappa Shell,Hidden Teahouse
+0xa36e,Namahage Horn,Hidden Teahouse
+0xa6,Slender Vertebra,Hidden Teahouse
+0x8ea0,Bloodstained Blade Scraps,Hidden Teahouse
+0xa266,Fox Spirit's Pelt,Hidden Teahouse
+0x66eb,Spirit Stone Arm,Hidden Teahouse
+0x6a1d,Anima Stone,Hidden Teahouse
+0xb709,Burning Oil Jar,Hidden Teahouse
+0x3fad,Amulet of Camaraderie,Hidden Teahouse
+0xfb6f,Arrowproof Amulet,Hidden Teahouse
+0xacbc,Tengu's Fan,Hidden Teahouse
+0x502f,Mud Jar,Hidden Teahouse
+0xa4ba,Small Spirit Stone,list slot 43 (purpose unknown)
+0x4221,Fragrant Wood,list slot 43 (purpose unknown)
+0xc0e3,Inhabited Kodama Bowl,list slot 43 (purpose unknown)
+0x9bb4,Demon's Horn,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x8207,Summoner's Candle,list slot 43 (purpose unknown)
+0x479c,Writhing Tongue,list slot 43 (purpose unknown)
+0xb70a,Himorogi Branch,list slot 43 (purpose unknown)
+0xc3d1,Hyottoko Mask,list slot 43 (purpose unknown)
+0x57e6,Daion-jin's Sake,list slot 43 (purpose unknown)
+0x4784,Hamaya Arrow,list slot 43 (purpose unknown)
+0x3e8,Explosive Rounds,list slot 43 (purpose unknown)
+0xe586,Nue's Claw,list slot 43 (purpose unknown)
+0x5e7,Elixir,list slot 43 (purpose unknown)
+0x9bb4,Demon's Horn,list slot 43 (purpose unknown)
+0xec3b,Kappa Shell,list slot 43 (purpose unknown)
+0x555f,Visitor Charm,list slot 43 (purpose unknown)
+0x367d,Spider's Leg Husk,list slot 43 (purpose unknown)
+0x5a62,Roaring-Gun Ammunition,list slot 43 (purpose unknown)
+0x4505,Sacred Ash,list slot 43 (purpose unknown)
+0x4d06,Raven Tengu Feather,list slot 43 (purpose unknown)
+0xbe3b,Bangasa Rib,list slot 43 (purpose unknown)
+0x956f,Nikawa Glue,list slot 43 (purpose unknown)
+0xe22d,Sticky Pot,list slot 43 (purpose unknown)
+0x9db2,Shinobi Box,list slot 43 (purpose unknown)
+0xe38d,Great Centipede's Fang,list slot 43 (purpose unknown)
+0x2f34,Moment Talisman,list slot 43 (purpose unknown)
+0x3924,Umi-bozu's Eyestone,list slot 43 (purpose unknown)
+0xbea8,Saisetsu-shin's Sake,list slot 43 (purpose unknown)
+0xa372,Raven Tengu Tokko,list slot 43 (purpose unknown)
+0xb709,Burning Oil Jar,list slot 43 (purpose unknown)
+0x8f27,Whetstone,list slot 43 (purpose unknown)
+0xc3c2,Ochoko,list slot 43 (purpose unknown)
+0x5717,Yokai Water Pot,list slot 43 (purpose unknown)
+0x87cc,Shingiku Medicine,list slot 43 (purpose unknown)
+0xa8a6,Hank of Yokai Hair,list slot 43 (purpose unknown)
+0xb709,Burning Oil Jar,list slot 43 (purpose unknown)
+0x74cc,White Ochoko Cup,list slot 43 (purpose unknown)
+0x3fad,Amulet of Camaraderie,list slot 43 (purpose unknown)
+0xa7ce,Soul Stone,list slot 43 (purpose unknown)
+0xd909,Book of Reincarnation,list slot 43 (purpose unknown)
+0xfdea,Quality Umbracite,list slot 43 (purpose unknown)
+0x2188,Umbracite,list slot 43 (purpose unknown)
+0x2188,Umbracite,list slot 43 (purpose unknown)
+0x2188,Umbracite,list slot 43 (purpose unknown)
+0xbea8,Saisetsu-shin's Sake,list slot 43 (purpose unknown)
+0x87cc,Shingiku Medicine,list slot 43 (purpose unknown)
+0x8207,Summoner's Candle,list slot 43 (purpose unknown)
+0x8cfe,Fire Amulet,list slot 43 (purpose unknown)
+0x7d78,Water Amulet,list slot 43 (purpose unknown)
+0x8a5c,Wind Amulet,list slot 43 (purpose unknown)
+0xf8b9,Lightning Amulet,list slot 43 (purpose unknown)
+0x5e34,Earth Amulet,list slot 43 (purpose unknown)
+0xe22d,Sticky Pot,list slot 43 (purpose unknown)
+0xb709,Burning Oil Jar,list slot 43 (purpose unknown)
+0x2f34,Moment Talisman,list slot 43 (purpose unknown)
+0x5717,Yokai Water Pot,list slot 43 (purpose unknown)
+0xc3d1,Hyottoko Mask,list slot 43 (purpose unknown)
+0x11f8,Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x8f27,Whetstone,list slot 43 (purpose unknown)
+0x1976,Noble Dung Ball,list slot 43 (purpose unknown)
+0xd909,Book of Reincarnation,list slot 43 (purpose unknown)
+0x956f,Nikawa Glue,list slot 43 (purpose unknown)
+0xbea8,Saisetsu-shin's Sake,list slot 43 (purpose unknown)
+0x7d10,Dung Ball,list slot 43 (purpose unknown)
+0x9db2,Shinobi Box,list slot 43 (purpose unknown)
+0xddbe,Sacred Brush,list slot 43 (purpose unknown)
+0x87cc,Shingiku Medicine,list slot 43 (purpose unknown)
+0x4784,Hamaya Arrow,list slot 43 (purpose unknown)
+0x5a62,Roaring-Gun Ammunition,list slot 43 (purpose unknown)
+0x3e8,Explosive Rounds,list slot 43 (purpose unknown)
+0xe097,Large Spirit Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x1423,Spirit Stone,list slot 43 (purpose unknown)
+0x3924,Umi-bozu's Eyestone,list slot 43 (purpose unknown)
+0xe38d,Great Centipede's Fang,list slot 43 (purpose unknown)
+0x3fad,Amulet of Camaraderie,list slot 43 (purpose unknown)
+0xfb6f,Arrowproof Amulet,list slot 43 (purpose unknown)
+0xacbc,Tengu's Fan,list slot 43 (purpose unknown)
+0x502f,Mud Jar,list slot 43 (purpose unknown)
+0x502f,Mud Jar,list slot 43 (purpose unknown)
+0x74cc,White Ochoko Cup,list slot 43 (purpose unknown)
+0x74cc,White Ochoko Cup,list slot 43 (purpose unknown)
+0x74cc,White Ochoko Cup,list slot 43 (purpose unknown)
+0x74cc,White Ochoko Cup,list slot 43 (purpose unknown)

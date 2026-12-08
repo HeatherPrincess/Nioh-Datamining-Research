@@ -1,0 +1,8 @@
+extracted/
+__pycache__/
+extract.log
+dumps/
+ghidra_out/
+icons/
+ui_textures/
+mapfiles/

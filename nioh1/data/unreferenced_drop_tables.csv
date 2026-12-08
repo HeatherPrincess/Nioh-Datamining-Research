@@ -1,0 +1,873 @@
+drop_table,item_id,item,weight
+0x1df6f,0x287c,Sarutobi Shinobi Apparel: Hakama,20%
+0x1df6f,0x66dc,Togakushi Shinobi Apparel: Hakama,20%
+0x1df6f,0x4bff,Scion of Virtue's Armor: Hizayoroi,20%
+0x1df6f,0x3d00,General of Kigetsu's Armor: Hizayoroi,20%
+0x1df6f,0xc9aa,Hiraishi Armor: Hizayoroi,20%
+0x2ae1,0x820,Gyousha's Apparel: Tokin,20%
+0x2ae1,0x1fe9,Iga Jonin Apparel: Hachigane,20%
+0x2ae1,0x41d5,Shinobi Apparel: Zukin,20%
+0x2ae1,0x359c,Chunin Apparel: Zukin,20%
+0x2ae1,0x68c4,Red Demon Armor (L): Kabuto,20%
+0xdfb22,0xe633,Gallantry Armor: Kote,20%
+0xdfb22,0x603,Unit Leader's Armor (M): Kote,20%
+0xdfb22,0xb69,Samurai General's Armor (M): Kote,20%
+0xdfb22,0x7bc,Demon King's Kisenaga: Kote,20%
+0xdfb22,0xf549,Nanban-Gusoku: Kote,20%
+0xdd835,0xf04e,Bellflower Kabuto,100%
+0xb814b,0x3c60,Onmyo Mage's Joe: Joi,100%
+0xe107c,0x613b,Koreto-hyuga's Kabuto,100%
+0x96e36,0xa953,Dragon Insignia Key,100%
+0x941c9,0x5166,Rabbit Ear Wakidachi Kabuto,100%
+0xef4fd,0x3ef0,Isurugi,100%
+0xaa409,0xbe65,Dual Wooden Swords,40%
+0xaa409,0x23f7,Fudo Kuniyuki & Yagen Toshiro,30%
+0xaa409,0x937e,Ichigo Hitofuri & Namazu-o Toshiro,30%
+0xf0dbb,0xde9c,Wooden Kusarigama,60%
+0xf0dbb,0xb254,Hayabusa Style Kusarigama,40%
+0xb9472,0x39de,Battle Axe,20%
+0xb9472,0xd082,Wooden Axe,20%
+0xb9472,0xefc9,Genno's Hammer,20%
+0xb9472,0xd1fc,Swordsmith's Hammer,20%
+0xb9472,0xc17d,Ryomen Sukuna's Axe,20%
+0x9c5de,0x74a,Female Demon Visor,100%
+0x3d95b,0x752a,Kiku-Ichimonji,20%
+0x3d95b,0xa956,Kobizen Tomonari,20%
+0x3d95b,0xc992,Doji-kiri Yasutsuna,20%
+0x3d95b,0xa244,O-Denta Mitsuyo,20%
+0x3d95b,0x1c0e,Ishida Masamune,20%
+0xa6c32,0x4e52,Heshikiri Hasebe,100%
+0x72463,0xf14b,The Raging Bull: Kote,25%
+0x72463,0x8cc,Master Swordsman's Armor (H): Kote,25%
+0x72463,0x19f5,Brave General (H): Kote,25%
+0x72463,0x5b85,Gauntlets,25%
+0xa9500,0x4199,"Wood Tile: ""Ha""",100%
+0x52687,0xf9bb,Quality Wood,20%
+0x52687,0xfd67,High-Quality Wood,20%
+0x52687,0x4737,Highest Quality Wood,20%
+0x52687,0x1a6b,Ingot,20%
+0x52687,0x5316,Quality Ingot,20%
+0xd6a9e,0x4047,Inadome-style Matchlock,50%
+0xd6a9e,0x1d6c,Tatsuke-style Matchlock,50%
+0x974c1,0x9fff,Veteran's Armor (M): Kote,20%
+0x974c1,0x38ce,Warrior of the West: Kote,20%
+0x974c1,0x5cdc,Platemail Armor (M): Kote,20%
+0x974c1,0x2ca,Western Warlord's Armor (M): Kote,20%
+0x974c1,0x9d0c,Fanatic's Armor (M): Kote,20%
+0x2c820,0x1896,Ame-no-mahitotsu's Axe,100%
+0x659ab,0x488e,Frontline Armor (L): Do,20%
+0x659ab,0xb24c,Justice Ministry Armor (L): Do,20%
+0x659ab,0x1696,Strategist's Armor (L): Do,20%
+0x659ab,0xf255,Yatagarasu Armor (L): Do,20%
+0x659ab,0xaf10,Saika Clan Armor (L): Do,20%
+0x4f777,0x11f8,Stone,20%
+0x4f777,0xf71a,Horoku-dama,20%
+0x4f777,0x4784,Hamaya Arrow,20%
+0x4f777,0xafd0,Sacred Water,20%
+0x4f777,0x9fc0,Kayaku-dama,20%
+0x3ccd6,0xd552,Flashfire Kabuto,100%
+0x68cd0,0xd517,Sarutobi Shinobi Apparel: Suneate,20%
+0x68cd0,0x51a9,Togakushi Shinobi Apparel: Suneate,20%
+0x68cd0,0xcb17,Scion of Virtue's Armor: Suneate,20%
+0x68cd0,0xfef0,General of Kigetsu's Armor: Suneate,20%
+0x68cd0,0x4f41,Hiraishi Armor: Suneate,20%
+0xf34fc,0xa9bf,Butterfly Kabuto,100%
+0x5df9d,0x2c9,Sarutobi Shinobi Apparel: Kote,20%
+0x5df9d,0x17c7,Togakushi Shinobi Apparel: Kote,20%
+0x5df9d,0xdc21,Scion of Virtue's Armor: Kote,20%
+0x5df9d,0xd5aa,General of Kigetsu's Armor: Kote,20%
+0x5df9d,0xfee6,Hiraishi Armor: Kote,20%
+0x83464,0x1ea5,Onmyo Mage's Suikan: Kutsu,25%
+0x83464,0x2b2a,Kuro-Garasu Armor (L): Suneate,25%
+0x83464,0x1d58,Tower of London Guard: Boots,25%
+0x83464,0xac50,Attendant's Armor (L): Suneate,25%
+0x9ba43,0xc8d6,Rifle Captain's Armor (L): Hizayoroi,40%
+0x9ba43,0x6423,Legendary Strategist's Garb: Hakama,20%
+0x9ba43,0x8193,Kojuro's Armor (L): Hizayoroi,20%
+0x9ba43,0x2376,Yagyu Garb: Hakama,20%
+0x1413,0x27b6,Gallantry Armor: Do,20%
+0x1413,0x1597,Unit Leader's Armor (M): Do,20%
+0x1413,0xd6a2,Samurai General's Armor (M): Do,20%
+0x1413,0xb39b,Demon King's Kisenaga: Do,20%
+0x1413,0x88ad,Nanban-Gusoku: Do,20%
+0x557f9,0x841b,Dokisai's Kabuto,100%
+0xcc056,0x4784,Hamaya Arrow,100%
+0xd3b6f,0x2381,Alchemist's Laboratory Key,100%
+0x55b4b,0x83f3,Audience Hall Key,100%
+0x57c30,0x3568,Governor of Tosa's Armor (L): Hizayoroi,20%
+0x57c30,0x82b9,Hayabusa Shinobi Apparel: Hakama,20%
+0x57c30,0x815f,Last Great General's Armor: Hizayoroi,20%
+0x57c30,0x2219,Armor of the Rising Sun: Hizayoroi,20%
+0x57c30,0xabcc,Child of the Sun's Armor: Hizayoroi,20%
+0x76ff,0x4ffc,Samurai General's Armor (M): Hizayoroi,100%
+0xd09b9,0x505e,Battlewise Armor (M): Suneate,20%
+0xd09b9,0x3e41,Vassal's Armor (M): Suneate,20%
+0xd09b9,0xe6bf,Kingo's Armor (M): Suneate,20%
+0xd09b9,0xbc27,Frontline Warrior's Armor (M): Suneate,20%
+0xd09b9,0xce94,Ambush Unit Armor (M): Suneate,20%
+0x9522e,0xd10e,Shinobi Apparel: Hakama,20%
+0x9522e,0xd10e,Shinobi Apparel: Hakama,20%
+0x9522e,0x85d2,Red Demon Armor (L): Hizayoroi,20%
+0x9522e,0xcfec,Warrior Armor (H): Hizayoroi,20%
+0x9522e,0x5182,Demon King's Kisenaga: Hizayoroi,20%
+0x1fd4f,0x5e7,Elixir,100%
+0x2bd9c,0x2974,Veteran's Armor (M): Suneate,20%
+0x2bd9c,0xa580,Warrior of the West: Suneate,20%
+0x2bd9c,0x30f7,Platemail Armor (M): Suneate,20%
+0x2bd9c,0x3d35,Western Warlord's Armor (M): Suneate,20%
+0x2bd9c,0xc1b2,Fanatic's Armor (M): Suneate,20%
+0x2a2ed,0xbd77,Rifle Ammunition,100%
+0xf2bd,0xe9d4,Saisetsu-shin's Sake,100%
+0xb05de,0x1638,Bowman's Armor: Waraji,25%
+0xb05de,0xe4e4,Onmyo Mage's Hunting Gear: Kutsu,25%
+0xb05de,0xa362,Onmyo Mage's Joe: Kutsu,25%
+0xb05de,0x2bff,Yamabushi Apparel: Waraji,25%
+0x72dba,0x4ed8,Horned Turban Kabuto,100%
+0xcfd24,0x44ab,Ogress Mask,100%
+0x198e0,0xed17,Hiragumo Fragment VII,100%
+0xe9be,0xb4da,Summoner's Candle,100%
+0xb10,0xd6c7,Tsuruga Masamune & Hocho Toshiro,20%
+0xb10,0x8403,Futatsu-mei Norimune & Hone-bami Toshiro,20%
+0xb10,0x7504,Daihannya Nagamitsu & Kannagiri,20%
+0xb10,0xbb6f,Shokudaikiri Mitsutada & Shinogito Shiro,20%
+0xb10,0x5b8e,Dual Bloodstained Hatchets,20%
+0x92d97,0xcb51,Heike Armor (H): Do,20%
+0x92d97,0x5900,Kaido Armor (H): Do,20%
+0x92d97,0x57de,Four Great Commanders (H): Do,20%
+0x92d97,0xbfb3,Guard Armor (H): Do,20%
+0x92d97,0x3351,Obsidian Armor (H): Do,20%
+0x7f5f2,0x2c0,Foreigner's Armor (M): Kote,20%
+0x7f5f2,0x5cd3,Genius Strategist's Tekko,20%
+0x7f5f2,0xd0bf,One-Eyed Dragon's Armor (M): Kote,20%
+0x7f5f2,0x1205,Nagake Armor (M): Kote,20%
+0x7f5f2,0x1883,Swallowtail Armor (M): Kote,20%
+0xa6c49,0xfd87,Legendary Strategist's Garb: Kinu,100%
+0x517a4,0x3871,Brawler's Armor (M): Hizayoroi,20%
+0x517a4,0x8856,Youngblood Armor (M): Hizayoroi,20%
+0x517a4,0xff75,Rogue Armor (H): Hizayoroi,20%
+0x517a4,0x28df,Footsoldier Armor (M): Hizayoroi,20%
+0x517a4,0x9acb,Ronin Armor (M): Hizayoroi,20%
+0x73b3b,0xa362,Onmyo Mage's Joe: Kutsu,100%
+0xa6c56,0xd1d8,Saika Clan Armor,100%
+0x140f1,0x74cc,White Ochoko Cup,100%
+0xcea00,0x8552,Gyousha's Apparel: Waraji,20%
+0xcea00,0xabe3,Iga Jonin Apparel: Suneate,20%
+0xcea00,0xcb61,Shinobi Apparel: Kyahan,20%
+0xcea00,0x7920,Chunin Apparel: Kyahan,20%
+0xcea00,0x1cd5,Red Demon Armor (L): Suneate,20%
+0x50098,0x18c,Unrivaled Warrior's Armor: Kabuto,50%
+0x50098,0x5e78,Rikishi Unit's Armor (H): Kabuto,50%
+0x72f49,0xb5ad,Gallantry Armor: Hizayoroi,20%
+0x72f49,0xcab4,Unit Leader's Armor (M): Hizayoroi,20%
+0x72f49,0x4ffc,Samurai General's Armor (M): Hizayoroi,20%
+0x72f49,0x5182,Demon King's Kisenaga: Hizayoroi,20%
+0x72f49,0x91f3,Nanban-Gusoku: Hizayoroi,20%
+0x8e017,0x11f8,Stone,40%
+0x8e017,0xa4ba,Small Spirit Stone,15%
+0x8e017,0x5a62,Roaring-Gun Ammunition,15%
+0x8e017,0x758d,Spirit Iron Fragment,27.5%
+0x1c383,0x4319,Gosu Kabuto　,100%
+0xae4cf,0x818,Unusual Armor (H): Mengu,20%
+0xae4cf,0x4be4,Unusual Armor (H): Do,20%
+0xae4cf,0x40d0,Unusual Armor (H): Kote,20%
+0xae4cf,0xd0b7,Unusual Armor (H): Hizayoroi,20%
+0xae4cf,0xc494,Unusual Armor (H): Suneate,20%
+0xe10f0,0xd7d2,Fortress Keychain,100%
+0x3f36b,0xe1a4,Martial Artist's Tonfa,20%
+0x3f36b,0x869,Quaking Tonfa,20%
+0x3f36b,0x1eed,Obliterating Tonfa,20%
+0x3f36b,0x2be2,Ueekata's Tonfa,20%
+0x3f36b,0x4357,Anji's Tonfa,20%
+0xe08f7,0x4e76,Nokizaru Kusarigama,20%
+0xe08f7,0x1080,Togakushi Kusarigama,20%
+0xe08f7,0x5bad,Fuma Kusarigama,20%
+0xe08f7,0xb646,Rasatsu Kusarigama,20%
+0xe08f7,0x2184,Shiranui,20%
+0x6dadb,0x15b5,Gallantry Armor: Suneate,20%
+0x6dadb,0xea27,Unit Leader's Armor (M): Suneate,20%
+0x6dadb,0x4a53,Samurai General's Armor (M): Suneate,20%
+0x6dadb,0x524c,Demon King's Kisenaga: Suneate,20%
+0x6dadb,0x844b,Nanban-Gusoku: Suneate,20%
+0xbc589,0x9c9c,Arrow,100%
+0x97313,0x9c36,Onmyo Mage's Joe: Tekko,100%
+0xabde8,0x6fba,Warrior of the West: Kabuto,20%
+0xabde8,0x7eff,Warrior of the West: Do,20%
+0xabde8,0x38ce,Warrior of the West: Kote,20%
+0xabde8,0xc498,Warrior of the West: Hizayoroi,20%
+0xabde8,0xa580,Warrior of the West: Suneate,20%
+0xaad46,0x5647,Cracked Ochoko Cup,100%
+0x5c5e2,0xb7c2,Onmyo Mage's Joe: Hakama,100%
+0xab2be,0xc1c1,Yamashiroden Odachi,20%
+0xab2be,0x89d5,Rai Odachi,20%
+0xab2be,0x5515,Rai Kuniyuki Odachi,20%
+0xab2be,0xf93f,Omokage,20%
+0xab2be,0xaac3,Kamui,20%
+0x51a58,0x9e34,Daion-jin's Sake,100%
+0x15e46,0xaf1,Frontline Armor (L): Kote,20%
+0x15e46,0xeeb8,Justice Ministry Armor (L): Kote,20%
+0x15e46,0x11b7,Strategist's Armor (L): Kote,20%
+0x15e46,0x675c,Yatagarasu Armor (L): Kote,20%
+0x15e46,0x222e,Saika Clan Armor (L): Kote,20%
+0xcf5f0,0x56af,Onmyo Mage's Suikan: Joi,25%
+0xcf5f0,0xbfb8,Kuro-Garasu Armor (L): Do,25%
+0xcf5f0,0x6cfb,Tower of London Guard: Coat,25%
+0xcf5f0,0xd88d,Attendant's Armor (L): Do,25%
+0x84f74,0xc3c2,Ochoko,25%
+0x84f74,0xc3c2,Ochoko,50%
+0x84f74,0xc3c2,Ochoko,25%
+0xa6c54,0x51f3,Hero's Armor,100%
+0x4f74b,0xde6e,Shishi-o & Hone-kui,100%
+0x45271,0xa4a4,Onmyo Mage's Joe: Eboshi,100%
+0x8a60f,0x444d,Bandit Armor (L): Mengu,20%
+0x8a60f,0x359c,Chunin Apparel: Zukin,20%
+0x8a60f,0x8e99,Justice Ministry Armor (L): White Zukin,20%
+0x8a60f,0xe7c7,Brave General (H): Kabuto,20%
+0x8a60f,0xa449,Nanban-Gusoku: Kabuto,20%
+0x9c917,0x6bd5,Hand Cannon Ammunition,100%
+0x98a77,0xeef3,Hiragumo Fragment IV,100%
+0x7456,0xd6a2,Samurai General's Armor (M): Do,100%
+0x6da28,0xdf5e,Ichi-no-Tani Kabuto,100%
+0xb7d75,0xa9dc,Bastard Sword,50%
+0xb7d75,0x6973,Wooden Sword,50%
+0x8e42b,0x699e,Onmyo Mage's Suikan: Hakama,25%
+0x8e42b,0xce82,Kuro-Garasu Armor (L): Hizayoroi,25%
+0x8e42b,0xc5ae,Tower of London Guard: Trousers,25%
+0x8e42b,0x6e27,Attendant's Armor (L): Hizayoroi,25%
+0x4441a,0x24be,Tokan Kabuto,100%
+0x52ce6,0x2dc5,The Raging Bull: Kabuto,25%
+0x52ce6,0x4440,Master Swordsman's Armor (H): Kan,25%
+0x52ce6,0xe7c7,Brave General (H): Kabuto,25%
+0x52ce6,0xacf7,Great Helm,25%
+0x4173f,0xaf5,Scout Armor (L): Kote,20%
+0x4173f,0x715e,Thief Armor (L): Kote,20%
+0x4173f,0x775c,Pirate Armor (L): Kote,20%
+0x4173f,0x854f,Bandit Armor (L): Kote,20%
+0x4173f,0xd032,Archer Garb: Kote,20%
+0x39496,0xbd77,Rifle Ammunition,30%
+0x39496,0x9c9c,Arrow,30%
+0x39496,0x11f8,Stone,30%
+0x39496,0x5e7,Elixir,10%
+0x742f8,0xe475,Hand Cannon,20%
+0x742f8,0x6576,Tokiwa Hand Cannon,20%
+0x742f8,0x16f2,Ginshu Hand Cannon,20%
+0x742f8,0x55e2,Yoryu Cannon,20%
+0x742f8,0xcf01,Bellowing Tenryu,20%
+0x49b3,0xb1c9,Twin Dragon Tonfa,25%
+0x49b3,0xf777,Yin-Yang Tonfa,25%
+0x49b3,0x28b0,Wooden Tonfa,25%
+0x49b3,0xedfa,Sarutobi's Gunsticks,25%
+0xe792b,0x8bc2,Yokai Water Pot,100%
+0xd10a2,0x4a53,Samurai General's Armor (M): Suneate,100%
+0x5f0cc,0x8b1b,The Raging Bull: Hizayoroi,25%
+0x5f0cc,0x3991,Master Swordsman's Armor (H): Hizayoroi,25%
+0x5f0cc,0xd515,Brave General (H): Hizayoroi,25%
+0x5f0cc,0xbb78,Cuisses,25%
+0xadc18,0xd470,Sacred Brush,100%
+0xd17ab,0x922b,Frontline Armor (L): Hizayoroi,20%
+0xd17ab,0xb28e,Justice Ministry Armor (L): Hizayoroi,20%
+0xd17ab,0x4b8a,Strategist's Armor (L): Hizayoroi,20%
+0xd17ab,0xbe84,Yatagarasu Armor (L): Hizayoroi,20%
+0xd17ab,0x2baa,Saika Clan Armor (L): Hizayoroi,20%
+0xa8463,0x6bd5,Hand Cannon Ammunition,80%
+0xa8463,0x3e8,Explosive Rounds,20%
+0xb0df0,0x61dc,Magaragiri Kanemoto,20%
+0xb0df0,0x9962,Kaikunigo,20%
+0xb0df0,0x3743,Dragon Sword,20%
+0xb0df0,0xaee3,Dodanuki Masakuni,20%
+0xb0df0,0xf692,Nikkari Aoe,20%
+0x3a53e,0xce08,Hero's Armor (H): Kote,20%
+0x3a53e,0xe629,Warrior Armor (H): Kote,20%
+0x3a53e,0x2c08,Greater Good: Kote,20%
+0x3a53e,0x853c,Warrior of the East: Kote,20%
+0x3a53e,0x4173,Armor of the Exceptional: Kote,20%
+0xa6916,0x11f8,Stone,60%
+0xa6916,0x9fc0,Kayaku-dama,30%
+0xa6916,0xf71a,Horoku-dama,10%
+0x21f36,0x1389,Battlewise Armor (M): Hizayoroi,20%
+0x21f36,0x2c37,Vassal's Armor (M): Hizayoroi,20%
+0x21f36,0xc8f8,Kingo's Armor (M): Hizayoroi,20%
+0x21f36,0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,20%
+0x21f36,0x6447,Ambush Unit Armor (M): Hizayoroi,20%
+0xcd356,0xe409,Jumonji Spear,20%
+0xcd356,0xe1bf,Squire's Jumonji Spear,20%
+0xcd356,0x8098,Warrior's Jumonji Spear,20%
+0xcd356,0x8c70,Vassal's Jumonji Spear,20%
+0xcd356,0xa02b,Gyukaku-Jumonji Spear,20%
+0x3d2f8,0x6177,Soshu Sadamune Dual Katana,20%
+0x3d2f8,0xcd0b,Magoroku Kanemoto Dual Katana,20%
+0x3d2f8,0x4ba,O-Kanehira & Uguisu-maru,20%
+0x3d2f8,0xde6e,Shishi-o & Hone-kui,20%
+0x3d2f8,0xff4e,Hige-kiri and Hiza-maru,20%
+0xbe2a0,0x3e32,Sarutobi Shinobi Apparel: Joi,20%
+0xbe2a0,0x2147,Togakushi Shinobi Apparel: Joi,20%
+0xbe2a0,0xa0a8,Scion of Virtue's Armor: Do,20%
+0xbe2a0,0x31ed,General of Kigetsu's Armor: Do,20%
+0xbe2a0,0xd6b1,Hiraishi Armor: Do,20%
+0xa0d74,0x5d6c,Gyousha's Apparel: Tekko,20%
+0xa0d74,0x954b,Iga Jonin Apparel: Kote,20%
+0xa0d74,0xa51c,Shinobi Apparel: Tekko,20%
+0xa0d74,0x8983,Chunin Apparel: Tekko,20%
+0xa0d74,0x6e48,Red Demon Armor (L): Kote,20%
+0xb1844,0xae9c,Bizen-den Uchigatana,20%
+0xb1844,0x45d9,Yamato-den Uchigatana,20%
+0xb1844,0xa98c,Bizen Ichimonji,20%
+0xb1844,0x3276,Senjuin Uchigatana,20%
+0xb1844,0xeb7c,Hosho Sadayoshi,20%
+0x9ffa6,0xda6c,Ruins Key,100%
+0xe60ac,0xd48c,Hiragumo Fragment II,100%
+0x5ea90,0xfe85,Yamauba Spear,100%
+0x71975,0x8d5f,Elephant's Trunk Kabuto,100%
+0x87d4,0xe217,Fan Maedate Kabuto,100%
+0x6121e,0x6bd5,Hand Cannon Ammunition,60%
+0x6121e,0x3e8,Explosive Rounds,20%
+0x6121e,0xf71a,Horoku-dama,20%
+0x6808b,0xa51c,Shinobi Apparel: Tekko,20%
+0x6808b,0xcb5c,Yamabushi Apparel: Tekko,20%
+0x6808b,0x5d6c,Gyousha's Apparel: Tekko,20%
+0x6808b,0xe629,Warrior Armor (H): Kote,20%
+0x6808b,0xb69,Samurai General's Armor (M): Kote,20%
+0x723b4,0x87f3,Onmyo Grotto Key,100%
+0x84d72,0xef01,Iwatsuki Jumonji Spear,20%
+0x84d72,0xd40e,Crescent Jumonji Spear,20%
+0x84d72,0x5fff,Ningen Mukotsu,20%
+0x84d72,0xfb53,Chidori-Jumonji Spear,20%
+0x84d72,0x9c00,Otegine,20%
+0x83a8a,0x1671,Heike Armor (H): Kote,20%
+0x83a8a,0xe964,Kaido Armor (H): Kote,20%
+0x83a8a,0xbbcc,Four Great Commanders (H): Kote,20%
+0x83a8a,0xbaed,Guard Armor (H): Kote,20%
+0x83a8a,0x4cba,Obsidian Armor (H): Kote,20%
+0x888da,0xe993,Raikiri,15%
+0x888da,0x86be,Juzumaru Tsunetsugu,15%
+0x888da,0xeb37,Kogarasu-maru and Nuke-maru,25%
+0x888da,0x1e3d,Ravenwing Rifle,22.5%
+0x888da,0x55e2,Yoryu Cannon,22.5%
+0xa6c31,0xce83,Atagi Sadamune,100%
+0x433f7,0xae99,Governor of Tosa's Armor (L): Suneate,20%
+0x433f7,0xc044,Hayabusa Shinobi Apparel: Suneate,20%
+0x433f7,0x4c7f,Last Great General's Armor: Suneate,20%
+0x433f7,0x1cde,Armor of the Rising Sun: Suneate,20%
+0x433f7,0xf959,Child of the Sun's Armor: Suneate,20%
+0x168d2,0x5032,Tower Ushirodate Kabuto,100%
+0xf1d7a,0x409a,High-Quality Ingot,20%
+0xf1d7a,0x2148,Highest Quality Ingot,20%
+0xf1d7a,0x33c5,Lacquer,20%
+0xf1d7a,0xcebc,Quality Lacquer,20%
+0xf1d7a,0xb5f5,High-Quality Lacquer,20%
+0x50132,0xb891,Tanegashima Matchlock,20%
+0x50132,0xf0a5,Kunitomo Rifle,20%
+0x50132,0x6e8f,Sakai Rifle,20%
+0x50132,0x328d,Negoro Rifle,20%
+0x50132,0x1e3d,Ravenwing Rifle,20%
+0x4eaae,0xf29a,Bowman's Armor: Kote,25%
+0x4eaae,0x61a,Onmyo Mage's Hunting Gear: Tekko,25%
+0x4eaae,0x9c36,Onmyo Mage's Joe: Tekko,25%
+0x4eaae,0xcb5c,Yamabushi Apparel: Tekko,25%
+0x524b,0x1e6,Chunin's Kusarigama,20%
+0x524b,0x469,Swordsman's Kusarigama,20%
+0x524b,0xb5a3,Yogarasu Kusarigama,20%
+0x524b,0xe70f,Jonin's Kusarigama,20%
+0x524b,0x328b,Yasha's Kusarigama,20%
+0x7e0f3,0xf9ff,Mountain Fort Key,100%
+0x85b7f,0x74cc,White Ochoko Cup,100%
+0xc0ee9,0x8d37,Osafune Kanemitsu,20%
+0xc0ee9,0xab0d,Kusanagi Tsurugi,20%
+0xc0ee9,0x86be,Juzumaru Tsunetsugu,20%
+0xc0ee9,0x440f,Mikazuki Munechika,20%
+0xc0ee9,0x4b54,Onimaru Kunitsuna,20%
+0x46999,0x25b3,Back Room Key,100%
+0x64346,0xf244,Bowman's Armor: Kasa,25%
+0x64346,0xe206,Onmyo Mage's Hunting Gear: Eboshi,25%
+0x64346,0xa4a4,Onmyo Mage's Joe: Eboshi,25%
+0x64346,0xad6e,Yamabushi Apparel: Tokin,25%
+0xf2c6d,0x36d2,Foreigner's Armor (M): Suneate,20%
+0xf2c6d,0x889a,Genius Strategist's Geta,20%
+0xf2c6d,0x6a98,One-Eyed Dragon's Armor (M): Suneate,20%
+0xf2c6d,0x5dfc,Nagake Armor (M): Suneate,20%
+0xf2c6d,0x3369,Swallowtail Armor (M): Suneate,20%
+0xc8def,0x3373,Hero's Armor (H): Kabuto,20%
+0xc8def,0xe0d6,Warrior Armor (H): Kabuto,20%
+0xc8def,0x6dd3,Greater Good: Kabuto,20%
+0xc8def,0x7681,Warrior of the East: Kabuto,20%
+0xc8def,0xf352,Armor of the Exceptional: Kabuto,20%
+0x61df5,0x77b6,Ryomen Sukuna's Axe,100%
+0xe8543,0xd04e,Axe of Judgment,25%
+0xe8543,0x5925,Gozutenno's Axe,25%
+0xe8543,0x39d9,Tatewari Axe,25%
+0xe8543,0x715a,Ame-no-mahitotsu's Axe,25%
+0x3f030,0xe5ea,Brawler's Armor (M): Suneate,20%
+0x3f030,0x2abf,Youngblood Armor (M): Suneate,20%
+0x3f030,0xf16b,Rogue Armor (H): Suneate,20%
+0x3f030,0x5862,Footsoldier Armor (M): Suneate,20%
+0x3f030,0xdac9,Ronin Armor (M): Suneate,20%
+0xba8d1,0xa69e,Usurper's Kabuto,100%
+0xa39d8,0x77d4,Old Sage Visor,100%
+0x86c78,0xe49d,Rabbit Ear Kabuto,100%
+0x98062,0x995,Heike Armor (H): Kabuto,20%
+0x98062,0x4acb,Kaido Armor (H): Hachimaki,20%
+0x98062,0xf24d,Four Great Commanders (H): Kabuto,20%
+0x98062,0xe442,Guard Armor (H): Kabuto,20%
+0x98062,0xc547,Obsidian Armor (H): Kabuto,20%
+0x8831b,0x9c9c,Arrow,80%
+0x8831b,0x9c9c,Arrow,20%
+0x3b31d,0x4bbc,Akaoni-no-Sankaku Spear,20%
+0x3b31d,0xbf4b,Ikkoku Nagayoshi Spear,20%
+0x3b31d,0x2aee,Oni Sakon's Spear,20%
+0x3b31d,0xe5a5,Giant Frog Spear,20%
+0x3b31d,0x44fb,Hozoin Jumonji Spear,20%
+0x33df5,0xb254,Hayabusa Style Kusarigama,100%
+0xbd69d,0x7157,Longbow,20%
+0xbd69d,0xdb0a,Shigedo Longbow,20%
+0xbd69d,0xc1a4,Tate-ugachi Bow,20%
+0xbd69d,0x1265,Warrior of the West Bow,20%
+0xbd69d,0xc310,Yoichi's Bow,20%
+0xc688f,0x8045,Water Buffalo Horn Kabuto,100%
+0xaa361,0x6d76,Great Halberd of Hihiragi,20%
+0xaa361,0xc760,Vermillion Spear,20%
+0xaa361,0x804a,Great Chidori-Jumonji Spear,20%
+0xaa361,0xbcdb,Yamauba Spear,20%
+0xaa361,0x97a,Kotaimatsu,20%
+0xae9b7,0x267e,Soshu-Den Dual Uchigatana,20%
+0xae9b7,0x365e,Mino-Den Dual Uchigatana,20%
+0xae9b7,0x9039,Seki-mono Dual Uchigatana,20%
+0xae9b7,0x15ef,Seki Kanenori Dual Uchigatana,20%
+0xae9b7,0x3ae7,Izumi-no-kami Kanesada Dual Katana,20%
+0xc7364,0x4598,Golden Shachi Zudate Kabuto,100%
+0xd1700,0x9c95,Shingiku Medicine,100%
+0x6cedc,0xb8b8,Governor of Tosa's Armor (L): Kabuto,20%
+0x6cedc,0x445f,Hayabusa Shinobi Apparel: Hachigane,20%
+0x6cedc,0x55e4,Last Great General's Armor: Kabuto,20%
+0x6cedc,0xd7a0,Armor of the Rising Sun: Kabuto,20%
+0x6cedc,0x80e0,Child of the Sun's Armor: Kabuto,20%
+0xa92cb,0xb28c,Spirit Iron Chunk,100%
+0xa6c48,0x3574,Kingo's Armor,100%
+0xc47ce,0xef01,Iwatsuki Jumonji Spear,20%
+0xc47ce,0xe1bf,Squire's Jumonji Spear,20%
+0xc47ce,0x8098,Warrior's Jumonji Spear,20%
+0xc47ce,0x8c70,Vassal's Jumonji Spear,20%
+0xc47ce,0xa02b,Gyukaku-Jumonji Spear,20%
+0x5e8e7,0xbda2,Battlewise Armor (M): Kote,20%
+0x5e8e7,0x22d3,Vassal's Armor (M): Kote,20%
+0x5e8e7,0xc938,Kingo's Armor (M): Kote,20%
+0x5e8e7,0xe28e,Frontline Warrior's Armor (M): Kote,20%
+0x5e8e7,0x3b97,Ambush Unit Armor (M): Kote,20%
+0x5bd99,0x5e7,Elixir,100%
+0x785cb,0xafd0,Sacred Water,35%
+0x785cb,0x758d,Spirit Iron Fragment,20%
+0x785cb,0x4784,Hamaya Arrow,20%
+0x785cb,0x8f27,Whetstone,20%
+0x785cb,0xb28c,Spirit Iron Chunk,5%
+0xa6c47,0x7e75,Fanatic's Armor,100%
+0xb32ce,0xbe7a,Scout Armor (L): Hizayoroi,20%
+0xb32ce,0xcbce,Thief Armor (L): Hizayoroi,20%
+0xb32ce,0xf758,Pirate Armor (L): Hizayoroi,20%
+0xb32ce,0x51ad,Bandit Armor (L): Hizayoroi,20%
+0xb32ce,0xeaed,Archer Garb: Hakama,20%
+0x1f618,0xd853,Gyousha's Apparel: Hakama,20%
+0x1f618,0xc60d,Iga Jonin Apparel: Hizayoroi,20%
+0x1f618,0xd10e,Shinobi Apparel: Hakama,20%
+0x1f618,0x104c,Chunin Apparel: Hakama,20%
+0x1f618,0x85d2,Red Demon Armor (L): Hizayoroi,20%
+0x4c025,0xfbc3,Droplet of Decay,100%
+0xa6c2f,0x31d0,Sohaya Tsurugi,100%
+0x18394,0x9b22,Veteran's Armor (M): Do,20%
+0x18394,0x7eff,Warrior of the West: Do,20%
+0x18394,0x3d81,Platemail Armor (M): Do,20%
+0x18394,0xe937,Western Warlord's Armor (M): Do,20%
+0x18394,0x3f7b,Fanatic's Armor (M): Do,20%
+0x5b771,0x903c,Unrivaled Warrior's Armor: Do,50%
+0x5b771,0x6fe2,Rikishi Unit's Armor (H): Do,50%
+0xa3b7b,0xbc0f,Khakkara Ushirodate Kabuto,100%
+0x2073,0x2bd3,Veteran's Armor (M): Hizayoroi,20%
+0x2073,0xc498,Warrior of the West: Hizayoroi,20%
+0x2073,0x29ff,Platemail Armor (M): Hizayoroi,20%
+0x2073,0x6c6f,Western Warlord's Armor (M): Hizayoroi,20%
+0x2073,0x36db,Fanatic's Armor (M): Hizayoroi,20%
+0xc7231,0xb69,Samurai General's Armor (M): Kote,100%
+0xb763c,0x93a3,Bizen-den Tachi,20%
+0xb763c,0xae49,Yamato-den Tachi,20%
+0xb763c,0x4987,Bizen Osafune,20%
+0xb763c,0x666f,Senjuin Tachi,20%
+0xb763c,0x343d,Taima Kuniyuki,20%
+0xd069,0x29bc,Sasaho Spear,20%
+0xd069,0x4fdc,Kamedoshi Spear,20%
+0xd069,0xc9f8,Lacquered Spear,20%
+0xd069,0x5b8,Tombo-Kiri,20%
+0xd069,0x446,Hinomotogo,20%
+0x55010,0xfdb0,Warlord Armor (H): Kabuto,20%
+0x55010,0x818,Unusual Armor (H): Mengu,20%
+0x55010,0x4d7,Tatenashi: Kabuto,20%
+0x55010,0x2104,Genji Armor (H): Kabuto,20%
+0x55010,0xfeb0,Karakawa Armor: Kabuto,20%
+0x5fe17,0xfce2,Governor of Tosa's Armor (L): Do,20%
+0x5fe17,0x50f6,Hayabusa Shinobi Apparel: Joi,20%
+0x5fe17,0xda3a,Last Great General's Armor: Do,20%
+0x5fe17,0x6665,Armor of the Rising Sun: Do,20%
+0x5fe17,0xc791,Child of the Sun's Armor: Do,20%
+0xd6092,0xb709,Burning Oil Jar,80%
+0xd6092,0x6a1d,Anima Stone,20%
+0x38cd3,0x6742,Hiraishi,100%
+0x6a7c9,0xe6af,KEY TO RESIDENCE,100%
+0xc589a,0xd84e,Bear's Head Kabuto,100%
+0xe114c,0xfa15,Hero's Armor (H): Suneate,20%
+0xe114c,0x882,Warrior Armor (H): Suneate,20%
+0xe114c,0x19aa,Greater Good: Suneate,20%
+0xe114c,0x60bd,Warrior of the East: Suneate,20%
+0xe114c,0xd83e,Armor of the Exceptional: Suneate,20%
+0x91cbe,0xa120,Sayoarashi,20%
+0x91cbe,0x92cf,Nagi-kusarigama,20%
+0x91cbe,0x74fa,Hakujin Kusarigama,20%
+0x91cbe,0x5905,Mikazuki Kusarigama,20%
+0x91cbe,0xfd64,Hooked Kusarigama,20%
+0xbd9e5,0x4b0d,Rifle Captain's Armor (L): Do,40%
+0xbd9e5,0xb605,Legendary Strategist's Garb: Kinu,20%
+0xbd9e5,0x7ce1,Kojuro's Armor (L): Do,20%
+0xbd9e5,0x498f,Yagyu Garb: Kinu,20%
+0x8c897,0x910,Warlord Armor (H): Do,20%
+0x8c897,0x4be4,Unusual Armor (H): Do,20%
+0x8c897,0x6ce8,Tatenashi: Do,20%
+0x8c897,0xf12c,Genji Armor (H): Do,20%
+0x8c897,0x27e5,Karakawa Armor: Do,20%
+0xa7c4d,0xd281,Bowman's Armor: Joi,25%
+0xa7c4d,0xdbdb,Onmyo Mage's Hunting Gear: Joi,25%
+0xa7c4d,0x3c60,Onmyo Mage's Joe: Joi,25%
+0xa7c4d,0x51f9,Yamabushi Apparel: Joi,25%
+0xba3bd,0xae9c,Bizen-den Uchigatana,20%
+0xba3bd,0x45d9,Yamato-den Uchigatana,20%
+0xba3bd,0xa98c,Bizen Ichimonji,20%
+0xba3bd,0x3276,Senjuin Uchigatana,20%
+0xba3bd,0xeb7c,Hosho Sadayoshi,20%
+0x3b7ca,0xdbec,Hiragumo Fragment III,100%
+0xacf11,0xd0b1,Heike Armor (H): Suneate,20%
+0xacf11,0xc2de,Kaido Armor (H): Suneate,20%
+0xacf11,0x4618,Four Great Commanders (H): Suneate,20%
+0xacf11,0x6892,Guard Armor (H): Suneate,20%
+0xacf11,0x36c2,Obsidian Armor (H): Suneate,20%
+0xf2b71,0xd163,Unrivaled Warrior's Armor: Kote,50%
+0xf2b71,0x7ee5,Rikishi Unit's Armor (H): Kote,50%
+0xeba96,0xbde0,Hero's Armor (H): Do,20%
+0xeba96,0xada2,Warrior Armor (H): Do,20%
+0xeba96,0x4159,Greater Good: Do,20%
+0xeba96,0x22cc,Warrior of the East: Do,20%
+0xeba96,0xa55e,Armor of the Exceptional: Do,20%
+0x381dd,0x4ed2,Heshikiri Hasebe,20%
+0x381dd,0x45f8,Furiwakegami Hiromitsu,20%
+0x381dd,0x6770,Nami-oyogi Kanemitsu,20%
+0x381dd,0x9e30,Haccho Nenbutsu,20%
+0x381dd,0x1838,Hoshi-kiri Tachi,20%
+0x232c6,0xf5df,Furiwakegami Hiromitsu,100%
+0xc433e,0x2491,Hiragumo Fragment I,100%
+0x5cc5d,0xbcdb,Yamauba Spear,100%
+0xa6c51,0xb84f,The Raging Bull's Armor,100%
+0xb0883,0x8154,The Raging Bull: Suneate,25%
+0xb0883,0xc864,Master Swordsman's Armor (H): Suneate,25%
+0xb0883,0xf83e,Brave General (H): Suneate,25%
+0xb0883,0xf39b,Greaves,25%
+0xb4db7,0xd2d5,Foreigner's Armor (M): Hizayoroi,20%
+0xb4db7,0xc604,Genius Strategist's Hakama,20%
+0xb4db7,0xd25f,One-Eyed Dragon's Armor (M): Hizayoroi,20%
+0xb4db7,0x5ac8,Nagake Armor (M): Hizayoroi,20%
+0xb4db7,0x7576,Swallowtail Armor (M): Hizayoroi,20%
+0xbaa6a,0x7420,Tortoiseshell Hairpin,100%
+0xd7987,0xf3a5,Governor of Tosa's Armor (L): Kote,20%
+0xd7987,0x1390,Hayabusa Shinobi Apparel: Kote,20%
+0xd7987,0xeda9,Last Great General's Armor: Kote,20%
+0xd7987,0x40d2,Armor of the Rising Sun: Kote,20%
+0xd7987,0x4aae,Child of the Sun's Armor: Kote,20%
+0xa6c39,0xcdd1,Fudo Kuniyuki & Yagen Toshiro,100%
+0x616bf,0x3e8,Explosive Rounds,20%
+0x616bf,0x8f27,Whetstone,20%
+0x616bf,0x5e7,Elixir,20%
+0x616bf,0x5a62,Roaring-Gun Ammunition,20%
+0x616bf,0xcbef,Travel Amulet,20%
+0xecf2a,0x3dc1,Eboshi Kabuto,100%
+0xc8d02,0xc8db,Warlord Armor (H): Hizayoroi,20%
+0xc8d02,0xd0b7,Unusual Armor (H): Hizayoroi,20%
+0xc8d02,0xce7,Tatenashi: Hizayoroi,20%
+0xc8d02,0xc471,Genji Armor (H): Hizayoroi,20%
+0xc8d02,0xdfab,Karakawa Armor: Hizayoroi,20%
+0xb4260,0x145,Frontline Armor (L): Suneate,20%
+0xb4260,0xaba3,Justice Ministry Armor (L): Suneate,20%
+0xb4260,0xc4c,Strategist's Armor (L): Suneate,20%
+0xb4260,0xc6c2,Yatagarasu Armor (L): Suneate,20%
+0xb4260,0x575a,Saika Clan Armor (L): Suneate,20%
+0x7e500,0x3133,Scout Armor (L): Mengu,20%
+0x7e500,0x831d,Thief Armor (L): Mengu,20%
+0x7e500,0x1866,Pirate Armor (L): Mengu,20%
+0x7e500,0x444d,Bandit Armor (L): Mengu,20%
+0x7e500,0xd4ea,Archer Garb: Hat,20%
+0x4f56c,0xd01f,Sacred Ash,100%
+0x80a7,0x7464,Coiled Snake Kabuto,100%
+0x6d228,0xb28c,Spirit Iron Chunk,100%
+0x63f89,0xbbac,Futsunomitama,25%
+0x63f89,0x2077,Taro Tachi,25%
+0x63f89,0xc07a,Jiro Tachi,25%
+0x63f89,0x705e,Mijinmaru,25%
+0x33c6d,0xca5c,Brawler's Armor (M): Kabuto,25%
+0x33c6d,0x2db4,Rogue Armor (H): Kabuto,25%
+0x33c6d,0xa4e5,Footsoldier Armor (M): Jingasa,25%
+0x33c6d,0x5e9f,Ronin Armor (M): Mengu ,25%
+0x2d6dc,0x3e99,Hero's Armor (H): Hizayoroi,20%
+0x2d6dc,0xcfec,Warrior Armor (H): Hizayoroi,20%
+0x2d6dc,0xec64,Greater Good: Hizayoroi,20%
+0x2d6dc,0x181c,Warrior of the East: Hizayoroi,20%
+0x2d6dc,0x8730,Armor of the Exceptional: Hizayoroi,20%
+0x48113,0x9922,Hotarumaru,20%
+0x48113,0x5886,Wooden Odachi,20%
+0x48113,0x56bd,Usami Nagamitsu,20%
+0x48113,0xace5,Monohoshizao,20%
+0x48113,0x833e,Sekishu Kazusada,20%
+0x9ebeb,0x755,Kagatsuchi's Magatama,100%
+0x7a024,0x62b2,Vajra Tonfa,50%
+0x7a024,0x9c52,Kyakuja Tonfa,50%
+0x4216d,0xb730,Sticky Pot,100%
+0x4bcaf,0xea53,Hiragumo Fragment V,100%
+0xd4cb9,0xe6cf,Divine Fragment,100%
+0xf5a8,0x9526,Onmyo Mage's Suikan: Eboshi,25%
+0xf5a8,0xc227,Kuro-Garasu Armor (L): Mengu,25%
+0xf5a8,0x5a8c,Tower of London Guard: Hat,25%
+0xf5a8,0x59ed,Attendant's Armor (L): Kabuto,25%
+0x893fa,0xb5cc,Oninamida Muramasa,20%
+0x893fa,0xe993,Raikiri,20%
+0x893fa,0x2851,Sohaya Tsurugi,20%
+0x893fa,0x3a28,Hikoemon Ichimonji,20%
+0x893fa,0x790f,Atagi Sadamune,20%
+0x528db,0xc700,Foreigner's Armor (M): Kabuto,20%
+0x528db,0x7d9d,Genius Strategist's Hachimaki,20%
+0x528db,0x7828,One-Eyed Dragon's Armor (M): Kabuto,20%
+0x528db,0xfadf,Nagake Armor (M): Kabuto,20%
+0x528db,0x2b92,Swallowtail Armor (M): Kabuto,20%
+0xd63e5,0x51d7,Scout Armor (L): Do,20%
+0xd63e5,0xadc6,Thief Armor (L): Do,20%
+0xd63e5,0x6a4e,Pirate Armor (L): Do,20%
+0xd63e5,0x78bf,Bandit Armor (L): Do,20%
+0xd63e5,0xb52,Archer Garb: Robe,20%
+0x8ba4f,0x7d9d,Genius Strategist's Hachimaki,100%
+0x19e38,0xc75c,Brawler's Armor (M): Do,20%
+0x19e38,0xd5e7,Youngblood Armor (M): Do,20%
+0x19e38,0x94b0,Rogue Armor (H): Do,20%
+0x19e38,0x426a,Footsoldier Armor (M): Do,20%
+0x19e38,0xfd3b,Ronin Armor (M): Do,20%
+0x9a266,0xfd6a,Rosewood Tonfa,20%
+0x9a266,0x3e94,Ebony Tonfa,20%
+0x9a266,0xcc73,Niya's Tonfa,20%
+0x9a266,0x272,Pechin's Tonfa,20%
+0x9a266,0xb17e,Ninja's Tonfa,20%
+0xa6c33,0x4778,Furiwakegami Hiromitsu,100%
+0xa6c30,0x1dac,Hikoemon Ichimonji,100%
+0x3f2a9,0xa4ab,Shinobi Box,100%
+0x950d4,0xc2cf,Unrivaled Warrior's Armor: Suneate,50%
+0x950d4,0x4a81,Rikishi Unit's Armor (H): Suneate,50%
+0xe1f3c,0xa954,Runkah,50%
+0xe1f3c,0xed91,Wooden Spear,50%
+0x2cf4c,0x17e1,Gaoler's Keychain,100%
+0xfc4b,0x5647,Cracked Ochoko Cup,100%
+0xa1cce,0xb0a8,Rifle Captain's Armor (L): Kote,50%
+0xa1cce,0x4ba1,L 0021 ARM,0%
+0xa1cce,0x4726,Kojuro's Armor (L): Kote,50%
+0xa1cce,0xf91b,L 0023 ARM,0%
+0x43712,0x4cf9,Sandalwood Splinter,100%
+0xe1424,0x5942,Minoden Dual Tachi,20%
+0xe1424,0x8afa,Soshu-Den Dual Tachi,20%
+0xe1424,0xeb1c,Seki-Forged Dual Tachi,20%
+0xe1424,0x9a55,Seki Kaneyoshi Dual Tachi,20%
+0xe1424,0xdaa,Rai Kokutsugu Dual Tachi,20%
+0x28ece,0x1265,Warrior of the West Bow,50%
+0x28ece,0x6770,Nami-oyogi Kanemitsu,50%
+0x68ada,0x4d36,Yokai Incense,100%
+0x27dbc,0xe81a,Spear,20%
+0x27dbc,0xa98a,Footsoldier's Spear,20%
+0x27dbc,0x8d64,Officer's Spear,20%
+0x27dbc,0x99ba,Captain's Spear,20%
+0x27dbc,0xbd1a,Greatspear,20%
+0xc5388,0x9956,Warlord Armor (H): Suneate,20%
+0xc5388,0xc494,Unusual Armor (H): Suneate,20%
+0xc5388,0x4c3c,Tatenashi: Suneate,20%
+0xc5388,0xd45a,Genji Armor (H): Suneate,20%
+0xc5388,0xe30b,Karakawa Armor: Suneate,20%
+0xc530a,0xd3c0,Frontline Armor (L): Kabuto,20%
+0xc530a,0x8e99,Justice Ministry Armor (L): White Zukin,20%
+0xc530a,0x77ef,Strategist's Armor (L): Zukin,20%
+0xc530a,0x84b7,Yatagarasu Armor (L): Hitaiate,20%
+0xc530a,0x4cdd,Saika Clan Armor (L): Kasa,20%
+0xcd1fe,0xb3a4,Heike Armor (H): Hizayoroi,20%
+0xcd1fe,0x76b7,Kaido Armor (H): Hizayoroi,20%
+0xcd1fe,0x829c,Four Great Commanders (H): Hizayoroi,20%
+0xcd1fe,0x10e6,Guard Armor (H): Hizayoroi,20%
+0xcd1fe,0x698,Obsidian Armor (H): Hizayoroi,20%
+0x523b7,0x1af,Spy's Kusarigama,20%
+0x523b7,0x26f6,Genin's Kusarigama,20%
+0x523b7,0xb741,Haguro Kusarigama,20%
+0x523b7,0xf635,Custom Kusarigama,20%
+0x523b7,0xd8f0,Hachiyashu Kusarigama,20%
+0x48fbf,0xaa32,Gallantry Armor: Kabuto,25%
+0x48fbf,0xb0fb,Unit Leader's Armor (M): Kabuto,25%
+0x48fbf,0x8a4d,Samurai General's Armor (M): Kabuto,25%
+0x48fbf,0xa449,Nanban-Gusoku: Kabuto,25%
+0x6e916,0x60c,"Wood Tile: ""I""",100%
+0x7d8b9,0x8388,Bizenden Odachi,20%
+0x7d8b9,0x1133,Sukesada Odachi,20%
+0x7d8b9,0x6ffc,Takahira Odachi,20%
+0x7d8b9,0xe604,Jakirimaru,20%
+0x7d8b9,0x3bfe,Kimibanzai Tomonari,20%
+0xf32a9,0x2a04,Tsunonotsuki Bow,50%
+0xf32a9,0x9907,Raishodo,50%
+0x457bc,0xd402,Dungeon Key,100%
+0x16a44,0x11f8,Stone,60%
+0x16a44,0xd58d,Medicine,40%
+0x88f84,0x4a89,Armorcrusher Axe,20%
+0x88f84,0xaa69,Shura's War Axe,20%
+0x88f84,0xc2fb,Holy Axe,20%
+0x88f84,0x4039,Slayer's Axe,20%
+0x88f84,0x23f5,Wooden Hammer,20%
+0xc37e,0xb3df,Tatsuke-style Matchlock,100%
+0x76664,0x121c,Sekishu Kazusada,100%
+0xe0fbc,0x8460,Gyousha's Apparel: Joi,20%
+0xe0fbc,0x8a06,Iga Jonin Apparel: Do,20%
+0xe0fbc,0x91cd,Shinobi Apparel: Joi,20%
+0xe0fbc,0x9b6a,Chunin Apparel: Joi,20%
+0xe0fbc,0xa5d6,Red Demon Armor (L): Do,20%
+0x37f2d,0x956b,Haja the Evil-Crusher,20%
+0x37f2d,0x9092,Pickaxe,20%
+0x37f2d,0x5be2,Mononobe Axe,20%
+0x37f2d,0xb3c8,Kaido Axe,20%
+0x37f2d,0xae8d,Kishin Hammer,20%
+0xa8f6,0x3573,Unrivaled Warrior's Armor: Hizayoroi,50%
+0xa8f6,0xb7e9,Rikishi Unit's Armor (H): Hizayoroi,50%
+0x48074,0x8018,Scorpionfish Kabuto,100%
+0x40725,0x568e,Bowman's Armor: Hakama,25%
+0x40725,0xb0cb,Onmyo Mage's Hunting Gear: Hakama,25%
+0x40725,0xb7c2,Onmyo Mage's Joe: Hakama,25%
+0x40725,0xda39,Yamabushi Apparel: Hakama,25%
+0x5c7da,0x7f66,Sozasa Monji,25%
+0x5c7da,0xeadf,Taisharyu Wooden Sword,25%
+0x5c7da,0x3a65,Tengu-kiri,25%
+0x5c7da,0x8d29,Suijingiri Kanemitsu,25%
+0xa6c46,0x1082,Greater Good Armor,100%
+0x1015a,0x7e63,Warlord Armor (H): Kote,20%
+0x1015a,0x40d0,Unusual Armor (H): Kote,20%
+0x1015a,0xa7dc,Tatenashi: Kote,20%
+0x1015a,0x4023,Genji Armor (H): Kote,20%
+0x1015a,0x1c5d,Karakawa Armor: Kote,20%
+0x1d49f,0x5b11,Onikiba Kusarigama,20%
+0x1d49f,0xb9e9,Shishido Kusarigama,20%
+0x1d49f,0x1e1f,Narukami,20%
+0x1d49f,0xfc2b,Isurugi,20%
+0x1d49f,0x582d,Yukishiro,20%
+0xb5bab,0x7715,Scout Armor (L): Suneate,20%
+0xb5bab,0x7ce0,Thief Armor (L): Suneate,20%
+0xb5bab,0x718b,Pirate Armor (L): Suneate,20%
+0xb5bab,0x4685,Bandit Armor (L): Suneate,20%
+0xb5bab,0x5e79,Archer Garb: Waraji,20%
+0x10d71,0x1c99,Running Water Maedate Kabuto,100%
+0xb6374,0x3d98,,100%
+0x12876,0x956f,Nikawa Glue,20%
+0x12876,0x8f27,Whetstone,20%
+0x12876,0x5a62,Roaring-Gun Ammunition,20%
+0x12876,0x3e8,Explosive Rounds,20%
+0x12876,0x4784,Hamaya Arrow,20%
+0x1f0e9,0x5a62,Roaring-Gun Ammunition,25%
+0x1f0e9,0x4784,Hamaya Arrow,25%
+0x1f0e9,0x3e8,Explosive Rounds,25%
+0x1f0e9,0xc0e3,Inhabited Kodama Bowl,20%
+0x1f0e9,0x1976,Noble Dung Ball,5%
+0xbf49c,0x756,Tamahagane,20%
+0xbf49c,0xc407,Quality Tamahagane,20%
+0xbf49c,0x3666,High-Quality Tamahagane,20%
+0xbf49c,0x9572,Highest Quality Tamahagane,20%
+0xbf49c,0x463f,Wood,20%
+0xbf6b8,0xd9b9,Onmyo Mage's Suikan: Tekko,25%
+0xbf6b8,0x7dfa,Kuro-Garasu Armor (L): Kote,25%
+0xbf6b8,0x3b1,Tower of London Guard: Gloves,25%
+0xbf6b8,0x936f,Attendant's Armor (L): Kote,25%
+0xa6c2e,0x5d59,Raikiri,100%
+0xc28c3,0x4a89,Armorcrusher Axe,20%
+0xc28c3,0xaa69,Shura's War Axe,20%
+0xc28c3,0xc2fb,Holy Axe,20%
+0xc28c3,0x4039,Slayer's Axe,20%
+0xc28c3,0x23f5,Wooden Hammer,20%
+0xb0466,0xb691,Battlewise Armor (M): Kabuto,20%
+0xb0466,0x3993,Vassal's Armor (M): Kabuto,20%
+0xb0466,0x9adb,Kingo's Armor (M): Kabuto,20%
+0xb0466,0xeec,Frontline Warrior's Armor (M): Kabuto,20%
+0xb0466,0xac2,Ambush Unit Armor (M): Kabuto,20%
+0xa6c55,0x278c,Platemail Armor,100%
+0x3700d,0x758d,Spirit Iron Fragment,100%
+0xbdc81,0x5713,Oak Hammer,20%
+0xbdc81,0x52c0,Yari-ori Hammer,20%
+0xbdc81,0x106f,Warrior Monk's Hammer,20%
+0xbdc81,0x756c,Bronze Hammer,20%
+0xbdc81,0x5c5b,Iwa-kudaki Hammer,20%
+0x41624,0xc67c,Battlewise Armor (M): Do,20%
+0x41624,0xde8c,Vassal's Armor (M): Do,20%
+0x41624,0x2391,Kingo's Armor (M): Do,20%
+0x41624,0xe3eb,Frontline Warrior's Armor (M): Do,20%
+0x41624,0x1620,Ambush Unit Armor (M): Do,20%
+0x3c722,0xc96d,"Wood Tile: ""Ro""",100%
+0x3d9e5,0x8d57,General of Kigetsu's Armor,100%
+0x76ff3,0x4340,The Raging Bull: Do,25%
+0x76ff3,0x3af5,Master Swordsman's Armor (H): Do,25%
+0x76ff3,0x9548,Brave General (H): Do,25%
+0x76ff3,0xea93,Breastplate,25%
+0xa6c3d,0x44d8,Ikkoku Nagayoshi Spear,100%
+0x72e8,0x6bd5,Hand Cannon Ammunition,20%
+0x72e8,0xbd77,Rifle Ammunition,20%
+0x72e8,0x956f,Nikawa Glue,20%
+0x72e8,0x9c9c,Arrow,20%
+0x72e8,0x8a5c,Wind Amulet,20%
+0x260fe,0x3126,Braided Straw Kabuto,100%
+0xaef05,0x6a1d,Anima Stone,50%
+0xaef05,0x6a1d,Anima Stone,50%
+0x7adbb,0x66d9,Tatsuke-style Cannon,100%
+0x8fc87,0x11f8,Stone,75%
+0x8fc87,0x8f27,Whetstone,25%
+0x87c75,0xa406,BOSS'S ROOM KEY,100%
+0x5de40,0x1265,Warrior of the West Bow,100%
+0x6be64,0x54d3,Kodama Bowl,100%
+0x495ae,0xbb64,Wakan Kabuto,100%
+0x548,0x8505,Foreigner's Armor (M): Do,20%
+0x548,0x817a,Genius Strategist's Garb,20%
+0x548,0xaba5,One-Eyed Dragon's Armor (M): Do,20%
+0x548,0xaf45,Nagake Armor (M): Do,20%
+0x548,0xed46,Swallowtail Armor (M): Do,20%
+0xef066,0xfdda,Veteran's Armor (M): Kabuto,20%
+0xef066,0x6fba,Warrior of the West: Kabuto,20%
+0xef066,0x55a4,Platemail Armor (M): Kabuto,20%
+0xef066,0x5d1d,Western Warlord's Armor (M): Kabuto,20%
+0xef066,0xa608,Fanatic's Armor (M): Kabuto,20%
+0xb5295,0xd1e0,Touchpaper Musket,100%
+0x8f13e,0x2640,Brawler's Armor (M): Kote,20%
+0x8f13e,0x75b9,Youngblood Armor (M): Kote,20%
+0x8f13e,0x291b,Rogue Armor (H): Kote,20%
+0x8f13e,0xb5a0,Footsoldier Armor (M): Kote,20%
+0x8f13e,0xbcea,Ronin Armor (M): Kote,20%
+0x175e8,0xd186,Black Steel Axe,20%
+0x175e8,0x9aa1,Bandit Axe,20%
+0x175e8,0xf228,Kabuto-wari Axe,20%
+0x175e8,0x32a,Masakari Axe,20%
+0x175e8,0xf991,Brute's Axe,20%
+0x3eaa2,0x3e8,Explosive Rounds,100%
+0x52380,0x5a28,Hasebe Kunishige Dual Katana,20%
+0x52380,0x41a7,Soshu Masamune Dual Katana,20%
+0x52380,0xeb37,Kogarasu-maru and Nuke-maru,20%
+0x52380,0x3e02,Kago-tsurube Muramasa & Inoshishi-giri,20%
+0x52380,0x6ee,Shichisei-ken & Heishishorin-ken,20%
+0xab79f,0x4ad6,Hiragumo Fragment VI,100%
+0xcb21b,0x2893,Tengu Visor,100%
+0xb6db7,0xfdb8,Tatsuke-style Cannon,50%
+0xb6db7,0x252f,Lightning Cannon,50%
+0x4bb32,0x850a,Rifle Captain's Armor (L): Kabuto,40%
+0x4bb32,0x6561,Legendary Strategist's Garb: Zukin,30%
+0x4bb32,0xe19e,Kojuro's Armor (L): Hachimaki,30%
+0x4bb32,0xb6d8,L 0023 CAP,0%
+0x15966,0x3e8,Explosive Rounds,80%
+0x15966,0x3e8,Explosive Rounds,20%
+0xea878,0x54ce,Rifle Captain's Armor (L): Suneate,40%
+0xea878,0x3f14,Legendary Strategist's Garb: Kutsu,20%
+0xea878,0xb6a7,Kojuro's Armor (L): Suneate,20%
+0xea878,0xa927,Yagyu Garb: Zori,20%
+0xaee00,0xb6d7,Sarutobi Shinobi Apparel: Hachigane,20%
+0xaee00,0xe567,Togakushi Shinobi Apparel: Hachigane,20%
+0xaee00,0x2aea,Scion of Virtue's Armor: Kabuto,20%
+0xaee00,0x41b8,General of Kigetsu's Armor: Kabuto,20%
+0xaee00,0x89dc,Hiraishi Armor: Kabuto,20%

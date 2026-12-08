@@ -1,0 +1,898 @@
+item_id,item,category,fixed_effects,attack_lv190_est,scaling,break,block
+0x8181,(blank),Dual Swords,Mid Guard Ki Consumption -10.0%,704,"Heart C+, Strength D+, Skill B+",46,54
+0xa0a4,(blank),Axe,,748,"Constitution B+, Strength D+, Courage C+",115,25
+0x101e,(blank),Switchglaive,Low Attack Ki Consumption -7.0%,661,,0,0
+0x7c21,(blank),Sword,,661,,0,0
+0x78e4,(blank),Sword,,661,,0,0
+0x6dba,(blank),Sword,,661,,0,0
+0x3df0,(blank),Sword,,661,,0,0
+0x3bf3,(blank),Spear,,661,,0,0
+0x0cff,(blank),Spear,,661,,0,0
+0x7e58,(blank),Sword,,661,,0,0
+0x2a95,(blank),Sword,,661,,0,0
+0x4ac1,(blank),Kusarigama,,661,,0,0
+0x3262,(blank),Kusarigama,,661,,0,0
+0x49db,(blank),Sword,,661,,0,0
+0x0277,(blank),Sword,,661,,0,0
+0x43c8,(blank),Sword,,661,,0,0
+0xd157,(blank),Spear,,661,,0,0
+0xc5f4,(blank),Dual Swords,,661,,0,0
+0x1fd4,(blank),Bow,,,,0,0
+0x870d,(blank),Dual Swords,,661,,0,0
+0xca19,(blank),Odachi,,661,,0,0
+0x0896,(blank),Switchglaive,,661,,0,0
+0xee20,(blank),Dual Swords,,661,,0,0
+0xdd4c,(blank),Splitstaff,,661,,0,0
+0xa645,(blank),Splitstaff,,661,,0,0
+0xb53b,(blank),Dual Swords,,661,,0,0
+0xcc06,(blank),Switchglaive,,661,,0,0
+0x94a4,(blank),Dual Swords,,661,,0,0
+0xd121,(blank),Kusarigama,,661,,0,0
+0x28a8,(blank),Sword,,661,,0,0
+0xe189,(blank),Dual Swords,,661,,0,0
+0x7931,(blank),Bow,,,,0,0
+0x221d,(blank),Fists,,661,,0,0
+0xf462,Abacus,Accessory / charm,Gold Earned +2.8%,,,,
+0x2717,Aberrant Switchglaive,Switchglaive,Melee Attack Ki Consumption -6.0%,744,"Stamina C, Skill C, Magic B+",71,41
+0x45a2,Agyo Nioh Mask,Head,Block +917504,,,,
+0xfaed,Akechi Chikakage,Sword,,760,"Heart B+, Strength C, Skill C",60,38
+0x715a,Ame-no-Mahitotsu's Axe,Axe,Imbue Fire +6,823,"Constitution B+, Strength D+, Courage C+",135,35
+0xcc73,Apprentice's Tonfa,Tonfa,Strong Attack Ki Damage +7.0%,711,"Stamina C+, Dexterity D+, Courage B+",59,56
+0xd032,Archer's Gauntlets,Hands,Bow Damage +1.4%,,,,
+0xeaed,Archer's Hakama,Legs,Bow Damage +2.1%,,,,
+0xd4ea,Archer's Hat,Head,Bow Damage +1.4%,,,,
+0x0b52,Archer's Robe,Chest,Bow Damage +2.8%,,,,
+0x5e79,Archer's Straw Sandals,Feet,Bow Damage +1.4%,,,,
+0x4a89,Armorcrusher Axe,Axe,Melee Attack Ki Consumption -6.0%,793,"Constitution B+, Strength D+, Courage C+",127,31
+0x790f,Atagi Sadamune,Sword,,752,"Heart B+, Strength C, Skill C",59,37
+0xbd8b,Azai Ichimonji,Sword,,744,"Heart B+, Strength C, Skill C",58,36
+0x8403,Bamboo Cutter & Bone Feaster,Dual Swords,,753,"Heart C+, Strength D+, Skill B+",58,56
+0x9aa1,Bandit Axe,Axe,Mid Attack Ki Consumption -7.0%,753,"Constitution B+, Strength D+, Courage C+",116,26
+0xd7cf,Barbarian's Hatchets,Hatchets,Imbue Corruption +6; Item Drop Rate +3.0%,720,"Skill B+, Magic D+, Courage C+",46,51
+0x3e02,Basket Blade & Boar Cutter,Dual Swords,Strong Attack Damage +6.0%,748,"Heart C+, Strength D+, Skill B+",52,59
+0xd84e,Bear's Head Helmet,Head,Strong Attack Damage +58982.4%,,,,
+0xff4e,Beardcutter & Hobbler,Dual Swords,Melee Damage +4.0%,761,"Heart C+, Strength D+, Skill B+",59,57
+0x6576,Bedrock Blaster,Hand Cannon,Bullet & Arrow Ki Damage +10.5%,,"Constitution B+, Skill C+, Courage D+",120,0
+0x94a1,Benkei's Axe,Axe,Imbue Corruption +6; Increased Attack (Enemy Killed) 30.0%,833,"Constitution B+, Strength D+, Courage C+",137,39
+0xd1ec,Benkei's Splitstaff,Splitstaff,Imbue Corruption +6,783,"Strength D+, Magic B+, Courage C+",76,44
+0x92cf,Billhook Kusarigama,Kusarigama,Mid Guard Ki Consumption -10.0%,711,"Strength D+, Skill C+, Dexterity B+",42,33
+0x8ddf,Birdflight Cross Spear,Spear,High Attack Damage +5.0%,730,"Stamina B+, Strength C, Skill C",61,42
+0xfb53,Birdflight Cross Spear,Spear,Melee Attack Ki Consumption -6.0%,761,"Stamina B+, Strength C, Skill C",72,46
+0x8d00,Bishamon Spear,Spear,,785,"Stamina B+, Strength C, Skill C",81,49
+0xa98c,Bizen Ichimonji,Sword,Mid Attack Damage +5.0%,720,"Heart B+, Strength C, Skill C",55,33
+0x53d2,Bizen Kageyasu,Sword,,762,"Heart B+, Strength C, Skill C",58,39
+0x8388,Bizen Odachi,Odachi,High Attack Damage +5.0%,734,"Heart D+, Constitution C+, Strength B+",102,32
+0x4987,Bizen Osafune,Sword,Strong Attack Ki Consumption -8.0%,713,"Heart B+, Strength D+, Skill C+",59,29
+0x93a3,Bizen Tachi,Sword,High Attack Damage +5.0%,701,"Heart B+, Strength D+, Skill C+",58,27
+0xae9c,Bizen Uchigatana,Sword,Mid Guard Ki Consumption -10.0%,708,"Heart B+, Strength C, Skill C",53,32
+0xeb1e,Black Bamboo Kusarigama,Kusarigama,High Attack Damage +5.0%,707,"Strength D+, Skill C+, Dexterity B+",42,32
+0x097f,Black Bear Fur Helmet,Head,Auto-Life Recovery (Enemy Killed) 10.0%; Backstab Damage +91750.4%,,,,
+0xb64d,Black Fox Mask,Head,Damage Bonus (Onmyo Magic Power),,,,
+0x3308,Black Goose Helmet,Head,Luck +8,,,,
+0x0638,Black Lacquer Long Sword,Odachi,,811,"Heart D+, Constitution C+, Strength B+",114,43
+0xfaec,Black Lotus,Switchglaive,Active Skill Damage +6.0%,749,"Stamina C, Skill C, Magic B+",79,40
+0x5fc1,Black Rain & Thunder,Hatchets,Dual Elements (Water & Lightning) +6,771,"Skill B+, Magic D+, Courage C+",60,62
+0x60b3,Black Steel Axe,Axe,Mid Guard Ki Consumption -10.0%,743,"Constitution B+, Strength D+, Courage C+",114,24
+0xd186,Black Steel Axe,Axe,Mid Guard Ki Consumption -10.0%,748,"Constitution B+, Strength D+, Courage C+",115,25
+0x72a3,Blessed Vajra Hammer,Axe,Imbue Purity +8; Melee Damage vs. Yokai +4.5%,828,"Constitution B+, Strength D+, Courage C+",147,31
+0xaa69,Bloodlust Axe,Axe,Melee Damage +4.0%,805,"Constitution B+, Strength D+, Courage C+",131,30
+0x66d4,Bloodspider Blade,Odachi,Imbue Corruption +6; Melee Damage vs. Paralyzed Enemy +15.0%,747,"Heart C, Constitution C, Strength B+",105,29
+0xd31a,Bloodstained Blade,Odachi,Imbue Corruption +4; Melee Damage vs. Zero-Ki Enemy +7.0%,767,"Heart D+, Constitution C+, Strength B+",108,32
+0x2589,Bloodsucker & Spider Cutter,Dual Swords,,786,"Heart C+, Strength D+, Skill B+",61,59
+0x45f8,Blossomed Blade,Sword,Active Skill Ki Damage +7.0%,741,"Heart B+, Strength C, Skill C",63,32
+0xde4e,Bonepile Spear,Spear,Imbue Corruption +6; Damage Bonus (Enemies Defeated),723,"Stamina B+, Strength C, Skill C",62,37
+0xc1a4,Borehole Bow,Bow,Bullet & Arrow Damage (Unscathed) +12.6%,,"Heart B+, Skill C+, Dexterity D+",36,0
+0x4319,Bowl Helmet,Head,Reduced Defense (Ranged Weapon Hit) 15.0%,,,,
+0x3126,Braided Straw Helmet,Head,Auto-Life Recovery (Critical),,,,
+0xc75c,Brawler's Cuirass,Chest,Ki Recovery (Unscathed) +2.0%,,,,
+0x2640,Brawler's Gauntlets,Hands,Ki Recovery (Unscathed) +1.0%,,,,
+0xe5ea,Brawler's Greaves,Feet,Ki Recovery (Unscathed) +1.0%,,,,
+0xca5c,Brawler's Helmet,Head,Ki Recovery (Unscathed) +1.0%,,,,
+0x3871,Brawler's Waistguard,Legs,Ki Recovery (Unscathed) +1.5%,,,,
+0x0714,Brigand's Hatchets,Hatchets,Low Attack Ki Consumption -7.0%,707,"Skill B+, Magic D+, Courage C+",42,53
+0x756c,Bronze Hammer,Axe,High Active Skill Damage +7.0%,752,"Stamina C+, Constitution B+, Courage D+",127,22
+0xf991,Brute's Axe,Axe,Active Skill Ki Consumption -8.0%,788,"Constitution B+, Strength D+, Courage C+",125,31
+0xa02b,Bullhead Cross Spear,Spear,Melee Ki Damage +5.0%,737,"Stamina B+, Strength C, Skill C",67,45
+0xa9bf,Butterfly Helmet,Head,Amrita Earned vs. Humans +1.5%,,,,
+0xbb6f,Candlestick Slicer & Ridged Sword,Dual Swords,,772,"Heart C+, Strength D+, Skill B+",55,62
+0x99ba,Captain's Spear,Spear,Strong Attack Ki Consumption -8.0%,734,"Stamina B+, Strength C, Skill C",63,42
+0x88a3,Chi-Azamaru,Dual Swords,,783,"Heart C+, Strength D+, Skill B+",60,58
+0x3704,Chief's Fists,Fists,Melee Damage +4.0%,744,"Heart D+, Strength B+, Dexterity C+",67,60
+0x24be,Chinese Crown Helmet,Head,Increased Defense (Winded Enemy),,,,
+0xc8dd,Chinzei Hachiro's Bow,Bow,Piercing Projectiles,,"Heart B+, Skill C+, Dexterity D+",38,0
+0x558a,Chunin's Kusarigama,Kusarigama,Strong Attack Ki Damage +7.0%,725,"Strength D+, Skill C+, Dexterity B+",47,32
+0x01e6,Chunin's Kusarigama,Kusarigama,Mid Attack Ki Consumption -7.0%,731,"Strength D+, Skill C+, Dexterity B+",48,35
+0x091d,Chunin's Splitstaff,Splitstaff,Guard Ki Consumption -9.0%,738,"Strength D+, Magic B+, Courage C+",61,41
+0x7464,Coiled Snake Helmet,Head,Melee Damage vs. Poisoned Enemy +10.0%,,,,
+0xcf43,Coin Threader,Spear,,730,"Stamina B+, Strength C, Skill C",62,42
+0x4c86,Comb,Accessory / charm,Amrita Gauge Charge +8.4%,,,,
+0x0082,Courtier's Cuirass,Chest,Guard Ki Consumption -2.8%,,,,
+0x3e77,Courtier's Gauntlets,Hands,Guard Ki Consumption -1.4%,,,,
+0x1c41,Courtier's Greaves,Feet,Guard Ki Consumption -1.4%,,,,
+0x48d3,Courtier's Helmet,Head,Guard Ki Consumption -1.4%,,,,
+0x05c2,Courtier's Waistguard,Legs,Guard Ki Consumption -2.1%,,,,
+0xd40e,Crescent Cross Spear,Spear,Active Skill Ki Damage +7.0%,753,"Stamina B+, Strength C, Skill C",70,46
+0x5905,Crescent Moon Kusarigama,Kusarigama,Low Active Skill Ki Damage +8.0%,727,"Strength D+, Skill C+, Dexterity B+",44,35
+0x16f2,Crimson Hand Cannon,Hand Cannon,Reduced Attack (Ranged Weapon Hit) 14.0%,,"Constitution B+, Skill C+, Courage D+",125,0
+0xe409,Cross Spear,Spear,Mid Attack Ki Consumption -7.0%,713,"Stamina B+, Strength C, Skill C",63,43
+0xc4ef,Curious Crown Helm,Head,Projectile Damage Taken -2.8%; Damage Taken (Critical) -2.8%,,,,
+0xee10,Custom Kusarigama,Kusarigama,High Attack Damage +5.0%,717,"Strength D+, Skill C+, Dexterity B+",46,31
+0xf635,Custom Kusarigama,Kusarigama,Strong Attack Ki Consumption -8.0%,725,"Strength D+, Skill C+, Dexterity B+",47,33
+0x05df,Daitoren & Shotoren,Dual Swords,Dual Elements (Fire & Water) +6,783,"Heart C+, Strength D+, Skill B+",57,64
+0x6aca,Dancing Blade,Sword,Melee Attack Ki Consumption -6.0%,745,"Heart B+, Strength C, Skill C",63,33
+0x1009,Demon Arm Fists,Fists,Imbue Corruption +6,770,"Heart D+, Strength B+, Dexterity C+",74,58
+0xfb2d,Demon Cutter,Sword,,779,"Heart B+, Strength D+, Skill C+",69,38
+0xae8d,Demon God Hammer,Axe,Imbue Fire +8,817,"Stamina C+, Constitution B+, Courage D+",145,30
+0x9b0c,Demon God Mask,Head,Anima Charge (Strong Attack) +6.0%,,,,
+0xa859,Demon Horde Axe,Axe,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,745,"Constitution B+, Strength D+, Courage C+",118,26
+0xf550,Demon Horde Dual Katana,Dual Swords,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,703,"Heart C+, Strength D+, Skill B+",46,53
+0x6e53,Demon Horde Hatchets,Hatchets,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,719,"Skill B+, Magic D+, Courage C+",66,49
+0x44ba,Demon Horde Katana,Sword,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,706,"Heart B+, Strength C, Skill C",54,32
+0xda60,Demon Horde Kusarigama,Kusarigama,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,705,"Strength D+, Skill C+, Dexterity B+",45,30
+0x4af9,Demon Horde Odachi,Odachi,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,731,"Heart D+, Constitution C+, Strength B+",110,30
+0x5a50,Demon Horde Spear,Spear,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,711,"Stamina B+, Strength C, Skill C",62,38
+0x6f06,Demon Horde Switchglaive,Switchglaive,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,720,"Stamina C, Skill C, Magic B+",62,44
+0x0330,Demon Horde Tonfa,Tonfa,Damage Bonus (Amrita Gauge); Anima Bonus (Grapple) 1.2,705,"Stamina C+, Dexterity D+, Courage B+",57,54
+0x7d7b,Demon's Axe,Axe,Imbue Corruption +6; Pleiades (Enemy Killed) 25.0%,758,"Constitution B+, Strength D+, Courage C+",118,22
+0xf816,Demon's Maw,Sword,Imbue Corruption +6; Melee Damage +4.0%,769,"Heart B+, Strength C, Skill C",62,35
+0x193b,Devotional Helmet,Head,Ki +65569,,,,
+0x6c63,Divination Board,Accessory / charm,Onmyo Magic Power +20,,,,
+0xaee3,Dodanuki Masakuni,Sword,,776,"Heart B+, Strength C, Skill C",66,39
+0xc992,Dojikiri Yasutsuna,Sword,Melee Damage vs. Yokai +4.5%,773,"Heart B+, Strength D+, Skill C+",61,40
+0xf0dc,Dokisai's Helmet,Head,Reduced Movement (Ranged Weapon Hit) 33.0%,,,,
+0x8b5c,Double-headed Snake Tonfa,Tonfa,Imbue Corruption +6; Strong Attack Damage +6.0%,728,"Stamina C+, Dexterity D+, Courage B+",65,52
+0x8bb1,Dragon Head Helmet,Head,Elemental Damage Taken -1.4%; Increased Attack (50%% Ki or less),,,,
+0x75db,Dragon King Splitstaff,Splitstaff,Imbue Water +6; Melee Damage vs. Saturated Enemy +7.0%,778,"Strength D+, Magic B+, Courage C+",74,48
+0x2177,Dragon Sword,Sword,,782,"Heart B+, Strength C, Skill C",64,42
+0x8641,Dragon Whistle,Accessory / charm,Auto-Grave Recovery +15.0%,,,,
+0xcf01,Dragon's Roar ,Hand Cannon,Hand Cannon Damage (Close Range) +14.0%,,"Constitution B+, Skill C+, Courage D+",135,0
+0x5b8e,Dual Bloodstained Cleavers,Dual Swords,Imbue Corruption +4; Melee Damage vs. Zero-Ki Enemy +7.0%,733,"Heart C+, Strength D+, Skill B+",51,53
+0x682d,Dual Bloodstained Cleavers,Dual Swords,Imbue Corruption +4; Melee Damage vs. Zero-Ki Enemy +7.0%,733,"Heart C+, Strength D+, Skill B+",51,53
+0xbe65,Dual Wooden Swords,Dual Swords,Proficiency Bonus +40.0%,680,"Heart C+, Strength D+, Skill B+",43,50
+0xfc2b,Earthfall Kusarigama,Kusarigama,Imbue Purity +6,761,"Strength D+, Skill C+, Dexterity B+",54,40
+0x3e94,Ebony Tonfa,Tonfa,Mid Guard Ki Consumption -10.0%,708,"Stamina C+, Dexterity D+, Courage B+",58,55
+0x3dc1,Eboshi Helmet,Head,Ki +65569,,,,
+0x3a50,Echoing Thunder,Hatchets,Imbue Lightning +8,751,"Skill B+, Magic D+, Courage C+",58,60
+0x8d5f,Elephant's Trunk Helmet,Head,Life +393232; Life Drain (Water Attack),,,,
+0xfb30,Elite Warrior's Splitstaff,Splitstaff,Active Skill Damage +6.0%,751,"Strength D+, Magic B+, Courage C+",65,43
+0x6602,Enenra Mask,Head,Anima +0.4; Life Drain (Fire Attack),,,,
+0x956b,Evil-Crusher Hammer,Axe,Imbue Purity +6,792,"Stamina C+, Constitution B+, Courage D+",138,27
+0xf5ee,Evil-Crusher Splitstaff,Splitstaff,Imbue Purity +6; Melee Damage vs. Yokai +4.5%,760,"Strength D+, Magic B+, Courage C+",68,44
+0x947e,Evil-Crusher Switchglaive,Switchglaive,Imbue Purity +6,738,"Stamina C, Skill C, Magic B+",69,40
+0x913f,Exorcist Fists,Fists,Melee Ki Damage +196608.0%,774,"Heart D+, Strength B+, Dexterity C+",72,64
+0x8434,Exorcist's Cuirass,Chest,Melee Damage vs. Yokai +78643.2%,,,,
+0x577a,Exorcist's Gauntlets,Hands,Melee Damage vs. Yokai +39321.6%,,,,
+0xbb4d,Exorcist's Greaves,Feet,Melee Damage vs. Yokai +39321.6%,,,,
+0x5386,Exorcist's Hat,Head,Melee Damage vs. Yokai +39321.6%,,,,
+0xd90d,Exorcist's Waistguard,Legs,Melee Damage vs. Yokai +58982.4%,,,,
+0x4528,Extinction Switchglaive,Switchglaive,Active Skill Ki Consumption -8.0%,735,"Stamina C, Skill C, Magic B+",68,39
+0x17ad,Falcon Claws,Fists,,777,"Heart D+, Strength B+, Dexterity C+",71,63
+0xf2a7,Fan,Accessory / charm,Ki Recovery Speed +2.0%,,,,
+0xa7b6,Fan,Accessory / charm,Ki Recovery (Critical) +5.0%,,,,
+0x4285,Fan,Accessory / charm,Ki Recovery (Unscathed) +2.5%,,,,
+0xe217,Fan-Crested Helmet,Head,Easy Target,,,,
+0x950a,Fan-Piercing Bow,Bow,,,"Heart B+, Skill C+, Dexterity D+",47,0
+0x074a,Female Demon Mask,Head,Anima Charge +3.0%,,,,
+0x9fb9,Ferryman's Bracers,Hands,Life Drain (Water Attack),,,,
+0xaa20,Ferryman's Greaves,Feet,Life Drain (Water Attack),,,,
+0x3c19,Ferryman's Hakama,Legs,Life Drain (Water Attack),,,,
+0x6629,Ferryman's Hood,Head,Life Drain (Water Attack),,,,
+0xa42b,Ferryman's Robes,Chest,Life Drain (Water Attack),,,,
+0xfd82,Fire Omamori,Accessory / charm,Fire Resistance +15.0,,,,
+0x9922,Firefly Blade,Odachi,Auto-Life Recovery (Amrita Absorption); Imbue Purity +6,793,"Heart C, Constitution C, Strength B+",110,40
+0x80a6,Firestarter Cuirass,Chest,Fire Damage +2.8%,,,,
+0x6881,Firestarter Gauntlets,Hands,Fire Damage +1.4%,,,,
+0x4775,Firestarter Greaves,Feet,Fire Damage +1.4%,,,,
+0xd3ee,Firestarter Hood,Head,Fire Damage +1.4%,,,,
+0x576a,Firestarter Waistguard,Legs,Fire Damage +2.1%,,,,
+0xa887,Five-Man Bow,Bow,,,"Heart B+, Skill C+, Dexterity D+",46,0
+0xd552,Flashfire Helmet,Head,Strong Attack Ki Damage +1.4%,,,,
+0x6879,Flashfire Splitstaff,Splitstaff,Imbue Fire +6,775,"Strength D+, Magic B+, Courage C+",73,47
+0xa0b1,Fledgling Ninja Fists,Fists,Mid Guard Ki Consumption -10.0%,711,"Heart D+, Strength B+, Dexterity C+",56,54
+0x426a,Footsoldier's Cuirass,Chest,Dash Ki Consumption -2.8%,,,,
+0xb5a0,Footsoldier's Gauntlets,Hands,Dash Ki Consumption -1.4%,,,,
+0x5862,Footsoldier's Greaves,Feet,Dash Ki Consumption -1.4%,,,,
+0xa4e5,Footsoldier's Hat,Head,Dash Ki Consumption -1.4%,,,,
+0xa98a,Footsoldier's Spear,Spear,Strong Attack Ki Damage +7.0%,714,"Stamina B+, Strength C, Skill C",60,40
+0x28df,Footsoldier's Waistguard,Legs,Dash Ki Consumption -2.1%,,,,
+0x57de,Four Great Commanders Cuirass,Chest,Elemental Damage Taken (Guarding) -18.0%,,,,
+0xbbcc,Four Great Commanders Gauntlets,Hands,Elemental Damage Taken (Guarding) -9.0%,,,,
+0x4618,Four Great Commanders Greaves,Feet,Elemental Damage Taken (Guarding) -9.0%,,,,
+0xf24d,Four Great Commanders Helmet,Head,Elemental Damage Taken (Guarding) -9.0%,,,,
+0x829c,Four Great Commanders Waistguard,Legs,Elemental Damage Taken (Guarding) -13.5%,,,,
+0x0939,Frost Blossom Clawed Fists,Fists,Imbue Water +6,758,"Heart D+, Strength B+, Dexterity C+",67,61
+0x23f7,Fudo Kuniyuki & Yagen Toshiro,Dual Swords,Imbue Fire +4,746,"Heart C+, Strength D+, Skill B+",53,56
+0x3f40,Fuki's Kusarigama,Kusarigama,Imbue Corruption +6; Dash Speed +196608.0%,777,"Strength D+, Skill C+, Dexterity B+",55,39
+0xaf8d,Fuma Clawed Fists,Fists,Melee Ki Damage +5.0%,746,"Heart D+, Strength B+, Dexterity C+",64,59
+0x5bad,Fuma Kusarigama,Kusarigama,Strong Attack Damage +6.0%,748,"Strength D+, Skill C+, Dexterity B+",48,38
+0x8ffb,Fuma Ninja Gauntlets,Hands,Shuriken & Kunai Damage +2.8%,,,,
+0xde79,Fuma Ninja Greaves,Feet,Shuriken & Kunai Damage +2.8%,,,,
+0xe2e8,Fuma Ninja Hakama,Legs,Shuriken & Kunai Damage +4.2%,,,,
+0xd15d,Fuma Ninja Plated Headband,Head,Shuriken & Kunai Damage +2.8%,,,,
+0x5df1,Fuma Ninja Robe,Chest,Shuriken & Kunai Damage +5.6%,,,,
+0xbbac,Futsunomitama,Odachi,Imbue Lightning +8,798,"Heart D+, Constitution C+, Strength B+",116,37
+0x26f6,Genin's Kusarigama,Kusarigama,Strong Attack Ki Damage +7.0%,713,"Strength D+, Skill C+, Dexterity B+",46,31
+0x6e62,Genin's Splitstaff,Splitstaff,Low Attack Ki Consumption -7.0%,719,"Strength D+, Magic B+, Courage C+",56,38
+0xefc9,Genno's Hammer,Axe,Imbue Purity +6,822,"Stamina C+, Constitution B+, Courage D+",146,30
+0xe80a,Go-no-Yoshihiro Twin Swords,Dual Swords,Active Skill Ki Damage +7.0%,752,"Heart C+, Strength D+, Skill B+",53,59
+0xd698,Gojinka Hammer,Axe,Imbue Fire +8; Yokai Ability Charge (Yokai Shift) +196608.0%,831,"Stamina C+, Constitution B+, Courage D+",148,32
+0x4598,Golden Shachi Helmet,Head,Water Damage +5.0%,,,,
+0xdb77,Golden Sun Helmet,Head,Nullify Reduced Defense 66.0%,,,,
+0x7bb7,Governor's Cuirass,Chest,Damage Taken (Critical) -5.6%,,,,
+0xf7d4,Governor's Gauntlets,Hands,Damage Taken (Critical) -2.8%,,,,
+0xfcac,Governor's Greaves,Feet,Damage Taken (Critical) -2.8%,,,,
+0xc3be,Governor's Helmet,Head,Damage Taken (Critical) -2.8%,,,,
+0x8765,Governor's Waistguard,Legs,Damage Taken (Critical) -4.2%,,,,
+0x5925,Gozutenno's Axe,Axe,,783,"Constitution B+, Strength D+, Courage C+",124,30
+0x804a,Great Chidori Cross Spear,Spear,,781,"Stamina B+, Strength C, Skill C",77,48
+0x6d76,Great Holly Spear,Spear,Faster Ki Recovery (Amrita Absorption); Imbue Purity +4,785,"Stamina B+, Strength C, Skill C",74,46
+0x04ba,Great Kanehira Sword & Nightingale,Dual Swords,Melee Attack Ki Consumption -6.0%,757,"Heart C+, Strength D+, Skill B+",59,56
+0x2ee8,Great Kanemitsu,Odachi,,797,"Heart D+, Constitution C+, Strength B+",111,40
+0xbd1a,Greatspear,Spear,Mid Attack Damage +5.0%,738,"Stamina B+, Strength C, Skill C",64,42
+0x5c19,Gyosha Hand Axe,Hatchets,Imbue Purity +4,719,"Skill B+, Magic D+, Courage C+",45,55
+0x9e30,Haccho Nenbutsu,Sword,,748,"Heart B+, Strength C, Skill C",58,37
+0xdd96,Hachiya Clawed Fists,Fists,Melee Attack Ki Consumption -6.0%,740,"Heart D+, Strength B+, Dexterity C+",62,58
+0xd8f0,Hachiya Kusarigama,Kusarigama,Mid Attack Damage +5.0%,728,"Strength D+, Skill C+, Dexterity B+",48,33
+0xb741,Haguro Kusarigama,Kusarigama,High Active Skill Damage +7.0%,721,"Strength D+, Skill C+, Dexterity B+",47,32
+0x9c99,Haguro Ninja Hatchets,Hatchets,Strong Attack Damage +6.0%,737,"Skill B+, Magic D+, Courage C+",50,59
+0xe79e,Hairy Caterpillar Helmet,Head,Damage Taken (Mid-Attack) -3.2%,,,,
+0xe475,Hand Cannon,Hand Cannon,Bullseye Bonus +10.0%,,"Constitution B+, Skill C+, Courage D+",110,0
+0x9990,Hand Mirror,Accessory / charm,Soul Core Drop Rate +3.0%,,,,
+0xe5a5,Hanzo the Demon's Spear,Spear,,769,"Stamina B+, Strength C, Skill C",74,47
+0x5a28,Hasebe Kunishige Dual Katana,Dual Swords,Low Attack Damage +5.0%,732,"Heart C+, Strength D+, Skill B+",50,57
+0x8018,Hat Helmet,Head,Faster Ki Recovery (Winded Enemy),,,,
+0x03d0,Hayakaze Spear,Spear,Bow Damage +229376.0%,793,"Stamina B+, Strength C, Skill C",78,48
+0xb8f1,Hazy Moon Flute,Accessory / charm,Auto-Grave Recovery +13.0%,,,,
+0xa22d,Head Ninja's Splitstaff,Splitstaff,Melee Damage +4.0%,757,"Strength D+, Magic B+, Courage C+",67,44
+0x8f30,Heavyweight Axe,Axe,High Attack Ki Consumption -7.0%,755,"Constitution B+, Strength D+, Courage C+",115,25
+0x032a,Heavyweight Axe,Axe,High Attack Ki Consumption -7.0%,768,"Constitution B+, Strength D+, Courage C+",120,28
+0x0efa,Heirloom Cuirass,Chest,Guard Ki Consumption (Critical) -5.6%,,,,
+0x9d7e,Heirloom Gauntlets,Hands,Guard Ki Consumption (Critical) -2.8%,,,,
+0xa134,Heirloom Greaves,Feet,Guard Ki Consumption (Critical) -2.8%,,,,
+0x59ee,Heirloom Helmet,Head,Guard Ki Consumption (Critical) -2.8%,,,,
+0x58eb,Heirloom Waistguard,Legs,Guard Ki Consumption (Critical) -4.2%,,,,
+0xf228,Helmsplitter Axe,Axe,Mid Attack Damage +5.0%,763,"Constitution B+, Strength D+, Courage C+",118,28
+0x7d17,Hero's Hatchets,Hatchets,Strong Attack Ki Damage +7.0%,727,"Skill B+, Magic D+, Courage C+",44,55
+0xabbc,Hero's Hatchets,Hatchets,Strong Attack Ki Consumption -8.0%,728,"Skill B+, Magic D+, Courage C+",48,57
+0xda23,Heroic Monk's Splitstaff,Splitstaff,Strong Attack Damage +6.0%,745,"Strength D+, Magic B+, Courage C+",63,42
+0x4ed2,Heshikiri Hasebe,Sword,,764,"Heart B+, Strength C, Skill C",60,39
+0x3a28,Hikoemon Ichimonji,Sword,,736,"Heart B+, Strength C, Skill C",57,35
+0x241d,Hino Rifle,Rifle?,,,"Skill B+, Dexterity D+, Courage C+",71,0
+0x0446,Hinomotogo,Spear,Imbue Fire +8,789,"Stamina B+, Strength C, Skill C",75,44
+0xc2fb,Holy Axe,Axe,Imbue Purity +6,808,"Constitution B+, Strength D+, Courage C+",131,33
+0xfd64,Hooked Kusarigama,Kusarigama,Guard Ki Consumption -9.0%,733,"Strength D+, Skill C+, Dexterity B+",45,35
+0x4ed8,Horned Turban Helmet,Head,Tenacity (Damage Over Time),,,,
+0x2a04,Hornthrust Bow,Bow,Bow Damage +10.5%,,"Heart B+, Skill C+, Dexterity D+",46,0
+0x1510,Horse Guard's Cuirass,Chest,Strong Attack Ki Consumption -2.8%,,,,
+0x261c,Horse Guard's Gauntlets,Hands,Strong Attack Ki Consumption -1.4%,,,,
+0x10da,Horse Guard's Greaves,Feet,Strong Attack Ki Consumption -1.4%,,,,
+0xbf88,Horse Guard's Helmet,Head,Strong Attack Ki Consumption -1.4%,,,,
+0x2edb,Horse Guard's Waistguard,Legs,Strong Attack Ki Consumption -2.1%,,,,
+0xeb7c,Hosho Sadayoshi,Sword,Guard Ki Consumption -9.0%,728,"Heart B+, Strength C, Skill C",56,34
+0x44fb,Hozoin Cross Spear,Spear,Active Skill Ki Consumption -8.0%,749,"Stamina B+, Strength C, Skill C",70,45
+0x9707,Hunter's Splitstaff,Splitstaff,High Attack Damage +5.0%,725,"Strength D+, Magic B+, Courage C+",58,39
+0xb819,Hunter's Switchglaive,Switchglaive,High Attack Damage +5.0%,718,"Stamina C, Skill C, Magic B+",61,36
+0x0832,Hunter's Switchglaive,Switchglaive,High Attack Damage +5.0%,702,"Stamina C, Skill C, Magic B+",65,33
+0xaf26,IW_SK_5007,Sword,,708,"Heart B+, Strength C, Skill C",53,32
+0xe0b5,IW_SK_6015_icon,Sword,,708,"Heart B+, Strength C, Skill C",53,32
+0xc855,Iceberg,Hatchets,Imbue Water +6,745,"Skill B+, Magic D+, Courage C+",57,59
+0xdf5e,Ichi-no-Tani Helmet,Head,Melee Damage vs. Unscathed Enemy +65536.0%,,,,
+0xd714,Ichigo Hitofuri & Oyako Toshiro,Dual Swords,Dual Elements (Fire & Lightning) +6,776,"Heart C+, Strength D+, Skill B+",56,62
+0xa0df,Imperial Monk's Cuirass,Chest,Ki Recovery Speed +1.6%,,,,
+0x1849,Imperial Monk's Gauntlets,Hands,Ki Recovery Speed +0.8%,,,,
+0x4d3f,Imperial Monk's Greaves,Feet,Ki Recovery Speed +0.8%,,,,
+0xacb6,Imperial Monk's Hood,Head,Ki Recovery Speed +0.8%,,,,
+0xe6c3,Imperial Monk's Waistguard,Legs,Ki Recovery Speed +1.2%,,,,
+0x4047,Inadome Matchlock,Rifle?,Rifle Damage +4.9%,,"Skill B+, Dexterity D+, Courage C+",78,0
+0xf513,Ippon-Datara's Hammer,Axe,Imbue Corruption +4; Melee Damage vs. Scorched Enemy +7.0%,749,"Stamina C+, Constitution B+, Courage D+",127,16
+0x5188,Ippon-Datara's Odachi,Odachi,Imbue Corruption +4; High Active Skill Damage +7.0%,743,"Heart C, Constitution C, Strength B+",105,28
+0x5586,Iron Switchglaive,Switchglaive,Low Attack Ki Consumption -7.0%,706,"Stamina C, Skill C, Magic B+",60,35
+0x7eeb,Iron Tonfa,Tonfa,High Attack Damage +5.0%,709,"Stamina C+, Dexterity D+, Courage B+",54,57
+0xe230,Irregular Troop's Gauntlets,Hands,Amrita Earned +0.7%,,,,
+0x2adb,Irregular Troop's Greaves,Feet,Amrita Earned +0.7%,,,,
+0x47e9,Irregular Troop's Hat,Head,Amrita Earned +0.7%,,,,
+0x303e,Irregular Troop's Waistguard,Legs,Amrita Earned +1.0%,,,,
+0x1c0e,Ishida Masamune,Sword,,771,"Heart B+, Strength C, Skill C",67,38
+0x9adf,Itinerant Monk's Splitstaff,Splitstaff,Mid Guard Ki Consumption -10.0%,722,"Strength D+, Magic B+, Courage C+",57,38
+0x3ae7,Izumi-no-Kami Dual Katana,Dual Swords,High Attack Ki Consumption -7.0%,728,"Heart C+, Strength D+, Skill B+",49,57
+0xe604,Jakirimaru,Odachi,Strong Attack Ki Consumption -8.0%,762,"Heart D+, Constitution C+, Strength B+",106,35
+0xbb64,Japanese Crown Helmet,Head,Auto-Life Recovery (Winded Enemy),,,,
+0x192b,Japanese Scissors,Accessory / charm,Anima +0.7,,,,
+0x4de7,Jikkyu Mitsutada,Sword,,741,"Heart B+, Strength C, Skill C",56,37
+0xc07a,Jiro Tachi,Odachi,Strong Attack Damage +6.0%,770,"Heart C, Constitution C, Strength B+",107,37
+0xe70f,Jonin's Kusarigama,Kusarigama,Melee Ki Damage +5.0%,749,"Strength D+, Skill C+, Dexterity B+",51,37
+0x36d2,Jonin's Splitstaff,Splitstaff,Melee Ki Damage +5.0%,754,"Strength D+, Magic B+, Courage C+",66,43
+0x86be,Juzumaru Tsunetsugu,Sword,Imbue Purity +6,764,"Heart B+, Strength D+, Skill C+",64,38
+0x9962,Kaikunigo,Sword,Quick Attack Ki Consumption -6.5%,739,"Heart B+, Strength D+, Skill C+",60,33
+0x18b4,Kamaitachi Helmet,Head,Quick Attack Damage +45875.2%; Running Speed +1.4%,,,,
+0xaac3,Kamui,Odachi,Imbue Fire +6,775,"Heart C, Constitution C, Strength B+",113,34
+0x4953,Katei,Accessory / charm,Auto-Grave Recovery +13.0%; Ki +23,,,,
+0x4dca,Kawanami Kusarigama,Kusarigama,,763,"Strength D+, Skill C+, Dexterity B+",55,35
+0xd77b,Kenmyoren,Sword,Imbue Lightning +6,787,"Heart B+, Strength C, Skill C",68,40
+0xd752,Kiku Ichimonji,Sword,Thrust Damage +6.0%,716,"Heart B+, Strength C, Skill C",54,32
+0x752a,Kiku Ichimonji,Sword,Thrust Damage +6.0%,724,"Heart B+, Strength C, Skill C",55,34
+0x9e80,Kimibanzai Tomonari,Odachi,Strong Attack Ki Damage +7.0%,751,"Heart D+, Constitution C+, Strength B+",109,30
+0x3bfe,Kimibanzai Tomonari,Odachi,Melee Ki Damage +5.0%,766,"Heart D+, Constitution C+, Strength B+",107,36
+0xb3c8,Kintaro's Axe,Axe,Imbue Lightning +8,813,"Constitution B+, Strength D+, Courage C+",133,33
+0x976e,Kiryoki's Splitstaff,Splitstaff,Imbue Corruption +6; Increased Attack (Enemy Killed) 30.0%,780,"Strength D+, Magic B+, Courage C+",75,43
+0xadaa,Kiryoki's Switchglaive,Switchglaive,Imbue Corruption +6; Increased Attack (Enemy Killed) 30.0%,770,"Stamina C, Skill C, Magic B+",80,41
+0xaffb,Kobizen Odachi,Odachi,High Attack Damage +5.0%,743,"Heart D+, Constitution C+, Strength B+",108,29
+0xbf09,Kobizen Odachi,Odachi,Mid Attack Damage +5.0%,746,"Heart D+, Constitution C+, Strength B+",104,33
+0xa956,Kobizen Tomonari,Sword,Active Skill Ki Consumption -8.0%,732,"Heart B+, Strength D+, Skill C+",56,35
+0xe80d,Kobo Daishi's Khakkhara,Splitstaff,,781,"Strength D+, Magic B+, Courage C+",75,49
+0x54d3,Kodama Bowl,Head,Enhanced Kodama Blessings +15%,,,,
+0xa0cd,Kodama Netsuke,Accessory / charm,Elixir Efficacy +4.0%; Kodama Sensor,,,,
+0x9ed6,Koroka Spear,Spear,Imbue Corruption +4; Anima Bonus (Enemy Scorched),735,"Stamina B+, Strength C, Skill C",64,38
+0x54a4,Koroka Spear,Spear,,711,"Stamina B+, Strength C, Skill C",62,38
+0xf0a5,Kunitomo Rifle,Rifle?,Reduced Attack (Ranged Weapon Hit) 14.0%,,"Skill B+, Dexterity D+, Courage C+",63,0
+0xab0d,Kusanagi Tsurugi,Sword,Imbue Purity +6,780,"Heart B+, Strength D+, Skill C+",61,43
+0xc9f8,Lacquered Spear,Spear,Strong Attack Damage +6.0%,754,"Stamina B+, Strength C, Skill C",67,43
+0x29bc,Leaf Tip Spear,Spear,Quick Attack Ki Consumption -6.5%,742,"Stamina B+, Strength C, Skill C",64,43
+0xeb79,Legion Spear,Spear,High Attack Damage +5.0%,712,"Stamina B+, Strength C, Skill C",60,38
+0x252f,Lightning Cannon,Hand Cannon,Hand Cannon Damage +4.9%,,"Constitution B+, Skill C+, Courage D+",140,0
+0xd36b,Lightning Omamori,Accessory / charm,Lightning Resistance +15.0,,,,
+0xb0c1,Linked Ring Helmet,Head,Increased Attack (Winded Enemy),,,,
+0xeb37,Little Crow & Quickdraw,Dual Swords,Imbue Purity +6,780,"Heart C+, Strength D+, Skill B+",56,63
+0x937e,Lone Sword & Catfish Tail,Dual Swords,,776,"Heart C+, Strength D+, Skill B+",56,62
+0xcfd1,Lone Wolf's Cuirass,Chest,Dodge Ki Consumption (Critical) -4.2%,,,,
+0xfa1c,Lone Wolf's Gauntlets,Hands,Dodge Ki Consumption (Critical) -2.1%,,,,
+0x1a44,Lone Wolf's Greaves,Feet,Dodge Ki Consumption (Critical) -2.1%,,,,
+0x9615,Lone Wolf's Hood,Head,Dodge Ki Consumption (Critical) -2.1%,,,,
+0x646a,Lone Wolf's Waistguard,Legs,Dodge Ki Consumption (Critical) -3.0%,,,,
+0x7157,Longbow,Bow,Bullseye Bonus +10.0%,,"Heart B+, Skill C+, Dexterity D+",30,0
+0x367c,Longbow,Bow,,,"Heart B+, Skill C+, Dexterity D+",30,0
+0x2be2,Lord's Tonfa,Tonfa,Melee Ki Damage +5.0%,720,"Stamina C+, Dexterity D+, Courage B+",61,57
+0xa3ef,Lost Kingdom Tonfa,Tonfa,,762,"Stamina C+, Dexterity D+, Courage B+",68,64
+0xccfb,Love-Crested Helmet,Head,Defense Bonus (Enemies Defeated),,,,
+0x7967,Magatama,Accessory / charm,Anima Charge +5.0%,,,,
+0x2517,Magatama,Accessory / charm,Anima Charge (Critical) +10.0%,,,,
+0x5d5f,Magatama,Accessory / charm,Anima Charge (Unscathed) +4.5%,,,,
+0x8a03,Magoroku Kanemoto Dual Katana,Dual Swords,High Attack Damage +5.0%,720,"Heart C+, Strength D+, Skill B+",48,55
+0xcd0b,Magoroku Kanemoto Dual Katana,Dual Swords,Active Skill Ki Consumption -8.0%,737,"Heart C+, Strength D+, Skill B+",56,54
+0xa405,Mantra Sword,Sword,High Attack Damage +5.0%,724,"Heart B+, Strength C, Skill C",55,33
+0x8ca6,Mantra Sword,Sword,Melee Ki Damage +5.0%,733,"Heart B+, Strength C, Skill C",62,31
+0x2e91,Marksman's Bow,Bow,,,"Heart B+, Skill C+, Dexterity D+",47,0
+0xb45f,Martial Artist Fists,Fists,Active Skill Ki Consumption -8.0%,729,"Heart D+, Strength B+, Dexterity C+",62,57
+0xe042,Martial Artist's Hatchets,Hatchets,Melee Damage +4.0%,740,"Skill B+, Magic D+, Courage C+",50,60
+0xad8b,Martial Artist's Switchglaive,Switchglaive,Strong Attack Ki Damage +7.0%,718,"Stamina C, Skill C, Magic B+",63,37
+0x9754,Martial Artist's Tonfa,Tonfa,Strong Attack Ki Damage +7.0%,725,"Stamina C+, Dexterity D+, Courage B+",59,56
+0xe1a4,Martial Artist's Tonfa,Tonfa,Active Skill Ki Consumption -8.0%,726,"Stamina C+, Dexterity D+, Courage B+",62,58
+0x8e16,Martial Artist’s Splitstaff,Splitstaff,Active Skill Ki Consumption -8.0%,742,"Strength D+, Magic B+, Courage C+",62,41
+0x2e6d,Master Archer's Bow,Bow,,,"Heart B+, Skill C+, Dexterity D+",34,0
+0x12ed,Master Swordsman's Bracer,Hands,Strong Attack Ki Consumption -1.4%,,,,
+0xb91f,Master Swordsman's Hakama,Legs,Strong Attack Ki Consumption -2.1%,,,,
+0x37cc,Master Swordsman's Robes,Chest,Strong Attack Ki Consumption -2.8%,,,,
+0x8f76,Master Swordsman's Sandals,Feet,Strong Attack Ki Consumption -1.4%,,,,
+0x22cb,Master's Fists,Fists,Active Skill Damage +6.0%,738,"Heart D+, Strength B+, Dexterity C+",65,59
+0xdee8,Mataza's Cuirass,Chest,Melee Damage vs. Unscathed Enemy +91750.4%,,,,
+0xbd6a,Mataza's Gauntlets,Hands,Melee Damage vs. Unscathed Enemy +45875.2%,,,,
+0xa1c1,Mataza's Greaves,Feet,Melee Damage vs. Unscathed Enemy +45875.2%,,,,
+0x6104,Mataza's Helmet,Head,Melee Damage vs. Unscathed Enemy +45875.2%,,,,
+0x824b,Mataza's Long Spear,Spear,,766,"Stamina B+, Strength C, Skill C",69,44
+0x88e5,Mataza's Waistguard,Legs,Melee Damage vs. Unscathed Enemy +65536.0%,,,,
+0x6460,Medicine Case,Accessory / charm,Damage Taken Over Time (Poison) -20.0%,,,,
+0x7256,Medicine Case,Accessory / charm,Untouched Elixir +10.0%,,,,
+0xfae8,Medicine Case,Accessory / charm,Elixir Efficacy +5.0%,,,,
+0x3c35,Mikawa Warrior's Cuirass,Chest,Ki Recovery (Critical) +2.8%,,,,
+0xaab9,Mikawa Warrior's Gauntlets,Hands,Ki Recovery (Critical) +1.4%,,,,
+0x9254,Mikawa Warrior's Greaves,Feet,Ki Recovery (Critical) +1.4%,,,,
+0x1de1,Mikawa Warrior's Helmet,Head,Ki Recovery (Critical) +1.4%,,,,
+0x7233,Mikawa Warrior's Waistguard,Legs,Ki Recovery (Critical) +2.1%,,,,
+0x440f,Mikazuki Munechika,Sword,Imbue Lightning +8,765,"Heart B+, Strength D+, Skill C+",66,36
+0x5942,Mino Dual Tachi,Dual Swords,High Attack Damage +5.0%,697,"Heart C+, Strength D+, Skill B+",51,49
+0x365e,Mino Dual Uchigatana,Dual Swords,Low Attack Ki Consumption -7.0%,700,"Heart C+, Strength D+, Skill B+",46,53
+0xb22d,Mino Uchigatana,Sword,Low Attack Ki Consumption -7.0%,704,"Heart B+, Strength C, Skill C",53,31
+0xef78,Mino Veteran's Cuirass,Chest,Guard Ki Consumption (Critical) -5.6%,,,,
+0xbf35,Mino Veteran's Cuirass,Chest,Elemental Damage Taken -2.8%,,,,
+0xf1e6,Mino Veteran's Gauntlets,Hands,Guard Ki Consumption (Critical) -2.8%,,,,
+0x92b0,Mino Veteran's Gauntlets,Hands,Elemental Damage Taken -1.4%,,,,
+0x3aa6,Mino Veteran's Greaves,Feet,Guard Ki Consumption (Critical) -2.8%,,,,
+0x7efe,Mino Veteran's Greaves,Feet,Elemental Damage Taken -1.4%,,,,
+0xd567,Mino Veteran's Helmet,Head,Guard Ki Consumption (Critical) -2.8%,,,,
+0xf1f1,Mino Veteran's Helmet,Head,Elemental Damage Taken -1.4%,,,,
+0xa8a2,Mino Veteran's Waistguard,Legs,Guard Ki Consumption (Critical) -4.2%,,,,
+0x8755,Mino Veteran's Waistguard,Legs,Elemental Damage Taken -2.1%,,,,
+0xf93f,Mirrorblade,Odachi,Melee Attack Ki Consumption -6.0%,779,"Heart C, Constitution C, Strength B+",114,34
+0x9075,Mitsuyo Kusarigama,Kusarigama,Imbue Purity +6; Melee Damage vs. Yokai +4.5%,769,"Strength D+, Skill C+, Dexterity B+",53,43
+0xbc0f,Monk's Staff Helmet,Head,Damage Taken vs. Yokai -1.2%,,,,
+0x5be2,Mononobe Axe,Axe,Active Skill Damage +6.0%,803,"Constitution B+, Strength D+, Courage C+",130,32
+0x980c,Moon Charm Helmet,Head,Heal Self & Allies (Melee Kill) 110,,,,
+0x571d,Mount Fuji Helmet,Head,Ki Consumption (Ailing) -7.0%,,,,
+0xdc42,Mountain Bandit Hatchets,Hatchets,Mid Guard Ki Consumption -10.0%,711,"Skill B+, Magic D+, Courage C+",43,54
+0xe763,Mountain Ridge Helmet,Head,Elemental Damage Taken (Guarding) -9.0%; Ki Recovery Speed +0.8%,,,,
+0x93aa,Mounted Archer Cuirass,Chest,Bow Damage +2.8%; Running Speed +2.1%,,,,
+0x8fb0,Mounted Archer Gauntlets,Hands,Bow Damage +1.4%; Running Speed +1.4%,,,,
+0x4d5e,Mounted Archer Greaves,Feet,Bow Damage +1.4%; Running Speed +2.1%,,,,
+0x62f4,Mounted Archer Helmet,Head,Bow Damage +1.4%; Running Speed +1.4%,,,,
+0xe0e0,Mounted Archer Waistguard,Legs,Bow Damage +2.1%; Running Speed +2.1%,,,,
+0x223a,Mumyo's Mask,Head,Melee Damage vs. Yokai +117964.8%,,,,
+0x1ec9,Myojin Scythe,Switchglaive,,768,"Stamina C, Skill C, Magic B+",78,45
+0x74fa,Naked Steel Kusarigama,Kusarigama,Mid Attack Ki Consumption -7.0%,719,"Strength D+, Skill C+, Dexterity B+",43,34
+0x88ad,Nanban Cuirass,Chest,Elemental Damage Taken -2.8%,,,,
+0xf549,Nanban Gauntlets,Hands,Elemental Damage Taken -1.4%,,,,
+0x844b,Nanban Greaves,Feet,Elemental Damage Taken -1.4%,,,,
+0xa449,Nanban Helmet,Head,Elemental Damage Taken -1.4%,,,,
+0x91f3,Nanban Waistguard,Legs,Elemental Damage Taken -2.1%,,,,
+0x328d,Negoro Rifle,Rifle?,Auto-Target Weak Point,,"Skill B+, Dexterity D+, Courage C+",75,0
+0xf1b1,Nene Slayer,Odachi,Imbue Purity +6; Melee Damage vs. Yokai +4.5%,803,"Heart D+, Constitution C+, Strength B+",118,38
+0xa055,Night Heron's Switchglaive,Switchglaive,Melee Damage +4.0%,747,"Stamina C, Skill C, Magic B+",72,41
+0x5b28,Night Raider Cuirass,Chest,Melee Damage vs. Unscathed Enemy +91750.4%,,,,
+0x3462,Night Raider Gauntlets,Hands,Melee Damage vs. Unscathed Enemy +45875.2%,,,,
+0x9db5,Night Raider Greaves,Feet,Melee Damage vs. Unscathed Enemy +45875.2%,,,,
+0x6bae,Night Raider Helmet,Head,Melee Damage vs. Unscathed Enemy +45875.2%,,,,
+0x21f2,Night Raider Waistguard,Legs,Melee Damage vs. Unscathed Enemy +65536.0%,,,,
+0x0c08,Night Shade Mask,Head,Melee Damage vs. Unscathed Enemy +45875.2%,,,,
+0xb5a3,Nightcrow Kusarigama,Kusarigama,Quick Attack Ki Consumption -6.5%,743,"Strength D+, Skill C+, Dexterity B+",50,36
+0xa120,Nightstorm Kusarigama,Kusarigama,Active Skill Damage +6.0%,758,"Strength D+, Skill C+, Dexterity B+",53,39
+0x5fff,Ningen Mukotsu,Spear,Active Skill Damage +6.0%,765,"Stamina B+, Strength C, Skill C",73,46
+0x05ef,Ninja Commander Fists,Fists,Guard Ki Consumption -9.0%,726,"Heart D+, Strength B+, Dexterity C+",61,57
+0x2106,Ninja Master Fists,Fists,Strong Attack Damage +6.0%,732,"Heart D+, Strength B+, Dexterity C+",63,58
+0xc36b,Ninja's Hatchets,Hatchets,Quick Attack Ki Consumption -6.5%,718,"Skill B+, Magic D+, Courage C+",51,54
+0xb17e,Ninja's Tonfa,Tonfa,Active Skill Ki Damage +7.0%,717,"Stamina C+, Dexterity D+, Courage B+",63,54
+0x8fe9,Nokizaru Clawed Fists,Fists,Strong Attack Ki Damage +7.0%,723,"Heart D+, Strength B+, Dexterity C+",60,56
+0x4e76,Nokizaru Kusarigama,Kusarigama,Low Attack Damage +5.0%,736,"Strength D+, Skill C+, Dexterity B+",46,36
+0x5713,Oak Hammer,Axe,Strong Attack Ki Damage +7.0%,742,"Stamina C+, Constitution B+, Courage D+",125,21
+0x1eed,Obliterating Tonfa,Tonfa,Active Skill Damage +6.0%,735,"Stamina C+, Dexterity D+, Courage B+",67,56
+0xa244,Odenta Mitsuyo,Sword,Imbue Water +8,772,"Heart B+, Strength D+, Skill C+",60,41
+0x8d64,Officer's Spear,Spear,High Active Skill Damage +7.0%,722,"Stamina B+, Strength C, Skill C",61,41
+0x8e7c,Ogo & Nagamei Masamune,Dual Swords,,760,"Heart C+, Strength D+, Skill B+",54,60
+0x77d4,Old Sage Mask,Head,Increased Defense (Medicine),,,,
+0x2b98,Omamori,Accessory / charm,Other Realm Resistance +3.0,,,,
+0x4b54,Onimaru Kunitsuna,Sword,Imbue Fire +8,769,"Heart B+, Strength D+, Skill C+",66,36
+0x061a,Onmyo Hunting Bracers,Hands,Onmyo Magic Power +6,,,,
+0xdbdb,Onmyo Hunting Garb,Chest,Onmyo Magic Power +12,,,,
+0xb0cb,Onmyo Hunting Hakama,Legs,Onmyo Magic Power +9,,,,
+0xe206,Onmyo Hunting Hat,Head,Onmyo Magic Power +6,,,,
+0xe4e4,Onmyo Hunting Shoes,Feet,Onmyo Magic Power +6,,,,
+0x1369,Onryoki Helmet,Head,Damage Bonus (Damage Taken),,,,
+0x8d37,Osafune Kanemitsu,Sword,Strong Attack Damage +6.0%,725,"Heart B+, Strength D+, Skill C+",61,30
+0x9c00,Otegine,Spear,Imbue Water +8,774,"Stamina B+, Strength C, Skill C",71,45
+0x45d5,Pagoda Tonfa,Tonfa,Imbue Purity +6; Melee Damage vs. Yokai +4.5%,765,"Stamina C+, Dexterity D+, Courage B+",69,65
+0x633f,Palisade Breaker,Axe,Low Attack Ki Consumption -7.0%,743,"Constitution B+, Strength D+, Courage C+",114,24
+0x9340,Paralysis Omamori,Accessory / charm,Paralysis Resistance +15.0,,,,
+0xb384,Phoenix Wing,Switchglaive,Imbue Purity +6,762,"Stamina C, Skill C, Magic B+",77,44
+0x9092,Pickaxe,Axe,Strong Attack Ki Consumption -8.0%; Item Drop Rate +3.0%,758,"Stamina C+, Constitution B+, Courage D+",117,27
+0xe304,Pipe,Accessory / charm,Ki +28,,,,
+0x3d81,Platemail Cuirass,Chest,Projectile Damage Taken -5.6%,,,,
+0x5cdc,Platemail Gauntlets,Hands,Projectile Damage Taken -2.8%,,,,
+0x30f7,Platemail Greaves,Feet,Projectile Damage Taken -2.8%,,,,
+0x55a4,Platemail Helmet,Head,Projectile Damage Taken -2.8%,,,,
+0x29ff,Platemail Waistguard,Legs,Projectile Damage Taken -4.2%,,,,
+0x89a3,Poison Omamori,Accessory / charm,Poison Resistance +15.0,,,,
+0x4fdc,Potsticker Spear,Spear,Melee Damage +4.0%,762,"Stamina B+, Strength C, Skill C",68,44
+0x92d4,Prayer Beads,Accessory / charm,Damage Taken vs. Yokai -1.0%,,,,
+0x51a8,Prayer Beads,Accessory / charm,Melee Damage vs. Yokai +1.0%,,,,
+0x0ceb,Prayer Beads,Accessory / charm,Stealth (Yokai Enemies),,,,
+0x7fa8,Principal Governor's Cuirass,Chest,Life +786464,,,,
+0x0a16,Principal Governor's Faceplate,Head,Life +393232,,,,
+0x181b,Principal Governor's Gauntlets,Hands,Life +393232,,,,
+0xc5d4,Principal Governor's Greaves,Feet,Life +393232,,,,
+0x92f8,Principal Governor's Waistguard,Legs,Life +589848,,,,
+0x5c5b,Pulverizing Hammer,Axe,Active Skill Ki Damage +7.0%,782,"Stamina C+, Constitution B+, Courage D+",135,26
+0x0869,Quaking Tonfa,Tonfa,Melee Damage +4.0%,732,"Stamina C+, Dexterity D+, Courage B+",63,59
+0xe49d,Rabbit Crest Helmet,Head,Running Speed +2.1%,,,,
+0x5166,Rabbit Eared Helmet,Head,Dash Ki Consumption -2.1%,,,,
+0x38ab,Radiant Flame,Hatchets,Imbue Fire +6,743,"Skill B+, Magic D+, Courage C+",51,60
+0x5be5,Raging Fire Clawed Fists,Fists,Imbue Fire +6,767,"Heart D+, Strength B+, Dexterity C+",69,62
+0x0daa,Rai Kunitsugu Dual Tachi,Dual Swords,Mid Attack Damage +5.0%,721,"Heart C+, Strength D+, Skill B+",54,52
+0x5515,Rai Kuniyuki Odachi,Odachi,Active Skill Ki Consumption -8.0%,755,"Heart C, Constitution C, Strength B+",110,31
+0x89d5,Rai Odachi,Odachi,Strong Attack Ki Damage +7.0%,739,"Heart C, Constitution C, Strength B+",108,29
+0x463c,Raijin Helmet,Head,Lightning Damage +5.0%,,,,
+0x28ce,Raijin's Claw,Switchglaive,,753,"Stamina C, Skill C, Magic B+",74,42
+0xe993,Raikiri,Sword,Imbue Lightning +9,753,"Heart B+, Strength D+, Skill C+",64,34
+0x9907,Raishodo,Bow,Bow Speed Up,,"Heart B+, Skill C+, Dexterity D+",44,0
+0xb646,Rasetsu Kusarigama,Kusarigama,Melee Damage +4.0%,754,"Strength D+, Skill C+, Dexterity B+",49,40
+0x1e3d,Ravenwing Rifle,Rifle?,,,"Skill B+, Dexterity D+, Courage C+",73,0
+0xbf4b,Realmtaker Spear,Spear,,758,"Stamina B+, Strength C, Skill C",67,44
+0x4bbc,Red Demon Spear,Spear,,746,"Stamina B+, Strength C, Skill C",65,43
+0x6316,Red Kappa Helmet,Head,Backstab Damage Taken -20.0%,,,,
+0xde6e,Regal Lion & Bone Eater,Dual Swords,Imbue Lightning +8,756,"Heart C+, Strength D+, Skill B+",53,60
+0xc8fe,Retainer's Tonfa,Tonfa,High Attack Damage +5.0%,717,"Stamina C+, Dexterity D+, Courage B+",58,55
+0x0272,Retainer's Tonfa,Tonfa,Guard Ki Consumption -9.0%,714,"Stamina C+, Dexterity D+, Courage B+",60,56
+0x94b0,Rogue's Cuirass,Chest,Melee Damage vs. Humans +183500.8%,,,,
+0x291b,Rogue's Gauntlets,Hands,Melee Damage vs. Humans +91750.4%,,,,
+0xf16b,Rogue's Greaves,Feet,Melee Damage vs. Humans +91750.4%,,,,
+0x2db4,Rogue's Helmet,Head,Melee Damage vs. Humans +91750.4%,,,,
+0xff75,Rogue's Waistguard,Legs,Melee Damage vs. Humans +137625.6%,,,,
+0xfd3b,Ronin's Cuirass,Chest,Melee Ki Consumption (Critical) -2.8%,,,,
+0x5e9f,Ronin's Faceplate ,Head,Melee Ki Consumption (Critical) -1.4%,,,,
+0xbcea,Ronin's Gauntlets,Hands,Melee Ki Consumption (Critical) -1.4%,,,,
+0xdac9,Ronin's Greaves,Feet,Melee Ki Consumption (Critical) -1.4%,,,,
+0x9acb,Ronin's Waistguard,Legs,Melee Ki Consumption (Critical) -2.1%,,,,
+0xfd6a,Rosewood Tonfa,Tonfa,Low Attack Ki Consumption -7.0%,705,"Stamina C+, Dexterity D+, Courage B+",57,54
+0x7edd,Rotten Rope Cutter,Kusarigama,Imbue Corruption +6; Damage Bonus (Enemies Defeated),718,"Strength D+, Skill C+, Dexterity B+",48,27
+0x814c,Royal Horned Helm,Head,Life Drain (Strong Attack) 3,,,,
+0x4357,Royal Tonfa,Tonfa,Melee Attack Ki Consumption -6.0%,729,"Stamina C+, Dexterity D+, Courage B+",66,55
+0xb738,Ryomen Sukuna's Axe,Axe,Imbue Corruption +6; Increased Attack (Enemy in Confusion),803,"Constitution B+, Strength D+, Courage C+",130,28
+0x5b35,Ryomen Sukuna's Bow,Bow,Bow Damage (Close Range) +14.0%,,"Heart B+, Skill C+, Dexterity D+",47,0
+0x159f,Ryomen Sukuna's Sword,Odachi,Imbue Corruption +6; Faster Ki Recovery (Enemy in Confusion),783,"Heart D+, Constitution C+, Strength B+",110,34
+0xaf10,Saika Clan Cuirass,Chest,Rifle Damage +2.8%,,,,
+0x222e,Saika Clan Gauntlets,Hands,Rifle Damage +1.4%,,,,
+0x575a,Saika Clan Greaves,Feet,Rifle Damage +1.4%,,,,
+0x4cdd,Saika Clan Hat,Head,Rifle Damage +1.4%,,,,
+0x2baa,Saika Clan Waistguard,Legs,Rifle Damage +2.1%,,,,
+0x6e8f,Sakai Rifle,Rifle?,Bullet & Arrow Damage (Unscathed) +7.0%,,"Skill B+, Dexterity D+, Courage C+",67,0
+0x2aee,Sakon's Spear,Spear,,784,"Stamina B+, Strength C, Skill C",74,43
+0xd6a2,Samurai General's Cuirass,Chest,Increased Attack (Enemy Killed) 20.0%,,,,
+0x0b69,Samurai General's Gauntlets,Hands,Increased Attack (Enemy Killed) 10.0%,,,,
+0x4a53,Samurai General's Greaves,Feet,Increased Attack (Enemy Killed) 10.0%,,,,
+0x8a4d,Samurai General's Helmet,Head,Increased Attack (Enemy Killed) 10.0%,,,,
+0x4ffc,Samurai General's Waistguard,Legs,Increased Attack (Enemy Killed) 15.0%,,,,
+0xedfa,Sarutobi's Gunsticks,Tonfa,Tonfa Gun,759,"Stamina C+, Dexterity D+, Courage B+",71,58
+0x2cbb,Sasayuki,Switchglaive,Imbue Water +6,732,"Stamina C, Skill C, Magic B+",67,39
+0x5b26,Scampuss Fists,Fists,Melee Damage (Scampuss Companion) +117964.8%,765,"Heart D+, Strength B+, Dexterity C+",70,61
+0xa171,Scampuss Hat,Head,Untouched  +20.0%,,,,
+0x51d7,Scout Cuirass,Chest,Stealth,,,,
+0x3133,Scout Faceplate,Head,Stealth,,,,
+0x0af5,Scout Gauntlets,Hands,Stealth,,,,
+0x7715,Scout Greaves,Feet,Stealth,,,,
+0xbe7a,Scout Waistguard,Legs,Stealth,,,,
+0xc9c3,Searing Bolt Tonfa,Tonfa,Dual Elements (Lightning & Fire) +6,768,"Stamina C+, Dexterity D+, Courage B+",70,66
+0xc40a,Seer's Bow,Bow,,,"Heart B+, Skill C+, Dexterity D+",47,0
+0x9562,Seething Dragon,Switchglaive,Imbue Corruption +6; Faster Ki Recovery (Enemy Killed) 25.0%,719,"Stamina C, Skill C, Magic B+",64,32
+0xb59b,Seki Dual Tachi,Dual Swords,High Active Skill Damage +7.0%,712,"Heart C+, Strength D+, Skill B+",47,54
+0xeb1c,Seki Dual Tachi,Dual Swords,High Active Skill Damage +7.0%,709,"Heart C+, Strength D+, Skill B+",52,51
+0x9039,Seki Dual Uchigatana,Dual Swords,Mid Attack Ki Consumption -7.0%,708,"Heart C+, Strength D+, Skill B+",47,54
+0x15ef,Seki Kanenori Dual Uchigatana,Dual Swords,Low Active Skill Ki Damage +8.0%,716,"Heart C+, Strength D+, Skill B+",48,51
+0x9a55,Seki Kaneyoshi Dual Tachi,Dual Swords,Strong Attack Ki Consumption -8.0%,717,"Heart C+, Strength D+, Skill B+",53,52
+0x833e,Sekishu Kazusada,Odachi,,790,"Heart D+, Constitution C+, Strength B+",110,39
+0x366c,Semiore Flute,Accessory / charm,Auto-Grave Recovery +13.0%,,,,
+0x666f,Senjuin Tachi,Sword,High Active Skill Damage +7.0%,709,"Heart B+, Strength D+, Skill C+",59,28
+0x3276,Senjuin Uchigatana,Sword,Low Active Skill Ki Damage +8.0%,716,"Heart B+, Strength C, Skill C",54,33
+0x9468,Sessai's Switchglaive,Switchglaive,Guard Ki Consumption -9.0%,725,"Stamina C, Skill C, Magic B+",65,38
+0x543b,Seven Scalp Splitstaff,Splitstaff,Melee Attack Ki Consumption -6.0%,748,"Strength D+, Magic B+, Courage C+",64,42
+0x69a1,Seven Scalp Switchglaive,Switchglaive,Strong Attack Ki Damage +7.0%,726,"Stamina C, Skill C, Magic B+",62,37
+0x05ac,Seven Scalp Switchglaive,Switchglaive,Mid Attack Damage +5.0%,721,"Stamina C, Skill C, Magic B+",64,37
+0x9c52,Seventh Sword Tonfa,Tonfa,Melee Damage vs. Yokai +2.2%,750,"Stamina C+, Dexterity D+, Courage B+",69,59
+0x06ee,Shichisei & Heishishorin,Dual Swords,Imbue Purity +6,768,"Heart C+, Strength D+, Skill B+",55,61
+0xa51c,Shinobi Bracers,Hands,Ninjutsu Power +6,,,,
+0x0589,Shinobi Cuirass,Chest,Backstab Damage +183500.8%,,,,
+0xb4f9,Shinobi Faceplate,Head,Backstab Damage +91750.4%,,,,
+0xcb61,Shinobi Gaiters,Feet,Ninjutsu Power +6,,,,
+0x1ce7,Shinobi Gauntlets,Hands,Backstab Damage +91750.4%,,,,
+0x0641,Shinobi Greaves,Feet,Backstab Damage +91750.4%,,,,
+0xd10e,Shinobi Hakama,Legs,Ninjutsu Power +9,,,,
+0x41d5,Shinobi Hood,Head,Ninjutsu Power +6,,,,
+0x91cd,Shinobi Robes,Chest,Ninjutsu Power +12,,,,
+0xc0c1,Shinobi Waistguard,Legs,Backstab Damage +137625.6%,,,,
+0xb9e9,Shishido Kusarigama,Kusarigama,Active Skill Ki Consumption -8.0%,752,"Strength D+, Skill C+, Dexterity B+",52,37
+0x8cbd,Shock Troop Hand Axe,Hatchets,High Attack Damage +5.0%,703,"Skill B+, Magic D+, Courage C+",47,51
+0xb2cf,Shock Troop Hand Axe,Hatchets,High Attack Damage +5.0%,719,"Skill B+, Magic D+, Courage C+",43,54
+0x86b9,Shoulder Strap,Accessory / charm,Item Usage Speed Up (Spirit Stone),,,,
+0x79d8,Shugendo Hermit Fists,Fists,Imbue Purity +6,720,"Heart D+, Strength B+, Dexterity C+",59,56
+0x9022,Shugendo Hermit Hatchets,Hatchets,Guard Ki Consumption -9.0%,731,"Skill B+, Magic D+, Courage C+",48,58
+0x7efd,Shuten Doji Mask,Head,Anima +0.4; Increased Attack (Amrita Absorption),,,,
+0xab8f,Shuten Doji's Club,Axe,Imbue Corruption +4; Gain Amrita (Strong Attack) 5,819,"Constitution B+, Strength D+, Courage C+",146,25
+0x98d3,Shuten Doji's Gourd,Accessory / charm,Pleiades (Amrita Absorption),,,,
+0x572f,Sickle Spear,Spear,Mid Guard Ki Consumption -10.0%,709,"Stamina B+, Strength C, Skill C",63,42
+0xa157,Sickle Spear,Spear,Mid Guard Ki Consumption -10.0%,722,"Stamina B+, Strength C, Skill C",60,41
+0xbed9,Slayer's Axe,Axe,Imbue Water +8,763,"Constitution B+, Strength D+, Courage C+",116,26
+0x4039,Slayer's Axe,Axe,Imbue Water +8,818,"Constitution B+, Strength D+, Courage C+",134,34
+0xf692,Smirkwiper,Sword,,741,"Heart B+, Strength C, Skill C",57,35
+0x582d,Snowmelt Kusarigama,Kusarigama,Imbue Water +8,766,"Strength D+, Skill C+, Dexterity B+",52,42
+0xdd7a,Sohaya Cuirass,Chest,Damage Taken vs. Yokai -1.6%,,,,
+0x7bc4,Sohaya Deserter Ears,Head,Ki +14,,,,
+0x852f,Sohaya Deserter Gauntlets,Hands,Damage Taken vs. Yokai -0.8%,,,,
+0x355b,Sohaya Deserter Greaves,Feet,Dash Ki Consumption -1.4%,,,,
+0x8f5b,Sohaya Deserter Hakama,Legs,Dash Ki Consumption -2.1%,,,,
+0x8ad9,Sohaya Deserter Robes,Chest,Damage Taken vs. Yokai -1.6%,,,,
+0xf924,Sohaya Garb Bracers,Hands,Damage Taken vs. Yokai -0.8%,,,,
+0xc6b5,Sohaya Garb Faceplate,Head,Ki +14,,,,
+0x243c,Sohaya Garb Gaiters,Feet,Dash Ki Consumption -1.4%,,,,
+0x0996,Sohaya Garb Hakama,Legs,Dash Ki Consumption -2.1%,,,,
+0xac5b,Sohaya Garb Shawl,Chest,Damage Taken vs. Yokai -1.6%,,,,
+0xce63,Sohaya Gauntlets,Hands,Damage Taken (Mid-Attack) -2.1%,,,,
+0x0d3d,Sohaya Greaves,Feet,Dash Ki Consumption -1.4%,,,,
+0xdad2,Sohaya Mask,Head,Ki +14,,,,
+0x2851,Sohaya Tsurugi,Sword,,743,"Heart B+, Strength D+, Skill C+",56,38
+0x576f,Sohaya Waistguard,Legs,Elemental Damage Taken -2.1%,,,,
+0x8afa,Soshu Dual Tachi,Dual Swords,Strong Attack Ki Damage +7.0%,701,"Heart C+, Strength D+, Skill B+",51,51
+0x267e,Soshu Dual Uchigatana,Dual Swords,Mid Guard Ki Consumption -10.0%,704,"Heart C+, Strength D+, Skill B+",46,54
+0x41a7,Soshu Masamune Dual Katana,Dual Swords,Quick Attack Ki Consumption -6.5%,744,"Heart C+, Strength D+, Skill B+",52,58
+0x6177,Soshu Sadamune Dual Katana,Dual Swords,Guard Ki Consumption -9.0%,733,"Heart C+, Strength D+, Skill B+",55,54
+0x2b45,Soul Core Box,Accessory / charm,Ominous Pact,,,,
+0xe3d4,Sozasamonji Matsukurago,Dual Swords,,720,"Heart C+, Strength D+, Skill B+",48,56
+0xe81a,Spear,Spear,Low Attack Ki Consumption -7.0%,710,"Stamina B+, Strength C, Skill C",59,40
+0x52c0,Spearbreaker Hammer,Axe,Strong Attack Damage +6.0%,772,"Stamina C+, Constitution B+, Courage D+",133,24
+0x57fb,Spy's Fists,Fists,Low Attack Ki Consumption -7.0%,708,"Heart D+, Strength B+, Dexterity C+",55,54
+0x01af,Spy's Kusarigama,Kusarigama,Low Attack Ki Consumption -7.0%,705,"Strength D+, Skill C+, Dexterity B+",45,30
+0xe1bf,Squire's Cross Spear,Spear,Low Active Skill Ki Damage +8.0%,717,"Stamina B+, Strength C, Skill C",64,43
+0x1838,Starcutter Sword,Sword,,737,"Heart B+, Strength D+, Skill C+",62,32
+0x3cc7,Stone Splitter,Odachi,,808,"Heart D+, Constitution C+, Strength B+",113,42
+0x18df,Stone's Bane,Switchglaive,Imbue Corruption +6,767,"Stamina C, Skill C, Magic B+",79,40
+0xef01,Stone-Splitter Cross Spear,Spear,Thrust Damage +6.0%,745,"Stamina B+, Strength C, Skill C",69,45
+0xd3a5,Sudama Netsuke,Accessory / charm,Item Drop Rate +3.0%; Treasure Sensor,,,,
+0xd1aa,Sudama Skull Hat,Head,Divine+ Item Drop Rate,,,,
+0x1133,Sukesada Odachi,Odachi,Guard Ki Consumption -9.0%,750,"Heart D+, Constitution C+, Strength B+",104,34
+0x3135,Sun and Moon Hatchets,Hatchets,Imbue Purity +6; Melee Damage vs. Yokai +4.5%,765,"Skill B+, Magic D+, Courage C+",55,63
+0x705e,Sunderer,Odachi,Melee Damage +4.0%,786,"Heart C, Constitution C, Strength B+",109,39
+0x9887,Suwa Myojin Helmet,Head,Fire Damage +5.0%,,,,
+0x477e,Suwa Myojin Sickle,Kusarigama,Imbue Purity +6; Dispel Ailments (Purification),771,"Strength D+, Skill C+, Dexterity B+",50,45
+0x9d65,Suzaku's Beak,Switchglaive,Imbue Fire +6,741,"Stamina C, Skill C, Magic B+",70,40
+0x1fe0,Swan Spear,Spear,Damage Bonus (Bow Damage),790,"Stamina B+, Strength C, Skill C",77,47
+0x5870,Swift Hawk,Sword,,768,"Heart B+, Strength C, Skill C",61,39
+0x0469,Swordsman's Kusarigama,Kusarigama,Active Skill Ki Damage +7.0%,737,"Strength D+, Skill C+, Dexterity B+",49,35
+0xd1fc,Swordsmith's Hammer,Axe,Guard Ki Consumption -9.0%,767,"Stamina C+, Constitution B+, Courage D+",131,24
+0xc540,Tactician's Cuirass,Chest,Reduced Defense (Ranged Weapon Hit) 20.0%,,,,
+0x782c,Tactician's Gauntlets,Hands,Reduced Defense (Ranged Weapon Hit) 10.0%,,,,
+0x0946,Tactician's Greaves,Feet,Reduced Defense (Ranged Weapon Hit) 10.0%,,,,
+0xa0e7,Tactician's Helmet,Head,Reduced Defense (Ranged Weapon Hit) 10.0%,,,,
+0xef84,Tactician's Waistguard,Legs,Reduced Defense (Ranged Weapon Hit) 15.0%,,,,
+0x343d,Taima Kuniyuki,Sword,High Attack Ki Consumption -7.0%,717,"Heart B+, Strength D+, Skill C+",60,29
+0x6ffc,Takahira Odachi,Odachi,Thrust Damage +6.0%,754,"Heart D+, Constitution C+, Strength B+",105,34
+0xfeb5,Takezo's Headband,Head,Increased Attack & Defense (Dual Swords) +5,,,,
+0xb891,Tanegashima Matchlock,Rifle?,Bullseye Bonus +10.0%,,"Skill B+, Dexterity D+, Courage C+",60,0
+0x8737,Tanuki Helmet,Head,Amrita Gauge Charge +8.4%,,,,
+0x2077,Taro Tachi,Odachi,,767,"Heart D+, Constitution C+, Strength B+",112,33
+0xf900,Taro Tachi,Odachi,Imbue Water +6,767,"Heart D+, Constitution C+, Strength B+",112,33
+0xc63d,Tarobo Kanemitsu & Rapier,Dual Swords,Active Skill Damage +6.0%,773,"Heart C+, Strength D+, Skill B+",61,56
+0xec88,Tate Eboshi's Switchglaive,Switchglaive,Imbue Corruption +6; Faster Movement (Amrita Absorption),773,"Stamina C, Skill C, Magic B+",81,42
+0xfdb8,Tatsuke Cannon,Hand Cannon,Hand Cannon Speed Up,,"Constitution B+, Skill C+, Courage D+",144,0
+0x1d6c,Tatsuke Matchlock,Rifle?,,,"Skill B+, Dexterity D+, Courage C+",81,0
+0x3786,Tempest Splitstaff,Splitstaff,Imbue Water +6,762,"Strength D+, Magic B+, Courage C+",75,43
+0x2893,Tengu Mask,Head,Super-Efficient Yokai Abilities (All) +5.0%,,,,
+0x3a65,Tengu Slayer,Sword,Melee Damage +4.0%,749,"Heart B+, Strength C, Skill C",64,33
+0xf40b,Tengu's Khakkhara,Splitstaff,Imbue Corruption +6,732,"Strength D+, Magic B+, Courage C+",60,35
+0xd32b,Terminus Switchglaive,Switchglaive,Strong Attack Damage +6.0%,729,"Stamina C, Skill C, Magic B+",66,38
+0xace5,The Drying Pole,Odachi,Active Skill Damage +6.0%,805,"Heart D+, Constitution C+, Strength B+",112,41
+0x715e,Thief's Gauntlets,Hands,Gold Earned +1.4%,,,,
+0x7ce0,Thief's Greaves,Feet,Gold Earned +1.4%,,,,
+0x831d,Thief's Plated Headband,Head,Gold Earned +1.4%,,,,
+0xcbce,Thief's Waistguard,Legs,Gold Earned +2.1%,,,,
+0xb7a9,Thronecrusher Cannon,Hand Cannon,Bullet & Arrow Damage (Unscathed) +7.0%,,"Constitution B+, Skill C+, Courage D+",115,0
+0x1e1f,Thunder God Kusarigama,Kusarigama,,764,"Strength D+, Skill C+, Dexterity B+",55,40
+0x3e65,Thunderous Fists,Fists,,759,"Heart D+, Strength B+, Dexterity C+",70,61
+0x9d8e,Tiger of Higo's Spear,Spear,,779,"Stamina B+, Strength C, Skill C",78,47
+0x27e5,Tigerskin Cuirass,Chest,Ailment Affliction Duration -5.6%,,,,
+0x1c5d,Tigerskin Gauntlets,Hands,Ailment Affliction Duration -2.8%,,,,
+0xe30b,Tigerskin Greaves,Feet,Ailment Affliction Duration -2.8%,,,,
+0xfeb0,Tigerskin Helmet,Head,Ailment Affliction Duration -2.8%,,,,
+0xdfab,Tigerskin Waistguard,Legs,Ailment Affliction Duration -4.2%,,,,
+0x2157,Tobikura Kusarigama,Kusarigama,Imbue Corruption +6; Life Drain (High Attack) 4,733,"Strength D+, Skill C+, Dexterity B+",50,29
+0x0462,Togakure Clawed Fists,Fists,High Attack Damage +5.0%,719,"Heart D+, Strength B+, Dexterity C+",55,55
+0x1080,Togakushi Kusarigama,Kusarigama,High Attack Ki Consumption -7.0%,742,"Strength D+, Skill C+, Dexterity B+",47,37
+0x7f8b,Togakushi Ninja Hatchets,Hatchets,Strong Attack Ki Damage +7.0%,715,"Skill B+, Magic D+, Courage C+",44,54
+0xf256,Tokagemaru,Sword,Imbue Corruption +6; Increased Attack (Enemy Killed) 30.0%,717,"Heart B+, Strength C, Skill C",56,28
+0x05b8,Tombokiri,Spear,,748,"Stamina B+, Strength C, Skill C",66,41
+0x097a,Torch Spear,Spear,Imbue Purity +6,726,"Stamina B+, Strength C, Skill C",62,41
+0x5032,Tower Helmet,Head,Faster Ki Recovery (Enemy Killed) 12.5%,,,,
+0xddb2,Transient Blade,Sword,,721,"Heart B+, Strength C, Skill C",60,30
+0xe48e,Trident Vajra Sword Helmet,Head,Increased Attack (Purification),,,,
+0x97fa,Tsuchigumo Clawed Fists,Fists,Imbue Corruption +6,727,"Heart D+, Strength B+, Dexterity C+",58,51
+0x8cd2,Tsuchigumo Faceguard,Head,Poison Accumulation (Enemy) +1.0%,,,,
+0x1064,Tsuchigumo Gauntlets,Hands,Poison Accumulation (Enemy) +1.0%,,,,
+0x17b6,Tsuchigumo Greaves,Feet,Poison Accumulation (Enemy) +1.0%,,,,
+0xb391,Tsuchigumo Hakama,Legs,Poison Accumulation (Enemy) +1.5%,,,,
+0x4a19,Tsuchigumo Robes,Chest,Poison Accumulation (Enemy) +2.0%,,,,
+0xd6c7,Tsuruga Masamune & Hocho Toshiro,Dual Swords,,769,"Heart C+, Strength D+, Skill B+",60,58
+0xb1c9,Twin Dragon Tonfa,Tonfa,Imbue Fire +6,738,"Stamina C+, Dexterity D+, Courage B+",64,60
+0xd2c6,Two Leaves,Accessory / charm,Auto-Grave Recovery +13.0%; Anima Charge +3.0%,,,,
+0x31e0,Udoto,Sword,,729,"Heart B+, Strength C, Skill C",61,31
+0x3b0a,Ungyo Nioh Mask,Head,Break +917504,,,,
+0x2f41,Unnamed Item,Sword,,706,"Heart B+, Strength C, Skill C",54,32
+0xc786,Unnamed Item,Sword,,706,"Heart B+, Strength C, Skill C",54,32
+0xb810,Unnamed Item,Sword,,706,"Heart B+, Strength C, Skill C",54,32
+0x69df,Unnamed Item,Sword,,706,"Heart B+, Strength C, Skill C",54,32
+0x2c39,Unnamed Item,Sword,,706,"Heart B+, Strength C, Skill C",54,32
+0xdcd2,Unnamed Item,Sword,,706,"Heart B+, Strength C, Skill C",54,32
+0x4f33,Unnamed Item,Sword,,708,"Heart B+, Strength C, Skill C",53,32
+0xe960,Unnamed Item,Sword,,810,"Heart B+, Strength C, Skill C",71,44
+0xf1c7,Unnamed Item,Sword,,807,"Heart B+, Strength C, Skill C",76,40
+0x4045,Unnamed Item,Sword,,815,"Heart B+, Strength C, Skill C",73,40
+0x8e37,Unnamed Item,Dual Swords,,810,"Heart C+, Strength D+, Skill B+",60,67
+0xa8b7,Unnamed Item,Dual Swords,,807,"Heart C+, Strength D+, Skill B+",65,63
+0x3bc7,Unnamed Item,Dual Swords,,815,"Heart C+, Strength D+, Skill B+",62,63
+0x0770,Unnamed Item,Spear,,711,"Stamina B+, Strength C, Skill C",62,38
+0x3d9f,Unnamed Item,Spear,,711,"Stamina B+, Strength C, Skill C",62,38
+0xe85f,Unnamed Item,Spear,,711,"Stamina B+, Strength C, Skill C",62,38
+0x97e8,Unnamed Item,Spear,,711,"Stamina B+, Strength C, Skill C",62,38
+0xc4fd,Unnamed Item,Spear,,710,"Stamina B+, Strength C, Skill C",59,40
+0x0b28,Unnamed Item,Spear,,815,"Stamina B+, Strength C, Skill C",78,50
+0x73f9,Unnamed Item,Spear,,810,"Stamina B+, Strength C, Skill C",81,52
+0x6497,Unnamed Item,Spear,,820,"Stamina B+, Strength C, Skill C",80,46
+0xdd9c,Unnamed Item,Spear,,711,"Stamina B+, Strength C, Skill C",62,38
+0xb8a2,Unnamed Item,Axe,,661,,0,0
+0x1daf,Unnamed Item,Axe,Low Active Skill Ki Consumption -10.0%,745,"Constitution B+, Strength D+, Courage C+",118,26
+0xc4cb,Unnamed Item,Axe,,661,,0,0
+0x011e,Unnamed Item,Axe,,858,"Constitution B+, Strength D+, Courage C+",140,42
+0x10cc,Unnamed Item,Axe,,852,"Stamina C+, Constitution B+, Courage D+",150,34
+0xa252,Unnamed Item,Axe,,863,"Constitution B+, Strength D+, Courage C+",142,38
+0x5b8a,Unnamed Item,Axe,,857,"Stamina C+, Constitution B+, Courage D+",152,30
+0x44ce,Unnamed Item,Axe,,661,,0,0
+0xdde8,Unnamed Item,Kusarigama,,705,"Strength D+, Skill C+, Dexterity B+",45,30
+0xd5f9,Unnamed Item,Kusarigama,,804,"Strength D+, Skill C+, Dexterity B+",59,44
+0xa45b,Unnamed Item,Kusarigama,,806,"Strength D+, Skill C+, Dexterity B+",56,46
+0xefab,Unnamed Item,Kusarigama,,809,"Strength D+, Skill C+, Dexterity B+",61,40
+0xf7a9,Unnamed Item,Odachi,,731,"Heart D+, Constitution C+, Strength B+",116,36
+0x9a64,Unnamed Item,Odachi,,835,"Heart D+, Constitution C+, Strength B+",116,45
+0xe420,Unnamed Item,Odachi,,832,"Heart D+, Constitution C+, Strength B+",121,41
+0x597c,Unnamed Item,Odachi,,840,"Heart D+, Constitution C+, Strength B+",118,41
+0x71cb,Unnamed Item,Tonfa,,789,"Stamina C+, Dexterity D+, Courage B+",71,67
+0x7050,Unnamed Item,Tonfa,,794,"Stamina C+, Dexterity D+, Courage B+",73,63
+0x8e48,Unnamed Item,Hatchets,,791,"Skill B+, Magic D+, Courage C+",62,64
+0x17c2,Unnamed Item,Hatchets,,796,"Skill B+, Magic D+, Courage C+",64,60
+0x139b,Unnamed Item,Switchglaive,,720,"Stamina C, Skill C, Magic B+",62,44
+0x83ce,Unnamed Item,Switchglaive,,720,"Stamina C, Skill C, Magic B+",62,44
+0x8970,Unnamed Item,Switchglaive,,720,"Stamina C, Skill C, Magic B+",62,44
+0x6e05,Unnamed Item,Switchglaive,Low Attack Ki Consumption -7.0%,661,,0,0
+0xa4b7,Unnamed Item,Switchglaive,Low Attack Ki Consumption -7.0%,661,,0,0
+0xe59e,Unnamed Item,Switchglaive,Low Attack Ki Consumption -7.0%,661,,0,0
+0x416d,Unnamed Item,Switchglaive,,792,"Stamina C, Skill C, Magic B+",81,48
+0x229a,Unnamed Item,Switchglaive,,797,"Stamina C, Skill C, Magic B+",83,44
+0x0d35,Unnamed Item,Switchglaive,Low Attack Ki Consumption -7.0%,661,,0,0
+0xdea8,Unnamed Item,Switchglaive,Low Attack Ki Consumption -7.0%,661,,0,0
+0x23ab,Unnamed Item,Splitstaff,,805,"Strength D+, Magic B+, Courage C+",77,51
+0xbf41,Unnamed Item,Splitstaff,,810,"Strength D+, Magic B+, Courage C+",79,47
+0x7eb1,Unnamed Item,Fists,,794,"Heart D+, Strength B+, Dexterity C+",76,67
+0xba09,Unnamed Item,Fists,,799,"Heart D+, Strength B+, Dexterity C+",78,63
+0x4f95,Unnamed Item,Fists,,799,"Heart D+, Strength B+, Dexterity C+",74,67
+0x2850,Unnamed Item,Fists,,804,"Heart D+, Strength B+, Dexterity C+",76,63
+0x5463,Unnamed Item,Bow,,,"Heart B+, Skill C+, Dexterity D+",50,0
+0x8488,Unnamed Item,Rifle?,,,"Skill B+, Dexterity D+, Courage C+",60,0
+0x6f0c,Unnamed Item,Rifle?,,,"Skill B+, Dexterity D+, Courage C+",85,0
+0x2301,Unnamed Item,Hand Cannon,,,"Constitution B+, Skill C+, Courage D+",120,0
+0x7eb0,Unnamed Item,Hand Cannon,,,"Constitution B+, Skill C+, Courage D+",148,0
+0x930a,Unnamed Item,Head,Auto-Life Recovery (Enemy Killed) 10.0%; Backstab Damage +91750.4%,,,,
+0xb092,Urn Splitter Hatchets,Hatchets,,752,"Skill B+, Magic D+, Courage C+",52,62
+0x56bd,Usami Nagamitsu,Odachi,Active Skill Ki Damage +7.0%,774,"Heart D+, Constitution C+, Strength B+",108,37
+0x15b9,Usumidori,Sword,,779,"Heart B+, Strength D+, Skill C+",69,38
+0xa69e,Usurper's Helmet,Head,Enemy Sensor,,,,
+0x0736,Vajra Splitstaff,Splitstaff,,772,"Strength D+, Magic B+, Courage C+",72,46
+0x62b2,Vajra Tonfa,Tonfa,Imbue Lightning +8,756,"Stamina C+, Dexterity D+, Courage B+",67,63
+0x3aa1,Valve Helmet,Head,Backstab Damage Taken -20.0%,,,,
+0x8c70,Vassal's Cross Spear,Spear,Guard Ki Consumption -9.0%,729,"Stamina B+, Strength C, Skill C",66,44
+0x1120,Vengeful Spirit Mask,Head,Anima Bonus (Damage Taken),,,,
+0xc760,Vermillion Spear,Spear,,780,"Stamina B+, Strength C, Skill C",73,43
+0x5e72,Vermillion Switchglaive,Switchglaive,Mid Guard Ki Consumption -10.0%,710,"Stamina C, Skill C, Magic B+",61,36
+0x9b22,Veteran's Cuirass,Chest,Damage Taken (Mid-Attack) -4.2%,,,,
+0x9fff,Veteran's Gauntlets,Hands,Damage Taken (Mid-Attack) -2.1%,,,,
+0x2974,Veteran's Greaves,Feet,Damage Taken (Mid-Attack) -2.1%,,,,
+0xfdda,Veteran's Helmet,Head,Damage Taken (Mid-Attack) -2.1%,,,,
+0x2bd3,Veteran's Waistguard,Legs,Damage Taken (Mid-Attack) -3.2%,,,,
+0x0910,Warlord's Cuirass,Chest,Projectile Damage Taken -5.6%,,,,
+0x7e63,Warlord's Gauntlets,Hands,Projectile Damage Taken -2.8%,,,,
+0x9956,Warlord's Greaves,Feet,Projectile Damage Taken -2.8%,,,,
+0xfdb0,Warlord's Helmet,Head,Projectile Damage Taken -2.8%,,,,
+0xc8db,Warlord's Waistguard,Legs,Projectile Damage Taken -4.2%,,,,
+0x106f,Warrior Monk's Hammer,Axe,Melee Ki Damage +5.0%,777,"Stamina C+, Constitution B+, Courage D+",134,25
+0x6401,Warrior Monk's Hatchets,Hatchets,Active Skill Ki Damage +7.0%,725,"Skill B+, Magic D+, Courage C+",47,56
+0x251b,Warrior Monk's Hood,Head,Stalwart (Critical),,,,
+0x1259,Warrior Monk's Splitstaff,Splitstaff,Strong Attack Ki Damage +7.0%,731,"Strength D+, Magic B+, Courage C+",59,40
+0x1265,Warrior of the West Bow,Bow,,,"Heart B+, Skill C+, Dexterity D+",42,0
+0x8098,Warrior's Cross Spear,Spear,Low Attack Damage +5.0%,721,"Stamina B+, Strength C, Skill C",65,43
+0xdbae,Watatsumi's Watch,Switchglaive,Imbue Water +6,759,"Stamina C, Skill C, Magic B+",76,43
+0x8045,Water Buffalo Horn Helmet,Head,Increased Defense (Life Gained),,,,
+0x6f0f,Water Dragon,Accessory / charm,Auto-Grave Recovery +13.0%; Amrita Earned +1.2%,,,,
+0x8d29,Water God Slayer,Sword,Active Skill Damage +6.0%,757,"Heart B+, Strength C, Skill C",65,34
+0xf6b8,Water Omamori,Accessory / charm,Water Resistance +15.0,,,,
+0x90fc,Wave Cutter Hatchets,Hatchets,Imbue Water +8; Active Skill Ki Consumption -8.0%,768,"Skill B+, Magic D+, Courage C+",59,61
+0x6770,Wave Swimmer,Sword,,756,"Heart B+, Strength C, Skill C",59,38
+0xb53c,Weathered Bone & Bleached Twig,Dual Swords,Imbue Corruption +6; Ki Pulse Bonus +30,713,"Heart C+, Strength D+, Skill B+",49,50
+0xd9bf,White Bone Spirit Tonfa,Tonfa,Imbue Corruption +6; Melee Damage vs. Yokai +4.5%,716,"Stamina C+, Dexterity D+, Courage B+",62,51
+0x5f2d,White Fox Mask,Head,Life Drain (Onmyo Magic Hit) 7,,,,
+0xb406,White Lotus Fists,Fists,Imbue Purity +6; Melee Damage vs. Yokai +4.5%,747,"Heart D+, Strength B+, Dexterity C+",68,60
+0xa6bd,Wild Boar Crest Helmet,Head,Damage Taken Halved (Unscathed) 20.0%,,,,
+0x2184,Will-o'-Wisp Blade,Kusarigama,Imbue Fire +6,760,"Strength D+, Skill C+, Dexterity B+",50,41
+0x6a32,Wind Demon Hatchets,Hatchets,Active Skill Ki Consumption -8.0%,730,"Skill B+, Magic D+, Courage C+",54,56
+0x7504,Wisdom Sutra Sword & Plane Cutter,Dual Swords,,740,"Heart C+, Strength D+, Skill B+",51,58
+0xa7c1,Wise General's Pill Box,Accessory / charm,Faster Ki Recovery (Medicine),,,,
+0xdb0a,Wisteria Longbow,Bow,Reduced Attack (Ranged Weapon Hit) 14.0%,,"Heart B+, Skill C+, Dexterity D+",32,0
+0xee61,Woman's Face Mask,Head,Item Drop Rate vs. Humans +4.0%,,,,
+0xd082,Wooden Axe,Axe,Proficiency Bonus +40.0%,702,"Constitution B+, Strength D+, Courage C+",111,21
+0xe379,Wooden Fists,Fists,Proficiency Bonus +40.0%,685,"Heart D+, Strength B+, Dexterity C+",52,51
+0x23f5,Wooden Hammer,Axe,High Attack Damage +5.0%,737,"Stamina C+, Constitution B+, Courage D+",124,19
+0x9fcb,Wooden Hatchets,Hatchets,Proficiency Bonus +40.0%,684,"Skill B+, Magic D+, Courage C+",39,50
+0xde9c,Wooden Kusarigama,Kusarigama,Proficiency Bonus +40.0%,683,"Strength D+, Skill C+, Dexterity B+",42,27
+0x5886,Wooden Odachi,Odachi,Proficiency Bonus +40.0%,697,"Heart D+, Constitution C+, Strength B+",99,29
+0xed91,Wooden Spear,Spear,Proficiency Bonus +40.0%,685,"Stamina B+, Strength C, Skill C",56,37
+0xea47,Wooden Splitstaff,Splitstaff,,690,"Strength D+, Magic B+, Courage C+",53,35
+0x7bed,Wooden Splitstaff,Splitstaff,Proficiency Bonus +40.0%,690,"Strength D+, Magic B+, Courage C+",53,35
+0x057c,Wooden Switchglaive,Switchglaive,Proficiency Bonus +40.0%,683,"Stamina C, Skill C, Magic B+",57,32
+0x6973,Wooden Sword,Sword,Proficiency Bonus +40.0%,682,"Heart B+, Strength C, Skill C",50,28
+0x28b0,Wooden Tonfa,Tonfa,Proficiency Bonus +40.0%,683,"Stamina C+, Dexterity D+, Courage B+",54,51
+0x92f6,Writing Set,Accessory / charm,Ninjutsu Power +20,,,,
+0xcb5c,Yamabushi Bracers,Hands,Strong Attack Ki Damage +1.4%,,,,
+0xda39,Yamabushi Hakama,Legs,Strong Attack Ki Damage +2.1%,,,,
+0xad6e,Yamabushi Headgear,Head,Strong Attack Ki Damage +1.4%,,,,
+0x51f9,Yamabushi Robes,Chest,Strong Attack Ki Damage +2.8%,,,,
+0x2bff,Yamabushi Sandals,Feet,Strong Attack Ki Damage +1.4%,,,,
+0x2c2c,Yamanba's Knives,Dual Swords,Imbue Corruption +4; Grapple Damage +5.0%,717,"Heart C+, Strength D+, Skill B+",49,55
+0xc866,Yamanba's Knives,Dual Swords,,720,"Heart C+, Strength D+, Skill B+",51,50
+0xc1c1,Yamashiro Odachi,Odachi,Mid Guard Ki Consumption -10.0%,735,"Heart C, Constitution C, Strength B+",108,28
+0x3d7c,Yamato Odachi,Odachi,Low Attack Ki Consumption -7.0%,731,"Heart D+, Constitution C+, Strength B+",107,28
+0xae49,Yamato Tachi,Sword,Strong Attack Ki Damage +7.0%,705,"Heart B+, Strength D+, Skill C+",58,28
+0x45d9,Yamato Uchigatana,Sword,Mid Attack Ki Consumption -7.0%,712,"Heart B+, Strength C, Skill C",54,32
+0xbcdb,Yamauba Spear,Spear,Melee Damage vs. Yokai +4.5%,782,"Stamina B+, Strength C, Skill C",73,45
+0x3045,Yasakani Magatama,Accessory / charm,Set Bonus Requirements Reduced -1,,,,
+0x328b,Yasha's Kusarigama,Kusarigama,Melee Attack Ki Consumption -6.0%,755,"Strength D+, Skill C+, Dexterity B+",53,38
+0xaaa8,Yata Mirror,Accessory / charm,Deflect Projectiles (Timely Guard); Luck +15,,,,
+0xf777,Yin-Yang Tonfa,Tonfa,Imbue Water +6,744,"Stamina C+, Dexterity D+, Courage B+",65,61
+0xc310,Yoichi's Bow,Bow,Auto-Target Weak Point,,"Heart B+, Skill C+, Dexterity D+",40,0
+0x0e57,Yoriki Cuirass,Chest,Auto-Life Recovery (Enemy Killed) 20.0%,,,,
+0x06ec,Yoriki Gauntlets,Hands,Auto-Life Recovery (Enemy Killed) 10.0%,,,,
+0xdb2a,Yoriki Greaves,Feet,Auto-Life Recovery (Enemy Killed) 10.0%,,,,
+0xf21f,Yoriki Helmet,Head,Auto-Life Recovery (Enemy Killed) 10.0%,,,,
+0xa686,Yoriki Waistguard,Legs,Auto-Life Recovery (Enemy Killed) 15.0%,,,,
+0x55e2,Yoryu Cannon,Hand Cannon,Auto-Target Weak Point,,"Constitution B+, Skill C+, Courage D+",130,0
+0x75b9,Youngblood Gauntlets,Hands,Amrita Earned +0.7%,,,,
+0x2abf,Youngblood Greaves,Feet,Amrita Earned +0.7%,,,,
+0x8856,Youngblood Waistguard,Legs,Amrita Earned +1.0%,,,,
+0x7319,Zen Splitstaff,Splitstaff,Imbue Purity +6,734,"Strength D+, Magic B+, Courage C+",60,40
+0xb727,Zenki and Goki,Hatchets,Imbue Purity +6,761,"Skill B+, Magic D+, Courage C+",54,63
+0x32dc,tama_01,Soul Core,Paralysis Resistance +65540.0; Anima Bonus (Grapple) 6554.8,,,,
+0x1dbf,tama_02,Soul Core,Anima Bonus (Amrita Absorption); Defense (Yokai Shift) +655390,,,,
+0xa4a9,tama_03,Soul Core,Anima Bonus (Ranged Weapon Hit); Auto-Grave Recovery +327690.0%,,,,
+0xa8de,tama_04,Soul Core,Anima Bonus (Damage Taken); Damage Taken (Mid-Attack) -327685.0%,,,,
+0x77e3,tama_05,Soul Core,Anima +19661.5; Anima Bonus (Scorched Enemy),,,,
+0xd272,tama_06,Soul Core,Yokai Ability Damage (Scorched Enemy) +327695.0%; Equipment Drop Rate +65538.5%,,,,
+0xfa36,tama_07,Soul Core,Melee Damage vs. Poisoned Enemy +131087.0%; Anima Charge +65539.0%,,,,
+0x4c20,tama_08,Soul Core,Poison Resistance +65540.0; Melee Damage vs. Unscathed Enemy +32769.5%,,,,
+0xab1a,tama_09,Soul Core,Damage Taken -39322.1%; Toughness +131075,,,,
+0x8095,tama_10_fire,Soul Core,Elemental Damage +65540.0%; Anima Bonus (Elemental Attack),,,,
+0x4e30,tama_11_water,Soul Core,Elemental Damage +65540.0%; Anima Bonus (Elemental Attack),,,,
+0x2bb5,tama_12_thunder,Soul Core,Elemental Damage +65540.0%; Anima Bonus (Elemental Attack),,,,
+0x5898,tama_13,Soul Core,Poison Resistance +65540.0; Poison Accumulation (Enemy) +131080.0%,,,,
+0xbc62,tama_14,Soul Core,Anima Charge (Dark Realm) +65544.0%; Life Drain (Yokai Ability Hit),,,,
+0x24f3,tama_15,Soul Core,Movement Speed (Yokai Shift) +65541.0%; Grapple Damage +65539.0%,,,,
+0xa30a,tama_16,Soul Core,Fire Damage +131077.0%; Stealth,,,,
+0x71c2,tama_17,Soul Core,Melee Damage (Dark Realm) +32770.0%; Other Realm Resistance +32769.5,,,,
+0xda1b,tama_18,Soul Core,Anima Charge (Enhanced) +65540.0%; Scampuss Escort Duration +327695.0%,,,,
+0x138c,tama_19,Soul Core,Elixir Efficacy +65540.0%; Enhanced Kodama Blessings +131082%,,,,
+0xa1aa,tama_21,Soul Core,Quick Attack Damage +32769.6%; Dash Ki Consumption -32769.6%,,,,
+0x776f,tama_22,Soul Core,Life Drain (Water Attack); Block +131077,,,,
+0xf46b,tama_23,Soul Core,Copy Enhancement 1094501.2%; Anima Charge (Unscathed) +124522.0%,,,,
+0xb269,tama_24,Soul Core,Strong Attack Damage +32769.5%; Break +65539,,,,
+0x4945,tama_25,Soul Core,Water Resistance +65540.0; Paralysis Accumulation (Enemy) +131080.0%,,,,
+0xc2c7,tama_26,Soul Core,Anima Bonus (Scorched Enemy); Yokai Ability Damage (Poisoned Enemy) +327695.0%,,,,
+0x7362,tama_27,Soul Core,Melee Damage vs. Zero-Ki Enemy +65541.0%; Defense (Yokai Shift) +655390,,,,
+0xbdfb,tama_28,Soul Core,Anima +19661.5; Anima Bonus (Onmyo Magic Hit) +196609,,,,
+0x4bc3,tama_29,Soul Core,Active Skill Damage +32769.5%; Anima Charge Bonus (Cumulative Damage),,,,
+0xe8ba,tama_30,Soul Core,Anima Bonus (Damage Taken); Melee Damage vs. Humans +32769.5%,,,,
+0x97c9,tama_31,Soul Core,Pleiades (Enemy Killed) 524313.0%; Attack (Yokai Shift) +655380,,,,
+0x6261,tama_32,Soul Core,Charge Attack Boost +32770.0%; Attack (Yokai Shift) +655380,,,,
+0xebc7,tama_33,Soul Core,Yokai Ability Damage (Corrupted Enemy) +327695.0%; Melee Damage (Dark Realm) +32770.0%,,,,
+0x43ee,tama_34,Soul Core,Anima Bonus (Poisoned Enemy); Melee Damage vs. Saturated Enemy +131082.0%,,,,
+0x4e4a,tama_35,Soul Core,Life +3276900,,,,
+0x2795,tama_36,Soul Core,Life Drain (Yokai Ability Hit); Faster Movement (Amrita Absorption),,,,
+0x22b1,tama_37,Soul Core,Anima Bonus (Enemy Confused); Anima Bonus (Onmyo Magic Hit) +131080,,,,
+0x4c93,tama_38,Soul Core,Increased Defense (Amrita Absorption); Break +65540,,,,
+0x6d24,tama_39,Soul Core,Yokai Ability Damage (Saturated Enemy) +327695.0%; Water Damage +131077.0%,,,,
+0x6082,tama_40,Soul Core,Anima +19661.5; Anima Bonus (Confused Enemy),,,,
+0xf703,tama_41,Soul Core,Damage Taken -39322.1%; Anima Charge (Dark Realm) +65544.0%,,,,
+0xa17f,tama_42,Soul Core,Water Damage +131077.0%; Anima Bonus (Enemy Saturated),,,,
+0x98a7,tama_43,Soul Core,Active Skill Ki Damage +32769.2%; Backstab Damage +32769.6%,,,,
+0x307d,tama_44,Soul Core,Strong Attack Ki Damage +32769.6%; Amrita Earned (Yokai Shift) +65543.0%,,,,
+0xcf7d,tama_45,Soul Core,Anima Bonus (Amrita Absorption); Dodge Ki Consumption -13108.2%,,,,
+0x6f03,tama_46,Soul Core,Damage vs. Revenants +65540.0%; Soul Core Drop Rate +32769.0%,,,,
+0xfac6,tama_48,Soul Core,Anima Bonus (Enemy Scorched); Dash Ki Consumption -32769.6%,,,,
+0x51ac,tama_49,Soul Core,Thrust Damage +32769.5%; Increased Attack (Enemy Killed) 983055.0%,,,,
+0x7765,tama_50,Soul Core,Anima Bonus (Ranged Weapon Hit); Reduced Movement (Ranged Weapon Hit) 524313.0%,,,,
+0x3519,tama_51_fire,Soul Core,Elemental Weapon Damage +32769.0%; Life Drain (Fire Attack),,,,
+0x2b4b,tama_51_thunder,Soul Core,Elemental Weapon Damage +32769.0%; Life Drain (Lightning Attack),,,,
+0xa4c9,tama_51_water,Soul Core,Elemental Weapon Damage +32769.0%; Life Drain (Water Attack),,,,
+0xa46e,tama_52,Soul Core,Lightning Damage +131077.0%; Shock Accumulation (Enemy) +131080.0%,,,,
+0xd0c0,tama_53,Soul Core,Bomb Damage +65539.0%; Untouched Ninjutsu +39322.6%,,,,
+0x914c,tama_54,Soul Core,Enemy Sensor; Anima Charge (Critical) +131081.0%,,,,
+0x8c23,tama_57,Soul Core,Anima Bonus (Elemental Attack); Elemental Damage Taken -32770.0%,,,,
+0x0a74,tama_60,Soul Core,Active Skill Damage +32769.5%; Extended Elemental Weapon +98312.0%,,,,
+0x217b,tama_61,Soul Core,Efficient Yokai Abilities (All) +196615.0%; Anima Bonus (Timely Guard) 32769.0,,,,
+0x8ca5,tama_62,Soul Core,Damage Taken -39322.1%; Block +131077,,,,
+0xbd2b,tama_63,Soul Core,Life +3276900; Life Recovery (Amrita Absorption) 262154,,,,
+0xf740,tama_64,Soul Core,Anima Bonus (Saturated Enemy); Life Drain (Lightning Attack),,,,
+0xe820,tama_65,Soul Core,Toughness +196611; Equipment Drop Rate +65538.5%,,,,
+0x0e40,tama_66,Soul Core,Active Skill Ki Damage +45877.2%; Dodge Ki Consumption -32769.4%,,,,
+0x7c13,tama_67,Soul Core,Melee Damage vs. Electrified Enemy +65539.0%; Onmyo Magic Power +327683,,,,
+0x094c,tama_68,Soul Core,Anima Bonus (Enemy Purified); Purified Accumulation (Enemy) +131080.0%,,,,
+0x530f,tama_69,Soul Core,Active Skill Ki Consumption -45877.2%; Anima Bonus (Water Attack),,,,
+0xfac5,tama_70,Soul Core,Charge Attack Boost +32770.0%; Amrita Earned +32770.0%,,,,
+0x2646,tama_71,Soul Core,Life Recovery (Amrita Absorption) 262154; Dash Speed +65539.0%,,,,
+0x9229,tama_72,Soul Core,Anima Bonus (Grapple) 45876.2; Melee Damage (Dark Realm) +45877.2%,,,,
+0x0c8f,tama_73,Soul Core,Anima Bonus (Purification) 26214.7; Corrupted Accumulation (Enemy) +131080.0%,,,,
+0x0cc8,tama_74,Soul Core,Increased Attack (Amrita Absorption); Amrita Earned (Yokai Shift) +131079.0%,,,,
+0x86e9,tama_75,Soul Core,Untouched  229424.0%; Anima Bonus (Ranged Hit),,,,
+0xbbc4,tama_76,Soul Core,Damage Bonus (Equipment Weight); Increased Defense (Winded Enemy),,,,
+0xcb86,tama_77,Soul Core,Bare-Handed Attack Damage +589839.0%; Damage Taken -45875.6%,,,,
+0x3205,tama_78,Soul Core,Ranged Damage +78644.7%; Dash Ki Consumption -65538.5%,,,,
+0x0447,tama_79,Soul Core,Anima Bonus (Enemy Saturated); Anima Charge (Yokai Shift) +131081.0%,,,,
+0x4527,tama_80,Soul Core,Stealth; Backstab Damage +45876.7%,,,,
+0xc66c,tama_81,Soul Core,Melee Damage vs. Corrupted Enemy +131082.0%; Anima Charge (Awakened Weapon) +327685.0%,,,,

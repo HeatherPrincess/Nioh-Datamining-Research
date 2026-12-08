@@ -1,0 +1,377 @@
+row,revenant_id,name,kind,gear_pieces
+0,0x0,(no name),,0
+1,0x27c4,(no name),,0
+2,0x5570,(no name),,0
+3,0xc203,(no name),,0
+4,0x455,(no name),,0
+5,0x55e1,(no name),,0
+6,0x99d9,(no name),,0
+7,0xa7a0,(no name),,0
+8,0x6b11,(no name),,0
+9,0xe912,(no name),,0
+10,0xf077,(no name),,0
+11,0xdd43,(no name),,0
+12,0x6fdb,(no name),,0
+13,0x2493,(no name),,0
+14,0x398e,(no name),,0
+15,0x9b10,(no name),,0
+16,0x7bfe,(no name),,0
+17,0x6988,(no name),,0
+18,0x67ff,(no name),,0
+19,0x1ba4,(no name),,0
+20,0x7d93,(no name),,0
+21,0x61ca,(no name),,0
+22,0x6d5a,(no name),,0
+23,0x933c,(no name),,0
+24,0xf456,(no name),,0
+25,0x42a2,(no name),,0
+26,0x349d,(no name),,0
+27,0x45cd,(no name),,0
+28,0xd83,(no name),,0
+29,0x703b,(no name),,0
+30,0xb96d,(no name),,0
+31,0x81ea,(no name),,0
+32,0xd3b9,(no name),,0
+33,0x9468,(no name),,0
+34,0x9d07,(no name),,0
+35,0x769a,(no name),,0
+36,0x8364,Maino Hyogonosuke,,2
+37,0xc7a7,Oyama Hoki,,2
+38,0xa4a6,Isono Heizaburo,,2
+39,0x6283,Isuke the Brick,red name (NPC),5
+40,0x1234,ZIPANGU,red name (NPC),6
+41,0x5e78,ZIPANGU,red name (NPC),6
+42,0xe3c2,Taro the Brave,red name (NPC),7
+43,0x9857,Ryunosuke the Loud,red name (NPC),6
+44,0x9d28,Aaaarrrgh,red name (NPC),6
+45,0x5713,KarmicPunishment,red name (NPC),7
+46,0x4044,i_died_here,red name (NPC),6
+47,0xefeb,Nishi Hironoshin,red name (NPC),6
+48,0x8f37,Saburo the Bitter,red name (NPC),7
+49,0xd676,Ichibei the Daredevil,red name (NPC),6
+50,0x165,Sweaty Mosaku,red name (NPC),6
+51,0x2ea2,Ginji the Slicer,red name (NPC),6
+52,0xb9ca,Ginji the Slicer,red name (NPC),6
+53,0x8cf0,(no name),,6
+54,0xefd9,Ninja-ish,red name (NPC),6
+55,0xbd85,IreneIsMyHero,red name (NPC),7
+56,0x2145,(no name),,6
+57,0x7fd9,Holy_San,red name (NPC),6
+58,0x46d,Holy_San,red name (NPC),6
+59,0xf6af,(no name),,7
+60,0x4a55,Teppei the Water Stone,red name (NPC),6
+61,0xd6e7,Shibusawa Kou,red name (NPC),7
+62,0xeb83,Kansuke the Stubborn,red name (NPC),7
+63,0x1ec9,Kenichi the Coward,red name (NPC),6
+64,0x753e,Dead Heat Matasaburo,red name (NPC),7
+65,0xcd87,Suezoo,red name (NPC),6
+66,0x1f8a,Kyutaro the Pig,red name (NPC),7
+67,0x4a06,Sasuke the Ladder Performer,red name (NPC),6
+68,0xc1b6,ninjasH8pirates,red name (NPC),6
+69,0x1d85,WannabeSamurai,red name (NPC),7
+70,0xba45,_fudoshin_,red name (NPC),6
+71,0xf105,Drunken Goro-Dayu,red name (NPC),6
+72,0xe323,Saizo the Entertainer,red name (NPC),6
+73,0xb6ab,Suezo the Carver,red name (NPC),7
+74,0xf12f,Shintaro the Immovable,red name (NPC),6
+75,0x23aa,Nose-Dive Yotaro,red name (NPC),6
+76,0x165e,Redbeard Kumazo,red name (NPC),7
+77,0x12c7,(no name),,6
+78,0xe17,dropped_by_izuna,red name (NPC),6
+79,0x23c3,(no name),,1
+80,0x3be8,KODAMANIA,red name (NPC),6
+81,0xbb33,(no name),,5
+82,0x9c77,(no name),,6
+83,0xd762,(no name),,6
+84,0x8d63,Sosuke the Headstrong,red name (NPC),6
+85,0x24e1,(no name),,6
+86,0xcda4,Takezaki Suenaga,red name (NPC),7
+87,0x879a,(no name),,5
+88,0xb2cb,30in18,red name (NPC),6
+89,0x28e7,(no name),,6
+90,0x52d0,Samanosuke the Bloodthirsty,red name (NPC),5
+91,0x89dc,Gonzo the Devourer,red name (NPC),6
+92,0x884f,Unlucky Yu,red name (NPC),6
+93,0x158e,Shokichi the Combustible,red name (NPC),6
+94,0x4966,Yajirobei the Tightrope Walker,red name (NPC),6
+95,0xcff6,Kinbei the Reckless,red name (NPC),7
+96,0xbbaa,Samurai_Gaiden,red name (NPC),6
+97,0xa1a2,#ReadyToDie,red name (NPC),6
+98,0x981b,(no name),,6
+99,0xbbd2,(no name),,6
+100,0xf53f,Gyosuke the River Rider,red name (NPC),5
+101,0x9a9c,Heisaku the Missing,red name (NPC),6
+102,0x7768,Miura Fusakiyo,red name (NPC),6
+103,0x1f0,Sue Harukata,red name (NPC),7
+104,0x294c,Genshin07,red name (NPC),7
+105,0x685c,NIOH_Senpai,red name (NPC),7
+106,0xc6a4,Oka Kunitaka,red name (NPC),7
+107,0x36dc,Tatsuo the Slob,red name (NPC),5
+108,0x4170,Tasaemon the Sadistic,red name (NPC),6
+109,0x1adf,Maruemon the Altruistic,red name (NPC),6
+110,0x5311,Soemon the Lady Transporter,red name (NPC),6
+111,0xd21b,Kamekichi the Widow Killer,red name (NPC),6
+112,0x8836,ZACK,red name (NPC),6
+113,0x3cd8,Bloody Kawa'an,red name (NPC),6
+114,0xe2c7,(no name),,6
+115,0x9346,(no name),,6
+116,0x1474,(no name),,6
+117,0x4a6e,(no name),,6
+118,0xc817,(no name),,6
+119,0x8650,(no name),,6
+120,0xd6a5,Mori Bomaru,red name (NPC),7
+121,0xd30d,Mori Rikimaru,red name (NPC),7
+122,0x8c2,Mori Ranmaru,red name (NPC),6
+123,0xb6b5,Hercules Yashamaru,red name (NPC),7
+124,0xb892,Ginji the Slicer,red name (NPC),6
+125,0x5363,Chosuke the Grand,red name (NPC),4
+126,0x507b,Sarutahiko the Braggart,red name (NPC),6
+127,0x9e30,Sarutahiko the Braggart,red name (NPC),6
+128,0x3ee3,Jozunweinn,red name (NPC),7
+129,0x41c,Dr. Smith,red name (NPC),6
+130,0x300d,GARI,red name (NPC),6
+131,0x26d8,Ukihiko the Frenzied,red name (NPC),7
+132,0x189d,Shoemon the Arrogant,red name (NPC),6
+133,0x344d,Shoemon the Arrogant,red name (NPC),6
+134,0x2944,Momochi Tanba,red name (NPC),7
+135,0x1d5d,Morita Joun,red name (NPC),7
+136,0x925,Shadow Warriors,red name (NPC),6
+137,0x5ec5,oinin_AYANE,red name (NPC),6
+138,0xbf75,nukenin_KASUMI,red name (NPC),6
+139,0x9a67,Gluttonous Shirohyoei,red name (NPC),6
+140,0x6303,RebootRygar,red name (NPC),6
+141,0xd5d5,RYO_RYOFUDA,red name (NPC),6
+142,0xa88f,Otaro the Decadent,red name (NPC),4
+143,0xb45d,LOA.test.subject.1,red name (NPC),6
+144,0x4a5,theJaquio,red name (NPC),6
+145,0x5fdc,ZIPANGU,red name (NPC),6
+146,0x5bcd,Isuke the Brick,red name (NPC),6
+147,0x2665,KarmicPunishment,red name (NPC),6
+148,0x3ff5,Toranoshin the Dilettante,red name (NPC),6
+149,0xe233,(no name),,6
+150,0xf290,Aaaarrrgh,red name (NPC),6
+151,0xc4a3,Naito Ienaga,red name (NPC),6
+152,0xa24f,Matsudaira Chikamasa,red name (NPC),6
+153,0x5186,Kagetora the Braggart,red name (NPC),7
+154,0x6e0,Taro the Brave,red name (NPC),6
+155,0xd7a8,Nihei the Connoisseur,red name (NPC),6
+156,0x5d5a,Selfless Sanpei,red name (NPC),6
+157,0x56f4,_fudoshin_,red name (NPC),6
+158,0x43a3,Dead Heat Matasaburo,red name (NPC),6
+159,0xa1c8,weakling,red name (NPC),6
+160,0x540f,Saburo the Bitter,red name (NPC),6
+161,0x6f41,IreneIsMyHero,red name (NPC),7
+162,0x944c,Hikojiro the Chimney,red name (NPC),6
+163,0x405b,Sugie Kanbei,red name (NPC),6
+164,0xb24e,Gamo Yorisato,red name (NPC),6
+165,0xb141,Ando Naoshige,red name (NPC),6
+166,0x1ecf,Ohashi Kamon,red name (NPC),6
+167,0x4ddc,Toda Katsushige,red name (NPC),6
+168,0x1756,Hiratsuka Tamehiro,red name (NPC),6
+169,0x17d2,Shimazu Toyohisa,red name (NPC),6
+170,0xa0d1,Mori Kyubei,red name (NPC),6
+171,0x17ce,Isono Heisaburo,red name (NPC),5
+172,0xec17,Shiono Seisuke,red name (NPC),6
+173,0x34ab,Oyama Hoki,red name (NPC),6
+174,0xb2e8,Watanabe Kanbei,red name (NPC),6
+175,0x28c1,Maino Hyogonosuke,red name (NPC),6
+176,0x1256,Mori Kyubei,red name (NPC),6
+177,0x26a6,Isono Heisaburo,red name (NPC),5
+178,0x9fd0,Shiono Seisuke,red name (NPC),6
+179,0x7acf,Oyama Hoki,red name (NPC),6
+180,0xbea8,Watanabe Kanbei,red name (NPC),6
+181,0x64ba,Maino Hyogonosuke,red name (NPC),6
+182,0x9f2a,Ishida Masazumi,red name (NPC),6
+183,0x76b1,warriors warriors,red name (NPC),6
+184,0xf5a9,Gonbei the Nameless,red name (NPC),6
+185,0xe7a9,Ryunosuke the Loud,red name (NPC),6
+186,0x78b7,Drunken Goro-Dayu,red name (NPC),6
+187,0x20a2,Shokichi the Combustible,red name (NPC),7
+188,0x312b,Mori Yoshinari,red name (NPC),7
+189,0xa063,Takigawa Kazumasu,red name (NPC),8
+190,0xa785,Ikeda Tsuneoki,red name (NPC),6
+191,0xfa70,Murai Sadakatsu,red name (NPC),6
+192,0x7539,Shibata Katsuie,red name (NPC),6
+193,0x3cf,Ginji the Slicer,red name (NPC),6
+194,0x634c,Jinbei the Affable,red name (NPC),6
+195,0xb139,Yahiko the Fool,red name (NPC),6
+196,0xe004,Redbeard Kumazo,red name (NPC),6
+197,0xacbe,Ginji the Slicer,red name (NPC),6
+198,0x39d9,(no name),,6
+199,0xc9c9,(no name),,6
+200,0x5ee8,(no name),,6
+201,0x3ba7,(no name),,6
+202,0x8a1e,(no name),,6
+203,0xdea4,(no name),,6
+204,0x4892,(no name),,6
+205,0x25b7,LOA.test.subject.1,red name (NPC),7
+206,0x9323,WannabeSamurai,red name (NPC),6
+207,0x6030,Sugitani Zenjubo,red name (NPC),7
+208,0x4457,Unlucky Yu,red name (NPC),6
+209,0xf9a8,Shokichi the Combustible,red name (NPC),6
+210,0xadcc,Nasuno Yoichi,red name (NPC),7
+211,0xdf53,Gonbei the Nameless,red name (NPC),7
+212,0x97f4,Otaro the Decadent,red name (NPC),6
+213,0x342c,Kunitsugu the Landsurfer,red name (NPC),6
+214,0x6ef3,Teppei the Water Stone,red name (NPC),6
+215,0xd11c,Hajinmon4Life,red name (NPC),5
+216,0x46ef,Gluttonous Shirohyoei,red name (NPC),6
+217,0xb1ea,Tentaro the Body Smasher,red name (NPC),6
+218,0xb71c,GITAROO-MAN,red name (NPC),6
+219,0x7fcc,Sweaty Mosaku,red name (NPC),6
+220,0x8eb4,Nishi Hironoshin,red name (NPC),7
+221,0x230a,Nose-Dive Yotaro,red name (NPC),6
+222,0x6c15,Kansuke the Stubborn,red name (NPC),7
+223,0x2f2,Chosuke the Grand,red name (NPC),4
+224,0x715e,Sarutahiko the Braggart,red name (NPC),6
+225,0x691,Why me,red name (NPC),7
+226,0x9554,Kyutaro the Pig,red name (NPC),5
+227,0x3049,Ginji the Slicer,red name (NPC),6
+228,0x1328,Redbeard Kumazo,red name (NPC),6
+229,0x973c,Ichibei the Daredevil,red name (NPC),7
+230,0xfa15,Saizo the Entertainer,red name (NPC),7
+231,0x3e1b,Sosuke the Headstrong,red name (NPC),6
+232,0xdc97,Sasuke the Ladder Performer,red name (NPC),6
+233,0x7243,Suezo the Carver,red name (NPC),6
+234,0xab04,#ReadyToDie,red name (NPC),6
+235,0xda68,Jinbei the Affable,red name (NPC),7
+236,0xebdb,Kihachi the Technician,red name (NPC),6
+237,0xfc54,Sugie Kanbei,red name (NPC),6
+238,0x130c,Gamo Yorisato,red name (NPC),6
+239,0xcac1,Ando Naoshige,red name (NPC),6
+240,0x2997,Ohashi Kamon,red name (NPC),6
+241,0xfb98,30in18,red name (NPC),6
+242,0x10f0,Samanosuke the Bloodthirsty,red name (NPC),6
+243,0xeb87,Ushimaru the Sword Master,red name (NPC),6
+244,0x3f54,Taro the Brave,red name (NPC),6
+245,0x5234,Okinosuke the Bamboo Splitter,red name (NPC),6
+246,0x163,IreneIsMyHero,red name (NPC),6
+247,0xad95,Yaribei the Larcenist,red name (NPC),7
+248,0x2a4e,Northbound Ryunojin,red name (NPC),6
+249,0x6a01,Nitonojo the Idle,red name (NPC),6
+250,0xac60,weakling,red name (NPC),6
+251,0x5be3,Dead-Eye Ichimu,red name (NPC),7
+252,0x588b,Maruemon the Altruistic,red name (NPC),6
+253,0xf5d7,Rikibei the Stone-Faced,red name (NPC),6
+254,0xea0,Yuzo the Drifter,red name (NPC),7
+255,0x4eaa,Birthday Suit Ahosuke,red name (NPC),6
+256,0xb872,Unlucky Yu,red name (NPC),6
+257,0xaaef,Toshiro the Frigid,red name (NPC),7
+258,0xb1ee,Sukezaemon the Shoveler,red name (NPC),7
+259,0x27e9,Sasuke the Ladder Performer,red name (NPC),6
+260,0xef59,Kihachi the Technician,red name (NPC),6
+261,0x575f,Northbound Ryunojin,red name (NPC),6
+262,0xfbfe,weakling,red name (NPC),6
+263,0x3cb,Dead-Eye Ichimu,red name (NPC),7
+264,0x3ea,Taizo the Narcissist,red name (NPC),6
+265,0xa931,Saburo the Bitter,red name (NPC),6
+266,0xe29,Crack Shot Kagesumi,red name (NPC),7
+267,0x4bc0,Ichibei the Daredevil,red name (NPC),6
+268,0x682,Dead Heat Matasaburo,red name (NPC),6
+269,0xe6de,Sukezaemon the Shoveler,red name (NPC),6
+270,0x80c,Dead Heat Matasaburo,red name (NPC),6
+271,0xcffb,Selfless Sanpei,red name (NPC),7
+272,0x6d39,Ryunojin the Deceased,red name (NPC),6
+273,0x5c90,Nihizo the Derisory,red name (NPC),7
+274,0x31db,Kakubei the Robust,red name (NPC),7
+275,0xf238,Yamamoto Kansuke,red name (NPC),7
+276,0x9a66,Shinbei the Sloshed,red name (NPC),6
+277,0x4aca,Demon Killer Saemon,red name (NPC),7
+278,0xf1d2,Tabei the Palanquin Bearer,red name (NPC),6
+279,0x7416,Tawara-no-Toda,red name (NPC),7
+280,0xf93d,Ebisuke the Drunkard,red name (NPC),7
+281,0x8e19,Yuri Kamanosuke,red name (NPC),6
+282,0x1472,Unno Rokuro,red name (NPC),7
+283,0xaac9,Miyoshi Seikainyudo,red name (NPC),6
+284,0xdccd,Miyoshi Isanyudo,red name (NPC),6
+285,0xbba,Anayama Kosuke,red name (NPC),6
+286,0x2673,Kirigakure Saizo,red name (NPC),6
+287,0x1e0e,Mochizuki Rokuro,red name (NPC),7
+288,0xcced,Kakei Juzo,red name (NPC),7
+289,0xa787,Nezu Jinpachi,red name (NPC),6
+290,0x9c97,Yuri Kamanosuke,red name (NPC),6
+291,0x580f,Unno Rokuro,red name (NPC),7
+292,0x8e81,Miyoshi Seikainyudo,red name (NPC),6
+293,0x23e0,Miyoshi Isanyudo,red name (NPC),6
+294,0x6a4f,Anayama Kosuke,red name (NPC),6
+295,0x77b3,Kirigakure Saizo,red name (NPC),6
+296,0xd6c4,Mochizuki Rokuro,red name (NPC),7
+297,0x8ebc,Kakei Juzo,red name (NPC),7
+298,0x93cd,Nezu Jinpachi,red name (NPC),6
+299,0x1ee3,Nihizo the Derisory,red name (NPC),7
+300,0x9faf,Kakubei the Robust,red name (NPC),6
+301,0x525b,Kansuke the Stubborn,red name (NPC),7
+302,0xed3b,Ryuta the Merciful,red name (NPC),7
+303,0x1ca3,Ryunojin the Masterful,red name (NPC),7
+304,0x1b33,Yuzo the Drifter,red name (NPC),6
+305,0xf6e8,Tentaro the Body Smasher,red name (NPC),7
+306,0x6b3f,Bloody Kawa'an,red name (NPC),7
+307,0x52e3,Shintaro the Immovable,red name (NPC),7
+308,0x6644,Tasaemon the Sadistic,red name (NPC),7
+309,0x6fb4,Yuri Kamanosuke,red name (NPC),6
+310,0x57d6,Unno Rokuro,red name (NPC),7
+311,0x2807,Miyoshi Seikainyudo,red name (NPC),6
+312,0x90ef,Miyoshi Isanyudo,red name (NPC),6
+313,0x784f,Anayama Kosuke,red name (NPC),6
+314,0x45c3,Kirigakure Saizo,red name (NPC),6
+315,0x867b,Mochizuki Rokuro,red name (NPC),7
+316,0x3a44,Kakei Juzo,red name (NPC),7
+317,0x6ba0,Nezu Jinpachi,red name (NPC),6
+318,0x796a,Hiratsuka Tamehiro,red name (NPC),6
+319,0x9a59,Shimazu Toyohisa,red name (NPC),6
+320,0x640e,Ishida Masazumi,red name (NPC),6
+321,0xa2bd,Yahiko the Fool,red name (NPC),6
+322,0x3f6e,Nasuno Yoichi,red name (NPC),6
+323,0x459a,OpoonaSaikou,red name (NPC),6
+324,0xbb23,KODAMANIA,red name (NPC),6
+325,0x6cc0,Jozunweinn,red name (NPC),6
+326,0xd2f,RYO_RYOFUDA,red name (NPC),6
+327,0x4624,Sweaty Mosaku,red name (NPC),6
+328,0xbfc8,Shokichi the Combustible,red name (NPC),6
+329,0x8b85,Hikojiro the Chimney,red name (NPC),6
+330,0x682d,Teppei the Water Stone,red name (NPC),6
+331,0x4875,Kunitsugu the Landsurfer,red name (NPC),6
+332,0xb827,Gyosuke the River Rider,red name (NPC),6
+333,0xe3ed,Bloody Kawa'an,red name (NPC),6
+334,0x89f6,Gonzo the Devourer,red name (NPC),6
+335,0x7034,Ichibei the Daredevil,red name (NPC),6
+336,0xa549,That's Tokichi,red name (NPC),6
+337,0xbdb3,Kinbei the Reckless,red name (NPC),6
+338,0xf7dc,Yajirobei the Tightrope Walker,red name (NPC),6
+339,0xab1f,Sasuke the Ladder Performer,red name (NPC),6
+340,0x9bb9,Drunken Goro-Dayu,red name (NPC),6
+341,0x2239,Kamekichi the Widow Killer,red name (NPC),6
+342,0x3cbd,Ushimaru the Sword Master,red name (NPC),6
+343,0x5456,Momochi Tanba,red name (NPC),7
+344,0x8e28,Morita Joun,red name (NPC),7
+345,0xd4fc,Teppei the Water Stone,red name (NPC),6
+346,0x1b40,Yuzo the Drifter,red name (NPC),7
+347,0xfb1,Ichibei the Daredevil,red name (NPC),6
+348,0xb82c,Miura Fusakiyo,red name (NPC),6
+349,0x159,Sue Harukata,red name (NPC),7
+350,0x6d29,Tentaro the Body Smasher,red name (NPC),6
+351,0x1ffc,ninjasH8pirates,red name (NPC),6
+352,0x901c,Taro the Brave,red name (NPC),6
+353,0x1721,Rikibei the Stone-Faced,red name (NPC),6
+354,0xa85a,Shintaro the Immovable,red name (NPC),7
+355,0x7411,Toranoshin the Dilettante,red name (NPC),6
+356,0x5499,Otaro the Decadent,red name (NPC),6
+357,0x59ce,Isuke the Brick,red name (NPC),6
+358,0xc297,Chosuke the Grand,red name (NPC),7
+359,0x50cd,Sarutahiko the Braggart,red name (NPC),6
+360,0xd1ee,Shoemon the Arrogant,red name (NPC),6
+361,0xbeef,Gonzo the Devourer,red name (NPC),7
+362,0xb36b,Shokichi the Combustible,red name (NPC),6
+363,0x2ef4,Genshin07,red name (NPC),6
+364,0x4339,#ReadyToDie,red name (NPC),6
+365,0x7e0d,Yahiko the Fool,red name (NPC),6
+366,0xd306,Taro the Brave,red name (NPC),7
+367,0x8c48,Kansuke the Stubborn,red name (NPC),6
+368,0x8503,Nihizo the Derisory,red name (NPC),6
+369,0x138c,Shinbei the Sloshed,red name (NPC),6
+370,0x9c66,Tentaro the Body Smasher,red name (NPC),6
+371,0x54a9,weakling,red name (NPC),6
+372,0xa499,Unlucky Yu,red name (NPC),6
+373,0x6471,Shintaro the Immovable,red name (NPC),6
+374,0x916a,Kenichi the Coward,red name (NPC),6
+375,0x31c9,Saburo the Bitter,red name (NPC),6

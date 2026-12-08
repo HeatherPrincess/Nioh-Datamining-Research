@@ -1,0 +1,2088 @@
+item_id,item,slot,a,b,revenant,revenant_id,revenant_row
+0xae9c,Bizen-den Uchigatana,Melee 1,2,2,Maino Hyogonosuke,0x8364,36
+0x2abf,Youngblood Armor (M): Suneate,Feet,2,2,Maino Hyogonosuke,0x8364,36
+0xae9c,Bizen-den Uchigatana,Melee 1,2,2,Oyama Hoki,0xc7a7,37
+0x2abf,Youngblood Armor (M): Suneate,Feet,2,2,Oyama Hoki,0xc7a7,37
+0xae9c,Bizen-den Uchigatana,Melee 1,2,2,Isono Heizaburo,0xa4a6,38
+0x2abf,Youngblood Armor (M): Suneate,Feet,2,2,Isono Heizaburo,0xa4a6,38
+0x32a,Masakari Axe,Melee 1,3,18,Isuke the Brick,0x6283,39
+0x1866,Pirate Armor (L): Mengu,Head,3,18,Isuke the Brick,0x6283,39
+0x775c,Pirate Armor (L): Kote,Hands,3,18,Isuke the Brick,0x6283,39
+0xf758,Pirate Armor (L): Hizayoroi,Legs,3,18,Isuke the Brick,0x6283,39
+0x718b,Pirate Armor (L): Suneate,Feet,3,18,Isuke the Brick,0x6283,39
+0xae9c,Bizen-den Uchigatana,Melee 1,3,18,ZIPANGU,0x1234,40
+0x831d,Thief Armor (L): Mengu,Head,3,18,ZIPANGU,0x1234,40
+0x78bf,Bandit Armor (L): Do,Chest,3,18,ZIPANGU,0x1234,40
+0x715e,Thief Armor (L): Kote,Hands,3,18,ZIPANGU,0x1234,40
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,ZIPANGU,0x1234,40
+0x4685,Bandit Armor (L): Suneate,Feet,3,18,ZIPANGU,0x1234,40
+0xe81a,Spear,Melee 1,3,18,ZIPANGU,0x5e78,41
+0x444d,Bandit Armor (L): Mengu,Head,3,18,ZIPANGU,0x5e78,41
+0x426a,Footsoldier Armor (M): Do,Chest,3,18,ZIPANGU,0x5e78,41
+0xb5a0,Footsoldier Armor (M): Kote,Hands,3,18,ZIPANGU,0x5e78,41
+0x51ad,Bandit Armor (L): Hizayoroi,Legs,3,18,ZIPANGU,0x5e78,41
+0x5862,Footsoldier Armor (M): Suneate,Feet,3,18,ZIPANGU,0x5e78,41
+0x93a3,Bizen-den Tachi,Melee 1,3,18,Taro the Brave,0xe3c2,42
+0x7157,Longbow,Ranged,3,18,Taro the Brave,0xe3c2,42
+0x3133,Scout Armor (L): Mengu,Head,3,18,Taro the Brave,0xe3c2,42
+0xadc6,Thief Armor (L): Do,Chest,3,18,Taro the Brave,0xe3c2,42
+0x854f,Bandit Armor (L): Kote,Hands,3,18,Taro the Brave,0xe3c2,42
+0xcbce,Thief Armor (L): Hizayoroi,Legs,3,18,Taro the Brave,0xe3c2,42
+0x7ce0,Thief Armor (L): Suneate,Feet,3,18,Taro the Brave,0xe3c2,42
+0x756c,Bronze Hammer,Melee 1,3,18,Ryunosuke the Loud,0x9857,43
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,Ryunosuke the Loud,0x9857,43
+0x94b0,Rogue Armor (H): Do,Chest,3,18,Ryunosuke the Loud,0x9857,43
+0x291b,Rogue Armor (H): Kote,Hands,3,18,Ryunosuke the Loud,0x9857,43
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,Ryunosuke the Loud,0x9857,43
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,Ryunosuke the Loud,0x9857,43
+0xe409,Jumonji Spear,Melee 1,3,18,Aaaarrrgh,0x9d28,44
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,Aaaarrrgh,0x9d28,44
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,Aaaarrrgh,0x9d28,44
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,Aaaarrrgh,0x9d28,44
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,Aaaarrrgh,0x9d28,44
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,Aaaarrrgh,0x9d28,44
+0x32a,Masakari Axe,Melee 1,3,18,KarmicPunishment,0x5713,45
+0x7157,Longbow,Ranged,3,18,KarmicPunishment,0x5713,45
+0xa4e5,Footsoldier Armor (M): Jingasa,Head,3,18,KarmicPunishment,0x5713,45
+0x51d7,Scout Armor (L): Do,Chest,3,18,KarmicPunishment,0x5713,45
+0xaf5,Scout Armor (L): Kote,Hands,3,18,KarmicPunishment,0x5713,45
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,KarmicPunishment,0x5713,45
+0x7715,Scout Armor (L): Suneate,Feet,3,18,KarmicPunishment,0x5713,45
+0xa98c,Bizen Ichimonji,Melee 1,3,18,i_died_here,0x4044,46
+0xfdb0,Warlord Armor (H): Kabuto,Head,3,18,i_died_here,0x4044,46
+0x94b0,Rogue Armor (H): Do,Chest,3,18,i_died_here,0x4044,46
+0x291b,Rogue Armor (H): Kote,Hands,3,18,i_died_here,0x4044,46
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,i_died_here,0x4044,46
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,i_died_here,0x4044,46
+0xe409,Jumonji Spear,Melee 1,3,18,Nishi Hironoshin,0xefeb,47
+0x5e9f,Ronin Armor (M): Mengu ,Head,3,18,Nishi Hironoshin,0xefeb,47
+0xfd3b,Ronin Armor (M): Do,Chest,3,18,Nishi Hironoshin,0xefeb,47
+0xbcea,Ronin Armor (M): Kote,Hands,3,18,Nishi Hironoshin,0xefeb,47
+0x9acb,Ronin Armor (M): Hizayoroi,Legs,3,18,Nishi Hironoshin,0xefeb,47
+0xdac9,Ronin Armor (M): Suneate,Feet,3,18,Nishi Hironoshin,0xefeb,47
+0xae9c,Bizen-den Uchigatana,Melee 1,3,18,Saburo the Bitter,0x8f37,48
+0x7157,Longbow,Ranged,3,18,Saburo the Bitter,0x8f37,48
+0x444d,Bandit Armor (L): Mengu,Head,3,18,Saburo the Bitter,0x8f37,48
+0x78bf,Bandit Armor (L): Do,Chest,3,18,Saburo the Bitter,0x8f37,48
+0x854f,Bandit Armor (L): Kote,Hands,3,18,Saburo the Bitter,0x8f37,48
+0x51ad,Bandit Armor (L): Hizayoroi,Legs,3,18,Saburo the Bitter,0x8f37,48
+0x4685,Bandit Armor (L): Suneate,Feet,3,18,Saburo the Bitter,0x8f37,48
+0xa98c,Bizen Ichimonji,Melee 1,3,18,Ichibei the Daredevil,0xd676,49
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,Ichibei the Daredevil,0xd676,49
+0x94b0,Rogue Armor (H): Do,Chest,3,18,Ichibei the Daredevil,0xd676,49
+0x291b,Rogue Armor (H): Kote,Hands,3,18,Ichibei the Daredevil,0xd676,49
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,Ichibei the Daredevil,0xd676,49
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,Ichibei the Daredevil,0xd676,49
+0xe81a,Spear,Melee 1,3,18,Sweaty Mosaku,0x165,50
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,Sweaty Mosaku,0x165,50
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,Sweaty Mosaku,0x165,50
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,Sweaty Mosaku,0x165,50
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,Sweaty Mosaku,0x165,50
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,Sweaty Mosaku,0x165,50
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,Ginji the Slicer,0x2ea2,51
+0xb891,Tanegashima Matchlock,Ranged,3,18,Ginji the Slicer,0x2ea2,51
+0x831d,Thief Armor (L): Mengu,Head,3,18,Ginji the Slicer,0x2ea2,51
+0xadc6,Thief Armor (L): Do,Chest,3,18,Ginji the Slicer,0x2ea2,51
+0x715e,Thief Armor (L): Kote,Hands,3,18,Ginji the Slicer,0x2ea2,51
+0x7ce0,Thief Armor (L): Suneate,Feet,3,18,Ginji the Slicer,0x2ea2,51
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,Ginji the Slicer,0xb9ca,52
+0xb891,Tanegashima Matchlock,Ranged,3,18,Ginji the Slicer,0xb9ca,52
+0x831d,Thief Armor (L): Mengu,Head,3,18,Ginji the Slicer,0xb9ca,52
+0xadc6,Thief Armor (L): Do,Chest,3,18,Ginji the Slicer,0xb9ca,52
+0x715e,Thief Armor (L): Kote,Hands,3,18,Ginji the Slicer,0xb9ca,52
+0x7ce0,Thief Armor (L): Suneate,Feet,3,18,Ginji the Slicer,0xb9ca,52
+0x4a89,Armorcrusher Axe,Melee 1,3,18,(no name),0x8cf0,53
+0xa4e5,Footsoldier Armor (M): Jingasa,Head,3,18,(no name),0x8cf0,53
+0x426a,Footsoldier Armor (M): Do,Chest,3,18,(no name),0x8cf0,53
+0x715e,Thief Armor (L): Kote,Hands,3,18,(no name),0x8cf0,53
+0x28df,Footsoldier Armor (M): Hizayoroi,Legs,3,18,(no name),0x8cf0,53
+0x5862,Footsoldier Armor (M): Suneate,Feet,3,18,(no name),0x8cf0,53
+0xe409,Jumonji Spear,Melee 1,3,18,Ninja-ish,0xefd9,54
+0x3133,Scout Armor (L): Mengu,Head,3,18,Ninja-ish,0xefd9,54
+0x51d7,Scout Armor (L): Do,Chest,3,18,Ninja-ish,0xefd9,54
+0xaf5,Scout Armor (L): Kote,Hands,3,18,Ninja-ish,0xefd9,54
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,Ninja-ish,0xefd9,54
+0x7715,Scout Armor (L): Suneate,Feet,3,18,Ninja-ish,0xefd9,54
+0x756c,Bronze Hammer,Melee 1,3,18,IreneIsMyHero,0xbd85,55
+0xb891,Tanegashima Matchlock,Ranged,3,18,IreneIsMyHero,0xbd85,55
+0x444d,Bandit Armor (L): Mengu,Head,3,18,IreneIsMyHero,0xbd85,55
+0xadc6,Thief Armor (L): Do,Chest,3,18,IreneIsMyHero,0xbd85,55
+0xb5a0,Footsoldier Armor (M): Kote,Hands,3,18,IreneIsMyHero,0xbd85,55
+0xf758,Pirate Armor (L): Hizayoroi,Legs,3,18,IreneIsMyHero,0xbd85,55
+0x718b,Pirate Armor (L): Suneate,Feet,3,18,IreneIsMyHero,0xbd85,55
+0x4a89,Armorcrusher Axe,Melee 1,3,18,(no name),0x2145,56
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,(no name),0x2145,56
+0xbde0,Hero's Armor (H): Do,Chest,3,18,(no name),0x2145,56
+0xbcea,Ronin Armor (M): Kote,Hands,3,18,(no name),0x2145,56
+0x9acb,Ronin Armor (M): Hizayoroi,Legs,3,18,(no name),0x2145,56
+0xdac9,Ronin Armor (M): Suneate,Feet,3,18,(no name),0x2145,56
+0x29bc,Sasaho Spear,Melee 1,3,18,Holy_San,0x7fd9,57
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,Holy_San,0x7fd9,57
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,Holy_San,0x7fd9,57
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,Holy_San,0x7fd9,57
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,Holy_San,0x7fd9,57
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,Holy_San,0x7fd9,57
+0x29bc,Sasaho Spear,Melee 1,3,18,Holy_San,0x46d,58
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,Holy_San,0x46d,58
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,Holy_San,0x46d,58
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,Holy_San,0x46d,58
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,Holy_San,0x46d,58
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,Holy_San,0x46d,58
+0x4a89,Armorcrusher Axe,Melee 1,3,18,(no name),0xf6af,59
+0x7157,Longbow,Ranged,3,18,(no name),0xf6af,59
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,(no name),0xf6af,59
+0x94b0,Rogue Armor (H): Do,Chest,3,18,(no name),0xf6af,59
+0x291b,Rogue Armor (H): Kote,Hands,3,18,(no name),0xf6af,59
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,(no name),0xf6af,59
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,(no name),0xf6af,59
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,Teppei the Water Stone,0x4a55,60
+0x3133,Scout Armor (L): Mengu,Head,3,18,Teppei the Water Stone,0x4a55,60
+0x51d7,Scout Armor (L): Do,Chest,3,18,Teppei the Water Stone,0x4a55,60
+0xaf5,Scout Armor (L): Kote,Hands,3,18,Teppei the Water Stone,0x4a55,60
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,Teppei the Water Stone,0x4a55,60
+0x7715,Scout Armor (L): Suneate,Feet,3,18,Teppei the Water Stone,0x4a55,60
+0xae49,Yamato-den Tachi,Melee 1,4,4,Shibusawa Kou,0xd6e7,61
+0x7157,Longbow,Ranged,4,4,Shibusawa Kou,0xd6e7,61
+0x818,Unusual Armor (H): Mengu,Head,4,4,Shibusawa Kou,0xd6e7,61
+0x4be4,Unusual Armor (H): Do,Chest,4,4,Shibusawa Kou,0xd6e7,61
+0x40d0,Unusual Armor (H): Kote,Hands,4,4,Shibusawa Kou,0xd6e7,61
+0xd0b7,Unusual Armor (H): Hizayoroi,Legs,4,4,Shibusawa Kou,0xd6e7,61
+0xc494,Unusual Armor (H): Suneate,Feet,4,4,Shibusawa Kou,0xd6e7,61
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,Kansuke the Stubborn,0xeb83,62
+0x55e2,Yoryu Cannon,Ranged,3,18,Kansuke the Stubborn,0xeb83,62
+0xd4ea,Archer Garb: Hat,Head,3,18,Kansuke the Stubborn,0xeb83,62
+0xb52,Archer Garb: Robe,Chest,3,18,Kansuke the Stubborn,0xeb83,62
+0xd032,Archer Garb: Kote,Hands,3,18,Kansuke the Stubborn,0xeb83,62
+0xeaed,Archer Garb: Hakama,Legs,3,18,Kansuke the Stubborn,0xeb83,62
+0x5e79,Archer Garb: Waraji,Feet,3,18,Kansuke the Stubborn,0xeb83,62
+0x93a3,Bizen-den Tachi,Melee 1,3,18,Kenichi the Coward,0x1ec9,63
+0x3133,Scout Armor (L): Mengu,Head,3,18,Kenichi the Coward,0x1ec9,63
+0xadc6,Thief Armor (L): Do,Chest,3,18,Kenichi the Coward,0x1ec9,63
+0x854f,Bandit Armor (L): Kote,Hands,3,18,Kenichi the Coward,0x1ec9,63
+0xcbce,Thief Armor (L): Hizayoroi,Legs,3,18,Kenichi the Coward,0x1ec9,63
+0x7ce0,Thief Armor (L): Suneate,Feet,3,18,Kenichi the Coward,0x1ec9,63
+0x4987,Bizen Osafune,Melee 1,3,18,Dead Heat Matasaburo,0x753e,64
+0x7157,Longbow,Ranged,3,18,Dead Heat Matasaburo,0x753e,64
+0x5e9f,Ronin Armor (M): Mengu ,Head,3,18,Dead Heat Matasaburo,0x753e,64
+0xfd3b,Ronin Armor (M): Do,Chest,3,18,Dead Heat Matasaburo,0x753e,64
+0xbcea,Ronin Armor (M): Kote,Hands,3,18,Dead Heat Matasaburo,0x753e,64
+0x9acb,Ronin Armor (M): Hizayoroi,Legs,3,18,Dead Heat Matasaburo,0x753e,64
+0xdac9,Ronin Armor (M): Suneate,Feet,3,18,Dead Heat Matasaburo,0x753e,64
+0x8afa,Soshu-Den Dual Tachi,Melee 1,3,18,Suezoo,0xcd87,65
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,Suezoo,0xcd87,65
+0x94b0,Rogue Armor (H): Do,Chest,3,18,Suezoo,0xcd87,65
+0x291b,Rogue Armor (H): Kote,Hands,3,18,Suezoo,0xcd87,65
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,Suezoo,0xcd87,65
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,Suezoo,0xcd87,65
+0xe409,Jumonji Spear,Melee 1,3,18,Kyutaro the Pig,0x1f8a,66
+0x7157,Longbow,Ranged,3,18,Kyutaro the Pig,0x1f8a,66
+0xfdb0,Warlord Armor (H): Kabuto,Head,3,18,Kyutaro the Pig,0x1f8a,66
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,Kyutaro the Pig,0x1f8a,66
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,Kyutaro the Pig,0x1f8a,66
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,Kyutaro the Pig,0x1f8a,66
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,Kyutaro the Pig,0x1f8a,66
+0xa98a,Footsoldier's Spear,Melee 1,3,18,Sasuke the Ladder Performer,0x4a06,67
+0xfdb0,Warlord Armor (H): Kabuto,Head,3,18,Sasuke the Ladder Performer,0x4a06,67
+0x910,Warlord Armor (H): Do,Chest,3,18,Sasuke the Ladder Performer,0x4a06,67
+0x7e63,Warlord Armor (H): Kote,Hands,3,18,Sasuke the Ladder Performer,0x4a06,67
+0xc8db,Warlord Armor (H): Hizayoroi,Legs,3,18,Sasuke the Ladder Performer,0x4a06,67
+0x9956,Warlord Armor (H): Suneate,Feet,3,18,Sasuke the Ladder Performer,0x4a06,67
+0x9aa1,Bandit Axe,Melee 1,3,18,ninjasH8pirates,0xc1b6,68
+0x818,Unusual Armor (H): Mengu,Head,3,18,ninjasH8pirates,0xc1b6,68
+0x4be4,Unusual Armor (H): Do,Chest,3,18,ninjasH8pirates,0xc1b6,68
+0x40d0,Unusual Armor (H): Kote,Hands,3,18,ninjasH8pirates,0xc1b6,68
+0xd0b7,Unusual Armor (H): Hizayoroi,Legs,3,18,ninjasH8pirates,0xc1b6,68
+0xc494,Unusual Armor (H): Suneate,Feet,3,18,ninjasH8pirates,0xc1b6,68
+0xe409,Jumonji Spear,Melee 1,3,18,WannabeSamurai,0x1d85,69
+0x7157,Longbow,Ranged,3,18,WannabeSamurai,0x1d85,69
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,WannabeSamurai,0x1d85,69
+0x94b0,Rogue Armor (H): Do,Chest,3,18,WannabeSamurai,0x1d85,69
+0x291b,Rogue Armor (H): Kote,Hands,3,18,WannabeSamurai,0x1d85,69
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,WannabeSamurai,0x1d85,69
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,WannabeSamurai,0x1d85,69
+0x5942,Minoden Dual Tachi,Melee 1,3,18,_fudoshin_,0xba45,70
+0x3133,Scout Armor (L): Mengu,Head,3,18,_fudoshin_,0xba45,70
+0x51d7,Scout Armor (L): Do,Chest,3,18,_fudoshin_,0xba45,70
+0xaf5,Scout Armor (L): Kote,Hands,3,18,_fudoshin_,0xba45,70
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,_fudoshin_,0xba45,70
+0x7715,Scout Armor (L): Suneate,Feet,3,18,_fudoshin_,0xba45,70
+0xae9c,Bizen-den Uchigatana,Melee 1,3,18,Drunken Goro-Dayu,0xf105,71
+0x831d,Thief Armor (L): Mengu,Head,3,18,Drunken Goro-Dayu,0xf105,71
+0xadc6,Thief Armor (L): Do,Chest,3,18,Drunken Goro-Dayu,0xf105,71
+0x715e,Thief Armor (L): Kote,Hands,3,18,Drunken Goro-Dayu,0xf105,71
+0xcbce,Thief Armor (L): Hizayoroi,Legs,3,18,Drunken Goro-Dayu,0xf105,71
+0x7ce0,Thief Armor (L): Suneate,Feet,3,18,Drunken Goro-Dayu,0xf105,71
+0x74fa,Hakujin Kusarigama,Melee 1,3,18,Saizo the Entertainer,0xe323,72
+0xd4ea,Archer Garb: Hat,Head,3,18,Saizo the Entertainer,0xe323,72
+0xb52,Archer Garb: Robe,Chest,3,18,Saizo the Entertainer,0xe323,72
+0xd032,Archer Garb: Kote,Hands,3,18,Saizo the Entertainer,0xe323,72
+0xeaed,Archer Garb: Hakama,Legs,3,18,Saizo the Entertainer,0xe323,72
+0x5e79,Archer Garb: Waraji,Feet,3,18,Saizo the Entertainer,0xe323,72
+0x93a3,Bizen-den Tachi,Melee 1,3,18,Suezo the Carver,0xb6ab,73
+0xb891,Tanegashima Matchlock,Ranged,3,18,Suezo the Carver,0xb6ab,73
+0x3133,Scout Armor (L): Mengu,Head,3,18,Suezo the Carver,0xb6ab,73
+0x51d7,Scout Armor (L): Do,Chest,3,18,Suezo the Carver,0xb6ab,73
+0xaf5,Scout Armor (L): Kote,Hands,3,18,Suezo the Carver,0xb6ab,73
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,Suezo the Carver,0xb6ab,73
+0x7715,Scout Armor (L): Suneate,Feet,3,18,Suezo the Carver,0xb6ab,73
+0x92cf,Nagi-kusarigama,Melee 1,3,18,Shintaro the Immovable,0xf12f,74
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,Shintaro the Immovable,0xf12f,74
+0x94b0,Rogue Armor (H): Do,Chest,3,18,Shintaro the Immovable,0xf12f,74
+0x291b,Rogue Armor (H): Kote,Hands,3,18,Shintaro the Immovable,0xf12f,74
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,Shintaro the Immovable,0xf12f,74
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,Shintaro the Immovable,0xf12f,74
+0x8d64,Officer's Spear,Melee 1,3,18,Nose-Dive Yotaro,0x23aa,75
+0x444d,Bandit Armor (L): Mengu,Head,3,18,Nose-Dive Yotaro,0x23aa,75
+0x78bf,Bandit Armor (L): Do,Chest,3,18,Nose-Dive Yotaro,0x23aa,75
+0x854f,Bandit Armor (L): Kote,Hands,3,18,Nose-Dive Yotaro,0x23aa,75
+0x51ad,Bandit Armor (L): Hizayoroi,Legs,3,18,Nose-Dive Yotaro,0x23aa,75
+0x4685,Bandit Armor (L): Suneate,Feet,3,18,Nose-Dive Yotaro,0x23aa,75
+0x5713,Oak Hammer,Melee 1,3,18,Redbeard Kumazo,0x165e,76
+0x1e3d,Ravenwing Rifle,Ranged,3,18,Redbeard Kumazo,0x165e,76
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,Redbeard Kumazo,0x165e,76
+0x94b0,Rogue Armor (H): Do,Chest,3,18,Redbeard Kumazo,0x165e,76
+0x291b,Rogue Armor (H): Kote,Hands,3,18,Redbeard Kumazo,0x165e,76
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,Redbeard Kumazo,0x165e,76
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,Redbeard Kumazo,0x165e,76
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0x12c7,77
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0x12c7,77
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x12c7,77
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x12c7,77
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x12c7,77
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x12c7,77
+0x5942,Minoden Dual Tachi,Melee 1,3,18,dropped_by_izuna,0xe17,78
+0x41d5,Shinobi Apparel: Zukin,Head,3,18,dropped_by_izuna,0xe17,78
+0x91cd,Shinobi Apparel: Joi,Chest,3,18,dropped_by_izuna,0xe17,78
+0xa51c,Shinobi Apparel: Tekko,Hands,3,18,dropped_by_izuna,0xe17,78
+0xd10e,Shinobi Apparel: Hakama,Legs,3,18,dropped_by_izuna,0xe17,78
+0xcb61,Shinobi Apparel: Kyahan,Feet,3,18,dropped_by_izuna,0xe17,78
+0xd0b7,Unusual Armor (H): Hizayoroi,Legs,3,18,(no name),0x23c3,79
+0x74fa,Hakujin Kusarigama,Melee 1,3,18,KODAMANIA,0x3be8,80
+0x3133,Scout Armor (L): Mengu,Head,3,18,KODAMANIA,0x3be8,80
+0x51d7,Scout Armor (L): Do,Chest,3,18,KODAMANIA,0x3be8,80
+0xaf5,Scout Armor (L): Kote,Hands,3,18,KODAMANIA,0x3be8,80
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,KODAMANIA,0x3be8,80
+0x7715,Scout Armor (L): Suneate,Feet,3,18,KODAMANIA,0x3be8,80
+0x956b,Haja the Evil-Crusher,Melee 1,3,18,(no name),0xbb33,81
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,(no name),0xbb33,81
+0xeeee,Mariner's Shirt,Chest,3,18,(no name),0xbb33,81
+0x9929,Mariner's Pants,Legs,3,18,(no name),0xbb33,81
+0x2247,Mariner's Boots,Feet,3,18,(no name),0xbb33,81
+0x752a,Kiku-Ichimonji,Melee 1,3,18,(no name),0x9c77,82
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,(no name),0x9c77,82
+0x94b0,Rogue Armor (H): Do,Chest,3,18,(no name),0x9c77,82
+0x291b,Rogue Armor (H): Kote,Hands,3,18,(no name),0x9c77,82
+0x3871,Brawler's Armor (M): Hizayoroi,Legs,3,18,(no name),0x9c77,82
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,(no name),0x9c77,82
+0x756c,Bronze Hammer,Melee 1,3,18,(no name),0xd762,83
+0xfdb0,Warlord Armor (H): Kabuto,Head,3,18,(no name),0xd762,83
+0x9b22,Veteran's Armor (M): Do,Chest,3,18,(no name),0xd762,83
+0x7e63,Warlord Armor (H): Kote,Hands,3,18,(no name),0xd762,83
+0xc8db,Warlord Armor (H): Hizayoroi,Legs,3,18,(no name),0xd762,83
+0x9956,Warlord Armor (H): Suneate,Feet,3,18,(no name),0xd762,83
+0x3276,Senjuin Uchigatana,Melee 1,4,4,Sosuke the Headstrong,0x8d63,84
+0xfdb0,Warlord Armor (H): Kabuto,Head,4,4,Sosuke the Headstrong,0x8d63,84
+0x910,Warlord Armor (H): Do,Chest,4,4,Sosuke the Headstrong,0x8d63,84
+0x7e63,Warlord Armor (H): Kote,Hands,4,4,Sosuke the Headstrong,0x8d63,84
+0xc8db,Warlord Armor (H): Hizayoroi,Legs,4,4,Sosuke the Headstrong,0x8d63,84
+0x9956,Warlord Armor (H): Suneate,Feet,4,4,Sosuke the Headstrong,0x8d63,84
+0x4987,Bizen Osafune,Melee 1,3,18,(no name),0x24e1,85
+0x3133,Scout Armor (L): Mengu,Head,3,18,(no name),0x24e1,85
+0x51d7,Scout Armor (L): Do,Chest,3,18,(no name),0x24e1,85
+0xaf5,Scout Armor (L): Kote,Hands,3,18,(no name),0x24e1,85
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,(no name),0x24e1,85
+0x7715,Scout Armor (L): Suneate,Feet,3,18,(no name),0x24e1,85
+0x4987,Bizen Osafune,Melee 1,4,4,Takezaki Suenaga,0xcda4,86
+0xdb0a,Shigedo Longbow,Ranged,4,4,Takezaki Suenaga,0xcda4,86
+0x4598,Golden Shachi Zudate Kabuto,Head,4,4,Takezaki Suenaga,0xcda4,86
+0xbfb3,Guard Armor (H): Do,Chest,3,18,Takezaki Suenaga,0xcda4,86
+0xbaed,Guard Armor (H): Kote,Hands,4,4,Takezaki Suenaga,0xcda4,86
+0x10e6,Guard Armor (H): Hizayoroi,Legs,3,18,Takezaki Suenaga,0xcda4,86
+0x6892,Guard Armor (H): Suneate,Feet,3,18,Takezaki Suenaga,0xcda4,86
+0xe409,Jumonji Spear,Melee 1,3,18,(no name),0x879a,87
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x879a,87
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x879a,87
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x879a,87
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x879a,87
+0x9aa1,Bandit Axe,Melee 1,3,18,30in18,0xb2cb,88
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,30in18,0xb2cb,88
+0x94b0,Rogue Armor (H): Do,Chest,3,18,30in18,0xb2cb,88
+0x291b,Rogue Armor (H): Kote,Hands,3,18,30in18,0xb2cb,88
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,30in18,0xb2cb,88
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,30in18,0xb2cb,88
+0x4a89,Armorcrusher Axe,Melee 1,3,18,(no name),0x28e7,89
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,(no name),0x28e7,89
+0x94b0,Rogue Armor (H): Do,Chest,3,18,(no name),0x28e7,89
+0x291b,Rogue Armor (H): Kote,Hands,3,18,(no name),0x28e7,89
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,(no name),0x28e7,89
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,(no name),0x28e7,89
+0x8d64,Officer's Spear,Melee 1,3,18,Samanosuke the Bloodthirsty,0x52d0,90
+0x51f9,Yamabushi Apparel: Joi,Chest,3,18,Samanosuke the Bloodthirsty,0x52d0,90
+0xcb5c,Yamabushi Apparel: Tekko,Hands,3,18,Samanosuke the Bloodthirsty,0x52d0,90
+0xda39,Yamabushi Apparel: Hakama,Legs,3,18,Samanosuke the Bloodthirsty,0x52d0,90
+0x2bff,Yamabushi Apparel: Waraji,Feet,3,18,Samanosuke the Bloodthirsty,0x52d0,90
+0xf228,Kabuto-wari Axe,Melee 1,3,18,Gonzo the Devourer,0x89dc,91
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,Gonzo the Devourer,0x89dc,91
+0xbde0,Hero's Armor (H): Do,Chest,3,18,Gonzo the Devourer,0x89dc,91
+0xce08,Hero's Armor (H): Kote,Hands,3,18,Gonzo the Devourer,0x89dc,91
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,Gonzo the Devourer,0x89dc,91
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,Gonzo the Devourer,0x89dc,91
+0x8c70,Vassal's Jumonji Spear,Melee 1,3,18,Unlucky Yu,0x884f,92
+0x3993,Vassal's Armor (M): Kabuto,Head,3,18,Unlucky Yu,0x884f,92
+0xde8c,Vassal's Armor (M): Do,Chest,3,18,Unlucky Yu,0x884f,92
+0x22d3,Vassal's Armor (M): Kote,Hands,3,18,Unlucky Yu,0x884f,92
+0x2c37,Vassal's Armor (M): Hizayoroi,Legs,3,18,Unlucky Yu,0x884f,92
+0x3e41,Vassal's Armor (M): Suneate,Feet,3,18,Unlucky Yu,0x884f,92
+0xeb1c,Seki-Forged Dual Tachi,Melee 1,3,18,Shokichi the Combustible,0x158e,93
+0xad6e,Yamabushi Apparel: Tokin,Head,3,18,Shokichi the Combustible,0x158e,93
+0x51f9,Yamabushi Apparel: Joi,Chest,3,18,Shokichi the Combustible,0x158e,93
+0xcb5c,Yamabushi Apparel: Tekko,Hands,3,18,Shokichi the Combustible,0x158e,93
+0xda39,Yamabushi Apparel: Hakama,Legs,3,18,Shokichi the Combustible,0x158e,93
+0x2bff,Yamabushi Apparel: Waraji,Feet,3,18,Shokichi the Combustible,0x158e,93
+0x99ba,Captain's Spear,Melee 1,3,18,Yajirobei the Tightrope Walker,0x4966,94
+0xd4ea,Archer Garb: Hat,Head,3,18,Yajirobei the Tightrope Walker,0x4966,94
+0xb52,Archer Garb: Robe,Chest,3,18,Yajirobei the Tightrope Walker,0x4966,94
+0xd032,Archer Garb: Kote,Hands,3,18,Yajirobei the Tightrope Walker,0x4966,94
+0xeaed,Archer Garb: Hakama,Legs,3,18,Yajirobei the Tightrope Walker,0x4966,94
+0x5e79,Archer Garb: Waraji,Feet,3,18,Yajirobei the Tightrope Walker,0x4966,94
+0x3276,Senjuin Uchigatana,Melee 1,3,18,Kinbei the Reckless,0xcff6,95
+0xf0a5,Kunitomo Rifle,Ranged,3,18,Kinbei the Reckless,0xcff6,95
+0x850a,Rifle Captain's Armor (L): Kabuto,Head,3,18,Kinbei the Reckless,0xcff6,95
+0x4b0d,Rifle Captain's Armor (L): Do,Chest,3,18,Kinbei the Reckless,0xcff6,95
+0x4b0d,Rifle Captain's Armor (L): Do,Hands,3,18,Kinbei the Reckless,0xcff6,95
+0xc8d6,Rifle Captain's Armor (L): Hizayoroi,Legs,3,18,Kinbei the Reckless,0xcff6,95
+0x54ce,Rifle Captain's Armor (L): Suneate,Feet,3,18,Kinbei the Reckless,0xcff6,95
+0x666f,Senjuin Tachi,Melee 1,3,18,Samurai_Gaiden,0xbbaa,96
+0xbb64,Wakan Kabuto,Head,3,18,Samurai_Gaiden,0xbbaa,96
+0x1620,Ambush Unit Armor (M): Do,Chest,3,18,Samurai_Gaiden,0xbbaa,96
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,18,Samurai_Gaiden,0xbbaa,96
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,18,Samurai_Gaiden,0xbbaa,96
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,18,Samurai_Gaiden,0xbbaa,96
+0x99ba,Captain's Spear,Melee 1,3,18,#ReadyToDie,0xa1a2,97
+0x41d5,Shinobi Apparel: Zukin,Head,3,18,#ReadyToDie,0xa1a2,97
+0x91cd,Shinobi Apparel: Joi,Chest,3,18,#ReadyToDie,0xa1a2,97
+0xa51c,Shinobi Apparel: Tekko,Hands,3,18,#ReadyToDie,0xa1a2,97
+0xd10e,Shinobi Apparel: Hakama,Legs,3,18,#ReadyToDie,0xa1a2,97
+0xcb61,Shinobi Apparel: Kyahan,Feet,3,18,#ReadyToDie,0xa1a2,97
+0x8c70,Vassal's Jumonji Spear,Melee 1,3,18,(no name),0x981b,98
+0x3993,Vassal's Armor (M): Kabuto,Head,3,18,(no name),0x981b,98
+0xde8c,Vassal's Armor (M): Do,Chest,3,18,(no name),0x981b,98
+0x22d3,Vassal's Armor (M): Kote,Hands,3,18,(no name),0x981b,98
+0x2c37,Vassal's Armor (M): Hizayoroi,Legs,3,18,(no name),0x981b,98
+0x3e41,Vassal's Armor (M): Suneate,Feet,3,18,(no name),0x981b,98
+0x15ef,Seki Kanenori Dual Uchigatana,Melee 1,3,18,(no name),0xbbd2,99
+0xac2,Ambush Unit Armor (M): Kabuto,Head,3,18,(no name),0xbbd2,99
+0x1620,Ambush Unit Armor (M): Do,Chest,3,18,(no name),0xbbd2,99
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,18,(no name),0xbbd2,99
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,18,(no name),0xbbd2,99
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,18,(no name),0xbbd2,99
+0x666f,Senjuin Tachi,Melee 1,3,18,Gyosuke the River Rider,0xf53f,100
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,Gyosuke the River Rider,0xf53f,100
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,Gyosuke the River Rider,0xf53f,100
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,Gyosuke the River Rider,0xf53f,100
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,Gyosuke the River Rider,0xf53f,100
+0xfd64,Hooked Kusarigama,Melee 1,3,18,Heisaku the Missing,0x9a9c,101
+0x850a,Rifle Captain's Armor (L): Kabuto,Head,3,18,Heisaku the Missing,0x9a9c,101
+0x4b0d,Rifle Captain's Armor (L): Do,Chest,3,18,Heisaku the Missing,0x9a9c,101
+0x4b0d,Rifle Captain's Armor (L): Do,Hands,3,18,Heisaku the Missing,0x9a9c,101
+0xc8d6,Rifle Captain's Armor (L): Hizayoroi,Legs,3,18,Heisaku the Missing,0x9a9c,101
+0x54ce,Rifle Captain's Armor (L): Suneate,Feet,3,18,Heisaku the Missing,0x9a9c,101
+0xbd1a,Greatspear,Melee 1,3,18,Miura Fusakiyo,0x7768,102
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,3,18,Miura Fusakiyo,0x7768,102
+0x1597,Unit Leader's Armor (M): Do,Chest,3,18,Miura Fusakiyo,0x7768,102
+0x603,Unit Leader's Armor (M): Kote,Hands,3,18,Miura Fusakiyo,0x7768,102
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,3,18,Miura Fusakiyo,0x7768,102
+0xea27,Unit Leader's Armor (M): Suneate,Feet,3,18,Miura Fusakiyo,0x7768,102
+0xeb7c,Hosho Sadayoshi,Melee 1,4,4,Sue Harukata,0x1f0,103
+0xdb0a,Shigedo Longbow,Ranged,4,4,Sue Harukata,0x1f0,103
+0xbc0f,Khakkara Ushirodate Kabuto,Head,4,4,Sue Harukata,0x1f0,103
+0xe937,Western Warlord's Armor (M): Do,Chest,4,4,Sue Harukata,0x1f0,103
+0x2ca,Western Warlord's Armor (M): Kote,Hands,4,4,Sue Harukata,0x1f0,103
+0x6c6f,Western Warlord's Armor (M): Hizayoroi,Legs,4,4,Sue Harukata,0x1f0,103
+0x3d35,Western Warlord's Armor (M): Suneate,Feet,4,4,Sue Harukata,0x1f0,103
+0x52c0,Yari-ori Hammer,Melee 1,3,18,Genshin07,0x294c,104
+0x7157,Longbow,Ranged,3,18,Genshin07,0x294c,104
+0x995,Heike Armor (H): Kabuto,Head,3,18,Genshin07,0x294c,104
+0xcb51,Heike Armor (H): Do,Chest,3,18,Genshin07,0x294c,104
+0x1671,Heike Armor (H): Kote,Hands,3,18,Genshin07,0x294c,104
+0xb3a4,Heike Armor (H): Hizayoroi,Legs,3,18,Genshin07,0x294c,104
+0xd0b1,Heike Armor (H): Suneate,Feet,3,18,Genshin07,0x294c,104
+0xbd1a,Greatspear,Melee 1,3,18,NIOH_Senpai,0x685c,105
+0x7157,Longbow,Ranged,3,18,NIOH_Senpai,0x685c,105
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,NIOH_Senpai,0x685c,105
+0xbde0,Hero's Armor (H): Do,Chest,3,18,NIOH_Senpai,0x685c,105
+0xce08,Hero's Armor (H): Kote,Hands,3,18,NIOH_Senpai,0x685c,105
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,NIOH_Senpai,0x685c,105
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,NIOH_Senpai,0x685c,105
+0x343d,Taima Kuniyuki,Melee 1,4,4,Oka Kunitaka,0xc6a4,106
+0x6576,Tokiwa Hand Cannon,Ranged,4,4,Oka Kunitaka,0xc6a4,106
+0x24be,Tokan Kabuto,Head,4,4,Oka Kunitaka,0xc6a4,106
+0x6ce8,Tatenashi: Do,Chest,4,4,Oka Kunitaka,0xc6a4,106
+0xa7dc,Tatenashi: Kote,Hands,4,4,Oka Kunitaka,0xc6a4,106
+0xce7,Tatenashi: Hizayoroi,Legs,4,4,Oka Kunitaka,0xc6a4,106
+0x4c3c,Tatenashi: Suneate,Feet,4,4,Oka Kunitaka,0xc6a4,106
+0xeb7c,Hosho Sadayoshi,Melee 1,3,18,Tatsuo the Slob,0x36dc,107
+0x444d,Bandit Armor (L): Mengu,Head,3,18,Tatsuo the Slob,0x36dc,107
+0x78bf,Bandit Armor (L): Do,Chest,3,18,Tatsuo the Slob,0x36dc,107
+0x51ad,Bandit Armor (L): Hizayoroi,Legs,3,18,Tatsuo the Slob,0x36dc,107
+0x7715,Scout Armor (L): Suneate,Feet,3,18,Tatsuo the Slob,0x36dc,107
+0x8c70,Vassal's Jumonji Spear,Melee 1,3,18,Tasaemon the Sadistic,0x4170,108
+0xac2,Ambush Unit Armor (M): Kabuto,Head,3,18,Tasaemon the Sadistic,0x4170,108
+0x1620,Ambush Unit Armor (M): Do,Chest,3,18,Tasaemon the Sadistic,0x4170,108
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,18,Tasaemon the Sadistic,0x4170,108
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,18,Tasaemon the Sadistic,0x4170,108
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,18,Tasaemon the Sadistic,0x4170,108
+0x32a,Masakari Axe,Melee 1,3,18,Maruemon the Altruistic,0x1adf,109
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,Maruemon the Altruistic,0x1adf,109
+0xbde0,Hero's Armor (H): Do,Chest,3,18,Maruemon the Altruistic,0x1adf,109
+0xce08,Hero's Armor (H): Kote,Hands,3,18,Maruemon the Altruistic,0x1adf,109
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,Maruemon the Altruistic,0x1adf,109
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,Maruemon the Altruistic,0x1adf,109
+0x9a55,Seki Kaneyoshi Dual Tachi,Melee 1,3,18,Soemon the Lady Transporter,0x5311,110
+0xe442,Guard Armor (H): Kabuto,Head,3,18,Soemon the Lady Transporter,0x5311,110
+0xbfb3,Guard Armor (H): Do,Chest,3,18,Soemon the Lady Transporter,0x5311,110
+0xbaed,Guard Armor (H): Kote,Hands,3,18,Soemon the Lady Transporter,0x5311,110
+0x10e6,Guard Armor (H): Hizayoroi,Legs,3,18,Soemon the Lady Transporter,0x5311,110
+0x6892,Guard Armor (H): Suneate,Feet,3,18,Soemon the Lady Transporter,0x5311,110
+0x4e76,Nokizaru Kusarigama,Melee 1,3,18,Kamekichi the Widow Killer,0xd21b,111
+0xf244,Bowman's Armor: Kasa,Head,3,18,Kamekichi the Widow Killer,0xd21b,111
+0xd281,Bowman's Armor: Joi,Chest,3,18,Kamekichi the Widow Killer,0xd21b,111
+0xf29a,Bowman's Armor: Kote,Hands,3,18,Kamekichi the Widow Killer,0xd21b,111
+0x568e,Bowman's Armor: Hakama,Legs,3,18,Kamekichi the Widow Killer,0xd21b,111
+0x1638,Bowman's Armor: Waraji,Feet,3,18,Kamekichi the Widow Killer,0xd21b,111
+0xbd1a,Greatspear,Melee 1,3,18,ZACK,0x8836,112
+0x5e9f,Ronin Armor (M): Mengu ,Head,3,18,ZACK,0x8836,112
+0xfd3b,Ronin Armor (M): Do,Chest,3,18,ZACK,0x8836,112
+0xbcea,Ronin Armor (M): Kote,Hands,3,18,ZACK,0x8836,112
+0x9acb,Ronin Armor (M): Hizayoroi,Legs,3,18,ZACK,0x8836,112
+0xdac9,Ronin Armor (M): Suneate,Feet,3,18,ZACK,0x8836,112
+0x15ef,Seki Kanenori Dual Uchigatana,Melee 1,3,18,Bloody Kawa'an,0x3cd8,113
+0xd4ea,Archer Garb: Hat,Head,3,18,Bloody Kawa'an,0x3cd8,113
+0xb52,Archer Garb: Robe,Chest,3,18,Bloody Kawa'an,0x3cd8,113
+0xd032,Archer Garb: Kote,Hands,3,18,Bloody Kawa'an,0x3cd8,113
+0xeaed,Archer Garb: Hakama,Legs,3,18,Bloody Kawa'an,0x3cd8,113
+0x5e79,Archer Garb: Waraji,Feet,3,18,Bloody Kawa'an,0x3cd8,113
+0x4a89,Armorcrusher Axe,Melee 1,3,18,(no name),0xe2c7,114
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,(no name),0xe2c7,114
+0xbde0,Hero's Armor (H): Do,Chest,3,18,(no name),0xe2c7,114
+0xce08,Hero's Armor (H): Kote,Hands,3,18,(no name),0xe2c7,114
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,(no name),0xe2c7,114
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,(no name),0xe2c7,114
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,(no name),0x9346,115
+0xfdb0,Warlord Armor (H): Kabuto,Head,3,18,(no name),0x9346,115
+0x94b0,Rogue Armor (H): Do,Chest,3,18,(no name),0x9346,115
+0x291b,Rogue Armor (H): Kote,Hands,3,18,(no name),0x9346,115
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,(no name),0x9346,115
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,(no name),0x9346,115
+0x756c,Bronze Hammer,Melee 1,3,18,(no name),0x1474,116
+0x5e9f,Ronin Armor (M): Mengu ,Head,3,18,(no name),0x1474,116
+0xfd3b,Ronin Armor (M): Do,Chest,3,18,(no name),0x1474,116
+0xbcea,Ronin Armor (M): Kote,Hands,3,18,(no name),0x1474,116
+0x9acb,Ronin Armor (M): Hizayoroi,Legs,3,18,(no name),0x1474,116
+0xdac9,Ronin Armor (M): Suneate,Feet,3,18,(no name),0x1474,116
+0x29bc,Sasaho Spear,Melee 1,3,18,(no name),0x4a6e,117
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0x4a6e,117
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x4a6e,117
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x4a6e,117
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x4a6e,117
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x4a6e,117
+0x4a89,Armorcrusher Axe,Melee 1,3,18,(no name),0xc817,118
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,(no name),0xc817,118
+0xbde0,Hero's Armor (H): Do,Chest,3,18,(no name),0xc817,118
+0xce08,Hero's Armor (H): Kote,Hands,3,18,(no name),0xc817,118
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,(no name),0xc817,118
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,(no name),0xc817,118
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0x8650,119
+0xd4ea,Archer Garb: Hat,Head,3,18,(no name),0x8650,119
+0xb52,Archer Garb: Robe,Chest,3,18,(no name),0x8650,119
+0xd032,Archer Garb: Kote,Hands,3,18,(no name),0x8650,119
+0xeaed,Archer Garb: Hakama,Legs,3,18,(no name),0x8650,119
+0x5e79,Archer Garb: Waraji,Feet,3,18,(no name),0x8650,119
+0x106f,Warrior Monk's Hammer,Melee 1,4,4,Mori Bomaru,0xd6a5,120
+0xc1a4,Tate-ugachi Bow,Ranged,4,4,Mori Bomaru,0xd6a5,120
+0xd4ea,Archer Garb: Hat,Head,4,4,Mori Bomaru,0xd6a5,120
+0xb52,Archer Garb: Robe,Chest,4,4,Mori Bomaru,0xd6a5,120
+0xd4ea,Archer Garb: Hat,Hands,4,4,Mori Bomaru,0xd6a5,120
+0xeaed,Archer Garb: Hakama,Legs,4,4,Mori Bomaru,0xd6a5,120
+0x5e79,Archer Garb: Waraji,Feet,4,4,Mori Bomaru,0xd6a5,120
+0xef01,Iwatsuki Jumonji Spear,Melee 1,4,4,Mori Rikimaru,0xd30d,121
+0x6e8f,Sakai Rifle,Ranged,4,4,Mori Rikimaru,0xd30d,121
+0x850a,Rifle Captain's Armor (L): Kabuto,Head,4,4,Mori Rikimaru,0xd30d,121
+0x4b0d,Rifle Captain's Armor (L): Do,Chest,4,4,Mori Rikimaru,0xd30d,121
+0xb0a8,Rifle Captain's Armor (L): Kote,Hands,4,4,Mori Rikimaru,0xd30d,121
+0xc8d6,Rifle Captain's Armor (L): Hizayoroi,Legs,4,4,Mori Rikimaru,0xd30d,121
+0x54ce,Rifle Captain's Armor (L): Suneate,Feet,4,4,Mori Rikimaru,0xd30d,121
+0x5a28,Hasebe Kunishige Dual Katana,Melee 1,4,4,Mori Ranmaru,0x8c2,122
+0x193b,Rokuji-myogo Kabuto,Head,4,4,Mori Ranmaru,0x8c2,122
+0xf12c,Genji Armor (H): Do,Chest,4,4,Mori Ranmaru,0x8c2,122
+0x4023,Genji Armor (H): Kote,Hands,4,4,Mori Ranmaru,0x8c2,122
+0xc471,Genji Armor (H): Hizayoroi,Legs,4,4,Mori Ranmaru,0x8c2,122
+0xd45a,Genji Armor (H): Suneate,Feet,4,4,Mori Ranmaru,0x8c2,122
+0x4a89,Armorcrusher Axe,Melee 1,3,18,Hercules Yashamaru,0xb6b5,123
+0xb891,Tanegashima Matchlock,Ranged,3,18,Hercules Yashamaru,0xb6b5,123
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,Hercules Yashamaru,0xb6b5,123
+0xc75c,Brawler's Armor (M): Do,Chest,3,18,Hercules Yashamaru,0xb6b5,123
+0x2640,Brawler's Armor (M): Kote,Hands,3,18,Hercules Yashamaru,0xb6b5,123
+0x3871,Brawler's Armor (M): Hizayoroi,Legs,3,18,Hercules Yashamaru,0xb6b5,123
+0xe5ea,Brawler's Armor (M): Suneate,Feet,3,18,Hercules Yashamaru,0xb6b5,123
+0x752a,Kiku-Ichimonji,Melee 1,3,18,Ginji the Slicer,0xb892,124
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Ginji the Slicer,0xb892,124
+0xada2,Warrior Armor (H): Do,Chest,3,18,Ginji the Slicer,0xb892,124
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Ginji the Slicer,0xb892,124
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Ginji the Slicer,0xb892,124
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Ginji the Slicer,0xb892,124
+0x1080,Togakushi Kusarigama,Melee 1,3,18,Chosuke the Grand,0x5363,125
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Chosuke the Grand,0x5363,125
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Chosuke the Grand,0x5363,125
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,Chosuke the Grand,0x5363,125
+0x5a28,Hasebe Kunishige Dual Katana,Melee 1,3,18,Sarutahiko the Braggart,0x507b,126
+0xe206,Onmyo Mage's Hunting Gear: Eboshi,Head,3,18,Sarutahiko the Braggart,0x507b,126
+0xdbdb,Onmyo Mage's Hunting Gear: Joi,Chest,3,18,Sarutahiko the Braggart,0x507b,126
+0x61a,Onmyo Mage's Hunting Gear: Tekko,Hands,3,18,Sarutahiko the Braggart,0x507b,126
+0xb0cb,Onmyo Mage's Hunting Gear: Hakama,Legs,3,18,Sarutahiko the Braggart,0x507b,126
+0xe4e4,Onmyo Mage's Hunting Gear: Kutsu,Feet,3,18,Sarutahiko the Braggart,0x507b,126
+0x5a28,Hasebe Kunishige Dual Katana,Melee 1,3,18,Sarutahiko the Braggart,0x9e30,127
+0xe206,Onmyo Mage's Hunting Gear: Eboshi,Head,3,18,Sarutahiko the Braggart,0x9e30,127
+0xdbdb,Onmyo Mage's Hunting Gear: Joi,Chest,3,18,Sarutahiko the Braggart,0x9e30,127
+0x61a,Onmyo Mage's Hunting Gear: Tekko,Hands,3,18,Sarutahiko the Braggart,0x9e30,127
+0xb0cb,Onmyo Mage's Hunting Gear: Hakama,Legs,3,18,Sarutahiko the Braggart,0x9e30,127
+0xe4e4,Onmyo Mage's Hunting Gear: Kutsu,Feet,3,18,Sarutahiko the Braggart,0x9e30,127
+0x5905,Mikazuki Kusarigama,Melee 1,3,18,Jozunweinn,0x3ee3,128
+0x7157,Longbow,Ranged,3,18,Jozunweinn,0x3ee3,128
+0x9526,Onmyo Mage's Suikan: Eboshi,Head,3,18,Jozunweinn,0x3ee3,128
+0x56af,Onmyo Mage's Suikan: Joi,Chest,3,18,Jozunweinn,0x3ee3,128
+0xd9b9,Onmyo Mage's Suikan: Tekko,Hands,3,18,Jozunweinn,0x3ee3,128
+0x699e,Onmyo Mage's Suikan: Hakama,Legs,3,18,Jozunweinn,0x3ee3,128
+0x1ea5,Onmyo Mage's Suikan: Kutsu,Feet,3,18,Jozunweinn,0x3ee3,128
+0xc9f8,Lacquered Spear,Melee 1,3,18,Dr. Smith,0x41c,129
+0xc227,Kuro-Garasu Armor (L): Mengu,Head,3,18,Dr. Smith,0x41c,129
+0xbfb8,Kuro-Garasu Armor (L): Do,Chest,3,18,Dr. Smith,0x41c,129
+0x7dfa,Kuro-Garasu Armor (L): Kote,Hands,3,18,Dr. Smith,0x41c,129
+0xce82,Kuro-Garasu Armor (L): Hizayoroi,Legs,3,18,Dr. Smith,0x41c,129
+0x2b2a,Kuro-Garasu Armor (L): Suneate,Feet,3,18,Dr. Smith,0x41c,129
+0xf991,Brute's Axe,Melee 1,3,18,GARI,0x300d,130
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,GARI,0x300d,130
+0xbde0,Hero's Armor (H): Do,Chest,3,18,GARI,0x300d,130
+0xce08,Hero's Armor (H): Kote,Hands,3,18,GARI,0x300d,130
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,GARI,0x300d,130
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,GARI,0x300d,130
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,Ukihiko the Frenzied,0x26d8,131
+0xc1a4,Tate-ugachi Bow,Ranged,3,18,Ukihiko the Frenzied,0x26d8,131
+0x2893,Tengu Visor,Head,4,4,Ukihiko the Frenzied,0x26d8,131
+0xc67c,Battlewise Armor (M): Do,Chest,3,18,Ukihiko the Frenzied,0x26d8,131
+0xbda2,Battlewise Armor (M): Kote,Hands,3,18,Ukihiko the Frenzied,0x26d8,131
+0x1389,Battlewise Armor (M): Hizayoroi,Legs,3,18,Ukihiko the Frenzied,0x26d8,131
+0x505e,Battlewise Armor (M): Suneate,Feet,3,18,Ukihiko the Frenzied,0x26d8,131
+0x343d,Taima Kuniyuki,Melee 1,3,18,Shoemon the Arrogant,0x189d,132
+0xeec,Frontline Warrior's Armor (M): Kabuto,Head,3,18,Shoemon the Arrogant,0x189d,132
+0xe3eb,Frontline Warrior's Armor (M): Do,Chest,3,18,Shoemon the Arrogant,0x189d,132
+0xe28e,Frontline Warrior's Armor (M): Kote,Hands,3,18,Shoemon the Arrogant,0x189d,132
+0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,Legs,3,18,Shoemon the Arrogant,0x189d,132
+0xbc27,Frontline Warrior's Armor (M): Suneate,Feet,3,18,Shoemon the Arrogant,0x189d,132
+0x343d,Taima Kuniyuki,Melee 1,3,18,Shoemon the Arrogant,0x344d,133
+0xeec,Frontline Warrior's Armor (M): Kabuto,Head,3,18,Shoemon the Arrogant,0x344d,133
+0xe3eb,Frontline Warrior's Armor (M): Do,Chest,3,18,Shoemon the Arrogant,0x344d,133
+0xe28e,Frontline Warrior's Armor (M): Kote,Hands,3,18,Shoemon the Arrogant,0x344d,133
+0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,Legs,3,18,Shoemon the Arrogant,0x344d,133
+0xbc27,Frontline Warrior's Armor (M): Suneate,Feet,3,18,Shoemon the Arrogant,0x344d,133
+0x41a7,Soshu Masamune Dual Katana,Melee 1,4,4,Momochi Tanba,0x2944,134
+0xc1a4,Tate-ugachi Bow,Ranged,4,4,Momochi Tanba,0x2944,134
+0x77d4,Old Sage Visor,Head,4,4,Momochi Tanba,0x2944,134
+0x488e,Frontline Armor (L): Do,Chest,4,4,Momochi Tanba,0x2944,134
+0xaf1,Frontline Armor (L): Kote,Hands,4,4,Momochi Tanba,0x2944,134
+0x922b,Frontline Armor (L): Hizayoroi,Legs,4,4,Momochi Tanba,0x2944,134
+0x145,Frontline Armor (L): Suneate,Feet,4,4,Momochi Tanba,0x2944,134
+0x5bad,Fuma Kusarigama,Melee 1,4,4,Morita Joun,0x1d5d,135
+0x6e8f,Sakai Rifle,Ranged,4,4,Morita Joun,0x1d5d,135
+0x74a,Female Demon Visor,Head,4,4,Morita Joun,0x1d5d,135
+0x8a06,Iga Jonin Apparel: Do,Chest,4,4,Morita Joun,0x1d5d,135
+0x954b,Iga Jonin Apparel: Kote,Hands,4,4,Morita Joun,0x1d5d,135
+0xc60d,Iga Jonin Apparel: Hizayoroi,Legs,4,4,Morita Joun,0x1d5d,135
+0xabe3,Iga Jonin Apparel: Suneate,Feet,4,4,Morita Joun,0x1d5d,135
+0x790f,Atagi Sadamune,Melee 1,3,18,Shadow Warriors,0x925,136
+0x359c,Chunin Apparel: Zukin,Head,3,18,Shadow Warriors,0x925,136
+0x9b6a,Chunin Apparel: Joi,Chest,3,18,Shadow Warriors,0x925,136
+0x8983,Chunin Apparel: Tekko,Hands,3,18,Shadow Warriors,0x925,136
+0x104c,Chunin Apparel: Hakama,Legs,3,18,Shadow Warriors,0x925,136
+0x7920,Chunin Apparel: Kyahan,Feet,3,18,Shadow Warriors,0x925,136
+0x4fdc,Kamedoshi Spear,Melee 1,3,18,oinin_AYANE,0x5ec5,137
+0xc227,Kuro-Garasu Armor (L): Mengu,Head,3,18,oinin_AYANE,0x5ec5,137
+0xbfb8,Kuro-Garasu Armor (L): Do,Chest,3,18,oinin_AYANE,0x5ec5,137
+0x7dfa,Kuro-Garasu Armor (L): Kote,Hands,3,18,oinin_AYANE,0x5ec5,137
+0xce82,Kuro-Garasu Armor (L): Hizayoroi,Legs,3,18,oinin_AYANE,0x5ec5,137
+0x2b2a,Kuro-Garasu Armor (L): Suneate,Feet,3,18,oinin_AYANE,0x5ec5,137
+0x1e6,Chunin's Kusarigama,Melee 1,3,18,nukenin_KASUMI,0xbf75,138
+0x359c,Chunin Apparel: Zukin,Head,3,18,nukenin_KASUMI,0xbf75,138
+0x9b6a,Chunin Apparel: Joi,Chest,3,18,nukenin_KASUMI,0xbf75,138
+0x8983,Chunin Apparel: Tekko,Hands,3,18,nukenin_KASUMI,0xbf75,138
+0x104c,Chunin Apparel: Hakama,Legs,3,18,nukenin_KASUMI,0xbf75,138
+0x7920,Chunin Apparel: Kyahan,Feet,3,18,nukenin_KASUMI,0xbf75,138
+0xaa69,Shura's War Axe,Melee 1,3,0,Gluttonous Shirohyoei,0x9a67,139
+0xf24d,Four Great Commanders (H): Kabuto,Head,3,18,Gluttonous Shirohyoei,0x9a67,139
+0x57de,Four Great Commanders (H): Do,Chest,3,18,Gluttonous Shirohyoei,0x9a67,139
+0xbbcc,Four Great Commanders (H): Kote,Hands,3,18,Gluttonous Shirohyoei,0x9a67,139
+0x829c,Four Great Commanders (H): Hizayoroi,Legs,3,18,Gluttonous Shirohyoei,0x9a67,139
+0x4618,Four Great Commanders (H): Suneate,Feet,3,18,Gluttonous Shirohyoei,0x9a67,139
+0x5fff,Ningen Mukotsu,Melee 1,3,18,RebootRygar,0x6303,140
+0x8045,Water Buffalo Horn Kabuto,Head,3,18,RebootRygar,0x6303,140
+0xd6a2,Samurai General's Armor (M): Do,Chest,3,18,RebootRygar,0x6303,140
+0xb69,Samurai General's Armor (M): Kote,Hands,3,18,RebootRygar,0x6303,140
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,3,18,RebootRygar,0x6303,140
+0x4a53,Samurai General's Armor (M): Suneate,Feet,3,18,RebootRygar,0x6303,140
+0xb5a3,Yogarasu Kusarigama,Melee 1,3,18,RYO_RYOFUDA,0xd5d5,141
+0xf24d,Four Great Commanders (H): Kabuto,Head,3,18,RYO_RYOFUDA,0xd5d5,141
+0x57de,Four Great Commanders (H): Do,Chest,3,18,RYO_RYOFUDA,0xd5d5,141
+0xbbcc,Four Great Commanders (H): Kote,Hands,3,18,RYO_RYOFUDA,0xd5d5,141
+0x829c,Four Great Commanders (H): Hizayoroi,Legs,3,18,RYO_RYOFUDA,0xd5d5,141
+0x4618,Four Great Commanders (H): Suneate,Feet,3,18,RYO_RYOFUDA,0xd5d5,141
+0xaa69,Shura's War Axe,Melee 1,3,18,Otaro the Decadent,0xa88f,142
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Otaro the Decadent,0xa88f,142
+0xada2,Warrior Armor (H): Do,Chest,3,18,Otaro the Decadent,0xa88f,142
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Otaro the Decadent,0xa88f,142
+0x41a7,Soshu Masamune Dual Katana,Melee 1,3,18,LOA.test.subject.1,0xb45d,143
+0x8a4d,Samurai General's Armor (M): Kabuto,Head,3,18,LOA.test.subject.1,0xb45d,143
+0xd6a2,Samurai General's Armor (M): Do,Chest,3,18,LOA.test.subject.1,0xb45d,143
+0xb69,Samurai General's Armor (M): Kote,Hands,3,18,LOA.test.subject.1,0xb45d,143
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,3,18,LOA.test.subject.1,0xb45d,143
+0x4a53,Samurai General's Armor (M): Suneate,Feet,3,18,LOA.test.subject.1,0xb45d,143
+0xa956,Kobizen Tomonari,Melee 1,3,18,theJaquio,0x4a5,144
+0xe7c7,Brave General (H): Kabuto,Head,3,18,theJaquio,0x4a5,144
+0x9548,Brave General (H): Do,Chest,3,18,theJaquio,0x4a5,144
+0x19f5,Brave General (H): Kote,Hands,3,18,theJaquio,0x4a5,144
+0xd515,Brave General (H): Hizayoroi,Legs,3,18,theJaquio,0x4a5,144
+0xf83e,Brave General (H): Suneate,Feet,3,18,theJaquio,0x4a5,144
+0x790f,Atagi Sadamune,Melee 1,3,18,ZIPANGU,0x5fdc,145
+0x359c,Chunin Apparel: Zukin,Head,3,18,ZIPANGU,0x5fdc,145
+0x9b6a,Chunin Apparel: Joi,Chest,3,18,ZIPANGU,0x5fdc,145
+0x8983,Chunin Apparel: Tekko,Hands,3,18,ZIPANGU,0x5fdc,145
+0x104c,Chunin Apparel: Hakama,Legs,3,18,ZIPANGU,0x5fdc,145
+0x7920,Chunin Apparel: Kyahan,Feet,3,18,ZIPANGU,0x5fdc,145
+0x5c5b,Iwa-kudaki Hammer,Melee 1,3,18,Isuke the Brick,0x5bcd,146
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Isuke the Brick,0x5bcd,146
+0xada2,Warrior Armor (H): Do,Chest,3,18,Isuke the Brick,0x5bcd,146
+0xada2,Warrior Armor (H): Do,Hands,3,18,Isuke the Brick,0x5bcd,146
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Isuke the Brick,0x5bcd,146
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Isuke the Brick,0x5bcd,146
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,KarmicPunishment,0x2665,147
+0xb691,Battlewise Armor (M): Kabuto,Head,3,18,KarmicPunishment,0x2665,147
+0xc67c,Battlewise Armor (M): Do,Chest,3,18,KarmicPunishment,0x2665,147
+0xada2,Warrior Armor (H): Do,Hands,3,18,KarmicPunishment,0x2665,147
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,KarmicPunishment,0x2665,147
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,KarmicPunishment,0x2665,147
+0xcd0b,Magoroku Kanemoto Dual Katana,Melee 1,4,4,Toranoshin the Dilettante,0x3ff5,148
+0x7464,Coiled Snake Kabuto,Head,4,4,Toranoshin the Dilettante,0x3ff5,148
+0x1696,Strategist's Armor (L): Do,Chest,4,4,Toranoshin the Dilettante,0x3ff5,148
+0x11b7,Strategist's Armor (L): Kote,Hands,4,4,Toranoshin the Dilettante,0x3ff5,148
+0x4b8a,Strategist's Armor (L): Hizayoroi,Legs,4,4,Toranoshin the Dilettante,0x3ff5,148
+0xc4c,Strategist's Armor (L): Suneate,Feet,4,4,Toranoshin the Dilettante,0x3ff5,148
+0x5c5b,Iwa-kudaki Hammer,Melee 1,3,18,(no name),0xe233,149
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,18,(no name),0xe233,149
+0xada2,Warrior Armor (H): Do,Chest,3,18,(no name),0xe233,149
+0xe629,Warrior Armor (H): Kote,Hands,3,18,(no name),0xe233,149
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,(no name),0xe233,149
+0x882,Warrior Armor (H): Suneate,Feet,3,18,(no name),0xe233,149
+0xe70f,Jonin's Kusarigama,Melee 1,3,18,Aaaarrrgh,0xf290,150
+0x77ef,Strategist's Armor (L): Zukin,Head,3,18,Aaaarrrgh,0xf290,150
+0x1696,Strategist's Armor (L): Do,Chest,3,18,Aaaarrrgh,0xf290,150
+0x11b7,Strategist's Armor (L): Kote,Hands,3,18,Aaaarrrgh,0xf290,150
+0x4b8a,Strategist's Armor (L): Hizayoroi,Legs,3,18,Aaaarrrgh,0xf290,150
+0xc4c,Strategist's Armor (L): Suneate,Feet,3,18,Aaaarrrgh,0xf290,150
+0x5fff,Ningen Mukotsu,Melee 1,4,4,Naito Ienaga,0xc4a3,151
+0xa449,Nanban-Gusoku: Kabuto,Head,4,4,Naito Ienaga,0xc4a3,151
+0x88ad,Nanban-Gusoku: Do,Chest,4,4,Naito Ienaga,0xc4a3,151
+0xf549,Nanban-Gusoku: Kote,Hands,4,4,Naito Ienaga,0xc4a3,151
+0x91f3,Nanban-Gusoku: Hizayoroi,Legs,4,4,Naito Ienaga,0xc4a3,151
+0x844b,Nanban-Gusoku: Suneate,Feet,4,4,Naito Ienaga,0xc4a3,151
+0xa956,Kobizen Tomonari,Melee 1,4,4,Matsudaira Chikamasa,0xa24f,152
+0xd552,Flashfire Kabuto,Head,4,4,Matsudaira Chikamasa,0xa24f,152
+0x9b22,Veteran's Armor (M): Do,Chest,4,4,Matsudaira Chikamasa,0xa24f,152
+0x9fff,Veteran's Armor (M): Kote,Hands,4,4,Matsudaira Chikamasa,0xa24f,152
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,4,4,Matsudaira Chikamasa,0xa24f,152
+0x2974,Veteran's Armor (M): Suneate,Feet,4,4,Matsudaira Chikamasa,0xa24f,152
+0x41a7,Soshu Masamune Dual Katana,Melee 1,3,18,Kagetora the Braggart,0x5186,153
+0xc1a4,Tate-ugachi Bow,Ranged,3,18,Kagetora the Braggart,0x5186,153
+0x1fe9,Iga Jonin Apparel: Hachigane,Head,3,18,Kagetora the Braggart,0x5186,153
+0x8a06,Iga Jonin Apparel: Do,Chest,3,18,Kagetora the Braggart,0x5186,153
+0x954b,Iga Jonin Apparel: Kote,Hands,3,18,Kagetora the Braggart,0x5186,153
+0xc60d,Iga Jonin Apparel: Hizayoroi,Legs,3,18,Kagetora the Braggart,0x5186,153
+0xabe3,Iga Jonin Apparel: Suneate,Feet,3,18,Kagetora the Braggart,0x5186,153
+0x956b,Haja the Evil-Crusher,Melee 1,3,18,Taro the Brave,0x6e0,154
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,18,Taro the Brave,0x6e0,154
+0x488e,Frontline Armor (L): Do,Chest,3,18,Taro the Brave,0x6e0,154
+0xaf1,Frontline Armor (L): Kote,Hands,3,18,Taro the Brave,0x6e0,154
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,18,Taro the Brave,0x6e0,154
+0x145,Frontline Armor (L): Suneate,Feet,3,18,Taro the Brave,0x6e0,154
+0xa244,O-Denta Mitsuyo,Melee 1,3,18,Nihei the Connoisseur,0xd7a8,155
+0xa449,Nanban-Gusoku: Kabuto,Head,3,18,Nihei the Connoisseur,0xd7a8,155
+0x88ad,Nanban-Gusoku: Do,Chest,3,18,Nihei the Connoisseur,0xd7a8,155
+0xf549,Nanban-Gusoku: Kote,Hands,3,18,Nihei the Connoisseur,0xd7a8,155
+0x91f3,Nanban-Gusoku: Hizayoroi,Legs,3,18,Nihei the Connoisseur,0xd7a8,155
+0x844b,Nanban-Gusoku: Suneate,Feet,3,18,Nihei the Connoisseur,0xd7a8,155
+0xc2fb,Holy Axe,Melee 1,3,18,Selfless Sanpei,0x5d5a,156
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,18,Selfless Sanpei,0x5d5a,156
+0x9b22,Veteran's Armor (M): Do,Chest,3,18,Selfless Sanpei,0x5d5a,156
+0x9fff,Veteran's Armor (M): Kote,Hands,3,18,Selfless Sanpei,0x5d5a,156
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,18,Selfless Sanpei,0x5d5a,156
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,Selfless Sanpei,0x5d5a,156
+0xff4e,Hige-kiri and Hiza-maru,Melee 1,3,18,_fudoshin_,0x56f4,157
+0xa4a4,Onmyo Mage's Joe: Eboshi,Head,3,18,_fudoshin_,0x56f4,157
+0x3c60,Onmyo Mage's Joe: Joi,Chest,3,18,_fudoshin_,0x56f4,157
+0x9c36,Onmyo Mage's Joe: Tekko,Hands,3,18,_fudoshin_,0x56f4,157
+0xb7c2,Onmyo Mage's Joe: Hakama,Legs,3,18,_fudoshin_,0x56f4,157
+0xa362,Onmyo Mage's Joe: Kutsu,Feet,3,18,_fudoshin_,0x56f4,157
+0x328b,Yasha's Kusarigama,Melee 1,3,18,Dead Heat Matasaburo,0x43a3,158
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,18,Dead Heat Matasaburo,0x43a3,158
+0x488e,Frontline Armor (L): Do,Chest,3,18,Dead Heat Matasaburo,0x43a3,158
+0xaf1,Frontline Armor (L): Kote,Hands,3,18,Dead Heat Matasaburo,0x43a3,158
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,18,Dead Heat Matasaburo,0x43a3,158
+0x145,Frontline Armor (L): Suneate,Feet,3,18,Dead Heat Matasaburo,0x43a3,158
+0x440f,Mikazuki Munechika,Melee 1,3,18,weakling,0xa1c8,159
+0x5166,Rabbit Ear Wakidachi Kabuto,Head,3,18,weakling,0xa1c8,159
+0xaf10,Saika Clan Armor (L): Do,Chest,3,18,weakling,0xa1c8,159
+0x222e,Saika Clan Armor (L): Kote,Hands,3,18,weakling,0xa1c8,159
+0x76b7,Kaido Armor (H): Hizayoroi,Legs,3,18,weakling,0xa1c8,159
+0x575a,Saika Clan Armor (L): Suneate,Feet,3,18,weakling,0xa1c8,159
+0xa02b,Gyukaku-Jumonji Spear,Melee 1,4,4,Saburo the Bitter,0x540f,160
+0xd3c0,Frontline Armor (L): Kabuto,Head,4,4,Saburo the Bitter,0x540f,160
+0x1696,Strategist's Armor (L): Do,Chest,4,4,Saburo the Bitter,0x540f,160
+0xce08,Hero's Armor (H): Kote,Hands,4,4,Saburo the Bitter,0x540f,160
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,4,4,Saburo the Bitter,0x540f,160
+0xe30b,Karakawa Armor: Suneate,Feet,4,4,Saburo the Bitter,0x540f,160
+0x666f,Senjuin Tachi,Melee 1,4,4,IreneIsMyHero,0x6f41,161
+0x16f2,Ginshu Hand Cannon,Ranged,4,4,IreneIsMyHero,0x6f41,161
+0xb691,Battlewise Armor (M): Kabuto,Head,4,4,IreneIsMyHero,0x6f41,161
+0x9b22,Veteran's Armor (M): Do,Chest,4,4,IreneIsMyHero,0x6f41,161
+0x2ca,Western Warlord's Armor (M): Kote,Hands,4,4,IreneIsMyHero,0x6f41,161
+0x2baa,Saika Clan Armor (L): Hizayoroi,Legs,4,4,IreneIsMyHero,0x6f41,161
+0xce94,Ambush Unit Armor (M): Suneate,Feet,4,4,IreneIsMyHero,0x6f41,161
+0x6177,Soshu Sadamune Dual Katana,Melee 1,4,4,Hikojiro the Chimney,0x944c,162
+0xf24d,Four Great Commanders (H): Kabuto,Head,4,4,Hikojiro the Chimney,0x944c,162
+0xaf10,Saika Clan Armor (L): Do,Chest,4,4,Hikojiro the Chimney,0x944c,162
+0xbbcc,Four Great Commanders (H): Kote,Hands,4,4,Hikojiro the Chimney,0x944c,162
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,4,4,Hikojiro the Chimney,0x944c,162
+0x575a,Saika Clan Armor (L): Suneate,Feet,4,4,Hikojiro the Chimney,0x944c,162
+0x86be,Juzumaru Tsunetsugu,Melee 1,3,18,Sugie Kanbei,0x405b,163
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,Sugie Kanbei,0x405b,163
+0xbde0,Hero's Armor (H): Do,Chest,3,18,Sugie Kanbei,0x405b,163
+0xce08,Hero's Armor (H): Kote,Hands,3,18,Sugie Kanbei,0x405b,163
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,Sugie Kanbei,0x405b,163
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,Sugie Kanbei,0x405b,163
+0xff4e,Hige-kiri and Hiza-maru,Melee 1,3,18,Gamo Yorisato,0xb24e,164
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,18,Gamo Yorisato,0xb24e,164
+0x488e,Frontline Armor (L): Do,Chest,3,18,Gamo Yorisato,0xb24e,164
+0xaf1,Frontline Armor (L): Kote,Hands,3,18,Gamo Yorisato,0xb24e,164
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,18,Gamo Yorisato,0xb24e,164
+0x145,Frontline Armor (L): Suneate,Feet,3,18,Gamo Yorisato,0xb24e,164
+0x4ba,O-Kanehira & Uguisu-maru,Melee 1,3,18,Ando Naoshige,0xb141,165
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,18,Ando Naoshige,0xb141,165
+0x9b22,Veteran's Armor (M): Do,Chest,3,18,Ando Naoshige,0xb141,165
+0x9fff,Veteran's Armor (M): Kote,Hands,3,18,Ando Naoshige,0xb141,165
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,18,Ando Naoshige,0xb141,165
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,Ando Naoshige,0xb141,165
+0xd40e,Crescent Jumonji Spear,Melee 1,3,18,Ohashi Kamon,0x1ecf,166
+0x8a4d,Samurai General's Armor (M): Kabuto,Head,3,18,Ohashi Kamon,0x1ecf,166
+0xd6a2,Samurai General's Armor (M): Do,Chest,3,18,Ohashi Kamon,0x1ecf,166
+0xb69,Samurai General's Armor (M): Kote,Hands,3,18,Ohashi Kamon,0x1ecf,166
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,3,18,Ohashi Kamon,0x1ecf,166
+0x4a53,Samurai General's Armor (M): Suneate,Feet,3,18,Ohashi Kamon,0x1ecf,166
+0x328b,Yasha's Kusarigama,Melee 1,3,18,Toda Katsushige,0x4ddc,167
+0x77ef,Strategist's Armor (L): Zukin,Head,3,18,Toda Katsushige,0x4ddc,167
+0x1696,Strategist's Armor (L): Do,Chest,3,18,Toda Katsushige,0x4ddc,167
+0x11b7,Strategist's Armor (L): Kote,Hands,3,18,Toda Katsushige,0x4ddc,167
+0x4b8a,Strategist's Armor (L): Hizayoroi,Legs,3,18,Toda Katsushige,0x4ddc,167
+0xc4c,Strategist's Armor (L): Suneate,Feet,3,18,Toda Katsushige,0x4ddc,167
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Hiratsuka Tamehiro,0x1756,168
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Hiratsuka Tamehiro,0x1756,168
+0xada2,Warrior Armor (H): Do,Chest,3,18,Hiratsuka Tamehiro,0x1756,168
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Hiratsuka Tamehiro,0x1756,168
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Hiratsuka Tamehiro,0x1756,168
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Hiratsuka Tamehiro,0x1756,168
+0x956b,Haja the Evil-Crusher,Melee 1,4,4,Shimazu Toyohisa,0x17d2,169
+0xe7c7,Brave General (H): Kabuto,Head,4,4,Shimazu Toyohisa,0x17d2,169
+0x9548,Brave General (H): Do,Chest,4,4,Shimazu Toyohisa,0x17d2,169
+0x19f5,Brave General (H): Kote,Hands,4,4,Shimazu Toyohisa,0x17d2,169
+0xd515,Brave General (H): Hizayoroi,Legs,4,4,Shimazu Toyohisa,0x17d2,169
+0xf83e,Brave General (H): Suneate,Feet,4,4,Shimazu Toyohisa,0x17d2,169
+0xa956,Kobizen Tomonari,Melee 1,4,4,Mori Kyubei,0xa0d1,170
+0x3133,Scout Armor (L): Mengu,Head,4,4,Mori Kyubei,0xa0d1,170
+0x51d7,Scout Armor (L): Do,Chest,4,4,Mori Kyubei,0xa0d1,170
+0xaf5,Scout Armor (L): Kote,Hands,4,4,Mori Kyubei,0xa0d1,170
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,4,4,Mori Kyubei,0xa0d1,170
+0x7715,Scout Armor (L): Suneate,Feet,4,4,Mori Kyubei,0xa0d1,170
+0xd40e,Crescent Jumonji Spear,Melee 1,4,4,Isono Heisaburo,0x17ce,171
+0xd5e7,Youngblood Armor (M): Do,Chest,4,4,Isono Heisaburo,0x17ce,171
+0x75b9,Youngblood Armor (M): Kote,Hands,4,4,Isono Heisaburo,0x17ce,171
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,4,4,Isono Heisaburo,0x17ce,171
+0x2abf,Youngblood Armor (M): Suneate,Feet,4,4,Isono Heisaburo,0x17ce,171
+0xb646,Rasatsu Kusarigama,Melee 1,4,4,Shiono Seisuke,0xec17,172
+0x8a4d,Samurai General's Armor (M): Kabuto,Head,4,4,Shiono Seisuke,0xec17,172
+0xd6a2,Samurai General's Armor (M): Do,Chest,4,4,Shiono Seisuke,0xec17,172
+0xb69,Samurai General's Armor (M): Kote,Hands,4,4,Shiono Seisuke,0xec17,172
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,4,4,Shiono Seisuke,0xec17,172
+0x4a53,Samurai General's Armor (M): Suneate,Feet,4,4,Shiono Seisuke,0xec17,172
+0xcd0b,Magoroku Kanemoto Dual Katana,Melee 1,4,4,Oyama Hoki,0x34ab,173
+0xb691,Battlewise Armor (M): Kabuto,Head,4,4,Oyama Hoki,0x34ab,173
+0xc67c,Battlewise Armor (M): Do,Chest,4,4,Oyama Hoki,0x34ab,173
+0xbda2,Battlewise Armor (M): Kote,Hands,4,4,Oyama Hoki,0x34ab,173
+0x1389,Battlewise Armor (M): Hizayoroi,Legs,4,4,Oyama Hoki,0x34ab,173
+0x505e,Battlewise Armor (M): Suneate,Feet,4,4,Oyama Hoki,0x34ab,173
+0x4039,Slayer's Axe,Melee 1,4,4,Watanabe Kanbei,0xb2e8,174
+0xfdda,Veteran's Armor (M): Kabuto,Head,4,4,Watanabe Kanbei,0xb2e8,174
+0x9b22,Veteran's Armor (M): Do,Chest,4,4,Watanabe Kanbei,0xb2e8,174
+0x9fff,Veteran's Armor (M): Kote,Hands,4,4,Watanabe Kanbei,0xb2e8,174
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,4,4,Watanabe Kanbei,0xb2e8,174
+0x2974,Veteran's Armor (M): Suneate,Feet,4,4,Watanabe Kanbei,0xb2e8,174
+0x440f,Mikazuki Munechika,Melee 1,4,4,Maino Hyogonosuke,0x28c1,175
+0xe7c7,Brave General (H): Kabuto,Head,4,4,Maino Hyogonosuke,0x28c1,175
+0x9548,Brave General (H): Do,Chest,4,4,Maino Hyogonosuke,0x28c1,175
+0x19f5,Brave General (H): Kote,Hands,4,4,Maino Hyogonosuke,0x28c1,175
+0xd515,Brave General (H): Hizayoroi,Legs,4,4,Maino Hyogonosuke,0x28c1,175
+0xf83e,Brave General (H): Suneate,Feet,4,4,Maino Hyogonosuke,0x28c1,175
+0xa956,Kobizen Tomonari,Melee 1,4,4,Mori Kyubei,0x1256,176
+0x3133,Scout Armor (L): Mengu,Head,4,4,Mori Kyubei,0x1256,176
+0x51d7,Scout Armor (L): Do,Chest,4,4,Mori Kyubei,0x1256,176
+0xaf5,Scout Armor (L): Kote,Hands,4,4,Mori Kyubei,0x1256,176
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,4,4,Mori Kyubei,0x1256,176
+0x7715,Scout Armor (L): Suneate,Feet,4,4,Mori Kyubei,0x1256,176
+0xd40e,Crescent Jumonji Spear,Melee 1,4,4,Isono Heisaburo,0x26a6,177
+0xd5e7,Youngblood Armor (M): Do,Chest,4,4,Isono Heisaburo,0x26a6,177
+0x75b9,Youngblood Armor (M): Kote,Hands,4,4,Isono Heisaburo,0x26a6,177
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,4,4,Isono Heisaburo,0x26a6,177
+0x2abf,Youngblood Armor (M): Suneate,Feet,4,4,Isono Heisaburo,0x26a6,177
+0xb646,Rasatsu Kusarigama,Melee 1,4,4,Shiono Seisuke,0x9fd0,178
+0xfdb0,Warlord Armor (H): Kabuto,Head,4,4,Shiono Seisuke,0x9fd0,178
+0x910,Warlord Armor (H): Do,Chest,4,4,Shiono Seisuke,0x9fd0,178
+0x7e63,Warlord Armor (H): Kote,Hands,4,4,Shiono Seisuke,0x9fd0,178
+0xc8db,Warlord Armor (H): Hizayoroi,Legs,4,4,Shiono Seisuke,0x9fd0,178
+0x9956,Warlord Armor (H): Suneate,Feet,4,4,Shiono Seisuke,0x9fd0,178
+0xcd0b,Magoroku Kanemoto Dual Katana,Melee 1,4,4,Oyama Hoki,0x7acf,179
+0xb691,Battlewise Armor (M): Kabuto,Head,4,4,Oyama Hoki,0x7acf,179
+0xc67c,Battlewise Armor (M): Do,Chest,4,4,Oyama Hoki,0x7acf,179
+0xbda2,Battlewise Armor (M): Kote,Hands,4,4,Oyama Hoki,0x7acf,179
+0x1389,Battlewise Armor (M): Hizayoroi,Legs,4,4,Oyama Hoki,0x7acf,179
+0x505e,Battlewise Armor (M): Suneate,Feet,4,4,Oyama Hoki,0x7acf,179
+0x4039,Slayer's Axe,Melee 1,4,4,Watanabe Kanbei,0xbea8,180
+0xfdda,Veteran's Armor (M): Kabuto,Head,4,4,Watanabe Kanbei,0xbea8,180
+0x9b22,Veteran's Armor (M): Do,Chest,4,4,Watanabe Kanbei,0xbea8,180
+0x9fff,Veteran's Armor (M): Kote,Hands,4,4,Watanabe Kanbei,0xbea8,180
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,4,4,Watanabe Kanbei,0xbea8,180
+0x2974,Veteran's Armor (M): Suneate,Feet,4,4,Watanabe Kanbei,0xbea8,180
+0x440f,Mikazuki Munechika,Melee 1,4,4,Maino Hyogonosuke,0x64ba,181
+0xe7c7,Brave General (H): Kabuto,Head,4,4,Maino Hyogonosuke,0x64ba,181
+0x9548,Brave General (H): Do,Chest,4,4,Maino Hyogonosuke,0x64ba,181
+0x19f5,Brave General (H): Kote,Hands,4,4,Maino Hyogonosuke,0x64ba,181
+0xd515,Brave General (H): Hizayoroi,Legs,4,4,Maino Hyogonosuke,0x64ba,181
+0xf83e,Brave General (H): Suneate,Feet,4,4,Maino Hyogonosuke,0x64ba,181
+0x1c0e,Ishida Masamune,Melee 1,4,4,Ishida Masazumi,0x9f2a,182
+0xe49d,Rabbit Ear Kabuto,Head,4,4,Ishida Masazumi,0x9f2a,182
+0x27e5,Karakawa Armor: Do,Chest,4,4,Ishida Masazumi,0x9f2a,182
+0x1c5d,Karakawa Armor: Kote,Hands,4,4,Ishida Masazumi,0x9f2a,182
+0xdfab,Karakawa Armor: Hizayoroi,Legs,4,4,Ishida Masazumi,0x9f2a,182
+0xe30b,Karakawa Armor: Suneate,Feet,4,4,Ishida Masazumi,0x9f2a,182
+0xa956,Kobizen Tomonari,Melee 1,3,18,warriors warriors,0x76b1,183
+0xa4a4,Onmyo Mage's Joe: Eboshi,Head,3,18,warriors warriors,0x76b1,183
+0x3c60,Onmyo Mage's Joe: Joi,Chest,3,18,warriors warriors,0x76b1,183
+0x9c36,Onmyo Mage's Joe: Tekko,Hands,3,18,warriors warriors,0x76b1,183
+0xb7c2,Onmyo Mage's Joe: Hakama,Legs,3,18,warriors warriors,0x76b1,183
+0xa362,Onmyo Mage's Joe: Kutsu,Feet,3,18,warriors warriors,0x76b1,183
+0x9c00,Otegine,Melee 1,3,18,Gonbei the Nameless,0xf5a9,184
+0xa449,Nanban-Gusoku: Kabuto,Head,3,18,Gonbei the Nameless,0xf5a9,184
+0x88ad,Nanban-Gusoku: Do,Chest,3,18,Gonbei the Nameless,0xf5a9,184
+0xf549,Nanban-Gusoku: Kote,Hands,3,18,Gonbei the Nameless,0xf5a9,184
+0x91f3,Nanban-Gusoku: Hizayoroi,Legs,3,18,Gonbei the Nameless,0xf5a9,184
+0x844b,Nanban-Gusoku: Suneate,Feet,3,18,Gonbei the Nameless,0xf5a9,184
+0x2184,Shiranui,Melee 1,3,18,Ryunosuke the Loud,0xe7a9,185
+0x4cdd,Saika Clan Armor (L): Kasa,Head,3,18,Ryunosuke the Loud,0xe7a9,185
+0xaf10,Saika Clan Armor (L): Do,Chest,3,18,Ryunosuke the Loud,0xe7a9,185
+0x222e,Saika Clan Armor (L): Kote,Hands,3,18,Ryunosuke the Loud,0xe7a9,185
+0x2baa,Saika Clan Armor (L): Hizayoroi,Legs,3,18,Ryunosuke the Loud,0xe7a9,185
+0x575a,Saika Clan Armor (L): Suneate,Feet,3,18,Ryunosuke the Loud,0xe7a9,185
+0x4039,Slayer's Axe,Melee 1,3,18,Drunken Goro-Dayu,0x78b7,186
+0xe7c7,Brave General (H): Kabuto,Head,3,18,Drunken Goro-Dayu,0x78b7,186
+0xd6a2,Samurai General's Armor (M): Do,Chest,3,18,Drunken Goro-Dayu,0x78b7,186
+0xb69,Samurai General's Armor (M): Kote,Hands,3,18,Drunken Goro-Dayu,0x78b7,186
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,3,18,Drunken Goro-Dayu,0x78b7,186
+0x4a53,Samurai General's Armor (M): Suneate,Feet,3,18,Drunken Goro-Dayu,0x78b7,186
+0x6ee,Shichisei-ken & Heishishorin-ken,Melee 1,3,18,Shokichi the Combustible,0x20a2,187
+0xdb0a,Shigedo Longbow,Ranged,3,18,Shokichi the Combustible,0x20a2,187
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,18,Shokichi the Combustible,0x20a2,187
+0x9b22,Veteran's Armor (M): Do,Chest,3,18,Shokichi the Combustible,0x20a2,187
+0x9fff,Veteran's Armor (M): Kote,Hands,3,18,Shokichi the Combustible,0x20a2,187
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,18,Shokichi the Combustible,0x20a2,187
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,Shokichi the Combustible,0x20a2,187
+0x4ba,O-Kanehira & Uguisu-maru,Melee 1,4,4,Mori Yoshinari,0x312b,188
+0xc310,Yoichi's Bow,Ranged,4,4,Mori Yoshinari,0x312b,188
+0xb691,Battlewise Armor (M): Kabuto,Head,4,4,Mori Yoshinari,0x312b,188
+0xc67c,Battlewise Armor (M): Do,Chest,4,4,Mori Yoshinari,0x312b,188
+0xbda2,Battlewise Armor (M): Kote,Hands,4,4,Mori Yoshinari,0x312b,188
+0x1389,Battlewise Armor (M): Hizayoroi,Legs,4,4,Mori Yoshinari,0x312b,188
+0x505e,Battlewise Armor (M): Suneate,Feet,4,4,Mori Yoshinari,0x312b,188
+0x5b11,Onikiba Kusarigama,Melee 1,4,4,Takigawa Kazumasu,0xa063,189
+0xff4e,Hige-kiri and Hiza-maru,Melee 2,4,4,Takigawa Kazumasu,0xa063,189
+0x6e8f,Sakai Rifle,Ranged,4,4,Takigawa Kazumasu,0xa063,189
+0x1fe9,Iga Jonin Apparel: Hachigane,Head,4,4,Takigawa Kazumasu,0xa063,189
+0x8a06,Iga Jonin Apparel: Do,Chest,4,4,Takigawa Kazumasu,0xa063,189
+0x954b,Iga Jonin Apparel: Kote,Hands,4,4,Takigawa Kazumasu,0xa063,189
+0xc60d,Iga Jonin Apparel: Hizayoroi,Legs,4,4,Takigawa Kazumasu,0xa063,189
+0xabe3,Iga Jonin Apparel: Suneate,Feet,4,4,Takigawa Kazumasu,0xa063,189
+0x4b54,Onimaru Kunitsuna,Melee 1,4,4,Ikeda Tsuneoki,0xa785,190
+0xfdda,Veteran's Armor (M): Kabuto,Head,4,4,Ikeda Tsuneoki,0xa785,190
+0x9b22,Veteran's Armor (M): Do,Chest,4,4,Ikeda Tsuneoki,0xa785,190
+0x9fff,Veteran's Armor (M): Kote,Hands,4,4,Ikeda Tsuneoki,0xa785,190
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,4,4,Ikeda Tsuneoki,0xa785,190
+0x2974,Veteran's Armor (M): Suneate,Feet,4,4,Ikeda Tsuneoki,0xa785,190
+0x446,Hinomotogo,Melee 1,4,4,Murai Sadakatsu,0xfa70,191
+0x77ef,Strategist's Armor (L): Zukin,Head,4,4,Murai Sadakatsu,0xfa70,191
+0x1696,Strategist's Armor (L): Do,Chest,4,4,Murai Sadakatsu,0xfa70,191
+0x11b7,Strategist's Armor (L): Kote,Hands,4,4,Murai Sadakatsu,0xfa70,191
+0x4b8a,Strategist's Armor (L): Hizayoroi,Legs,4,4,Murai Sadakatsu,0xfa70,191
+0xc4c,Strategist's Armor (L): Suneate,Feet,4,4,Murai Sadakatsu,0xfa70,191
+0x5925,Gozutenno's Axe,Melee 1,4,4,Shibata Katsuie,0x7539,192
+0x80d1,Kame-wari Shibata's Kabuto,Head,4,4,Shibata Katsuie,0x7539,192
+0x9548,Brave General (H): Do,Chest,4,4,Shibata Katsuie,0x7539,192
+0x19f5,Brave General (H): Kote,Hands,4,4,Shibata Katsuie,0x7539,192
+0xd515,Brave General (H): Hizayoroi,Legs,4,4,Shibata Katsuie,0x7539,192
+0xf83e,Brave General (H): Suneate,Feet,4,4,Shibata Katsuie,0x7539,192
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,Ginji the Slicer,0x3cf,193
+0xb891,Tanegashima Matchlock,Ranged,3,18,Ginji the Slicer,0x3cf,193
+0x831d,Thief Armor (L): Mengu,Head,3,18,Ginji the Slicer,0x3cf,193
+0xadc6,Thief Armor (L): Do,Chest,3,18,Ginji the Slicer,0x3cf,193
+0x715e,Thief Armor (L): Kote,Hands,3,18,Ginji the Slicer,0x3cf,193
+0x7ce0,Thief Armor (L): Suneate,Feet,3,18,Ginji the Slicer,0x3cf,193
+0xe81a,Spear,Melee 1,3,18,Jinbei the Affable,0x634c,194
+0x444d,Bandit Armor (L): Mengu,Head,3,18,Jinbei the Affable,0x634c,194
+0x426a,Footsoldier Armor (M): Do,Chest,3,18,Jinbei the Affable,0x634c,194
+0xb5a0,Footsoldier Armor (M): Kote,Hands,3,18,Jinbei the Affable,0x634c,194
+0x51ad,Bandit Armor (L): Hizayoroi,Legs,3,18,Jinbei the Affable,0x634c,194
+0x5862,Footsoldier Armor (M): Suneate,Feet,3,18,Jinbei the Affable,0x634c,194
+0x32a,Masakari Axe,Melee 1,3,18,Yahiko the Fool,0xb139,195
+0x444d,Bandit Armor (L): Mengu,Head,3,18,Yahiko the Fool,0xb139,195
+0x78bf,Bandit Armor (L): Do,Chest,3,18,Yahiko the Fool,0xb139,195
+0xaf5,Scout Armor (L): Kote,Hands,3,18,Yahiko the Fool,0xb139,195
+0x51ad,Bandit Armor (L): Hizayoroi,Legs,3,18,Yahiko the Fool,0xb139,195
+0x7ce0,Thief Armor (L): Suneate,Feet,3,18,Yahiko the Fool,0xb139,195
+0x29bc,Sasaho Spear,Melee 1,3,18,Redbeard Kumazo,0xe004,196
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,3,18,Redbeard Kumazo,0xe004,196
+0x1597,Unit Leader's Armor (M): Do,Chest,3,18,Redbeard Kumazo,0xe004,196
+0x603,Unit Leader's Armor (M): Kote,Hands,3,18,Redbeard Kumazo,0xe004,196
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,3,18,Redbeard Kumazo,0xe004,196
+0xea27,Unit Leader's Armor (M): Suneate,Feet,3,18,Redbeard Kumazo,0xe004,196
+0xd8f0,Hachiyashu Kusarigama,Melee 1,3,18,Ginji the Slicer,0xacbe,197
+0x820,Gyousha's Apparel: Tokin,Head,3,18,Ginji the Slicer,0xacbe,197
+0x8460,Gyousha's Apparel: Joi,Chest,3,18,Ginji the Slicer,0xacbe,197
+0x5d6c,Gyousha's Apparel: Tekko,Hands,3,18,Ginji the Slicer,0xacbe,197
+0xd853,Gyousha's Apparel: Hakama,Legs,3,18,Ginji the Slicer,0xacbe,197
+0x8552,Gyousha's Apparel: Waraji,Feet,3,18,Ginji the Slicer,0xacbe,197
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0x39d9,198
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0x39d9,198
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x39d9,198
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x39d9,198
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x39d9,198
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x39d9,198
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0xc9c9,199
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0xc9c9,199
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0xc9c9,199
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0xc9c9,199
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0xc9c9,199
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0xc9c9,199
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0x5ee8,200
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0x5ee8,200
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x5ee8,200
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x5ee8,200
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x5ee8,200
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x5ee8,200
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0x3ba7,201
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0x3ba7,201
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x3ba7,201
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x3ba7,201
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x3ba7,201
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x3ba7,201
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0x8a1e,202
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0x8a1e,202
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x8a1e,202
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x8a1e,202
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x8a1e,202
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x8a1e,202
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0xdea4,203
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0xdea4,203
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0xdea4,203
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0xdea4,203
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0xdea4,203
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0xdea4,203
+0x93a3,Bizen-den Tachi,Melee 1,3,18,(no name),0x4892,204
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,(no name),0x4892,204
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,(no name),0x4892,204
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,(no name),0x4892,204
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,(no name),0x4892,204
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,(no name),0x4892,204
+0x29bc,Sasaho Spear,Melee 1,3,18,LOA.test.subject.1,0x25b7,205
+0x7157,Longbow,Ranged,3,18,LOA.test.subject.1,0x25b7,205
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,18,LOA.test.subject.1,0x25b7,205
+0xd5e7,Youngblood Armor (M): Do,Chest,3,18,LOA.test.subject.1,0x25b7,205
+0x75b9,Youngblood Armor (M): Kote,Hands,3,18,LOA.test.subject.1,0x25b7,205
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,18,LOA.test.subject.1,0x25b7,205
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,18,LOA.test.subject.1,0x25b7,205
+0x93a3,Bizen-den Tachi,Melee 1,3,18,WannabeSamurai,0x9323,206
+0xfdb0,Warlord Armor (H): Kabuto,Head,3,18,WannabeSamurai,0x9323,206
+0x4be4,Unusual Armor (H): Do,Chest,3,18,WannabeSamurai,0x9323,206
+0x40d0,Unusual Armor (H): Kote,Hands,3,18,WannabeSamurai,0x9323,206
+0xd0b7,Unusual Armor (H): Hizayoroi,Legs,3,18,WannabeSamurai,0x9323,206
+0xc494,Unusual Armor (H): Suneate,Feet,3,18,WannabeSamurai,0x9323,206
+0x3ae7,Izumi-no-kami Kanesada Dual Katana,Melee 1,3,18,Sugitani Zenjubo,0x6030,207
+0xb891,Tanegashima Matchlock,Ranged,3,18,Sugitani Zenjubo,0x6030,207
+0x3133,Scout Armor (L): Mengu,Head,3,18,Sugitani Zenjubo,0x6030,207
+0x51d7,Scout Armor (L): Do,Chest,3,18,Sugitani Zenjubo,0x6030,207
+0x715e,Thief Armor (L): Kote,Hands,3,18,Sugitani Zenjubo,0x6030,207
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,Sugitani Zenjubo,0x6030,207
+0x7715,Scout Armor (L): Suneate,Feet,3,18,Sugitani Zenjubo,0x6030,207
+0x8c70,Vassal's Jumonji Spear,Melee 1,3,18,Unlucky Yu,0x4457,208
+0x3993,Vassal's Armor (M): Kabuto,Head,3,18,Unlucky Yu,0x4457,208
+0xde8c,Vassal's Armor (M): Do,Chest,3,18,Unlucky Yu,0x4457,208
+0x22d3,Vassal's Armor (M): Kote,Hands,3,18,Unlucky Yu,0x4457,208
+0x2c37,Vassal's Armor (M): Hizayoroi,Legs,3,18,Unlucky Yu,0x4457,208
+0x3e41,Vassal's Armor (M): Suneate,Feet,3,18,Unlucky Yu,0x4457,208
+0xeb1c,Seki-Forged Dual Tachi,Melee 1,3,18,Shokichi the Combustible,0xf9a8,209
+0xad6e,Yamabushi Apparel: Tokin,Head,3,18,Shokichi the Combustible,0xf9a8,209
+0x51f9,Yamabushi Apparel: Joi,Chest,3,18,Shokichi the Combustible,0xf9a8,209
+0xcb5c,Yamabushi Apparel: Tekko,Hands,3,18,Shokichi the Combustible,0xf9a8,209
+0xda39,Yamabushi Apparel: Hakama,Legs,3,18,Shokichi the Combustible,0xf9a8,209
+0x2bff,Yamabushi Apparel: Waraji,Feet,3,18,Shokichi the Combustible,0xf9a8,209
+0xeb7c,Hosho Sadayoshi,Melee 1,4,4,Nasuno Yoichi,0xadcc,210
+0xc310,Yoichi's Bow,Ranged,4,4,Nasuno Yoichi,0xadcc,210
+0xf244,Bowman's Armor: Kasa,Head,4,4,Nasuno Yoichi,0xadcc,210
+0xb52,Archer Garb: Robe,Chest,4,4,Nasuno Yoichi,0xadcc,210
+0xd032,Archer Garb: Kote,Hands,4,4,Nasuno Yoichi,0xadcc,210
+0xeaed,Archer Garb: Hakama,Legs,4,4,Nasuno Yoichi,0xadcc,210
+0x5e79,Archer Garb: Waraji,Feet,4,4,Nasuno Yoichi,0xadcc,210
+0x52c0,Yari-ori Hammer,Melee 1,3,18,Gonbei the Nameless,0xdf53,211
+0xf0a5,Kunitomo Rifle,Ranged,3,18,Gonbei the Nameless,0xdf53,211
+0x2db4,Rogue Armor (H): Kabuto,Head,3,18,Gonbei the Nameless,0xdf53,211
+0x94b0,Rogue Armor (H): Do,Chest,3,18,Gonbei the Nameless,0xdf53,211
+0x291b,Rogue Armor (H): Kote,Hands,3,18,Gonbei the Nameless,0xdf53,211
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,18,Gonbei the Nameless,0xdf53,211
+0xf16b,Rogue Armor (H): Suneate,Feet,3,18,Gonbei the Nameless,0xdf53,211
+0x666f,Senjuin Tachi,Melee 1,3,18,Otaro the Decadent,0x97f4,212
+0xbb64,Wakan Kabuto,Head,3,18,Otaro the Decadent,0x97f4,212
+0x1620,Ambush Unit Armor (M): Do,Chest,3,18,Otaro the Decadent,0x97f4,212
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,18,Otaro the Decadent,0x97f4,212
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,18,Otaro the Decadent,0x97f4,212
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,18,Otaro the Decadent,0x97f4,212
+0xbd1a,Greatspear,Melee 1,3,18,Kunitsugu the Landsurfer,0x342c,213
+0xa9bf,Butterfly Kabuto,Head,3,18,Kunitsugu the Landsurfer,0x342c,213
+0x1597,Unit Leader's Armor (M): Do,Chest,3,18,Kunitsugu the Landsurfer,0x342c,213
+0x603,Unit Leader's Armor (M): Kote,Hands,3,18,Kunitsugu the Landsurfer,0x342c,213
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,3,18,Kunitsugu the Landsurfer,0x342c,213
+0xea27,Unit Leader's Armor (M): Suneate,Feet,3,18,Kunitsugu the Landsurfer,0x342c,213
+0xcd0b,Magoroku Kanemoto Dual Katana,Melee 1,3,18,Teppei the Water Stone,0x6ef3,214
+0xfeb0,Karakawa Armor: Kabuto,Head,3,18,Teppei the Water Stone,0x6ef3,214
+0x27e5,Karakawa Armor: Do,Chest,3,18,Teppei the Water Stone,0x6ef3,214
+0x1c5d,Karakawa Armor: Kote,Hands,3,18,Teppei the Water Stone,0x6ef3,214
+0xdfab,Karakawa Armor: Hizayoroi,Legs,3,18,Teppei the Water Stone,0x6ef3,214
+0xe30b,Karakawa Armor: Suneate,Feet,3,18,Teppei the Water Stone,0x6ef3,214
+0x32a,Masakari Axe,Melee 1,3,18,Hajinmon4Life,0xd11c,215
+0x1866,Pirate Armor (L): Mengu,Head,3,18,Hajinmon4Life,0xd11c,215
+0x775c,Pirate Armor (L): Kote,Hands,3,18,Hajinmon4Life,0xd11c,215
+0xf758,Pirate Armor (L): Hizayoroi,Legs,3,18,Hajinmon4Life,0xd11c,215
+0x718b,Pirate Armor (L): Suneate,Feet,3,18,Hajinmon4Life,0xd11c,215
+0xbd1a,Greatspear,Melee 1,3,18,Gluttonous Shirohyoei,0x46ef,216
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,3,18,Gluttonous Shirohyoei,0x46ef,216
+0x1597,Unit Leader's Armor (M): Do,Chest,3,18,Gluttonous Shirohyoei,0x46ef,216
+0x603,Unit Leader's Armor (M): Kote,Hands,3,18,Gluttonous Shirohyoei,0x46ef,216
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,3,18,Gluttonous Shirohyoei,0x46ef,216
+0xea27,Unit Leader's Armor (M): Suneate,Feet,3,18,Gluttonous Shirohyoei,0x46ef,216
+0x9a55,Seki Kaneyoshi Dual Tachi,Melee 1,3,18,Tentaro the Body Smasher,0xb1ea,217
+0x820,Gyousha's Apparel: Tokin,Head,3,18,Tentaro the Body Smasher,0xb1ea,217
+0x8460,Gyousha's Apparel: Joi,Chest,3,18,Tentaro the Body Smasher,0xb1ea,217
+0x5d6c,Gyousha's Apparel: Tekko,Hands,3,18,Tentaro the Body Smasher,0xb1ea,217
+0xd853,Gyousha's Apparel: Hakama,Legs,3,18,Tentaro the Body Smasher,0xb1ea,217
+0x8552,Gyousha's Apparel: Waraji,Feet,3,18,Tentaro the Body Smasher,0xb1ea,217
+0x52c0,Yari-ori Hammer,Melee 1,4,4,GITAROO-MAN,0xb71c,218
+0x8d5f,Elephant's Trunk Kabuto,Head,4,4,GITAROO-MAN,0xb71c,218
+0xcb51,Heike Armor (H): Do,Chest,4,4,GITAROO-MAN,0xb71c,218
+0x1671,Heike Armor (H): Kote,Hands,4,4,GITAROO-MAN,0xb71c,218
+0xb3a4,Heike Armor (H): Hizayoroi,Legs,4,4,GITAROO-MAN,0xb71c,218
+0xd0b1,Heike Armor (H): Suneate,Feet,4,4,GITAROO-MAN,0xb71c,218
+0xeb1c,Seki-Forged Dual Tachi,Melee 1,3,18,Sweaty Mosaku,0x7fcc,219
+0xad6e,Yamabushi Apparel: Tokin,Head,3,18,Sweaty Mosaku,0x7fcc,219
+0x51f9,Yamabushi Apparel: Joi,Chest,3,18,Sweaty Mosaku,0x7fcc,219
+0xcb5c,Yamabushi Apparel: Tekko,Hands,3,18,Sweaty Mosaku,0x7fcc,219
+0xda39,Yamabushi Apparel: Hakama,Legs,3,18,Sweaty Mosaku,0x7fcc,219
+0x2bff,Yamabushi Apparel: Waraji,Feet,3,18,Sweaty Mosaku,0x7fcc,219
+0x52c0,Yari-ori Hammer,Melee 1,3,18,Nishi Hironoshin,0x8eb4,220
+0x7157,Longbow,Ranged,3,18,Nishi Hironoshin,0x8eb4,220
+0x995,Heike Armor (H): Kabuto,Head,3,18,Nishi Hironoshin,0x8eb4,220
+0xcb51,Heike Armor (H): Do,Chest,3,18,Nishi Hironoshin,0x8eb4,220
+0x1671,Heike Armor (H): Kote,Hands,3,18,Nishi Hironoshin,0x8eb4,220
+0xb3a4,Heike Armor (H): Hizayoroi,Legs,3,18,Nishi Hironoshin,0x8eb4,220
+0xd0b1,Heike Armor (H): Suneate,Feet,3,18,Nishi Hironoshin,0x8eb4,220
+0x74fa,Hakujin Kusarigama,Melee 1,3,18,Nose-Dive Yotaro,0x230a,221
+0x3133,Scout Armor (L): Mengu,Head,3,18,Nose-Dive Yotaro,0x230a,221
+0x51d7,Scout Armor (L): Do,Chest,3,18,Nose-Dive Yotaro,0x230a,221
+0xaf5,Scout Armor (L): Kote,Hands,3,18,Nose-Dive Yotaro,0x230a,221
+0xbe7a,Scout Armor (L): Hizayoroi,Legs,3,18,Nose-Dive Yotaro,0x230a,221
+0x7715,Scout Armor (L): Suneate,Feet,3,18,Nose-Dive Yotaro,0x230a,221
+0x3276,Senjuin Uchigatana,Melee 1,3,18,Kansuke the Stubborn,0x6c15,222
+0xf0a5,Kunitomo Rifle,Ranged,3,18,Kansuke the Stubborn,0x6c15,222
+0x850a,Rifle Captain's Armor (L): Kabuto,Head,3,18,Kansuke the Stubborn,0x6c15,222
+0x4b0d,Rifle Captain's Armor (L): Do,Chest,3,18,Kansuke the Stubborn,0x6c15,222
+0x4b0d,Rifle Captain's Armor (L): Do,Hands,3,18,Kansuke the Stubborn,0x6c15,222
+0xc8d6,Rifle Captain's Armor (L): Hizayoroi,Legs,3,18,Kansuke the Stubborn,0x6c15,222
+0x54ce,Rifle Captain's Armor (L): Suneate,Feet,3,18,Kansuke the Stubborn,0x6c15,222
+0x1080,Togakushi Kusarigama,Melee 1,3,18,Chosuke the Grand,0x2f2,223
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Chosuke the Grand,0x2f2,223
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Chosuke the Grand,0x2f2,223
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,Chosuke the Grand,0x2f2,223
+0x5a28,Hasebe Kunishige Dual Katana,Melee 1,3,18,Sarutahiko the Braggart,0x715e,224
+0xe206,Onmyo Mage's Hunting Gear: Eboshi,Head,3,18,Sarutahiko the Braggart,0x715e,224
+0xdbdb,Onmyo Mage's Hunting Gear: Joi,Chest,3,18,Sarutahiko the Braggart,0x715e,224
+0x61a,Onmyo Mage's Hunting Gear: Tekko,Hands,3,18,Sarutahiko the Braggart,0x715e,224
+0xb0cb,Onmyo Mage's Hunting Gear: Hakama,Legs,3,18,Sarutahiko the Braggart,0x715e,224
+0xe4e4,Onmyo Mage's Hunting Gear: Kutsu,Feet,3,18,Sarutahiko the Braggart,0x715e,224
+0x469,Swordsman's Kusarigama,Melee 1,4,4,Why me,0x691,225
+0xdb0a,Shigedo Longbow,Ranged,4,4,Why me,0x691,225
+0x1c99,Running Water Maedate Kabuto,Head,4,4,Why me,0x691,225
+0x8460,Gyousha's Apparel: Joi,Chest,4,4,Why me,0x691,225
+0x5d6c,Gyousha's Apparel: Tekko,Hands,4,4,Why me,0x691,225
+0xd853,Gyousha's Apparel: Hakama,Legs,4,4,Why me,0x691,225
+0x8552,Gyousha's Apparel: Waraji,Feet,4,4,Why me,0x691,225
+0xaa69,Shura's War Axe,Melee 1,3,18,Kyutaro the Pig,0x9554,226
+0x16f2,Ginshu Hand Cannon,Ranged,3,18,Kyutaro the Pig,0x9554,226
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,Kyutaro the Pig,0x9554,226
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,Kyutaro the Pig,0x9554,226
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,Kyutaro the Pig,0x9554,226
+0xd8f0,Hachiyashu Kusarigama,Melee 1,3,18,Ginji the Slicer,0x3049,227
+0x820,Gyousha's Apparel: Tokin,Head,3,18,Ginji the Slicer,0x3049,227
+0x8460,Gyousha's Apparel: Joi,Chest,3,18,Ginji the Slicer,0x3049,227
+0x5d6c,Gyousha's Apparel: Tekko,Hands,3,18,Ginji the Slicer,0x3049,227
+0xd853,Gyousha's Apparel: Hakama,Legs,3,18,Ginji the Slicer,0x3049,227
+0x8552,Gyousha's Apparel: Waraji,Feet,3,18,Ginji the Slicer,0x3049,227
+0x29bc,Sasaho Spear,Melee 1,3,18,Redbeard Kumazo,0x1328,228
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,3,18,Redbeard Kumazo,0x1328,228
+0x1597,Unit Leader's Armor (M): Do,Chest,3,18,Redbeard Kumazo,0x1328,228
+0x603,Unit Leader's Armor (M): Kote,Hands,3,18,Redbeard Kumazo,0x1328,228
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,3,18,Redbeard Kumazo,0x1328,228
+0xea27,Unit Leader's Armor (M): Suneate,Feet,3,18,Redbeard Kumazo,0x1328,228
+0x41a7,Soshu Masamune Dual Katana,Melee 1,3,18,Ichibei the Daredevil,0x973c,229
+0x16f2,Ginshu Hand Cannon,Ranged,3,18,Ichibei the Daredevil,0x973c,229
+0x8a4d,Samurai General's Armor (M): Kabuto,Head,3,18,Ichibei the Daredevil,0x973c,229
+0xd6a2,Samurai General's Armor (M): Do,Chest,3,18,Ichibei the Daredevil,0x973c,229
+0xb69,Samurai General's Armor (M): Kote,Hands,3,18,Ichibei the Daredevil,0x973c,229
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,3,18,Ichibei the Daredevil,0x973c,229
+0x4a53,Samurai General's Armor (M): Suneate,Feet,3,18,Ichibei the Daredevil,0x973c,229
+0x328b,Yasha's Kusarigama,Melee 1,3,18,Saizo the Entertainer,0xfa15,230
+0xb891,Tanegashima Matchlock,Ranged,3,18,Saizo the Entertainer,0xfa15,230
+0x4cdd,Saika Clan Armor (L): Kasa,Head,3,18,Saizo the Entertainer,0xfa15,230
+0xaf10,Saika Clan Armor (L): Do,Chest,3,18,Saizo the Entertainer,0xfa15,230
+0x222e,Saika Clan Armor (L): Kote,Hands,3,18,Saizo the Entertainer,0xfa15,230
+0x2baa,Saika Clan Armor (L): Hizayoroi,Legs,3,18,Saizo the Entertainer,0xfa15,230
+0x575a,Saika Clan Armor (L): Suneate,Feet,3,18,Saizo the Entertainer,0xfa15,230
+0x8d37,Osafune Kanemitsu,Melee 1,3,18,Sosuke the Headstrong,0x3e1b,231
+0xa4a4,Onmyo Mage's Joe: Eboshi,Head,3,18,Sosuke the Headstrong,0x3e1b,231
+0x3c60,Onmyo Mage's Joe: Joi,Chest,3,18,Sosuke the Headstrong,0x3e1b,231
+0x9c36,Onmyo Mage's Joe: Tekko,Hands,3,18,Sosuke the Headstrong,0x3e1b,231
+0xb7c2,Onmyo Mage's Joe: Hakama,Legs,3,18,Sosuke the Headstrong,0x3e1b,231
+0xa362,Onmyo Mage's Joe: Kutsu,Feet,3,18,Sosuke the Headstrong,0x3e1b,231
+0x5fff,Ningen Mukotsu,Melee 1,3,18,Sasuke the Ladder Performer,0xdc97,232
+0xe7c7,Brave General (H): Kabuto,Head,3,18,Sasuke the Ladder Performer,0xdc97,232
+0x9548,Brave General (H): Do,Chest,3,18,Sasuke the Ladder Performer,0xdc97,232
+0x19f5,Brave General (H): Kote,Hands,3,18,Sasuke the Ladder Performer,0xdc97,232
+0xd515,Brave General (H): Hizayoroi,Legs,3,18,Sasuke the Ladder Performer,0xdc97,232
+0xf83e,Brave General (H): Suneate,Feet,3,18,Sasuke the Ladder Performer,0xdc97,232
+0xeb37,Kogarasu-maru and Nuke-maru,Melee 1,3,18,Suezo the Carver,0x7243,233
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,18,Suezo the Carver,0x7243,233
+0x9b22,Veteran's Armor (M): Do,Chest,3,18,Suezo the Carver,0x7243,233
+0x9fff,Veteran's Armor (M): Kote,Hands,3,18,Suezo the Carver,0x7243,233
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,18,Suezo the Carver,0x7243,233
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,Suezo the Carver,0x7243,233
+0x86be,Juzumaru Tsunetsugu,Melee 1,3,18,#ReadyToDie,0xab04,234
+0xa4a4,Onmyo Mage's Joe: Eboshi,Head,3,18,#ReadyToDie,0xab04,234
+0x3c60,Onmyo Mage's Joe: Joi,Chest,3,18,#ReadyToDie,0xab04,234
+0x9c36,Onmyo Mage's Joe: Tekko,Hands,3,18,#ReadyToDie,0xab04,234
+0xb7c2,Onmyo Mage's Joe: Hakama,Legs,3,18,#ReadyToDie,0xab04,234
+0xa362,Onmyo Mage's Joe: Kutsu,Feet,3,18,#ReadyToDie,0xab04,234
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Jinbei the Affable,0xda68,235
+0xdb0a,Shigedo Longbow,Ranged,3,18,Jinbei the Affable,0xda68,235
+0x8a4d,Samurai General's Armor (M): Kabuto,Head,3,18,Jinbei the Affable,0xda68,235
+0xd6a2,Samurai General's Armor (M): Do,Chest,3,18,Jinbei the Affable,0xda68,235
+0xb69,Samurai General's Armor (M): Kote,Hands,3,18,Jinbei the Affable,0xda68,235
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,3,18,Jinbei the Affable,0xda68,235
+0x4a53,Samurai General's Armor (M): Suneate,Feet,3,18,Jinbei the Affable,0xda68,235
+0x4039,Slayer's Axe,Melee 1,3,18,Kihachi the Technician,0xebdb,236
+0xe7c7,Brave General (H): Kabuto,Head,3,18,Kihachi the Technician,0xebdb,236
+0x9548,Brave General (H): Do,Chest,3,18,Kihachi the Technician,0xebdb,236
+0x19f5,Brave General (H): Kote,Hands,3,18,Kihachi the Technician,0xebdb,236
+0xd515,Brave General (H): Hizayoroi,Legs,3,18,Kihachi the Technician,0xebdb,236
+0xf83e,Brave General (H): Suneate,Feet,3,18,Kihachi the Technician,0xebdb,236
+0x86be,Juzumaru Tsunetsugu,Melee 1,3,18,Sugie Kanbei,0xfc54,237
+0x3373,Hero's Armor (H): Kabuto,Head,3,18,Sugie Kanbei,0xfc54,237
+0xbde0,Hero's Armor (H): Do,Chest,3,18,Sugie Kanbei,0xfc54,237
+0xce08,Hero's Armor (H): Kote,Hands,3,18,Sugie Kanbei,0xfc54,237
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,18,Sugie Kanbei,0xfc54,237
+0xfa15,Hero's Armor (H): Suneate,Feet,3,18,Sugie Kanbei,0xfc54,237
+0xff4e,Hige-kiri and Hiza-maru,Melee 1,3,18,Gamo Yorisato,0x130c,238
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,18,Gamo Yorisato,0x130c,238
+0x488e,Frontline Armor (L): Do,Chest,3,18,Gamo Yorisato,0x130c,238
+0xaf1,Frontline Armor (L): Kote,Hands,3,18,Gamo Yorisato,0x130c,238
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,18,Gamo Yorisato,0x130c,238
+0x145,Frontline Armor (L): Suneate,Feet,3,18,Gamo Yorisato,0x130c,238
+0x4ba,O-Kanehira & Uguisu-maru,Melee 1,3,18,Ando Naoshige,0xcac1,239
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,18,Ando Naoshige,0xcac1,239
+0x9b22,Veteran's Armor (M): Do,Chest,3,18,Ando Naoshige,0xcac1,239
+0x9fff,Veteran's Armor (M): Kote,Hands,3,18,Ando Naoshige,0xcac1,239
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,18,Ando Naoshige,0xcac1,239
+0x2974,Veteran's Armor (M): Suneate,Feet,3,18,Ando Naoshige,0xcac1,239
+0xd40e,Crescent Jumonji Spear,Melee 1,3,18,Ohashi Kamon,0x2997,240
+0x8a4d,Samurai General's Armor (M): Kabuto,Head,3,18,Ohashi Kamon,0x2997,240
+0xd6a2,Samurai General's Armor (M): Do,Chest,3,18,Ohashi Kamon,0x2997,240
+0xb69,Samurai General's Armor (M): Kote,Hands,3,18,Ohashi Kamon,0x2997,240
+0x4ffc,Samurai General's Armor (M): Hizayoroi,Legs,3,18,Ohashi Kamon,0x2997,240
+0x4a53,Samurai General's Armor (M): Suneate,Feet,3,18,Ohashi Kamon,0x2997,240
+0x328b,Yasha's Kusarigama,Melee 1,3,18,30in18,0xfb98,241
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,18,30in18,0xfb98,241
+0x488e,Frontline Armor (L): Do,Chest,3,18,30in18,0xfb98,241
+0xaf1,Frontline Armor (L): Kote,Hands,3,18,30in18,0xfb98,241
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,18,30in18,0xfb98,241
+0x145,Frontline Armor (L): Suneate,Feet,3,18,30in18,0xfb98,241
+0xcd0b,Magoroku Kanemoto Dual Katana,Melee 1,3,18,Samanosuke the Bloodthirsty,0x10f0,242
+0xfeb0,Karakawa Armor: Kabuto,Head,3,18,Samanosuke the Bloodthirsty,0x10f0,242
+0x27e5,Karakawa Armor: Do,Chest,3,18,Samanosuke the Bloodthirsty,0x10f0,242
+0x1c5d,Karakawa Armor: Kote,Hands,3,18,Samanosuke the Bloodthirsty,0x10f0,242
+0xdfab,Karakawa Armor: Hizayoroi,Legs,3,18,Samanosuke the Bloodthirsty,0x10f0,242
+0xe30b,Karakawa Armor: Suneate,Feet,3,18,Samanosuke the Bloodthirsty,0x10f0,242
+0x6ee,Shichisei-ken & Heishishorin-ken,Melee 1,3,18,Ushimaru the Sword Master,0xeb87,243
+0xeec,Frontline Warrior's Armor (M): Kabuto,Head,3,18,Ushimaru the Sword Master,0xeb87,243
+0xe3eb,Frontline Warrior's Armor (M): Do,Chest,3,18,Ushimaru the Sword Master,0xeb87,243
+0xe28e,Frontline Warrior's Armor (M): Kote,Hands,3,18,Ushimaru the Sword Master,0xeb87,243
+0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,Legs,3,18,Ushimaru the Sword Master,0xeb87,243
+0xbc27,Frontline Warrior's Armor (M): Suneate,Feet,3,18,Ushimaru the Sword Master,0xeb87,243
+0x5515,Rai Kuniyuki Odachi,Melee 1,3,20,Taro the Brave,0x3f54,244
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,20,Taro the Brave,0x3f54,244
+0x9b22,Veteran's Armor (M): Do,Chest,3,20,Taro the Brave,0x3f54,244
+0x9fff,Veteran's Armor (M): Kote,Hands,3,20,Taro the Brave,0x3f54,244
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,20,Taro the Brave,0x3f54,244
+0x2974,Veteran's Armor (M): Suneate,Feet,3,20,Taro the Brave,0x3f54,244
+0xcd0b,Magoroku Kanemoto Dual Katana,Melee 1,3,20,Okinosuke the Bamboo Splitter,0x5234,245
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,20,Okinosuke the Bamboo Splitter,0x5234,245
+0x488e,Frontline Armor (L): Do,Chest,3,20,Okinosuke the Bamboo Splitter,0x5234,245
+0xaf1,Frontline Armor (L): Kote,Hands,3,20,Okinosuke the Bamboo Splitter,0x5234,245
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,20,Okinosuke the Bamboo Splitter,0x5234,245
+0x145,Frontline Armor (L): Suneate,Feet,3,20,Okinosuke the Bamboo Splitter,0x5234,245
+0x9092,Pickaxe,Melee 1,3,20,IreneIsMyHero,0x163,246
+0xe7c7,Brave General (H): Kabuto,Head,3,20,IreneIsMyHero,0x163,246
+0x9548,Brave General (H): Do,Chest,3,20,IreneIsMyHero,0x163,246
+0x19f5,Brave General (H): Kote,Hands,3,20,IreneIsMyHero,0x163,246
+0xd515,Brave General (H): Hizayoroi,Legs,3,20,IreneIsMyHero,0x163,246
+0xf83e,Brave General (H): Suneate,Feet,3,20,IreneIsMyHero,0x163,246
+0x9c00,Otegine,Melee 1,3,20,Yaribei the Larcenist,0xad95,247
+0x328d,Negoro Rifle,Ranged,3,20,Yaribei the Larcenist,0xad95,247
+0x1fe9,Iga Jonin Apparel: Hachigane,Head,3,20,Yaribei the Larcenist,0xad95,247
+0x8a06,Iga Jonin Apparel: Do,Chest,3,20,Yaribei the Larcenist,0xad95,247
+0x954b,Iga Jonin Apparel: Kote,Hands,3,20,Yaribei the Larcenist,0xad95,247
+0xc60d,Iga Jonin Apparel: Hizayoroi,Legs,3,20,Yaribei the Larcenist,0xad95,247
+0xabe3,Iga Jonin Apparel: Suneate,Feet,3,20,Yaribei the Larcenist,0xad95,247
+0xf93f,Omokage,Melee 1,4,21,Northbound Ryunojin,0x2a4e,248
+0x4ed8,Horned Turban Kabuto,Head,4,21,Northbound Ryunojin,0x2a4e,248
+0xc67c,Battlewise Armor (M): Do,Chest,4,21,Northbound Ryunojin,0x2a4e,248
+0xbda2,Battlewise Armor (M): Kote,Hands,4,21,Northbound Ryunojin,0x2a4e,248
+0x1389,Battlewise Armor (M): Hizayoroi,Legs,4,21,Northbound Ryunojin,0x2a4e,248
+0x505e,Battlewise Armor (M): Suneate,Feet,4,21,Northbound Ryunojin,0x2a4e,248
+0x3bfe,Kimibanzai Tomonari,Melee 1,3,20,Nitonojo the Idle,0x6a01,249
+0x59ed,Attendant's Armor (L): Kabuto,Head,3,20,Nitonojo the Idle,0x6a01,249
+0xd88d,Attendant's Armor (L): Do,Chest,3,20,Nitonojo the Idle,0x6a01,249
+0x936f,Attendant's Armor (L): Kote,Hands,3,20,Nitonojo the Idle,0x6a01,249
+0x6e27,Attendant's Armor (L): Hizayoroi,Legs,3,20,Nitonojo the Idle,0x6a01,249
+0xac50,Attendant's Armor (L): Suneate,Feet,3,20,Nitonojo the Idle,0x6a01,249
+0x956b,Haja the Evil-Crusher,Melee 1,3,20,weakling,0xac60,250
+0xfeb0,Karakawa Armor: Kabuto,Head,3,20,weakling,0xac60,250
+0x27e5,Karakawa Armor: Do,Chest,3,20,weakling,0xac60,250
+0x1c5d,Karakawa Armor: Kote,Hands,3,20,weakling,0xac60,250
+0xdfab,Karakawa Armor: Hizayoroi,Legs,3,20,weakling,0xac60,250
+0xe30b,Karakawa Armor: Suneate,Feet,3,20,weakling,0xac60,250
+0x4b54,Onimaru Kunitsuna,Melee 1,4,21,Dead-Eye Ichimu,0x5be3,251
+0x4047,Inadome-style Matchlock,Ranged,4,21,Dead-Eye Ichimu,0x5be3,251
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,4,21,Dead-Eye Ichimu,0x5be3,251
+0x1597,Unit Leader's Armor (M): Do,Chest,4,21,Dead-Eye Ichimu,0x5be3,251
+0x603,Unit Leader's Armor (M): Kote,Hands,4,21,Dead-Eye Ichimu,0x5be3,251
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,4,21,Dead-Eye Ichimu,0x5be3,251
+0xea27,Unit Leader's Armor (M): Suneate,Feet,4,21,Dead-Eye Ichimu,0x5be3,251
+0x6ffc,Takahira Odachi,Melee 1,3,20,Maruemon the Altruistic,0x588b,252
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,20,Maruemon the Altruistic,0x588b,252
+0x9b22,Veteran's Armor (M): Do,Chest,3,20,Maruemon the Altruistic,0x588b,252
+0x9fff,Veteran's Armor (M): Kote,Hands,3,20,Maruemon the Altruistic,0x588b,252
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,20,Maruemon the Altruistic,0x588b,252
+0x2974,Veteran's Armor (M): Suneate,Feet,3,20,Maruemon the Altruistic,0x588b,252
+0x4ba,O-Kanehira & Uguisu-maru,Melee 1,3,20,Rikibei the Stone-Faced,0xf5d7,253
+0x3373,Hero's Armor (H): Kabuto,Head,3,20,Rikibei the Stone-Faced,0xf5d7,253
+0xbde0,Hero's Armor (H): Do,Chest,3,20,Rikibei the Stone-Faced,0xf5d7,253
+0xce08,Hero's Armor (H): Kote,Hands,3,20,Rikibei the Stone-Faced,0xf5d7,253
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,20,Rikibei the Stone-Faced,0xf5d7,253
+0xfa15,Hero's Armor (H): Suneate,Feet,3,20,Rikibei the Stone-Faced,0xf5d7,253
+0x5fff,Ningen Mukotsu,Melee 1,3,20,Yuzo the Drifter,0xea0,254
+0xcf01,Bellowing Tenryu,Ranged,3,20,Yuzo the Drifter,0xea0,254
+0xac2,Ambush Unit Armor (M): Kabuto,Head,3,20,Yuzo the Drifter,0xea0,254
+0x1620,Ambush Unit Armor (M): Do,Chest,3,20,Yuzo the Drifter,0xea0,254
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,20,Yuzo the Drifter,0xea0,254
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,20,Yuzo the Drifter,0xea0,254
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,20,Yuzo the Drifter,0xea0,254
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,20,Birthday Suit Ahosuke,0x4eaa,255
+0x820,Gyousha's Apparel: Tokin,Head,3,20,Birthday Suit Ahosuke,0x4eaa,255
+0x8460,Gyousha's Apparel: Joi,Chest,3,20,Birthday Suit Ahosuke,0x4eaa,255
+0x5d6c,Gyousha's Apparel: Tekko,Hands,3,20,Birthday Suit Ahosuke,0x4eaa,255
+0xd853,Gyousha's Apparel: Hakama,Legs,3,20,Birthday Suit Ahosuke,0x4eaa,255
+0x8552,Gyousha's Apparel: Waraji,Feet,3,20,Birthday Suit Ahosuke,0x4eaa,255
+0xe604,Jakirimaru,Melee 1,3,20,Unlucky Yu,0xb872,256
+0xad6e,Yamabushi Apparel: Tokin,Head,3,20,Unlucky Yu,0xb872,256
+0x51f9,Yamabushi Apparel: Joi,Chest,3,20,Unlucky Yu,0xb872,256
+0xcb5c,Yamabushi Apparel: Tekko,Hands,3,20,Unlucky Yu,0xb872,256
+0xda39,Yamabushi Apparel: Hakama,Legs,3,20,Unlucky Yu,0xb872,256
+0x2bff,Yamabushi Apparel: Waraji,Feet,3,20,Unlucky Yu,0xb872,256
+0xae8d,Kishin Hammer,Melee 1,3,20,Toshiro the Frigid,0xaaef,257
+0x7157,Longbow,Ranged,3,20,Toshiro the Frigid,0xaaef,257
+0x995,Heike Armor (H): Kabuto,Head,3,20,Toshiro the Frigid,0xaaef,257
+0xcb51,Heike Armor (H): Do,Chest,3,20,Toshiro the Frigid,0xaaef,257
+0x1671,Heike Armor (H): Kote,Hands,3,20,Toshiro the Frigid,0xaaef,257
+0xb3a4,Heike Armor (H): Hizayoroi,Legs,3,20,Toshiro the Frigid,0xaaef,257
+0xd0b1,Heike Armor (H): Suneate,Feet,3,20,Toshiro the Frigid,0xaaef,257
+0x328b,Yasha's Kusarigama,Melee 1,3,20,Sukezaemon the Shoveler,0xb1ee,258
+0xb891,Tanegashima Matchlock,Ranged,3,20,Sukezaemon the Shoveler,0xb1ee,258
+0x4cdd,Saika Clan Armor (L): Kasa,Head,3,20,Sukezaemon the Shoveler,0xb1ee,258
+0xaf10,Saika Clan Armor (L): Do,Chest,3,20,Sukezaemon the Shoveler,0xb1ee,258
+0x222e,Saika Clan Armor (L): Kote,Hands,3,20,Sukezaemon the Shoveler,0xb1ee,258
+0x2baa,Saika Clan Armor (L): Hizayoroi,Legs,3,20,Sukezaemon the Shoveler,0xb1ee,258
+0x575a,Saika Clan Armor (L): Suneate,Feet,3,20,Sukezaemon the Shoveler,0xb1ee,258
+0x8d37,Osafune Kanemitsu,Melee 1,3,20,Sasuke the Ladder Performer,0x27e9,259
+0xa4a4,Onmyo Mage's Joe: Eboshi,Head,3,20,Sasuke the Ladder Performer,0x27e9,259
+0x3c60,Onmyo Mage's Joe: Joi,Chest,3,20,Sasuke the Ladder Performer,0x27e9,259
+0x9c36,Onmyo Mage's Joe: Tekko,Hands,3,20,Sasuke the Ladder Performer,0x27e9,259
+0xb7c2,Onmyo Mage's Joe: Hakama,Legs,3,20,Sasuke the Ladder Performer,0x27e9,259
+0xa362,Onmyo Mage's Joe: Kutsu,Feet,3,20,Sasuke the Ladder Performer,0x27e9,259
+0x5fff,Ningen Mukotsu,Melee 1,3,20,Kihachi the Technician,0xef59,260
+0xe7c7,Brave General (H): Kabuto,Head,3,20,Kihachi the Technician,0xef59,260
+0x9548,Brave General (H): Do,Chest,3,20,Kihachi the Technician,0xef59,260
+0x19f5,Brave General (H): Kote,Hands,3,20,Kihachi the Technician,0xef59,260
+0xd515,Brave General (H): Hizayoroi,Legs,3,20,Kihachi the Technician,0xef59,260
+0xf83e,Brave General (H): Suneate,Feet,3,20,Kihachi the Technician,0xef59,260
+0xf93f,Omokage,Melee 1,4,21,Northbound Ryunojin,0x575f,261
+0x4ed8,Horned Turban Kabuto,Head,4,21,Northbound Ryunojin,0x575f,261
+0xc67c,Battlewise Armor (M): Do,Chest,4,21,Northbound Ryunojin,0x575f,261
+0xbda2,Battlewise Armor (M): Kote,Hands,4,21,Northbound Ryunojin,0x575f,261
+0x1389,Battlewise Armor (M): Hizayoroi,Legs,4,21,Northbound Ryunojin,0x575f,261
+0x505e,Battlewise Armor (M): Suneate,Feet,4,21,Northbound Ryunojin,0x575f,261
+0x956b,Haja the Evil-Crusher,Melee 1,3,20,weakling,0xfbfe,262
+0xfeb0,Karakawa Armor: Kabuto,Head,3,20,weakling,0xfbfe,262
+0x27e5,Karakawa Armor: Do,Chest,3,20,weakling,0xfbfe,262
+0x1c5d,Karakawa Armor: Kote,Hands,3,20,weakling,0xfbfe,262
+0xdfab,Karakawa Armor: Hizayoroi,Legs,3,20,weakling,0xfbfe,262
+0xe30b,Karakawa Armor: Suneate,Feet,3,20,weakling,0xfbfe,262
+0x4b54,Onimaru Kunitsuna,Melee 1,4,21,Dead-Eye Ichimu,0x3cb,263
+0x4047,Inadome-style Matchlock,Ranged,4,21,Dead-Eye Ichimu,0x3cb,263
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,4,21,Dead-Eye Ichimu,0x3cb,263
+0x1597,Unit Leader's Armor (M): Do,Chest,4,21,Dead-Eye Ichimu,0x3cb,263
+0x603,Unit Leader's Armor (M): Kote,Hands,4,21,Dead-Eye Ichimu,0x3cb,263
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,4,21,Dead-Eye Ichimu,0x3cb,263
+0xea27,Unit Leader's Armor (M): Suneate,Feet,4,21,Dead-Eye Ichimu,0x3cb,263
+0x869,Quaking Tonfa,Melee 1,3,20,Taizo the Narcissist,0x3ea,264
+0x59ed,Attendant's Armor (L): Kabuto,Head,3,20,Taizo the Narcissist,0x3ea,264
+0xd88d,Attendant's Armor (L): Do,Chest,3,20,Taizo the Narcissist,0x3ea,264
+0x936f,Attendant's Armor (L): Kote,Hands,3,20,Taizo the Narcissist,0x3ea,264
+0x6e27,Attendant's Armor (L): Hizayoroi,Legs,3,20,Taizo the Narcissist,0x3ea,264
+0xac50,Attendant's Armor (L): Suneate,Feet,3,20,Taizo the Narcissist,0x3ea,264
+0xaac3,Kamui,Melee 1,3,20,Saburo the Bitter,0xa931,265
+0xfeb0,Karakawa Armor: Kabuto,Head,3,20,Saburo the Bitter,0xa931,265
+0x27e5,Karakawa Armor: Do,Chest,3,20,Saburo the Bitter,0xa931,265
+0x1c5d,Karakawa Armor: Kote,Hands,3,20,Saburo the Bitter,0xa931,265
+0xdfab,Karakawa Armor: Hizayoroi,Legs,3,20,Saburo the Bitter,0xa931,265
+0xe30b,Karakawa Armor: Suneate,Feet,3,20,Saburo the Bitter,0xa931,265
+0x2184,Shiranui,Melee 1,4,21,Crack Shot Kagesumi,0xe29,266
+0x1d6c,Tatsuke-style Matchlock,Ranged,4,21,Crack Shot Kagesumi,0xe29,266
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,4,21,Crack Shot Kagesumi,0xe29,266
+0x1597,Unit Leader's Armor (M): Do,Chest,4,21,Crack Shot Kagesumi,0xe29,266
+0x603,Unit Leader's Armor (M): Kote,Hands,4,21,Crack Shot Kagesumi,0xe29,266
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,4,21,Crack Shot Kagesumi,0xe29,266
+0xea27,Unit Leader's Armor (M): Suneate,Feet,4,21,Crack Shot Kagesumi,0xe29,266
+0x9c00,Otegine,Melee 1,3,20,Ichibei the Daredevil,0x4bc0,267
+0x4d7,Tatenashi: Kabuto,Head,3,20,Ichibei the Daredevil,0x4bc0,267
+0x6ce8,Tatenashi: Do,Chest,3,20,Ichibei the Daredevil,0x4bc0,267
+0xa7dc,Tatenashi: Kote,Hands,3,20,Ichibei the Daredevil,0x4bc0,267
+0xce7,Tatenashi: Hizayoroi,Legs,3,20,Ichibei the Daredevil,0x4bc0,267
+0x4c3c,Tatenashi: Suneate,Feet,3,20,Ichibei the Daredevil,0x4bc0,267
+0xff4e,Hige-kiri and Hiza-maru,Melee 1,3,20,Dead Heat Matasaburo,0x682,268
+0x3373,Hero's Armor (H): Kabuto,Head,3,20,Dead Heat Matasaburo,0x682,268
+0xbde0,Hero's Armor (H): Do,Chest,3,20,Dead Heat Matasaburo,0x682,268
+0xce08,Hero's Armor (H): Kote,Hands,3,20,Dead Heat Matasaburo,0x682,268
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,20,Dead Heat Matasaburo,0x682,268
+0xfa15,Hero's Armor (H): Suneate,Feet,3,20,Dead Heat Matasaburo,0x682,268
+0xae8d,Kishin Hammer,Melee 1,3,20,Sukezaemon the Shoveler,0xe6de,269
+0xe7c7,Brave General (H): Kabuto,Head,3,20,Sukezaemon the Shoveler,0xe6de,269
+0x9548,Brave General (H): Do,Chest,3,20,Sukezaemon the Shoveler,0xe6de,269
+0x19f5,Brave General (H): Kote,Hands,3,20,Sukezaemon the Shoveler,0xe6de,269
+0xd515,Brave General (H): Hizayoroi,Legs,3,20,Sukezaemon the Shoveler,0xe6de,269
+0xf83e,Brave General (H): Suneate,Feet,3,20,Sukezaemon the Shoveler,0xe6de,269
+0xe604,Jakirimaru,Melee 1,3,20,Dead Heat Matasaburo,0x80c,270
+0xa449,Nanban-Gusoku: Kabuto,Head,3,20,Dead Heat Matasaburo,0x80c,270
+0x88ad,Nanban-Gusoku: Do,Chest,3,20,Dead Heat Matasaburo,0x80c,270
+0xf549,Nanban-Gusoku: Kote,Hands,3,20,Dead Heat Matasaburo,0x80c,270
+0x91f3,Nanban-Gusoku: Hizayoroi,Legs,3,20,Dead Heat Matasaburo,0x80c,270
+0x844b,Nanban-Gusoku: Suneate,Feet,3,20,Dead Heat Matasaburo,0x80c,270
+0xa120,Sayoarashi,Melee 1,4,21,Selfless Sanpei,0xcffb,271
+0x16f2,Ginshu Hand Cannon,Ranged,4,21,Selfless Sanpei,0xcffb,271
+0x77ef,Strategist's Armor (L): Zukin,Head,4,21,Selfless Sanpei,0xcffb,271
+0x1696,Strategist's Armor (L): Do,Chest,4,21,Selfless Sanpei,0xcffb,271
+0x11b7,Strategist's Armor (L): Kote,Hands,4,21,Selfless Sanpei,0xcffb,271
+0x4b8a,Strategist's Armor (L): Hizayoroi,Legs,4,21,Selfless Sanpei,0xcffb,271
+0xc4c,Strategist's Armor (L): Suneate,Feet,4,21,Selfless Sanpei,0xcffb,271
+0x4357,Anji's Tonfa,Melee 1,4,21,Ryunojin the Deceased,0x6d39,272
+0x4ed8,Horned Turban Kabuto,Head,4,22,Ryunojin the Deceased,0x6d39,272
+0xbde0,Hero's Armor (H): Do,Chest,4,22,Ryunojin the Deceased,0x6d39,272
+0xce08,Hero's Armor (H): Kote,Hands,4,22,Ryunojin the Deceased,0x6d39,272
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,4,22,Ryunojin the Deceased,0x6d39,272
+0xfa15,Hero's Armor (H): Suneate,Feet,4,22,Ryunojin the Deceased,0x6d39,272
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,20,Nihizo the Derisory,0x5c90,273
+0xdb0a,Shigedo Longbow,Ranged,3,20,Nihizo the Derisory,0x5c90,273
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,20,Nihizo the Derisory,0x5c90,273
+0x9b22,Veteran's Armor (M): Do,Chest,3,20,Nihizo the Derisory,0x5c90,273
+0x9fff,Veteran's Armor (M): Kote,Hands,3,20,Nihizo the Derisory,0x5c90,273
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,20,Nihizo the Derisory,0x5c90,273
+0x2974,Veteran's Armor (M): Suneate,Feet,3,20,Nihizo the Derisory,0x5c90,273
+0x4ba,O-Kanehira & Uguisu-maru,Melee 1,3,20,Kakubei the Robust,0x31db,274
+0xb891,Tanegashima Matchlock,Ranged,3,20,Kakubei the Robust,0x31db,274
+0x359c,Chunin Apparel: Zukin,Head,3,20,Kakubei the Robust,0x31db,274
+0x9b6a,Chunin Apparel: Joi,Chest,3,20,Kakubei the Robust,0x31db,274
+0x8983,Chunin Apparel: Tekko,Hands,3,20,Kakubei the Robust,0x31db,274
+0x104c,Chunin Apparel: Hakama,Legs,3,20,Kakubei the Robust,0x31db,274
+0x7920,Chunin Apparel: Kyahan,Feet,3,20,Kakubei the Robust,0x31db,274
+0x3bfe,Kimibanzai Tomonari,Melee 1,4,21,Yamamoto Kansuke,0xf238,275
+0x4047,Inadome-style Matchlock,Ranged,4,21,Yamamoto Kansuke,0xf238,275
+0xf0dc,Dokisai's Kabuto,Head,7,22,Yamamoto Kansuke,0xf238,275
+0xd5e7,Youngblood Armor (M): Do,Chest,4,21,Yamamoto Kansuke,0xf238,275
+0xe28e,Frontline Warrior's Armor (M): Kote,Hands,4,21,Yamamoto Kansuke,0xf238,275
+0xc8db,Warlord Armor (H): Hizayoroi,Legs,4,21,Yamamoto Kansuke,0xf238,275
+0xbc27,Frontline Warrior's Armor (M): Suneate,Feet,4,21,Yamamoto Kansuke,0xf238,275
+0x9922,Hotarumaru,Melee 1,3,20,Shinbei the Sloshed,0x9a66,276
+0xfadf,Nagake Armor (M): Kabuto,Head,3,20,Shinbei the Sloshed,0x9a66,276
+0xaf45,Nagake Armor (M): Do,Chest,3,20,Shinbei the Sloshed,0x9a66,276
+0x1205,Nagake Armor (M): Kote,Hands,3,20,Shinbei the Sloshed,0x9a66,276
+0x5ac8,Nagake Armor (M): Hizayoroi,Legs,3,20,Shinbei the Sloshed,0x9a66,276
+0x5dfc,Nagake Armor (M): Suneate,Feet,3,20,Shinbei the Sloshed,0x9a66,276
+0xde6e,Shishi-o & Hone-kui,Melee 1,3,20,Demon Killer Saemon,0x4aca,277
+0xb891,Tanegashima Matchlock,Ranged,3,20,Demon Killer Saemon,0x4aca,277
+0x5e78,Rikishi Unit's Armor (H): Kabuto,Head,3,20,Demon Killer Saemon,0x4aca,277
+0x6fe2,Rikishi Unit's Armor (H): Do,Chest,3,20,Demon Killer Saemon,0x4aca,277
+0x7ee5,Rikishi Unit's Armor (H): Kote,Hands,3,20,Demon Killer Saemon,0x4aca,277
+0xb7e9,Rikishi Unit's Armor (H): Hizayoroi,Legs,3,20,Demon Killer Saemon,0x4aca,277
+0x4a81,Rikishi Unit's Armor (H): Suneate,Feet,3,20,Demon Killer Saemon,0x4aca,277
+0x2be2,Ueekata's Tonfa,Melee 1,3,20,Tabei the Palanquin Bearer,0xf1d2,278
+0xe567,Togakushi Shinobi Apparel: Hachigane,Head,3,20,Tabei the Palanquin Bearer,0xf1d2,278
+0x2147,Togakushi Shinobi Apparel: Joi,Chest,3,20,Tabei the Palanquin Bearer,0xf1d2,278
+0x17c7,Togakushi Shinobi Apparel: Kote,Hands,3,20,Tabei the Palanquin Bearer,0xf1d2,278
+0x66dc,Togakushi Shinobi Apparel: Hakama,Legs,3,20,Tabei the Palanquin Bearer,0xf1d2,278
+0x51a9,Togakushi Shinobi Apparel: Suneate,Feet,3,20,Tabei the Palanquin Bearer,0xf1d2,278
+0x4b54,Onimaru Kunitsuna,Melee 1,4,21,Tawara-no-Toda,0x7416,279
+0xc1a4,Tate-ugachi Bow,Ranged,4,21,Tawara-no-Toda,0x7416,279
+0x89dc,Hiraishi Armor: Kabuto,Head,4,21,Tawara-no-Toda,0x7416,279
+0xd6b1,Hiraishi Armor: Do,Chest,4,21,Tawara-no-Toda,0x7416,279
+0xfee6,Hiraishi Armor: Kote,Hands,4,21,Tawara-no-Toda,0x7416,279
+0xc9aa,Hiraishi Armor: Hizayoroi,Legs,4,21,Tawara-no-Toda,0x7416,279
+0x4f41,Hiraishi Armor: Suneate,Feet,4,21,Tawara-no-Toda,0x7416,279
+0x2be2,Ueekata's Tonfa,Melee 1,3,20,Ebisuke the Drunkard,0xf93d,280
+0x4047,Inadome-style Matchlock,Ranged,3,20,Ebisuke the Drunkard,0xf93d,280
+0x4cdd,Saika Clan Armor (L): Kasa,Head,3,20,Ebisuke the Drunkard,0xf93d,280
+0xaf10,Saika Clan Armor (L): Do,Chest,3,20,Ebisuke the Drunkard,0xf93d,280
+0x222e,Saika Clan Armor (L): Kote,Hands,3,20,Ebisuke the Drunkard,0xf93d,280
+0x2baa,Saika Clan Armor (L): Hizayoroi,Legs,3,20,Ebisuke the Drunkard,0xf93d,280
+0x575a,Saika Clan Armor (L): Suneate,Feet,3,20,Ebisuke the Drunkard,0xf93d,280
+0xfc2b,Isurugi,Melee 1,4,21,Yuri Kamanosuke,0x8e19,281
+0x41b3,IE_X_6030_CAP,Head,4,21,Yuri Kamanosuke,0x8e19,281
+0x2426,IE_H_6004_CHEST,Chest,4,21,Yuri Kamanosuke,0x8e19,281
+0x99dc,IE_H_6501_ARM,Hands,4,21,Yuri Kamanosuke,0x8e19,281
+0x19f1,IE_H_6004_LEG,Legs,4,21,Yuri Kamanosuke,0x8e19,281
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Yuri Kamanosuke,0x8e19,281
+0x440f,Mikazuki Munechika,Melee 1,4,21,Unno Rokuro,0x1472,282
+0xdb0a,Shigedo Longbow,Ranged,4,21,Unno Rokuro,0x1472,282
+0xae5c,IE_M_6017_CAP,Head,4,21,Unno Rokuro,0x1472,282
+0x59ba,IE_M_6017_CHEST,Chest,4,21,Unno Rokuro,0x1472,282
+0x99dc,IE_H_6501_ARM,Hands,4,21,Unno Rokuro,0x1472,282
+0xcde4,IE_L_6012_LEG,Legs,4,21,Unno Rokuro,0x1472,282
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Unno Rokuro,0x1472,282
+0x715a,Ame-no-mahitotsu's Axe,Melee 1,4,21,Miyoshi Seikainyudo,0xaac9,283
+0x1ce3,IE_X_6039_CAP,Head,4,21,Miyoshi Seikainyudo,0xaac9,283
+0xd4e9,IE_H_6017_CHEST,Chest,4,21,Miyoshi Seikainyudo,0xaac9,283
+0x99dc,IE_H_6501_ARM,Hands,4,21,Miyoshi Seikainyudo,0xaac9,283
+0x919b,IE_H_6017_LEG,Legs,4,21,Miyoshi Seikainyudo,0xaac9,283
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Miyoshi Seikainyudo,0xaac9,283
+0x833e,Sekishu Kazusada,Melee 1,4,21,Miyoshi Isanyudo,0xdccd,284
+0x6005,IE_H_6006_CAP,Head,4,21,Miyoshi Isanyudo,0xdccd,284
+0x745,IE_H_6008_CHEST,Chest,4,21,Miyoshi Isanyudo,0xdccd,284
+0x99dc,IE_H_6501_ARM,Hands,4,21,Miyoshi Isanyudo,0xdccd,284
+0x2e04,IE_H_6001_LEG,Legs,4,21,Miyoshi Isanyudo,0xdccd,284
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Miyoshi Isanyudo,0xdccd,284
+0x5fff,Ningen Mukotsu,Melee 1,4,21,Anayama Kosuke,0xbba,285
+0x11c,IE_X_6016_CAP,Head,4,21,Anayama Kosuke,0xbba,285
+0x183f,IE_M_6010_CHEST,Chest,4,21,Anayama Kosuke,0xbba,285
+0x99dc,IE_H_6501_ARM,Hands,4,21,Anayama Kosuke,0xbba,285
+0xe1e9,IE_M_6010_LEG,Legs,4,21,Anayama Kosuke,0xbba,285
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Anayama Kosuke,0xbba,285
+0x582d,Yukishiro,Melee 1,4,21,Kirigakure Saizo,0x2673,286
+0xec10,IE_M_6004_CAP,Head,4,21,Kirigakure Saizo,0x2673,286
+0x79d4,IE_L_6012_CHEST,Chest,4,21,Kirigakure Saizo,0x2673,286
+0x99dc,IE_H_6501_ARM,Hands,4,21,Kirigakure Saizo,0x2673,286
+0xcde4,IE_L_6012_LEG,Legs,4,21,Kirigakure Saizo,0x2673,286
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Kirigakure Saizo,0x2673,286
+0x4357,Anji's Tonfa,Melee 1,4,21,Mochizuki Rokuro,0x1e0e,287
+0xcf01,Bellowing Tenryu,Ranged,4,21,Mochizuki Rokuro,0x1e0e,287
+0x1120,Vengeful Spirit Visor,Head,4,21,Mochizuki Rokuro,0x1e0e,287
+0x432a,IE_L_6000_CHEST,Chest,4,21,Mochizuki Rokuro,0x1e0e,287
+0x99dc,IE_H_6501_ARM,Hands,4,21,Mochizuki Rokuro,0x1e0e,287
+0xf44d,IE_L_6000_LEG,Legs,4,21,Mochizuki Rokuro,0x1e0e,287
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Mochizuki Rokuro,0x1e0e,287
+0x3e02,Kago-tsurube Muramasa & Inoshishi-giri,Melee 1,4,21,Kakei Juzo,0xcced,288
+0x328d,Negoro Rifle,Ranged,4,21,Kakei Juzo,0xcced,288
+0xc470,IE_H_6001_CAP,Head,4,21,Kakei Juzo,0xcced,288
+0x1fbf,IE_L_6019_CHEST,Chest,4,21,Kakei Juzo,0xcced,288
+0x99dc,IE_H_6501_ARM,Hands,4,21,Kakei Juzo,0xcced,288
+0xc95b,IE_L_6019_LEG,Legs,4,21,Kakei Juzo,0xcced,288
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Kakei Juzo,0xcced,288
+0x4b54,Onimaru Kunitsuna,Melee 1,4,21,Nezu Jinpachi,0xa787,289
+0x9a92,IE_L_6503_CAP,Head,4,21,Nezu Jinpachi,0xa787,289
+0x1437,IE_L_6015_CHEST,Chest,4,21,Nezu Jinpachi,0xa787,289
+0x99dc,IE_H_6501_ARM,Hands,4,21,Nezu Jinpachi,0xa787,289
+0xa9d3,IE_L_6015_LEG,Legs,4,21,Nezu Jinpachi,0xa787,289
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Nezu Jinpachi,0xa787,289
+0xfc2b,Isurugi,Melee 1,4,21,Yuri Kamanosuke,0x9c97,290
+0x41b3,IE_X_6030_CAP,Head,4,21,Yuri Kamanosuke,0x9c97,290
+0x2426,IE_H_6004_CHEST,Chest,4,21,Yuri Kamanosuke,0x9c97,290
+0x99dc,IE_H_6501_ARM,Hands,4,21,Yuri Kamanosuke,0x9c97,290
+0x19f1,IE_H_6004_LEG,Legs,4,21,Yuri Kamanosuke,0x9c97,290
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Yuri Kamanosuke,0x9c97,290
+0x440f,Mikazuki Munechika,Melee 1,4,21,Unno Rokuro,0x580f,291
+0xdb0a,Shigedo Longbow,Ranged,4,21,Unno Rokuro,0x580f,291
+0xae5c,IE_M_6017_CAP,Head,4,21,Unno Rokuro,0x580f,291
+0x59ba,IE_M_6017_CHEST,Chest,4,21,Unno Rokuro,0x580f,291
+0x99dc,IE_H_6501_ARM,Hands,4,21,Unno Rokuro,0x580f,291
+0xcde4,IE_L_6012_LEG,Legs,4,21,Unno Rokuro,0x580f,291
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Unno Rokuro,0x580f,291
+0x715a,Ame-no-mahitotsu's Axe,Melee 1,4,21,Miyoshi Seikainyudo,0x8e81,292
+0x1ce3,IE_X_6039_CAP,Head,4,21,Miyoshi Seikainyudo,0x8e81,292
+0xd4e9,IE_H_6017_CHEST,Chest,4,21,Miyoshi Seikainyudo,0x8e81,292
+0x99dc,IE_H_6501_ARM,Hands,4,21,Miyoshi Seikainyudo,0x8e81,292
+0x919b,IE_H_6017_LEG,Legs,4,21,Miyoshi Seikainyudo,0x8e81,292
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Miyoshi Seikainyudo,0x8e81,292
+0x833e,Sekishu Kazusada,Melee 1,4,21,Miyoshi Isanyudo,0x23e0,293
+0x6005,IE_H_6006_CAP,Head,4,21,Miyoshi Isanyudo,0x23e0,293
+0x745,IE_H_6008_CHEST,Chest,4,21,Miyoshi Isanyudo,0x23e0,293
+0x99dc,IE_H_6501_ARM,Hands,4,21,Miyoshi Isanyudo,0x23e0,293
+0x2e04,IE_H_6001_LEG,Legs,4,21,Miyoshi Isanyudo,0x23e0,293
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Miyoshi Isanyudo,0x23e0,293
+0x5fff,Ningen Mukotsu,Melee 1,4,21,Anayama Kosuke,0x6a4f,294
+0x11c,IE_X_6016_CAP,Head,4,21,Anayama Kosuke,0x6a4f,294
+0x183f,IE_M_6010_CHEST,Chest,4,21,Anayama Kosuke,0x6a4f,294
+0x99dc,IE_H_6501_ARM,Hands,4,21,Anayama Kosuke,0x6a4f,294
+0xe1e9,IE_M_6010_LEG,Legs,4,21,Anayama Kosuke,0x6a4f,294
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Anayama Kosuke,0x6a4f,294
+0x582d,Yukishiro,Melee 1,4,21,Kirigakure Saizo,0x77b3,295
+0xec10,IE_M_6004_CAP,Head,4,21,Kirigakure Saizo,0x77b3,295
+0x79d4,IE_L_6012_CHEST,Chest,4,21,Kirigakure Saizo,0x77b3,295
+0x99dc,IE_H_6501_ARM,Hands,4,21,Kirigakure Saizo,0x77b3,295
+0xcde4,IE_L_6012_LEG,Legs,4,21,Kirigakure Saizo,0x77b3,295
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Kirigakure Saizo,0x77b3,295
+0x4357,Anji's Tonfa,Melee 1,4,21,Mochizuki Rokuro,0xd6c4,296
+0xcf01,Bellowing Tenryu,Ranged,4,21,Mochizuki Rokuro,0xd6c4,296
+0x1120,Vengeful Spirit Visor,Head,4,21,Mochizuki Rokuro,0xd6c4,296
+0x432a,IE_L_6000_CHEST,Chest,4,21,Mochizuki Rokuro,0xd6c4,296
+0x99dc,IE_H_6501_ARM,Hands,4,21,Mochizuki Rokuro,0xd6c4,296
+0xf44d,IE_L_6000_LEG,Legs,4,21,Mochizuki Rokuro,0xd6c4,296
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Mochizuki Rokuro,0xd6c4,296
+0x3e02,Kago-tsurube Muramasa & Inoshishi-giri,Melee 1,4,21,Kakei Juzo,0x8ebc,297
+0x328d,Negoro Rifle,Ranged,4,21,Kakei Juzo,0x8ebc,297
+0xc470,IE_H_6001_CAP,Head,4,21,Kakei Juzo,0x8ebc,297
+0x1fbf,IE_L_6019_CHEST,Chest,4,21,Kakei Juzo,0x8ebc,297
+0x99dc,IE_H_6501_ARM,Hands,4,21,Kakei Juzo,0x8ebc,297
+0xc95b,IE_L_6019_LEG,Legs,4,21,Kakei Juzo,0x8ebc,297
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Kakei Juzo,0x8ebc,297
+0x4b54,Onimaru Kunitsuna,Melee 1,4,21,Nezu Jinpachi,0x93cd,298
+0x9a92,IE_L_6503_CAP,Head,4,21,Nezu Jinpachi,0x93cd,298
+0x1437,IE_L_6015_CHEST,Chest,4,21,Nezu Jinpachi,0x93cd,298
+0x99dc,IE_H_6501_ARM,Hands,4,21,Nezu Jinpachi,0x93cd,298
+0xa9d3,IE_L_6015_LEG,Legs,4,21,Nezu Jinpachi,0x93cd,298
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Nezu Jinpachi,0x93cd,298
+0xfc2b,Isurugi,Melee 1,3,20,Nihizo the Derisory,0x1ee3,299
+0xc1a4,Tate-ugachi Bow,Ranged,3,20,Nihizo the Derisory,0x1ee3,299
+0xe567,Togakushi Shinobi Apparel: Hachigane,Head,3,20,Nihizo the Derisory,0x1ee3,299
+0x2147,Togakushi Shinobi Apparel: Joi,Chest,3,20,Nihizo the Derisory,0x1ee3,299
+0x17c7,Togakushi Shinobi Apparel: Kote,Hands,3,20,Nihizo the Derisory,0x1ee3,299
+0x66dc,Togakushi Shinobi Apparel: Hakama,Legs,3,20,Nihizo the Derisory,0x1ee3,299
+0x51a9,Togakushi Shinobi Apparel: Suneate,Feet,3,20,Nihizo the Derisory,0x1ee3,299
+0x833e,Sekishu Kazusada,Melee 1,3,20,Kakubei the Robust,0x9faf,300
+0x41b8,General of Kigetsu's Armor: Kabuto,Head,3,20,Kakubei the Robust,0x9faf,300
+0x31ed,General of Kigetsu's Armor: Do,Chest,3,20,Kakubei the Robust,0x9faf,300
+0xd5aa,General of Kigetsu's Armor: Kote,Hands,3,20,Kakubei the Robust,0x9faf,300
+0x3d00,General of Kigetsu's Armor: Hizayoroi,Legs,3,20,Kakubei the Robust,0x9faf,300
+0xfef0,General of Kigetsu's Armor: Suneate,Feet,3,20,Kakubei the Robust,0x9faf,300
+0x62b2,Vajra Tonfa,Melee 1,4,21,Kansuke the Stubborn,0x525b,301
+0xcf01,Bellowing Tenryu,Ranged,4,21,Kansuke the Stubborn,0x525b,301
+0x5e78,Rikishi Unit's Armor (H): Kabuto,Head,4,21,Kansuke the Stubborn,0x525b,301
+0x6fe2,Rikishi Unit's Armor (H): Do,Chest,4,21,Kansuke the Stubborn,0x525b,301
+0x7ee5,Rikishi Unit's Armor (H): Kote,Hands,4,21,Kansuke the Stubborn,0x525b,301
+0xb7e9,Rikishi Unit's Armor (H): Hizayoroi,Legs,4,21,Kansuke the Stubborn,0x525b,301
+0x4a81,Rikishi Unit's Armor (H): Suneate,Feet,4,21,Kansuke the Stubborn,0x525b,301
+0x3bfe,Kimibanzai Tomonari,Melee 1,4,21,Ryuta the Merciful,0xed3b,302
+0xdb0a,Shigedo Longbow,Ranged,4,21,Ryuta the Merciful,0xed3b,302
+0x3373,Hero's Armor (H): Kabuto,Head,4,21,Ryuta the Merciful,0xed3b,302
+0xbde0,Hero's Armor (H): Do,Chest,4,21,Ryuta the Merciful,0xed3b,302
+0xce08,Hero's Armor (H): Kote,Hands,4,21,Ryuta the Merciful,0xed3b,302
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,4,21,Ryuta the Merciful,0xed3b,302
+0xfa15,Hero's Armor (H): Suneate,Feet,3,20,Ryuta the Merciful,0xed3b,302
+0x9092,Pickaxe,Melee 1,4,22,Ryunojin the Masterful,0x1ca3,303
+0xcf01,Bellowing Tenryu,Ranged,4,22,Ryunojin the Masterful,0x1ca3,303
+0x4ed8,Horned Turban Kabuto,Head,4,22,Ryunojin the Masterful,0x1ca3,303
+0x57de,Four Great Commanders (H): Do,Chest,4,22,Ryunojin the Masterful,0x1ca3,303
+0xbbcc,Four Great Commanders (H): Kote,Hands,4,22,Ryunojin the Masterful,0x1ca3,303
+0x829c,Four Great Commanders (H): Hizayoroi,Legs,4,22,Ryunojin the Masterful,0x1ca3,303
+0x4618,Four Great Commanders (H): Suneate,Feet,4,22,Ryunojin the Masterful,0x1ca3,303
+0xfb53,Chidori-Jumonji Spear,Melee 1,4,21,Yuzo the Drifter,0x1b33,304
+0xd3c0,Frontline Armor (L): Kabuto,Head,4,21,Yuzo the Drifter,0x1b33,304
+0x488e,Frontline Armor (L): Do,Chest,4,21,Yuzo the Drifter,0x1b33,304
+0xaf1,Frontline Armor (L): Kote,Hands,4,21,Yuzo the Drifter,0x1b33,304
+0x922b,Frontline Armor (L): Hizayoroi,Legs,4,21,Yuzo the Drifter,0x1b33,304
+0x145,Frontline Armor (L): Suneate,Feet,4,21,Yuzo the Drifter,0x1b33,304
+0x2be2,Ueekata's Tonfa,Melee 1,4,21,Tentaro the Body Smasher,0xf6e8,305
+0x328d,Negoro Rifle,Ranged,4,21,Tentaro the Body Smasher,0xf6e8,305
+0xe567,Togakushi Shinobi Apparel: Hachigane,Head,4,21,Tentaro the Body Smasher,0xf6e8,305
+0x2147,Togakushi Shinobi Apparel: Joi,Chest,4,21,Tentaro the Body Smasher,0xf6e8,305
+0x17c7,Togakushi Shinobi Apparel: Kote,Hands,4,21,Tentaro the Body Smasher,0xf6e8,305
+0x66dc,Togakushi Shinobi Apparel: Hakama,Legs,4,21,Tentaro the Body Smasher,0xf6e8,305
+0x51a9,Togakushi Shinobi Apparel: Suneate,Feet,4,21,Tentaro the Body Smasher,0xf6e8,305
+0xf93f,Omokage,Melee 1,3,20,Bloody Kawa'an,0x6b3f,306
+0xc1a4,Tate-ugachi Bow,Ranged,3,20,Bloody Kawa'an,0x6b3f,306
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,20,Bloody Kawa'an,0x6b3f,306
+0x488e,Frontline Armor (L): Do,Chest,3,20,Bloody Kawa'an,0x6b3f,306
+0xaf1,Frontline Armor (L): Kote,Hands,3,20,Bloody Kawa'an,0x6b3f,306
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,20,Bloody Kawa'an,0x6b3f,306
+0x145,Frontline Armor (L): Suneate,Feet,3,20,Bloody Kawa'an,0x6b3f,306
+0x9c00,Otegine,Melee 1,3,20,Shintaro the Immovable,0x52e3,307
+0x1d6c,Tatsuke-style Matchlock,Ranged,3,20,Shintaro the Immovable,0x52e3,307
+0xac2,Ambush Unit Armor (M): Kabuto,Head,3,20,Shintaro the Immovable,0x52e3,307
+0x1620,Ambush Unit Armor (M): Do,Chest,3,20,Shintaro the Immovable,0x52e3,307
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,20,Shintaro the Immovable,0x52e3,307
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,20,Shintaro the Immovable,0x52e3,307
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,20,Shintaro the Immovable,0x52e3,307
+0xb1c9,Twin Dragon Tonfa,Melee 1,3,20,Tasaemon the Sadistic,0x6644,308
+0x55e2,Yoryu Cannon,Ranged,4,21,Tasaemon the Sadistic,0x6644,308
+0x4d7,Tatenashi: Kabuto,Head,4,21,Tasaemon the Sadistic,0x6644,308
+0x6ce8,Tatenashi: Do,Chest,4,21,Tasaemon the Sadistic,0x6644,308
+0xa7dc,Tatenashi: Kote,Hands,4,21,Tasaemon the Sadistic,0x6644,308
+0xce7,Tatenashi: Hizayoroi,Legs,4,21,Tasaemon the Sadistic,0x6644,308
+0x4c3c,Tatenashi: Suneate,Feet,4,21,Tasaemon the Sadistic,0x6644,308
+0xfc2b,Isurugi,Melee 1,4,21,Yuri Kamanosuke,0x6fb4,309
+0x41b3,IE_X_6030_CAP,Head,4,21,Yuri Kamanosuke,0x6fb4,309
+0x2426,IE_H_6004_CHEST,Chest,4,21,Yuri Kamanosuke,0x6fb4,309
+0x99dc,IE_H_6501_ARM,Hands,4,21,Yuri Kamanosuke,0x6fb4,309
+0x19f1,IE_H_6004_LEG,Legs,4,21,Yuri Kamanosuke,0x6fb4,309
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Yuri Kamanosuke,0x6fb4,309
+0x440f,Mikazuki Munechika,Melee 1,4,21,Unno Rokuro,0x57d6,310
+0xdb0a,Shigedo Longbow,Ranged,4,21,Unno Rokuro,0x57d6,310
+0xae5c,IE_M_6017_CAP,Head,4,21,Unno Rokuro,0x57d6,310
+0x59ba,IE_M_6017_CHEST,Chest,4,21,Unno Rokuro,0x57d6,310
+0x99dc,IE_H_6501_ARM,Hands,4,21,Unno Rokuro,0x57d6,310
+0xcde4,IE_L_6012_LEG,Legs,4,21,Unno Rokuro,0x57d6,310
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Unno Rokuro,0x57d6,310
+0x715a,Ame-no-mahitotsu's Axe,Melee 1,4,21,Miyoshi Seikainyudo,0x2807,311
+0x1ce3,IE_X_6039_CAP,Head,4,21,Miyoshi Seikainyudo,0x2807,311
+0xd4e9,IE_H_6017_CHEST,Chest,4,21,Miyoshi Seikainyudo,0x2807,311
+0x99dc,IE_H_6501_ARM,Hands,4,21,Miyoshi Seikainyudo,0x2807,311
+0x919b,IE_H_6017_LEG,Legs,4,21,Miyoshi Seikainyudo,0x2807,311
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Miyoshi Seikainyudo,0x2807,311
+0x833e,Sekishu Kazusada,Melee 1,4,21,Miyoshi Isanyudo,0x90ef,312
+0x6005,IE_H_6006_CAP,Head,4,21,Miyoshi Isanyudo,0x90ef,312
+0x745,IE_H_6008_CHEST,Chest,4,21,Miyoshi Isanyudo,0x90ef,312
+0x99dc,IE_H_6501_ARM,Hands,4,21,Miyoshi Isanyudo,0x90ef,312
+0x2e04,IE_H_6001_LEG,Legs,4,21,Miyoshi Isanyudo,0x90ef,312
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Miyoshi Isanyudo,0x90ef,312
+0x5fff,Ningen Mukotsu,Melee 1,4,21,Anayama Kosuke,0x784f,313
+0x11c,IE_X_6016_CAP,Head,4,21,Anayama Kosuke,0x784f,313
+0x183f,IE_M_6010_CHEST,Chest,4,21,Anayama Kosuke,0x784f,313
+0x99dc,IE_H_6501_ARM,Hands,4,21,Anayama Kosuke,0x784f,313
+0xe1e9,IE_M_6010_LEG,Legs,4,21,Anayama Kosuke,0x784f,313
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Anayama Kosuke,0x784f,313
+0x582d,Yukishiro,Melee 1,4,21,Kirigakure Saizo,0x45c3,314
+0xec10,IE_M_6004_CAP,Head,4,21,Kirigakure Saizo,0x45c3,314
+0x79d4,IE_L_6012_CHEST,Chest,4,21,Kirigakure Saizo,0x45c3,314
+0x99dc,IE_H_6501_ARM,Hands,4,21,Kirigakure Saizo,0x45c3,314
+0xcde4,IE_L_6012_LEG,Legs,4,21,Kirigakure Saizo,0x45c3,314
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Kirigakure Saizo,0x45c3,314
+0x4357,Anji's Tonfa,Melee 1,4,21,Mochizuki Rokuro,0x867b,315
+0xcf01,Bellowing Tenryu,Ranged,4,21,Mochizuki Rokuro,0x867b,315
+0x1120,Vengeful Spirit Visor,Head,4,21,Mochizuki Rokuro,0x867b,315
+0x432a,IE_L_6000_CHEST,Chest,4,21,Mochizuki Rokuro,0x867b,315
+0x99dc,IE_H_6501_ARM,Hands,4,21,Mochizuki Rokuro,0x867b,315
+0xf44d,IE_L_6000_LEG,Legs,4,21,Mochizuki Rokuro,0x867b,315
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Mochizuki Rokuro,0x867b,315
+0x3e02,Kago-tsurube Muramasa & Inoshishi-giri,Melee 1,4,21,Kakei Juzo,0x3a44,316
+0x328d,Negoro Rifle,Ranged,4,21,Kakei Juzo,0x3a44,316
+0xc470,IE_H_6001_CAP,Head,4,21,Kakei Juzo,0x3a44,316
+0x1fbf,IE_L_6019_CHEST,Chest,4,21,Kakei Juzo,0x3a44,316
+0x99dc,IE_H_6501_ARM,Hands,4,21,Kakei Juzo,0x3a44,316
+0xc95b,IE_L_6019_LEG,Legs,4,21,Kakei Juzo,0x3a44,316
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Kakei Juzo,0x3a44,316
+0x4b54,Onimaru Kunitsuna,Melee 1,4,21,Nezu Jinpachi,0x6ba0,317
+0x9a92,IE_L_6503_CAP,Head,4,21,Nezu Jinpachi,0x6ba0,317
+0x1437,IE_L_6015_CHEST,Chest,4,21,Nezu Jinpachi,0x6ba0,317
+0x99dc,IE_H_6501_ARM,Hands,4,21,Nezu Jinpachi,0x6ba0,317
+0xa9d3,IE_L_6015_LEG,Legs,4,21,Nezu Jinpachi,0x6ba0,317
+0xb65f,IE_H_6501_FOOT,Feet,4,21,Nezu Jinpachi,0x6ba0,317
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Hiratsuka Tamehiro,0x796a,318
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Hiratsuka Tamehiro,0x796a,318
+0xada2,Warrior Armor (H): Do,Chest,3,18,Hiratsuka Tamehiro,0x796a,318
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Hiratsuka Tamehiro,0x796a,318
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Hiratsuka Tamehiro,0x796a,318
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Hiratsuka Tamehiro,0x796a,318
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Shimazu Toyohisa,0x9a59,319
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Shimazu Toyohisa,0x9a59,319
+0xada2,Warrior Armor (H): Do,Chest,3,18,Shimazu Toyohisa,0x9a59,319
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Shimazu Toyohisa,0x9a59,319
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Shimazu Toyohisa,0x9a59,319
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Shimazu Toyohisa,0x9a59,319
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Ishida Masazumi,0x640e,320
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Ishida Masazumi,0x640e,320
+0xada2,Warrior Armor (H): Do,Chest,3,18,Ishida Masazumi,0x640e,320
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Ishida Masazumi,0x640e,320
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Ishida Masazumi,0x640e,320
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Ishida Masazumi,0x640e,320
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Yahiko the Fool,0xa2bd,321
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Yahiko the Fool,0xa2bd,321
+0xada2,Warrior Armor (H): Do,Chest,3,18,Yahiko the Fool,0xa2bd,321
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Yahiko the Fool,0xa2bd,321
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Yahiko the Fool,0xa2bd,321
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Yahiko the Fool,0xa2bd,321
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Nasuno Yoichi,0x3f6e,322
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Nasuno Yoichi,0x3f6e,322
+0xada2,Warrior Armor (H): Do,Chest,3,18,Nasuno Yoichi,0x3f6e,322
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Nasuno Yoichi,0x3f6e,322
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Nasuno Yoichi,0x3f6e,322
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Nasuno Yoichi,0x3f6e,322
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,OpoonaSaikou,0x459a,323
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,OpoonaSaikou,0x459a,323
+0xada2,Warrior Armor (H): Do,Chest,3,18,OpoonaSaikou,0x459a,323
+0xe629,Warrior Armor (H): Kote,Hands,3,18,OpoonaSaikou,0x459a,323
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,OpoonaSaikou,0x459a,323
+0x882,Warrior Armor (H): Suneate,Feet,3,18,OpoonaSaikou,0x459a,323
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,KODAMANIA,0xbb23,324
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,KODAMANIA,0xbb23,324
+0xada2,Warrior Armor (H): Do,Chest,3,18,KODAMANIA,0xbb23,324
+0xe629,Warrior Armor (H): Kote,Hands,3,18,KODAMANIA,0xbb23,324
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,KODAMANIA,0xbb23,324
+0x882,Warrior Armor (H): Suneate,Feet,3,18,KODAMANIA,0xbb23,324
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Jozunweinn,0x6cc0,325
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Jozunweinn,0x6cc0,325
+0xada2,Warrior Armor (H): Do,Chest,3,18,Jozunweinn,0x6cc0,325
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Jozunweinn,0x6cc0,325
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Jozunweinn,0x6cc0,325
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Jozunweinn,0x6cc0,325
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,RYO_RYOFUDA,0xd2f,326
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,RYO_RYOFUDA,0xd2f,326
+0xada2,Warrior Armor (H): Do,Chest,3,18,RYO_RYOFUDA,0xd2f,326
+0xe629,Warrior Armor (H): Kote,Hands,3,18,RYO_RYOFUDA,0xd2f,326
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,RYO_RYOFUDA,0xd2f,326
+0x882,Warrior Armor (H): Suneate,Feet,3,18,RYO_RYOFUDA,0xd2f,326
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Sweaty Mosaku,0x4624,327
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Sweaty Mosaku,0x4624,327
+0xada2,Warrior Armor (H): Do,Chest,3,18,Sweaty Mosaku,0x4624,327
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Sweaty Mosaku,0x4624,327
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Sweaty Mosaku,0x4624,327
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Sweaty Mosaku,0x4624,327
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Shokichi the Combustible,0xbfc8,328
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Shokichi the Combustible,0xbfc8,328
+0xada2,Warrior Armor (H): Do,Chest,3,18,Shokichi the Combustible,0xbfc8,328
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Shokichi the Combustible,0xbfc8,328
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Shokichi the Combustible,0xbfc8,328
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Shokichi the Combustible,0xbfc8,328
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Hikojiro the Chimney,0x8b85,329
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Hikojiro the Chimney,0x8b85,329
+0xada2,Warrior Armor (H): Do,Chest,3,18,Hikojiro the Chimney,0x8b85,329
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Hikojiro the Chimney,0x8b85,329
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Hikojiro the Chimney,0x8b85,329
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Hikojiro the Chimney,0x8b85,329
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Teppei the Water Stone,0x682d,330
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Teppei the Water Stone,0x682d,330
+0xada2,Warrior Armor (H): Do,Chest,3,18,Teppei the Water Stone,0x682d,330
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Teppei the Water Stone,0x682d,330
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Teppei the Water Stone,0x682d,330
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Teppei the Water Stone,0x682d,330
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Kunitsugu the Landsurfer,0x4875,331
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Kunitsugu the Landsurfer,0x4875,331
+0xada2,Warrior Armor (H): Do,Chest,3,18,Kunitsugu the Landsurfer,0x4875,331
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Kunitsugu the Landsurfer,0x4875,331
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Kunitsugu the Landsurfer,0x4875,331
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Kunitsugu the Landsurfer,0x4875,331
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Gyosuke the River Rider,0xb827,332
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Gyosuke the River Rider,0xb827,332
+0xada2,Warrior Armor (H): Do,Chest,3,18,Gyosuke the River Rider,0xb827,332
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Gyosuke the River Rider,0xb827,332
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Gyosuke the River Rider,0xb827,332
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Gyosuke the River Rider,0xb827,332
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Bloody Kawa'an,0xe3ed,333
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Bloody Kawa'an,0xe3ed,333
+0xada2,Warrior Armor (H): Do,Chest,3,18,Bloody Kawa'an,0xe3ed,333
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Bloody Kawa'an,0xe3ed,333
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Bloody Kawa'an,0xe3ed,333
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Bloody Kawa'an,0xe3ed,333
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Gonzo the Devourer,0x89f6,334
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Gonzo the Devourer,0x89f6,334
+0xada2,Warrior Armor (H): Do,Chest,3,18,Gonzo the Devourer,0x89f6,334
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Gonzo the Devourer,0x89f6,334
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Gonzo the Devourer,0x89f6,334
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Gonzo the Devourer,0x89f6,334
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Ichibei the Daredevil,0x7034,335
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Ichibei the Daredevil,0x7034,335
+0xada2,Warrior Armor (H): Do,Chest,3,18,Ichibei the Daredevil,0x7034,335
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Ichibei the Daredevil,0x7034,335
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Ichibei the Daredevil,0x7034,335
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Ichibei the Daredevil,0x7034,335
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,That's Tokichi,0xa549,336
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,That's Tokichi,0xa549,336
+0xada2,Warrior Armor (H): Do,Chest,3,18,That's Tokichi,0xa549,336
+0xe629,Warrior Armor (H): Kote,Hands,3,18,That's Tokichi,0xa549,336
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,That's Tokichi,0xa549,336
+0x882,Warrior Armor (H): Suneate,Feet,3,18,That's Tokichi,0xa549,336
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Kinbei the Reckless,0xbdb3,337
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Kinbei the Reckless,0xbdb3,337
+0xada2,Warrior Armor (H): Do,Chest,3,18,Kinbei the Reckless,0xbdb3,337
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Kinbei the Reckless,0xbdb3,337
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Kinbei the Reckless,0xbdb3,337
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Kinbei the Reckless,0xbdb3,337
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Yajirobei the Tightrope Walker,0xf7dc,338
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Yajirobei the Tightrope Walker,0xf7dc,338
+0xada2,Warrior Armor (H): Do,Chest,3,18,Yajirobei the Tightrope Walker,0xf7dc,338
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Yajirobei the Tightrope Walker,0xf7dc,338
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Yajirobei the Tightrope Walker,0xf7dc,338
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Yajirobei the Tightrope Walker,0xf7dc,338
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Sasuke the Ladder Performer,0xab1f,339
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Sasuke the Ladder Performer,0xab1f,339
+0xada2,Warrior Armor (H): Do,Chest,3,18,Sasuke the Ladder Performer,0xab1f,339
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Sasuke the Ladder Performer,0xab1f,339
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Sasuke the Ladder Performer,0xab1f,339
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Sasuke the Ladder Performer,0xab1f,339
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Drunken Goro-Dayu,0x9bb9,340
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Drunken Goro-Dayu,0x9bb9,340
+0xada2,Warrior Armor (H): Do,Chest,3,18,Drunken Goro-Dayu,0x9bb9,340
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Drunken Goro-Dayu,0x9bb9,340
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Drunken Goro-Dayu,0x9bb9,340
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Drunken Goro-Dayu,0x9bb9,340
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Kamekichi the Widow Killer,0x2239,341
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Kamekichi the Widow Killer,0x2239,341
+0xada2,Warrior Armor (H): Do,Chest,3,18,Kamekichi the Widow Killer,0x2239,341
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Kamekichi the Widow Killer,0x2239,341
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Kamekichi the Widow Killer,0x2239,341
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Kamekichi the Widow Killer,0x2239,341
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,18,Ushimaru the Sword Master,0x3cbd,342
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,18,Ushimaru the Sword Master,0x3cbd,342
+0xada2,Warrior Armor (H): Do,Chest,3,18,Ushimaru the Sword Master,0x3cbd,342
+0xe629,Warrior Armor (H): Kote,Hands,3,18,Ushimaru the Sword Master,0x3cbd,342
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,18,Ushimaru the Sword Master,0x3cbd,342
+0x882,Warrior Armor (H): Suneate,Feet,3,18,Ushimaru the Sword Master,0x3cbd,342
+0x41a7,Soshu Masamune Dual Katana,Melee 1,4,4,Momochi Tanba,0x5456,343
+0xc1a4,Tate-ugachi Bow,Ranged,3,21,Momochi Tanba,0x5456,343
+0x77d4,Old Sage Visor,Head,3,21,Momochi Tanba,0x5456,343
+0x488e,Frontline Armor (L): Do,Chest,3,21,Momochi Tanba,0x5456,343
+0xaf1,Frontline Armor (L): Kote,Hands,3,21,Momochi Tanba,0x5456,343
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,21,Momochi Tanba,0x5456,343
+0x145,Frontline Armor (L): Suneate,Feet,3,21,Momochi Tanba,0x5456,343
+0x5bad,Fuma Kusarigama,Melee 1,4,4,Morita Joun,0x8e28,344
+0x6e8f,Sakai Rifle,Ranged,3,21,Morita Joun,0x8e28,344
+0x74a,Female Demon Visor,Head,3,21,Morita Joun,0x8e28,344
+0x8a06,Iga Jonin Apparel: Do,Chest,3,21,Morita Joun,0x8e28,344
+0x954b,Iga Jonin Apparel: Kote,Hands,3,21,Morita Joun,0x8e28,344
+0xc60d,Iga Jonin Apparel: Hizayoroi,Legs,3,21,Morita Joun,0x8e28,344
+0xabe3,Iga Jonin Apparel: Suneate,Feet,3,21,Morita Joun,0x8e28,344
+0xb5a3,Yogarasu Kusarigama,Melee 1,3,21,Teppei the Water Stone,0xd4fc,345
+0x41d5,Shinobi Apparel: Zukin,Head,3,21,Teppei the Water Stone,0xd4fc,345
+0x91cd,Shinobi Apparel: Joi,Chest,3,21,Teppei the Water Stone,0xd4fc,345
+0xa51c,Shinobi Apparel: Tekko,Hands,3,21,Teppei the Water Stone,0xd4fc,345
+0xd10e,Shinobi Apparel: Hakama,Legs,3,21,Teppei the Water Stone,0xd4fc,345
+0xcb61,Shinobi Apparel: Kyahan,Feet,3,21,Teppei the Water Stone,0xd4fc,345
+0x4a89,Armorcrusher Axe,Melee 1,3,21,Yuzo the Drifter,0x1b40,346
+0x6576,Tokiwa Hand Cannon,Ranged,3,21,Yuzo the Drifter,0x1b40,346
+0xa4e5,Footsoldier Armor (M): Jingasa,Head,3,21,Yuzo the Drifter,0x1b40,346
+0xd5e7,Youngblood Armor (M): Do,Chest,3,21,Yuzo the Drifter,0x1b40,346
+0x75b9,Youngblood Armor (M): Kote,Hands,3,21,Yuzo the Drifter,0x1b40,346
+0x8856,Youngblood Armor (M): Hizayoroi,Legs,3,21,Yuzo the Drifter,0x1b40,346
+0x2abf,Youngblood Armor (M): Suneate,Feet,3,21,Yuzo the Drifter,0x1b40,346
+0xde6e,Shishi-o & Hone-kui,Melee 1,3,21,Ichibei the Daredevil,0xfb1,347
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,21,Ichibei the Daredevil,0xfb1,347
+0x9b22,Veteran's Armor (M): Do,Chest,3,21,Ichibei the Daredevil,0xfb1,347
+0x9fff,Veteran's Armor (M): Kote,Hands,3,21,Ichibei the Daredevil,0xfb1,347
+0x2bd3,Veteran's Armor (M): Hizayoroi,Legs,3,21,Ichibei the Daredevil,0xfb1,347
+0x2974,Veteran's Armor (M): Suneate,Feet,3,21,Ichibei the Daredevil,0xfb1,347
+0xbd1a,Greatspear,Melee 1,3,21,Miura Fusakiyo,0xb82c,348
+0xb0fb,Unit Leader's Armor (M): Kabuto,Head,3,21,Miura Fusakiyo,0xb82c,348
+0x1597,Unit Leader's Armor (M): Do,Chest,3,21,Miura Fusakiyo,0xb82c,348
+0x603,Unit Leader's Armor (M): Kote,Hands,3,21,Miura Fusakiyo,0xb82c,348
+0xcab4,Unit Leader's Armor (M): Hizayoroi,Legs,3,21,Miura Fusakiyo,0xb82c,348
+0xea27,Unit Leader's Armor (M): Suneate,Feet,3,21,Miura Fusakiyo,0xb82c,348
+0xeb7c,Hosho Sadayoshi,Melee 1,3,21,Sue Harukata,0x159,349
+0xdb0a,Shigedo Longbow,Ranged,3,21,Sue Harukata,0x159,349
+0xbc0f,Khakkara Ushirodate Kabuto,Head,3,21,Sue Harukata,0x159,349
+0xe937,Western Warlord's Armor (M): Do,Chest,3,21,Sue Harukata,0x159,349
+0x2ca,Western Warlord's Armor (M): Kote,Hands,3,21,Sue Harukata,0x159,349
+0x6c6f,Western Warlord's Armor (M): Hizayoroi,Legs,3,21,Sue Harukata,0x159,349
+0x3d35,Western Warlord's Armor (M): Suneate,Feet,3,21,Sue Harukata,0x159,349
+0x52c0,Yari-ori Hammer,Melee 1,3,21,Tentaro the Body Smasher,0x6d29,350
+0xd3c0,Frontline Armor (L): Kabuto,Head,3,21,Tentaro the Body Smasher,0x6d29,350
+0x488e,Frontline Armor (L): Do,Chest,3,21,Tentaro the Body Smasher,0x6d29,350
+0xaf1,Frontline Armor (L): Kote,Hands,3,21,Tentaro the Body Smasher,0x6d29,350
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,21,Tentaro the Body Smasher,0x6d29,350
+0x145,Frontline Armor (L): Suneate,Feet,3,21,Tentaro the Body Smasher,0x6d29,350
+0xd40e,Crescent Jumonji Spear,Melee 1,3,21,ninjasH8pirates,0x1ffc,351
+0x2db4,Rogue Armor (H): Kabuto,Head,3,21,ninjasH8pirates,0x1ffc,351
+0x94b0,Rogue Armor (H): Do,Chest,3,21,ninjasH8pirates,0x1ffc,351
+0x291b,Rogue Armor (H): Kote,Hands,3,21,ninjasH8pirates,0x1ffc,351
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,21,ninjasH8pirates,0x1ffc,351
+0xf16b,Rogue Armor (H): Suneate,Feet,3,21,ninjasH8pirates,0x1ffc,351
+0x328b,Yasha's Kusarigama,Melee 1,3,21,Taro the Brave,0x901c,352
+0xac2,Ambush Unit Armor (M): Kabuto,Head,3,21,Taro the Brave,0x901c,352
+0x1620,Ambush Unit Armor (M): Do,Chest,3,21,Taro the Brave,0x901c,352
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,21,Taro the Brave,0x901c,352
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,21,Taro the Brave,0x901c,352
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,21,Taro the Brave,0x901c,352
+0x8d37,Osafune Kanemitsu,Melee 1,3,21,Rikibei the Stone-Faced,0x1721,353
+0x3373,Hero's Armor (H): Kabuto,Head,3,21,Rikibei the Stone-Faced,0x1721,353
+0xbde0,Hero's Armor (H): Do,Chest,3,21,Rikibei the Stone-Faced,0x1721,353
+0xce08,Hero's Armor (H): Kote,Hands,3,21,Rikibei the Stone-Faced,0x1721,353
+0x3e99,Hero's Armor (H): Hizayoroi,Legs,3,21,Rikibei the Stone-Faced,0x1721,353
+0x2974,Veteran's Armor (M): Suneate,Feet,3,21,Rikibei the Stone-Faced,0x1721,353
+0x4ba,O-Kanehira & Uguisu-maru,Melee 1,3,21,Shintaro the Immovable,0xa85a,354
+0xdb0a,Shigedo Longbow,Ranged,3,21,Shintaro the Immovable,0xa85a,354
+0xd4ea,Archer Garb: Hat,Head,3,21,Shintaro the Immovable,0xa85a,354
+0xb52,Archer Garb: Robe,Chest,3,21,Shintaro the Immovable,0xa85a,354
+0xd032,Archer Garb: Kote,Hands,3,21,Shintaro the Immovable,0xa85a,354
+0xeaed,Archer Garb: Hakama,Legs,3,21,Shintaro the Immovable,0xa85a,354
+0x5e79,Archer Garb: Waraji,Feet,3,21,Shintaro the Immovable,0xa85a,354
+0xa244,O-Denta Mitsuyo,Melee 1,3,21,Toranoshin the Dilettante,0x7411,355
+0x5e9f,Ronin Armor (M): Mengu ,Head,3,21,Toranoshin the Dilettante,0x7411,355
+0xfd3b,Ronin Armor (M): Do,Chest,3,21,Toranoshin the Dilettante,0x7411,355
+0xbcea,Ronin Armor (M): Kote,Hands,3,21,Toranoshin the Dilettante,0x7411,355
+0x9acb,Ronin Armor (M): Hizayoroi,Legs,3,21,Toranoshin the Dilettante,0x7411,355
+0xdac9,Ronin Armor (M): Suneate,Feet,3,21,Toranoshin the Dilettante,0x7411,355
+0xaa69,Shura's War Axe,Melee 1,3,21,Otaro the Decadent,0x5499,356
+0x77ef,Strategist's Armor (L): Zukin,Head,3,21,Otaro the Decadent,0x5499,356
+0x1696,Strategist's Armor (L): Do,Chest,3,21,Otaro the Decadent,0x5499,356
+0x11b7,Strategist's Armor (L): Kote,Hands,3,21,Otaro the Decadent,0x5499,356
+0x4b8a,Strategist's Armor (L): Hizayoroi,Legs,3,21,Otaro the Decadent,0x5499,356
+0xc4c,Strategist's Armor (L): Suneate,Feet,3,21,Otaro the Decadent,0x5499,356
+0x328b,Yasha's Kusarigama,Melee 1,3,21,Isuke the Brick,0x59ce,357
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,21,Isuke the Brick,0x59ce,357
+0xada2,Warrior Armor (H): Do,Chest,3,21,Isuke the Brick,0x59ce,357
+0xada2,Warrior Armor (H): Do,Hands,3,21,Isuke the Brick,0x59ce,357
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,21,Isuke the Brick,0x59ce,357
+0x882,Warrior Armor (H): Suneate,Feet,3,21,Isuke the Brick,0x59ce,357
+0x1080,Togakushi Kusarigama,Melee 1,3,21,Chosuke the Grand,0xc297,358
+0x328d,Negoro Rifle,Ranged,3,21,Chosuke the Grand,0xc297,358
+0xe0d6,Warrior Armor (H): Kabuto,Head,3,21,Chosuke the Grand,0xc297,358
+0xada2,Warrior Armor (H): Do,Chest,3,21,Chosuke the Grand,0xc297,358
+0xe629,Warrior Armor (H): Kote,Hands,3,21,Chosuke the Grand,0xc297,358
+0xcfec,Warrior Armor (H): Hizayoroi,Legs,3,21,Chosuke the Grand,0xc297,358
+0x2974,Veteran's Armor (M): Suneate,Feet,3,21,Chosuke the Grand,0xc297,358
+0xff4e,Hige-kiri and Hiza-maru,Melee 1,3,21,Sarutahiko the Braggart,0x50cd,359
+0xe206,Onmyo Mage's Hunting Gear: Eboshi,Head,3,21,Sarutahiko the Braggart,0x50cd,359
+0xdbdb,Onmyo Mage's Hunting Gear: Joi,Chest,3,21,Sarutahiko the Braggart,0x50cd,359
+0x61a,Onmyo Mage's Hunting Gear: Tekko,Hands,3,21,Sarutahiko the Braggart,0x50cd,359
+0xb0cb,Onmyo Mage's Hunting Gear: Hakama,Legs,3,21,Sarutahiko the Braggart,0x50cd,359
+0xe4e4,Onmyo Mage's Hunting Gear: Kutsu,Feet,3,21,Sarutahiko the Braggart,0x50cd,359
+0x4b54,Onimaru Kunitsuna,Melee 1,3,21,Shoemon the Arrogant,0xd1ee,360
+0xeec,Frontline Warrior's Armor (M): Kabuto,Head,3,21,Shoemon the Arrogant,0xd1ee,360
+0xe3eb,Frontline Warrior's Armor (M): Do,Chest,3,21,Shoemon the Arrogant,0xd1ee,360
+0xe28e,Frontline Warrior's Armor (M): Kote,Hands,3,21,Shoemon the Arrogant,0xd1ee,360
+0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,Legs,3,21,Shoemon the Arrogant,0xd1ee,360
+0xbc27,Frontline Warrior's Armor (M): Suneate,Feet,3,21,Shoemon the Arrogant,0xd1ee,360
+0x469,Swordsman's Kusarigama,Melee 1,3,21,Gonzo the Devourer,0xbeef,361
+0x6576,Tokiwa Hand Cannon,Ranged,3,21,Gonzo the Devourer,0xbeef,361
+0x4cdd,Saika Clan Armor (L): Kasa,Head,3,21,Gonzo the Devourer,0xbeef,361
+0xaf10,Saika Clan Armor (L): Do,Chest,3,21,Gonzo the Devourer,0xbeef,361
+0x222e,Saika Clan Armor (L): Kote,Hands,3,21,Gonzo the Devourer,0xbeef,361
+0x2baa,Saika Clan Armor (L): Hizayoroi,Legs,3,21,Gonzo the Devourer,0xbeef,361
+0x575a,Saika Clan Armor (L): Suneate,Feet,3,21,Gonzo the Devourer,0xbeef,361
+0xcd0b,Magoroku Kanemoto Dual Katana,Melee 1,3,21,Shokichi the Combustible,0xb36b,362
+0xca5c,Brawler's Armor (M): Kabuto,Head,3,21,Shokichi the Combustible,0xb36b,362
+0xc75c,Brawler's Armor (M): Do,Chest,3,21,Shokichi the Combustible,0xb36b,362
+0x2640,Brawler's Armor (M): Kote,Hands,3,21,Shokichi the Combustible,0xb36b,362
+0x3871,Brawler's Armor (M): Hizayoroi,Legs,3,21,Shokichi the Combustible,0xb36b,362
+0xe5ea,Brawler's Armor (M): Suneate,Feet,3,21,Shokichi the Combustible,0xb36b,362
+0xa956,Kobizen Tomonari,Melee 1,3,21,Genshin07,0x2ef4,363
+0xfdb0,Warlord Armor (H): Kabuto,Head,3,21,Genshin07,0x2ef4,363
+0x910,Warlord Armor (H): Do,Chest,3,21,Genshin07,0x2ef4,363
+0x7e63,Warlord Armor (H): Kote,Hands,3,21,Genshin07,0x2ef4,363
+0xc8db,Warlord Armor (H): Hizayoroi,Legs,3,21,Genshin07,0x2ef4,363
+0x9956,Warlord Armor (H): Suneate,Feet,3,21,Genshin07,0x2ef4,363
+0x5c5b,Iwa-kudaki Hammer,Melee 1,3,21,#ReadyToDie,0x4339,364
+0x820,Gyousha's Apparel: Tokin,Head,3,21,#ReadyToDie,0x4339,364
+0x8460,Gyousha's Apparel: Joi,Chest,3,21,#ReadyToDie,0x4339,364
+0x5d6c,Gyousha's Apparel: Tekko,Hands,3,21,#ReadyToDie,0x4339,364
+0xd853,Gyousha's Apparel: Hakama,Legs,3,21,#ReadyToDie,0x4339,364
+0x8552,Gyousha's Apparel: Waraji,Feet,3,21,#ReadyToDie,0x4339,364
+0x86be,Juzumaru Tsunetsugu,Melee 1,3,21,Yahiko the Fool,0x7e0d,365
+0x444d,Bandit Armor (L): Mengu,Head,3,21,Yahiko the Fool,0x7e0d,365
+0x78bf,Bandit Armor (L): Do,Chest,3,21,Yahiko the Fool,0x7e0d,365
+0x854f,Bandit Armor (L): Kote,Hands,3,21,Yahiko the Fool,0x7e0d,365
+0x51ad,Bandit Armor (L): Hizayoroi,Legs,3,21,Yahiko the Fool,0x7e0d,365
+0x4685,Bandit Armor (L): Suneate,Feet,3,21,Yahiko the Fool,0x7e0d,365
+0xfb53,Chidori-Jumonji Spear,Melee 1,3,21,Taro the Brave,0xd306,366
+0xdb0a,Shigedo Longbow,Ranged,3,21,Taro the Brave,0xd306,366
+0xe206,Onmyo Mage's Hunting Gear: Eboshi,Head,3,21,Taro the Brave,0xd306,366
+0xdbdb,Onmyo Mage's Hunting Gear: Joi,Chest,3,21,Taro the Brave,0xd306,366
+0x61a,Onmyo Mage's Hunting Gear: Tekko,Hands,3,21,Taro the Brave,0xd306,366
+0xb0cb,Onmyo Mage's Hunting Gear: Hakama,Legs,3,21,Taro the Brave,0xd306,366
+0xe4e4,Onmyo Mage's Hunting Gear: Kutsu,Feet,3,21,Taro the Brave,0xd306,366
+0x756c,Bronze Hammer,Melee 1,3,21,Kansuke the Stubborn,0x8c48,367
+0x359c,Chunin Apparel: Zukin,Head,3,21,Kansuke the Stubborn,0x8c48,367
+0x9b6a,Chunin Apparel: Joi,Chest,3,21,Kansuke the Stubborn,0x8c48,367
+0x8983,Chunin Apparel: Tekko,Hands,3,21,Kansuke the Stubborn,0x8c48,367
+0x104c,Chunin Apparel: Hakama,Legs,3,21,Kansuke the Stubborn,0x8c48,367
+0x7920,Chunin Apparel: Kyahan,Feet,3,21,Kansuke the Stubborn,0x8c48,367
+0x5bad,Fuma Kusarigama,Melee 1,3,21,Nihizo the Derisory,0x8503,368
+0x818,Unusual Armor (H): Mengu,Head,3,21,Nihizo the Derisory,0x8503,368
+0x4be4,Unusual Armor (H): Do,Chest,3,21,Nihizo the Derisory,0x8503,368
+0x40d0,Unusual Armor (H): Kote,Hands,3,21,Nihizo the Derisory,0x8503,368
+0xd0b7,Unusual Armor (H): Hizayoroi,Legs,3,21,Nihizo the Derisory,0x8503,368
+0xc494,Unusual Armor (H): Suneate,Feet,3,21,Nihizo the Derisory,0x8503,368
+0x4a89,Armorcrusher Axe,Melee 1,3,21,Shinbei the Sloshed,0x138c,369
+0xb691,Battlewise Armor (M): Kabuto,Head,3,21,Shinbei the Sloshed,0x138c,369
+0xc67c,Battlewise Armor (M): Do,Chest,3,21,Shinbei the Sloshed,0x138c,369
+0xbda2,Battlewise Armor (M): Kote,Hands,3,21,Shinbei the Sloshed,0x138c,369
+0x1389,Battlewise Armor (M): Hizayoroi,Legs,3,21,Shinbei the Sloshed,0x138c,369
+0x505e,Battlewise Armor (M): Suneate,Feet,3,21,Shinbei the Sloshed,0x138c,369
+0x52c0,Yari-ori Hammer,Melee 1,3,21,Tentaro the Body Smasher,0x9c66,370
+0x1fe9,Iga Jonin Apparel: Hachigane,Head,3,21,Tentaro the Body Smasher,0x9c66,370
+0x488e,Frontline Armor (L): Do,Chest,3,21,Tentaro the Body Smasher,0x9c66,370
+0xaf1,Frontline Armor (L): Kote,Hands,3,21,Tentaro the Body Smasher,0x9c66,370
+0x922b,Frontline Armor (L): Hizayoroi,Legs,3,21,Tentaro the Body Smasher,0x9c66,370
+0x145,Frontline Armor (L): Suneate,Feet,3,21,Tentaro the Body Smasher,0x9c66,370
+0xd40e,Crescent Jumonji Spear,Melee 1,3,21,weakling,0x54a9,371
+0xfdda,Veteran's Armor (M): Kabuto,Head,3,21,weakling,0x54a9,371
+0xfd3b,Ronin Armor (M): Do,Chest,3,21,weakling,0x54a9,371
+0x291b,Rogue Armor (H): Kote,Hands,3,21,weakling,0x54a9,371
+0xff75,Rogue Armor (H): Hizayoroi,Legs,3,21,weakling,0x54a9,371
+0xf16b,Rogue Armor (H): Suneate,Feet,3,21,weakling,0x54a9,371
+0x92cf,Nagi-kusarigama,Melee 1,3,21,Unlucky Yu,0xa499,372
+0x3993,Vassal's Armor (M): Kabuto,Head,3,21,Unlucky Yu,0xa499,372
+0xe3eb,Frontline Warrior's Armor (M): Do,Chest,3,21,Unlucky Yu,0xa499,372
+0x3b97,Ambush Unit Armor (M): Kote,Hands,3,21,Unlucky Yu,0xa499,372
+0x6447,Ambush Unit Armor (M): Hizayoroi,Legs,3,21,Unlucky Yu,0xa499,372
+0xce94,Ambush Unit Armor (M): Suneate,Feet,3,21,Unlucky Yu,0xa499,372
+0x5fff,Ningen Mukotsu,Melee 1,3,21,Shintaro the Immovable,0x6471,373
+0xfeb0,Karakawa Armor: Kabuto,Head,3,21,Shintaro the Immovable,0x6471,373
+0x27e5,Karakawa Armor: Do,Chest,3,21,Shintaro the Immovable,0x6471,373
+0x1c5d,Karakawa Armor: Kote,Hands,3,21,Shintaro the Immovable,0x6471,373
+0xdfab,Karakawa Armor: Hizayoroi,Legs,3,21,Shintaro the Immovable,0x6471,373
+0xe30b,Karakawa Armor: Suneate,Feet,3,21,Shintaro the Immovable,0x6471,373
+0x86be,Juzumaru Tsunetsugu,Melee 1,3,21,Kenichi the Coward,0x916a,374
+0x77ef,Strategist's Armor (L): Zukin,Head,3,21,Kenichi the Coward,0x916a,374
+0x1696,Strategist's Armor (L): Do,Chest,3,21,Kenichi the Coward,0x916a,374
+0x11b7,Strategist's Armor (L): Kote,Hands,3,21,Kenichi the Coward,0x916a,374
+0x4b8a,Strategist's Armor (L): Hizayoroi,Legs,3,21,Kenichi the Coward,0x916a,374
+0xc4c,Strategist's Armor (L): Suneate,Feet,3,21,Kenichi the Coward,0x916a,374
+0xde6e,Shishi-o & Hone-kui,Melee 1,3,21,Saburo the Bitter,0x31c9,375
+0xeec,Frontline Warrior's Armor (M): Kabuto,Head,3,21,Saburo the Bitter,0x31c9,375
+0xe3eb,Frontline Warrior's Armor (M): Do,Chest,3,21,Saburo the Bitter,0x31c9,375
+0xe28e,Frontline Warrior's Armor (M): Kote,Hands,3,21,Saburo the Bitter,0x31c9,375
+0x5cc5,Frontline Warrior's Armor (M): Hizayoroi,Legs,3,21,Saburo the Bitter,0x31c9,375
+0xbc27,Frontline Warrior's Armor (M): Suneate,Feet,3,21,Saburo the Bitter,0x31c9,375

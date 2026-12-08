@@ -1,0 +1,633 @@
+mission,difficulty,floor_param,divine_per_10000,gear_bonus
+The Man with the Guardian Spirit,1,0,0,0
+Isle of Demons,1,0,0,0
+Death to Bandits,1,0,0,0
+Deep in the Shadows,1,0,0,0
+Wreathed in Flame,1,0,0,0
+"Finders, Keepers",1,0,0,0
+Kanbei and the Overlord,1,0,0,0
+The Spirit Stone Slumbers,1,0,0,0
+A Request from Ginchiyo,1,0,0,0
+Invitation from the Warrior of the West,1,0,0,0
+The Way of the Warrior: Novice,1,0,0,0
+The Way of the Ninja: Novice,1,0,0,0
+The Way of Onmyo: Novice,1,0,0,0
+The Blessed Village,1,40,0,0
+An Ominous Cavern,1,40,0,0
+The Squirming Sprite,1,40,0,0
+The Guardian of the Underworld,1,0,0,0
+The Silver Mine Writhes,1,0,0,0
+The Three Angry Gods,1,0,0,0
+The Magatama of Fire,1,0,0,0
+The Ocean Roars Again,1,0,0,0
+Heir to the Nioh,1,0,0,0
+The Bridge of Bone,1,0,0,0
+The Conspirators,1,0,0,0
+Foreboding Seas,1,40,0,0
+The Ogress,1,0,0,0
+The Battle of Ohashi Bridge,1,0,0,0
+The Way of the Warrior: Adept,1,0,0,0
+The Way of the Ninja: Adept,1,0,0,0
+The Way of Onmyo: Adept,1,0,0,0
+Spider Nest Castle,1,0,0,0
+The Disappearing Ranjatai,1,0,0,0
+Demon Hunting,1,0,0,0
+Falling Snow,1,0,0,0
+The Malefactors,1,0,0,0
+The Red Oni of the Ii,1,0,0,0
+The Demon of Mount Hiei,1,0,0,0
+Greater Demon Hunting,1,0,0,0
+The Fallen Onmyo Mages,1,0,0,0
+The Missing Catalog,1,0,0,0
+The Best and the Worst,1,40,0,0
+The Three Souls,1,0,0,0
+The Iga Escape,1,0,0,0
+Of Withered Grass and Yokai,1,0,0,0
+A Fiercer Flame,1,0,0,0
+The Way of the Warrior: Veteran,1,0,0,0
+The Way of the Ninja: Veteran,1,0,0,0
+The Way of Onmyo: Veteran,1,0,0,0
+Memories of Death-Lilies,1,0,0,0
+The Trail of the Master,1,0,0,0
+The Seven Good Tidings,1,0,0,0
+The Weight of the World,1,0,0,0
+The Okehazama Incident,1,0,0,0
+The Defiled Castle,1,0,0,0
+The Giant Frog Brawl,1,0,0,0
+The Rising Shadows,1,0,0,0
+The Champion of the East,1,0,0,0
+The Bleeding Spider Lily,1,40,0,0
+Where Dark Forces Gather,1,40,0,0
+The Unrepentant Thief,1,0,0,0
+Immortal Flame,1,0,0,0
+The Silent Crow,1,0,0,0
+Zen and Sword are One,1,0,0,0
+The Grimmest Blades,1,0,0,0
+Steel Across Steel,1,0,0,0
+The Invincible,1,0,0,0
+A Clash of Sickles,1,0,0,0
+Sekigahara,1,0,0,0
+Desperate Retreat,1,0,0,0
+Kuroda's Determination,1,0,0,0
+The Source of Evil,1,0,0,0
+The Demon's Daughter,1,0,0,0
+The Watcher in Darkness,1,0,0,0
+Bearer of Ill Tidings,1,40,0,0
+Master of the Twin Blades,1,0,0,0
+A Defiled Holy Mountain,1,0,0,0
+A True Ninja,1,0,0,0
+A Greater Harmony,1,0,0,0
+The Mountain of Remorse,1,0,0,0
+The Samurai from Sawayama,1,0,0,0
+The Inheritance,1,0,0,0
+The Ghosts of Sawayama,1,0,0,0
+The Demon King Revealed,1,0,0,0
+The Two Kings: Nioh,1,0,0,0
+A Meeting on the Other Shore,1,0,0,0
+Evil in the Ether,1,40,0,0
+The Two Masters,1,0,0,0
+Marobashi,1,0,0,0
+Two in the Shadows,1,0,0,0
+Iga-Style,1,0,0,0
+Tea-Time Entertainment,1,0,0,0
+Night Falls Again,1,0,0,0
+Hyakki Yagyo,1,0,0,0
+Restless Spirits,1,0,0,0
+Secrets of the Dead,1,0,0,0
+The Return of the Gourd,1,0,0,0
+The Queen's Eyes,1,0,0,0
+Yokai Country,1,60,60,0
+The Murky Demon Realm,1,110,125,0
+The One-Eyed Dragon's Castle,1,60,60,0
+Spirit Stone Huntress,1,60,20,0
+The Siege of Osaka (Winter),1,80,80,0
+The Crimson Fortress,1,120,125,0
+Scion of Virtue,1,80,80,0
+The Sanada's Resolve,1,110,90,0
+Unyielding Hellfire,1,125,125,0
+Resentment Unleashed,1,110,90,0
+The Last Samurai,1,110,90,0
+Disturbances in the North,1,10,10,0
+A Gilded Deception,1,10,10,0
+Bovine Demon,1,10,10,0
+Wandering Child,1,10,10,0
+A Cursed Doppelganger,1,10,10,0
+Become Thy Enemy,1,10,10,0
+Hands of the Dragon,1,10,10,0
+The Dragon Returns,1,50,20,0
+Ganryu,1,50,20,0
+Crimson Will,1,50,20,0
+Dance of the Yokai,1,50,20,0
+Art Imitates Life,1,50,20,0
+The Sparrow Flies Again,1,50,20,0
+Courage and Wisdom,1,80,30,0
+Guardian in the Shadows,1,80,30,0
+A Warrior of Keen Judgment,1,80,30,0
+The Loyalty of Demons,1,80,30,0
+The Master Ninja,1,80,30,0
+The Grand Tournament,1,80,30,0
+Everlasting Duty,1,80,30,0
+The Fare for the Afterlife,1,80,30,0
+Raid on the Hirano River,1,80,30,0
+Fearless in the Face of Many,1,0,0,0
+Dancing Tonfa,1,0,0,0
+The Man with the Guardian Spirit,2,40,10,0
+Isle of Demons,2,40,50,0
+Death to Bandits,2,40,10,0
+Deep in the Shadows,2,40,50,0
+Wreathed in Flame,2,40,10,0
+"Finders, Keepers",2,40,10,0
+Kanbei and the Overlord,2,40,10,0
+The Spirit Stone Slumbers,2,40,50,0
+A Request from Ginchiyo,2,40,10,0
+Invitation from the Warrior of the West,2,40,10,0
+The Blessed Village,2,100,100,0
+An Ominous Cavern,2,100,100,0
+The Squirming Sprite,2,100,100,0
+The Guardian of the Underworld,2,40,10,0
+The Silver Mine Writhes,2,40,50,0
+The Three Angry Gods,2,40,10,0
+The Magatama of Fire,2,40,10,0
+The Ocean Roars Again,2,40,50,0
+Heir to the Nioh,2,40,10,0
+The Bridge of Bone,2,40,10,0
+The Conspirators,2,40,10,0
+Foreboding Seas,2,100,100,0
+The Ogress,2,40,10,0
+The Battle of Ohashi Bridge,2,40,10,0
+Spider Nest Castle,2,40,50,0
+The Disappearing Ranjatai,2,40,10,0
+Demon Hunting,2,40,10,0
+Falling Snow,2,40,50,0
+The Malefactors,2,40,10,0
+The Red Oni of the Ii,2,40,10,0
+The Demon of Mount Hiei,2,40,50,0
+Greater Demon Hunting,2,40,10,0
+The Fallen Onmyo Mages,2,40,10,0
+The Missing Catalog,2,40,10,0
+The Best and the Worst,2,100,100,0
+The Three Souls,2,40,10,0
+The Iga Escape,2,40,50,0
+Of Withered Grass and Yokai,2,40,10,0
+A Fiercer Flame,2,40,10,0
+The Way of the Warrior: Veteran,2,40,10,0
+The Way of the Ninja: Veteran,2,40,10,0
+The Way of Onmyo: Veteran,2,40,10,0
+Memories of Death-Lilies,2,40,50,0
+The Trail of the Master,2,40,10,0
+The Seven Good Tidings,2,40,10,0
+The Giant Frog Brawl,2,40,10,0
+The Okehazama Incident,2,40,10,0
+The Defiled Castle,2,40,50,0
+The Rising Shadows,2,40,10,0
+The Champion of the East,2,40,10,0
+The Bleeding Spider Lily,2,100,100,0
+Where Dark Forces Gather,2,100,100,0
+The Unrepentant Thief,2,40,10,0
+Immortal Flame,2,40,50,0
+The Silent Crow,2,40,10,0
+Zen and Sword are One,2,40,10,0
+The Grimmest Blades,2,40,10,0
+Steel Across Steel,2,40,10,0
+The Invincible,2,40,10,0
+A Clash of Sickles,2,40,10,0
+Sekigahara,2,40,50,0
+Desperate Retreat,2,40,10,0
+Kuroda's Determination,2,40,10,0
+The Source of Evil,2,40,50,0
+The Demon's Daughter,2,40,10,0
+The Watcher in Darkness,2,40,10,0
+Bearer of Ill Tidings,2,100,100,0
+Master of the Twin Blades,2,40,10,0
+A Defiled Holy Mountain,2,40,50,0
+A True Ninja,2,40,10,0
+A Greater Harmony,2,40,10,0
+The Mountain of Remorse,2,40,10,0
+The Samurai from Sawayama,2,40,50,0
+The Inheritance,2,40,10,0
+The Ghosts of Sawayama,2,40,10,0
+The Demon King Revealed,2,40,50,0
+The Two Kings: Nioh,2,40,10,0
+A Meeting on the Other Shore,2,40,10,0
+Evil in the Ether,2,100,100,0
+The Queen's Eyes,2,40,10,0
+The Two Masters,2,40,10,0
+Marobashi,2,40,10,0
+Two in the Shadows,2,40,10,0
+Iga-Style,2,40,10,0
+Tea-Time Entertainment,2,40,10,0
+Night Falls Again,2,40,10,0
+Hyakki Yagyo,2,40,10,0
+Restless Spirits,2,40,10,0
+Secrets of the Dead,2,40,10,0
+The Return of the Gourd,2,40,10,0
+Yokai Country,2,60,50,0
+The Murky Demon Realm,2,100,100,0
+The One-Eyed Dragon's Castle,2,60,50,0
+Spirit Stone Huntress,2,60,10,0
+The Siege of Osaka (Winter),2,80,70,0
+The Crimson Fortress,2,120,120,0
+Scion of Virtue,2,80,70,0
+The Sanada's Resolve,2,100,90,0
+Unyielding Hellfire,2,125,140,0
+Resentment Unleashed,2,100,90,0
+The Last Samurai,2,100,90,0
+Disturbances in the North,2,60,10,0
+A Gilded Deception,2,60,10,0
+Bovine Demon,2,60,10,0
+Wandering Child,2,60,10,0
+A Cursed Doppelganger,2,60,10,0
+Become Thy Enemy,2,60,10,0
+Hands of the Dragon,2,60,10,0
+The Dragon Returns,2,80,20,0
+Ganryu,2,80,20,0
+Crimson Will,2,80,20,0
+Dance of the Yokai,2,80,20,0
+Art Imitates Life,2,80,20,0
+The Sparrow Flies Again,2,80,20,0
+Courage and Wisdom,2,100,30,0
+Guardian in the Shadows,2,100,30,0
+A Warrior of Keen Judgment,2,100,30,0
+The Loyalty of Demons,2,100,30,0
+The Master Ninja,2,100,30,0
+The Grand Tournament,2,100,30,0
+Everlasting Duty,2,100,30,0
+The Fare for the Afterlife,2,100,30,0
+Raid on the Hirano River,2,100,30,0
+Fearless in the Face of Many,2,40,10,0
+Dancing Tonfa,2,40,10,0
+The Man with the Guardian Spirit,3,90,60,11
+Isle of Demons,3,90,300,18
+Death to Bandits,3,90,60,11
+Deep in the Shadows,3,90,300,12
+Wreathed in Flame,3,90,60,16
+"Finders, Keepers",3,90,60,11
+Kanbei and the Overlord,3,90,60,14
+The Spirit Stone Slumbers,3,90,300,20
+A Request from Ginchiyo,3,90,60,12
+Invitation from the Warrior of the West,3,90,60,22
+The Blessed Village,3,150,600,26
+An Ominous Cavern,3,150,600,26
+The Squirming Sprite,3,150,600,26
+The Guardian of the Underworld,3,90,60,11
+The Silver Mine Writhes,3,90,300,22
+The Three Angry Gods,3,90,60,12
+The Magatama of Fire,3,90,60,16
+The Ocean Roars Again,3,90,300,18
+Heir to the Nioh,3,90,60,14
+The Bridge of Bone,3,90,60,11
+The Conspirators,3,90,60,12
+Foreboding Seas,3,150,600,26
+The Ogress,3,90,60,14
+The Battle of Ohashi Bridge,3,90,60,16
+Spider Nest Castle,3,90,300,18
+The Disappearing Ranjatai,3,90,60,11
+Demon Hunting,3,90,60,12
+Falling Snow,3,90,300,22
+The Malefactors,3,90,60,12
+The Red Oni of the Ii,3,90,60,18
+The Demon of Mount Hiei,3,90,300,20
+Greater Demon Hunting,3,90,60,16
+The Fallen Onmyo Mages,3,90,60,14
+The Missing Catalog,3,90,60,18
+The Best and the Worst,3,150,600,26
+The Three Souls,3,90,60,26
+The Iga Escape,3,90,300,38
+Of Withered Grass and Yokai,3,90,60,30
+A Fiercer Flame,3,90,60,32
+The Way of the Warrior: Veteran,3,90,60,22
+The Way of the Ninja: Veteran,3,90,60,22
+The Way of Onmyo: Veteran,3,90,60,22
+Memories of Death-Lilies,3,90,300,30
+The Trail of the Master,3,90,60,36
+The Seven Good Tidings,3,90,60,26
+The Giant Frog Brawl,3,90,60,32
+The Okehazama Incident,3,90,60,28
+The Defiled Castle,3,90,300,34
+The Rising Shadows,3,90,60,30
+The Champion of the East,3,90,60,38
+The Bleeding Spider Lily,3,150,600,42
+Where Dark Forces Gather,3,150,600,42
+The Unrepentant Thief,3,90,60,42
+Immortal Flame,3,90,300,44
+The Silent Crow,3,90,60,36
+Zen and Sword are One,3,90,60,44
+The Grimmest Blades,3,90,60,44
+Steel Across Steel,3,90,60,44
+The Invincible,3,90,60,44
+A Clash of Sickles,3,90,60,44
+Sekigahara,3,90,300,40
+Desperate Retreat,3,90,60,42
+Kuroda's Determination,3,90,60,36
+The Source of Evil,3,90,300,42
+The Demon's Daughter,3,90,60,34
+The Watcher in Darkness,3,90,60,38
+Bearer of Ill Tidings,3,150,600,48
+Master of the Twin Blades,3,90,60,48
+A Defiled Holy Mountain,3,90,300,50
+A True Ninja,3,90,60,30
+A Greater Harmony,3,90,60,30
+The Mountain of Remorse,3,90,60,50
+The Samurai from Sawayama,3,90,300,50
+The Inheritance,3,90,60,50
+The Ghosts of Sawayama,3,90,60,50
+The Demon King Revealed,3,90,300,50
+The Two Kings: Nioh,3,90,60,50
+A Meeting on the Other Shore,3,90,60,50
+Evil in the Ether,3,150,600,50
+The Queen's Eyes,3,90,60,50
+The Two Masters,3,90,60,50
+Marobashi,3,90,60,50
+Two in the Shadows,3,90,60,50
+Iga-Style,3,90,60,50
+Tea-Time Entertainment,3,90,60,50
+Night Falls Again,3,90,60,50
+Hyakki Yagyo,3,90,60,50
+Restless Spirits,3,90,60,50
+Secrets of the Dead,3,90,60,50
+The Return of the Gourd,3,90,60,50
+Yokai Country,3,100,300,50
+The Murky Demon Realm,3,150,600,50
+The One-Eyed Dragon's Castle,3,100,300,50
+Spirit Stone Huntress,3,100,60,50
+The Siege of Osaka (Winter),3,130,420,50
+The Crimson Fortress,3,170,720,50
+Scion of Virtue,3,130,420,50
+The Sanada's Resolve,3,150,540,50
+Unyielding Hellfire,3,175,840,50
+Resentment Unleashed,3,150,540,50
+The Last Samurai,3,150,540,50
+Disturbances in the North,3,100,60,50
+A Gilded Deception,3,100,60,50
+Bovine Demon,3,100,60,50
+Wandering Child,3,100,60,50
+A Cursed Doppelganger,3,100,60,50
+Become Thy Enemy,3,100,60,50
+Hands of the Dragon,3,100,60,50
+The Dragon Returns,3,130,120,50
+Ganryu,3,130,120,50
+Crimson Will,3,130,120,50
+Dance of the Yokai,3,130,120,50
+Art Imitates Life,3,130,120,50
+The Sparrow Flies Again,3,130,120,50
+Courage and Wisdom,3,150,180,50
+Guardian in the Shadows,3,150,180,50
+A Warrior of Keen Judgment,3,150,180,50
+The Loyalty of Demons,3,150,180,50
+The Master Ninja,3,150,180,50
+The Grand Tournament,3,150,180,50
+Everlasting Duty,3,150,180,50
+The Fare for the Afterlife,3,150,180,50
+Raid on the Hirano River,3,150,180,50
+Fearless in the Face of Many,3,90,60,38
+Dancing Tonfa,3,90,60,38
+The Man with the Guardian Spirit,4,140,360,61
+Isle of Demons,4,140,1800,68
+Death to Bandits,4,140,360,61
+Deep in the Shadows,4,140,1800,62
+Wreathed in Flame,4,140,360,66
+"Finders, Keepers",4,140,360,61
+Kanbei and the Overlord,4,140,360,64
+The Spirit Stone Slumbers,4,140,1800,70
+A Request from Ginchiyo,4,140,360,62
+Invitation from the Warrior of the West,4,140,360,72
+The Blessed Village,4,200,3600,76
+An Ominous Cavern,4,200,3600,76
+The Squirming Sprite,4,200,3600,76
+The Guardian of the Underworld,4,140,360,61
+The Silver Mine Writhes,4,140,1800,72
+The Three Angry Gods,4,140,360,62
+The Magatama of Fire,4,140,360,66
+The Ocean Roars Again,4,140,1800,68
+Heir to the Nioh,4,140,360,64
+The Bridge of Bone,4,140,360,61
+The Conspirators,4,140,360,62
+Foreboding Seas,4,200,3600,76
+The Ogress,4,140,360,64
+The Battle of Ohashi Bridge,4,140,360,66
+Spider Nest Castle,4,140,1800,68
+The Disappearing Ranjatai,4,140,360,61
+Demon Hunting,4,140,360,62
+Falling Snow,4,140,1800,72
+The Malefactors,4,140,360,62
+The Red Oni of the Ii,4,140,360,68
+The Demon of Mount Hiei,4,140,1800,70
+Greater Demon Hunting,4,140,360,66
+The Fallen Onmyo Mages,4,140,360,64
+The Missing Catalog,4,140,360,68
+The Best and the Worst,4,200,3600,76
+The Three Souls,4,140,360,76
+The Iga Escape,4,140,1800,88
+Of Withered Grass and Yokai,4,140,360,80
+A Fiercer Flame,4,140,360,82
+The Way of the Warrior: Veteran,4,140,360,72
+The Way of the Ninja: Veteran,4,140,360,72
+The Way of Onmyo: Veteran,4,140,360,72
+Memories of Death-Lilies,4,140,1800,80
+The Trail of the Master,4,140,360,86
+The Seven Good Tidings,4,140,360,76
+The Giant Frog Brawl,4,140,360,82
+The Okehazama Incident,4,140,360,78
+The Defiled Castle,4,140,1800,84
+The Rising Shadows,4,140,360,80
+The Champion of the East,4,140,360,88
+The Bleeding Spider Lily,4,200,3600,92
+Where Dark Forces Gather,4,200,3600,92
+The Unrepentant Thief,4,140,360,92
+Immortal Flame,4,140,1800,94
+The Silent Crow,4,140,360,86
+Zen and Sword are One,4,140,360,94
+The Grimmest Blades,4,140,360,94
+Steel Across Steel,4,140,360,94
+The Invincible,4,140,360,94
+A Clash of Sickles,4,140,360,94
+Sekigahara,4,140,1800,90
+Desperate Retreat,4,140,360,92
+Kuroda's Determination,4,140,360,86
+The Source of Evil,4,140,1800,92
+The Demon's Daughter,4,140,360,84
+The Watcher in Darkness,4,140,360,88
+Bearer of Ill Tidings,4,200,3600,98
+Master of the Twin Blades,4,140,360,98
+A Defiled Holy Mountain,4,140,1800,100
+A True Ninja,4,140,360,80
+A Greater Harmony,4,140,360,80
+The Mountain of Remorse,4,140,360,100
+The Samurai from Sawayama,4,140,1800,100
+The Inheritance,4,140,360,100
+The Ghosts of Sawayama,4,140,360,100
+The Demon King Revealed,4,140,1800,100
+The Two Kings: Nioh,4,140,360,100
+A Meeting on the Other Shore,4,140,360,100
+Evil in the Ether,4,200,3600,100
+The Queen's Eyes,4,140,360,100
+The Two Masters,4,140,360,100
+Marobashi,4,140,360,100
+Two in the Shadows,4,140,360,100
+Iga-Style,4,140,360,100
+Tea-Time Entertainment,4,140,360,100
+Night Falls Again,4,140,360,100
+Hyakki Yagyo,4,140,360,100
+Restless Spirits,4,140,360,100
+Secrets of the Dead,4,140,360,100
+The Return of the Gourd,4,140,360,100
+Yokai Country,4,150,1800,100
+The Murky Demon Realm,4,200,3600,100
+The One-Eyed Dragon's Castle,4,150,1800,100
+Spirit Stone Huntress,4,150,360,100
+The Siege of Osaka (Winter),4,180,2520,100
+The Crimson Fortress,4,220,4320,100
+Scion of Virtue,4,180,2520,100
+The Sanada's Resolve,4,200,3240,100
+Unyielding Hellfire,4,225,5040,100
+Resentment Unleashed,4,200,3240,100
+The Last Samurai,4,200,3240,100
+Disturbances in the North,4,150,360,100
+A Gilded Deception,4,150,360,100
+Bovine Demon,4,150,360,100
+Wandering Child,4,150,360,100
+A Cursed Doppelganger,4,150,360,100
+Become Thy Enemy,4,150,360,100
+Hands of the Dragon,4,150,360,100
+The Dragon Returns,4,180,720,100
+Ganryu,4,180,720,100
+Crimson Will,4,180,720,100
+Dance of the Yokai,4,180,720,100
+Art Imitates Life,4,180,720,100
+The Sparrow Flies Again,4,180,720,100
+Courage and Wisdom,4,200,1080,100
+Guardian in the Shadows,4,200,1080,100
+A Warrior of Keen Judgment,4,200,1080,100
+The Loyalty of Demons,4,200,1080,100
+The Master Ninja,4,200,1080,100
+The Grand Tournament,4,200,1080,100
+Everlasting Duty,4,200,1080,100
+The Fare for the Afterlife,4,200,1080,100
+Raid on the Hirano River,4,200,1080,100
+Fearless in the Face of Many,4,140,360,88
+Dancing Tonfa,4,140,360,88
+The Man with the Guardian Spirit,5,190,3360,111
+Isle of Demons,5,190,4800,118
+Death to Bandits,5,190,3360,111
+Deep in the Shadows,5,190,4800,112
+Wreathed in Flame,5,190,3360,116
+"Finders, Keepers",5,190,3360,111
+Kanbei and the Overlord,5,190,3360,114
+The Spirit Stone Slumbers,5,190,4800,120
+A Request from Ginchiyo,5,190,3360,112
+Invitation from the Warrior of the West,5,190,3360,122
+The Blessed Village,5,250,6600,126
+An Ominous Cavern,5,250,6600,126
+The Squirming Sprite,5,250,6600,126
+The Guardian of the Underworld,5,190,3360,111
+The Silver Mine Writhes,5,190,4800,122
+The Three Angry Gods,5,190,3360,112
+The Magatama of Fire,5,190,3360,116
+The Ocean Roars Again,5,190,4800,118
+Heir to the Nioh,5,190,3360,114
+The Bridge of Bone,5,190,3360,111
+The Conspirators,5,190,3360,112
+Foreboding Seas,5,250,6600,126
+The Ogress,5,190,3360,114
+The Battle of Ohashi Bridge,5,190,3360,116
+Spider Nest Castle,5,190,4800,118
+The Disappearing Ranjatai,5,190,3360,111
+Demon Hunting,5,190,3360,112
+Falling Snow,5,190,4800,122
+The Malefactors,5,190,3360,112
+The Red Oni of the Ii,5,190,3360,118
+The Demon of Mount Hiei,5,190,4800,120
+Greater Demon Hunting,5,190,3360,116
+The Fallen Onmyo Mages,5,190,3360,114
+The Missing Catalog,5,190,3360,118
+The Best and the Worst,5,250,6600,126
+The Three Souls,5,190,3360,126
+The Iga Escape,5,190,4800,138
+Of Withered Grass and Yokai,5,190,3360,130
+A Fiercer Flame,5,190,3360,132
+The Way of the Warrior: Veteran,5,190,3360,122
+The Way of the Ninja: Veteran,5,190,3360,122
+The Way of Onmyo: Veteran,5,190,3360,122
+Memories of Death-Lilies,5,190,4800,130
+The Trail of the Master,5,190,3360,136
+The Seven Good Tidings,5,190,3360,126
+The Giant Frog Brawl,5,190,3360,132
+The Okehazama Incident,5,190,3360,128
+The Defiled Castle,5,190,4800,134
+The Rising Shadows,5,190,3360,130
+The Champion of the East,5,190,3360,138
+The Bleeding Spider Lily,5,250,6600,142
+Where Dark Forces Gather,5,250,6600,142
+The Unrepentant Thief,5,190,3360,142
+Immortal Flame,5,190,4800,144
+The Silent Crow,5,190,3360,136
+Zen and Sword are One,5,190,3360,144
+The Grimmest Blades,5,190,3360,144
+Steel Across Steel,5,190,3360,144
+The Invincible,5,190,3360,144
+A Clash of Sickles,5,190,3360,144
+Sekigahara,5,190,4800,140
+Desperate Retreat,5,190,3360,142
+Kuroda's Determination,5,190,3360,136
+The Source of Evil,5,190,4800,142
+The Demon's Daughter,5,190,3360,134
+The Watcher in Darkness,5,190,3360,138
+Bearer of Ill Tidings,5,250,6600,148
+Master of the Twin Blades,5,190,3360,148
+A Defiled Holy Mountain,5,190,4800,150
+A True Ninja,5,190,3360,130
+A Greater Harmony,5,190,3360,130
+The Mountain of Remorse,5,190,3360,150
+The Samurai from Sawayama,5,190,4800,150
+The Inheritance,5,190,3360,150
+The Ghosts of Sawayama,5,190,3360,150
+The Demon King Revealed,5,190,4800,150
+The Two Kings: Nioh,5,190,3360,150
+A Meeting on the Other Shore,5,190,3360,150
+Evil in the Ether,5,250,6600,150
+The Queen's Eyes,5,190,3360,150
+The Two Masters,5,190,3360,150
+Marobashi,5,190,3360,150
+Two in the Shadows,5,190,3360,150
+Iga-Style,5,190,3360,150
+Tea-Time Entertainment,5,190,3360,150
+Night Falls Again,5,190,3360,150
+Hyakki Yagyo,5,190,3360,150
+Restless Spirits,5,190,3360,150
+Secrets of the Dead,5,190,3360,150
+The Return of the Gourd,5,190,3360,150
+Yokai Country,5,200,4800,150
+The Murky Demon Realm,5,250,6600,150
+The One-Eyed Dragon's Castle,5,200,4800,150
+Spirit Stone Huntress,5,200,3360,150
+The Siege of Osaka (Winter),5,230,5520,150
+The Crimson Fortress,5,270,7320,150
+Scion of Virtue,5,230,5520,150
+The Sanada's Resolve,5,250,6240,150
+Unyielding Hellfire,5,275,8040,150
+Resentment Unleashed,5,250,6240,150
+The Last Samurai,5,250,6240,150
+Disturbances in the North,5,200,3360,150
+A Gilded Deception,5,200,3360,150
+Bovine Demon,5,200,3360,150
+Wandering Child,5,200,3360,150
+A Cursed Doppelganger,5,200,3360,150
+Become Thy Enemy,5,200,3360,150
+Hands of the Dragon,5,200,3360,150
+The Dragon Returns,5,230,3720,150
+Ganryu,5,230,3720,150
+Crimson Will,5,230,3720,150
+Dance of the Yokai,5,230,3720,150
+Art Imitates Life,5,230,3720,150
+The Sparrow Flies Again,5,230,3720,150
+Courage and Wisdom,5,250,4080,150
+Guardian in the Shadows,5,250,4080,150
+A Warrior of Keen Judgment,5,250,4080,150
+The Loyalty of Demons,5,250,4080,150
+The Master Ninja,5,250,4080,150
+The Grand Tournament,5,250,4080,150
+Everlasting Duty,5,250,4080,150
+The Fare for the Afterlife,5,250,4080,150
+Raid on the Hirano River,5,250,4080,150
+Fearless in the Face of Many,5,190,3360,138
+Dancing Tonfa,5,190,3360,138
