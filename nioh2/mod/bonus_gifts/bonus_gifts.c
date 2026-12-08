@@ -12,9 +12,11 @@
  * Owned store bundles are skipped: the game gives those itself (bit n of the entitlement mask, global RVA 1F22228
  * +8; the test PC owns bundles 1 and 2, Demon Horde Armor and Weapons, and the empty 5-7: mask 0xE6).
  * Once per save: a text (with its gear) is given only if the player holds none of it anywhere (inventory or Item
- * Box) and the blacksmith does not know its recipe yet (handed-over texts are gone from every item list). A gift counts once it has stayed KEEP_ROUNDS checks (5 s apart):
- * while a save is still loading its data can be replaced, and a gift that vanishes that way is given again, at most
- * MAX_GIVES times per text and session.
+ * Box) and the blacksmith does not know its recipe yet (handed-over texts are gone from every item list). This is
+ * checked every 5 s for whichever character is loaded, so a new game or another save in the same session is covered.
+ * While a save loads its data can be filled and then replaced, taking a gift with it; a gift that vanishes before it
+ * has stayed KEEP_ROUNDS checks is given again, but after MAX_STREAK such gives in a row it is not given again this
+ * session (in case adding fails without an error).
  * Not usable instead (tried): Item::GetItemNum covers the inventory only; the "obtained" record at
  * player+0x1B5D10 (Item::IsAlreadyGetItem) is not kept across loads; the bundle "claimed" bits at player+0x7BB88
  * trigger the game's lost-DLC cleanup (RVA A166D0: removes items tagged +0x1A = bundle, then clears the bit).
@@ -41,10 +43,10 @@ typedef void(__fastcall *Add_t)(void *player, void *out, void *item, void *slot_
 
 static char g_log[MAX_PATH];
 static unsigned char *g_base;
-/* per text this session: rounds it has stayed since given (KEEP_ROUNDS = done), and how often it was given */
+/* per text: rounds it has stayed since the mod gave it, and gives in a row that vanished before staying KEEP_ROUNDS */
 #define KEEP_ROUNDS 3
-#define MAX_GIVES 3
-static int g_fails, g_kept[N_GIFTS], g_gives[N_GIFTS], g_skip_logged[N_GIFTS];
+#define MAX_STREAK 6   /* New Game replaced the data twice before a gift stayed (kept on try 3) */
+static int g_fails, g_kept[N_GIFTS], g_streak[N_GIFTS], g_skip_logged[N_GIFTS];
 static const char *g_step;
 static DWORD g_code;
 static void *g_addr;
@@ -222,32 +224,26 @@ static DWORD WINAPI worker(LPVOID unused)
                 owned = ~0ull;   /* unreadable: give nothing from store bundles */
             for (int i = 0; i < N_GIFTS; i++) {
                 const Gift *g = &GIFTS[i];
-                if (g_kept[i] >= KEEP_ROUNDS)
-                    continue;
                 if (g->bundle < 64 && (owned >> g->bundle & 1)) {
                     if (!g_skip_logged[i]++)
                         log_line("text %#x: bundle %u is owned, the game gives it", g->text, g->bundle);
                     continue;
                 }
-                int l = learned(player, g->recipe);
-                if (l != 0) {
-                    if (l > 0 && g_kept[i] == 0)
-                        g_kept[i] = KEEP_ROUNDS;   /* the blacksmith already knows it */
-                    continue;   /* known (or unreadable: leave it alone) */
-                }
-                int h = holds(player, g->text), pieces;
-                if (h < 0)
+                int l = learned(player, g->recipe), h = l ? 0 : holds(player, g->text), pieces;
+                if (l < 0 || h < 0)
                     continue;   /* unreadable: leave it alone */
-                if (h > 0) {
-                    if (g_kept[i] > 0 && ++g_kept[i] == KEEP_ROUNDS)
+                if (l > 0 || h > 0) {   /* this character has it */
+                    if (g_kept[i] > 0 && ++g_kept[i] == KEEP_ROUNDS) {
                         log_line("text %#x kept", g->text);
-                    else if (g_kept[i] == 0)
-                        g_kept[i] = KEEP_ROUNDS;   /* held before the mod gave anything */
+                        g_streak[i] = 0;
+                    }
                     continue;
                 }
-                if (g_gives[i] >= MAX_GIVES) {
-                    if (g_gives[i]++ == MAX_GIVES)
-                        log_line("text %#x vanished %d times, not given again this session", g->text, MAX_GIVES);
+                g_kept[i] = 0;
+                if (g_streak[i] >= MAX_STREAK) {
+                    if (g_streak[i]++ == MAX_STREAK)
+                        log_line("text %#x vanished %d times in a row, not given again this session", g->text,
+                                 MAX_STREAK);
                     continue;
                 }
                 if (give(player, g, &pieces) < 0) {
@@ -260,10 +256,10 @@ static DWORD WINAPI worker(LPVOID unused)
                     }
                     break;   /* try again on the next round */
                 }
-                g_gives[i]++;
+                g_streak[i]++;
                 g_kept[i] = 1;
                 log_line("gave smithing text %#x and %d of %d pieces of gear (try %d)", g->text, pieces, g->n,
-                         g_gives[i]);
+                         g_streak[i]);
             }
         }
         Sleep(5000);

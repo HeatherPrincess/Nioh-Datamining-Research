@@ -737,3 +737,15 @@ Extracted by the user: PS4 Complete Edition 1.00 (D:\ClaudeAiResources\Nioh1_PS4
   Helmet's smithing text (0x111F) added to the gift on the user's call: every player owns the same Complete
   Edition and the helmet is a platform bonus already in the Steam files. Store-ownership checks stay unfaked.
   Confirmed in game: the Fujin Helmet smithing text arrived on the new character (the other 9 were not given again).
+
+## Known forge recipes; gift fix (2026-12-08)
+
+- Handing a smithing text to the blacksmith takes the text away. The Content Restoration gift only checked
+  GetItemNum, so the texts came back after every hand-over (seen in game; stopped by suspending the mod's thread).
+- The blacksmith's known recipes are saved with the character: 400 slots of 12 bytes at inventory+0x16304C
+  (inventory = the object at RVA 0x189F408): u32 flag (0/1), u32 recipe id (slot 27 +0), u32 tag (0xFF); empty
+  slots have recipe 0. Found by searching memory for the 10 gifted texts' recipes right after a hand-over: they were
+  the last 10 of 341 known recipes, in hand-over order (Nioh Armor's text added its 5 pieces). Same idea as Nioh 2's
+  list at player+0x1E078C (4-byte entries there).
+- The gift now skips a text whose recipe is known: confirmed in game (hand-over after a restart, nothing came back).
+  Smithing texts cannot be put in the Item Box, and the tutorial hands them over normally, so the item count is enough.

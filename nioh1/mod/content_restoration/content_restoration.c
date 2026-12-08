@@ -231,7 +231,7 @@ static int apply(void)
     return (int)done;
 }
 
-/* ---------- gift: the smithing texts, once per save ---------- */
+/* ---------- gift: the smithing texts, once per save (not held and recipe not known) ---------- */
 
 /* On console the smithing texts came from the Boons, the Fujin Helmet's from the Epic store (both store-gated;
  * the ownership checks are not faked here). Instead the mod gives each one
@@ -243,6 +243,9 @@ static int apply(void)
 /* the 9 console pre-order smithing texts, and the Fujin Helmet's (0x111F: an Epic Games Store bonus, present in
  * the Steam files too; every player owns the same Complete Edition) */
 static const unsigned GIFT[] = {0xBF23, 0x3E2F, 0x96F1, 0x2DF5, 0xFE0A, 0x5890, 0xEEF5, 0xE5D0, 0x75CF, 0x111F};
+/* the forge recipe each text teaches (smithing text record +0x128 = slot 27 recipe id; data/forge_manuals.csv) */
+static const unsigned short GIFT_RECIPE[] = {0x5ADB, 0x11CD, 0x85DA, 0xCC77, 0xA648, 0xAB61, 0x32B2, 0xB632, 0x83DC,
+                                             0xC2BF};
 #define N_GIFT ((int)(sizeof GIFT / sizeof GIFT[0]))
 typedef int(__fastcall *GetItemNum_t)(void *inv, unsigned id);
 typedef void *(__fastcall *MakeItem_t)(void *buf, unsigned id, unsigned count);
@@ -267,6 +270,22 @@ static int gift_filter(EXCEPTION_POINTERS *e)
 }
 
 /* 1 given, 0 already owned, -1 exception (g_gift_step says where) */
+/* The blacksmith's known recipes, saved with the character: 400 slots of 12 bytes at inventory+0x16304C
+ * (u32 flag, u32 recipe id = slot 27 +0, u32 tag 0xFF; recipe 0 = empty). Handing a smithing text to the
+ * blacksmith takes the text and adds its recipe here (found in memory right after a hand-over, 2026-12-08). Without
+ * this check the gift came back after every hand-over. 1 known, 0 not, -1 unreadable. */
+static int learned(unsigned char *inv, unsigned recipe)
+{
+    for (int i = 0; i < 400; i++) {
+        unsigned key;
+        if (!safe_read(inv + 0x16304C + (size_t)12 * i + 4, &key, 4))
+            return -1;
+        if (key == recipe)
+            return 1;
+    }
+    return 0;
+}
+
 static int gift_try(void *inv, unsigned id)
 {
     unsigned char *base = (unsigned char *)GetModuleHandleW(NULL);
@@ -315,6 +334,8 @@ static void gift(void)
     if (!g_gift_ok || !safe_read(base + INVENTORY_RVA, &inv, 8) || !inv || !inventory_ready(inv))
         return;
     for (int i = 0; i < N_GIFT; i++) {
+        if (learned(inv, GIFT_RECIPE[i]) != 0)
+            continue;   /* the blacksmith knows it already (or unreadable: leave it alone) */
         int r = gift_try(inv, GIFT[i]);
         if (r > 0) {
             log_line("gift: gave smithing text %#x", GIFT[i]);
