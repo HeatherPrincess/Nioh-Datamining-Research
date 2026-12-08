@@ -23,7 +23,10 @@ No game files are included. To rebuild the data or use the tools you need your o
 | File key -> name -> archive entry, and how the engine loads files | yes | - |
 | Loose-file loading (adding new files without repacking archives) | yes | - |
 | PS4 -> PC model and texture conversion (byte-exact) | yes | - |
-| Restoring PC-removed content (the three pre-order kabuto, with models) | yes | - |
+| Restoring PC-removed content: Nioh weapons, Nioh Armor, pre-order kabuto, charms (data, effects, models) | yes | - |
+| Random gear pool (drops, Special Finds): eligibility flags and tier weights | yes | - |
+| Script item natives (Item::AddItem etc.) callable from a mod | yes | - |
+| Store-gated content (Boons, Epic bonus): where the ownership checks are | yes | - |
 
 ## Layout
 
@@ -33,7 +36,7 @@ nioh1/                  Nioh 1 (Steam)
   tools/                    Python tools: archive reader, table/script/map decoders, converters
   data/                     CSV output of the tools (items, sources, drops, revenants, maps, ...)
   mod/                      C source of the in-game mods / research DLLs
-    kabuto_restore/           restores the three pre-order kabuto (data, effects, 3D models)
+    content_restoration/      restores the content PC blanked (items, effects, models, sources) - see its README
     keylog/, readlog/         research hooks: log file-key lookups and archive reads
 nioh2/                  Nioh 2 (Steam), same structure (no mods yet)
 ```
@@ -64,7 +67,7 @@ your game folder and to your own working folders are constants near the top of e
 ## Ideas this could help with
 
 - Porting content between Nioh 1 and Nioh 2 (both use the same engine, archive format and map/placement data).
-- Restoring more PC-removed or console-only content (the Nioh Armor set and Nioh weapons are next).
+- Restoring more PC-removed or console-only content (developer-placed revenants are a known lead).
 - Better wikis: every item's real sources, drop chances and hidden items are in `data/`.
 
 ## License and legal
